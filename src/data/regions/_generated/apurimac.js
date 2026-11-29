@@ -37,11 +37,18 @@ export default {
   puntosCriticos: [
   ],
 
-  conveniosCount: 11,
+  conveniosCount: 10,
   conveniosVigentes: [
-    { entidad: 'Gobierno Regional', detail: '1 convenio vigente' },
-    { entidad: 'Municipalidad Provincial', detail: '1 convenio vigente' },
-    { entidad: 'Municipalidad Distrital', detail: '9 convenios vigentes' },
+    { entidad: 'Gobierno Regional', detail: 'hasta 02/05/2027' },
+    { entidad: 'Municipalidad Provincial Aymaraes', detail: 'hasta 05/04/2027' },
+    { entidad: 'Municipalidad Distrital Juan Espinoza Medrano', detail: 'hasta 13/02/2027' },
+    { entidad: 'Municipalidad Distrital Tintay', detail: 'hasta 25/02/2027' },
+    { entidad: 'Municipalidad Distrital Tapairihua', detail: 'hasta 05/03/2027' },
+    { entidad: 'Municipalidad Distrital Talavera', detail: 'hasta 26/03/2027' },
+    { entidad: 'Municipalidad Distrital Curahuasi', detail: 'hasta 27/03/2027' },
+    { entidad: 'Municipalidad Distrital Toraya', detail: 'hasta 28/03/2027' },
+    { entidad: 'Municipalidad Distrital Andarapa', detail: 'hasta 02/10/2027' },
+    { entidad: 'Municipalidad Distrital San Jeronimo', detail: 'hasta 30/10/2027' },
   ],
 
   flota: [
