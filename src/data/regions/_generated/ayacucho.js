@@ -21,14 +21,14 @@ export default {
   programadasCols: ['provincia', 'distrito'],
   programadas: [
     { provincia: 'Huamanga', distrito: 'Jesus Nazareno', cantidad: 1, metaVol: 2700.0, metaKm: 0.18, poblacion: 200 },
-    { provincia: 'Huamanga', distrito: 'Quinua', cantidad: 1, metaVol: 2496.0, metaKm: 0.26, poblacion: 158 },
+    { provincia: 'Huamanga', distrito: 'Quinua', cantidad: 1, metaVol: 2745.6, metaKm: 0.26, poblacion: 158 },
     { provincia: 'Huamanga', distrito: 'San Juan Bautista', cantidad: 1, metaVol: 540.0, metaKm: 0.1, poblacion: 500 },
   ],
-  programadasTotal: { cantidad: 3, metaVol: 5736.0, metaKm: 0.54, poblacion: 858 },
+  programadasTotal: { cantidad: 3, metaVol: 5985.6, metaKm: 0.54, poblacion: 858 },
 
   programadasDetalle: [
     { provincia: 'Huamanga', distrito: 'Jesus Nazareno', sector: 'Huichccana Chico', ficha: '08-2026-LD-PI-AYAC  ', descripcion: 'LIMPIEZA, DESCOLMATACIÓN Y ELIMINACIÓN DE MATERIAL EXCEDENTE DEL CAUCE DE LA QUEBRADA SAN CARLOS TRAMO I, EN EL SECTOR HUICHCCANA DEL DISTRITO DE JESÚS NAZARENO, PROVINCIA DE HUAMANGA, REGIÓN AYACUCHO-00                 ', fechaInicio: '02/11/2026', fechaFin: '08/11/2026', metaVol: 2700.0, metaKm: 0.18, poblacion: 200, poblacionSinDuplicar: 200 },
-    { provincia: 'Huamanga', distrito: 'Quinua', sector: 'Chacco', ficha: '07-2026- LD-PI-AYAC', descripcion: 'LIMPIEZA, DESCOLMATACION Y ELIMINACIÓN DE MATERIAL EXCEDENTE DEL CAUCE DEL RIO YUCAES DEL SECTOR CHACCO DEL DISTRITO DE QUINUA, PROVINCIA DE HUAMANGA, REGION AYACUCHO-00                     ', fechaInicio: '01/12/2026', fechaFin: '15/12/2026', metaVol: 2496.0, metaKm: 0.26, poblacion: 158, poblacionSinDuplicar: 158 },
+    { provincia: 'Huamanga', distrito: 'Quinua', sector: 'Chacco', ficha: '07-2026- LD-PI-AYAC', descripcion: 'LIMPIEZA,  DESCOLMATACIÓN  Y  ELIMINACIÓN  DE  MATERIAL  EXCEDENTE  DEL CAUCE  DEL  RIO  YUCAES  DEL  SECTOR  CHACCO  DEL  DISTRITO  DE  QUINUA, PROVINCIA DE HUAMANGA, DEPARTAMENTO DE AYACUCHO               ', fechaInicio: '01/12/2026', fechaFin: '15/12/2026', metaVol: 2745.6, metaKm: 0.26, poblacion: 158, poblacionSinDuplicar: 158 },
     { provincia: 'Huamanga', distrito: 'San Juan Bautista', sector: 'Chaquihuaycco', ficha: '45-2026-LD-PI-AYAC', descripcion: 'LIMPIEZA, DESCOLMATACIÓN Y ELIMINACIÓN DE MATERIAL EXCEDENTE DEL\nCAUCE DE LA QUEBRADA CHAQUIHUAYCCO (TRAMO V), EN EL DISTRITO DE SAN\nJUAN BAUTISTA, PROVINCIA DE HUAMANGA, REGIÓN AYACUCHO         ', fechaInicio: '14/12/2026', fechaFin: '20/12/2026', metaVol: 540.0, metaKm: 0.1, poblacion: 500, poblacionSinDuplicar: 500 },
   ],
 
