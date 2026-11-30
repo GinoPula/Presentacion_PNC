@@ -77,15 +77,15 @@ export default {
   ],
 
   flota: [
-    { tipo: 'Camión cisterna de agua', cantidad: 4, marca: 'Mercedes Benz', codigos: ['EGN-065', 'EGN-005', 'EGN-980', 'EGN-983'], estado: 'operativo' },
+    { tipo: 'Camión cisterna de agua', cantidad: 3, marca: 'Mercedes Benz', codigos: ['EGN-980', 'EGN-005', 'EGN-983'], estado: 'operativo' },
     { tipo: 'Camión cisterna de combustible', cantidad: 1, marca: 'Mercedes Benz', codigos: ['EGN-107'], estado: 'operativo' },
     { tipo: 'Camioneta', cantidad: 1, marca: 'Mitsubishi', codigos: ['EGM-015'], estado: 'operativo' },
     { tipo: 'Camión grúa', cantidad: 1, marca: 'Iveco', codigos: ['EGQ-993'], estado: 'operativo' },
-    { tipo: 'Cargador frontal', cantidad: 4, marca: 'Caterpillar', codigos: ['JLX00260', 'JLX00261', 'M5K00378', 'M5K00377'], estado: 'operativo' },
+    { tipo: 'Cargador frontal', cantidad: 4, marca: 'Caterpillar', codigos: ['JLX00260', 'M5K00377', 'JLX00261', 'M5K00378'], estado: 'operativo' },
     { tipo: 'Excavadora hidráulica', cantidad: 1, marca: 'John Deere', codigos: ['D523227'], estado: 'operativo' },
     { tipo: 'Excavadora hidráulica', cantidad: 1, marca: 'Komatsu', codigos: ['A10856'], estado: 'operativo' },
     { tipo: 'Mini cargador', cantidad: 1, marca: 'Bobcat', codigos: ['B38V11144'], estado: 'operativo' },
-    { tipo: 'Mini cargador', cantidad: 3, marca: 'John Deere', codigos: ['273673', '282249', '282430'], estado: 'operativo' },
+    { tipo: 'Mini cargador', cantidad: 2, marca: 'John Deere', codigos: ['273673', '282249'], estado: 'operativo' },
     { tipo: 'Plataforma (cama baja)', cantidad: 1, marca: 'RMB Sateci', codigos: ['EGO-464'], estado: 'operativo' },
     { tipo: 'Remolcador', cantidad: 1, marca: 'Mercedes Benz', codigos: ['EGM-982'], estado: 'operativo' },
     { tipo: 'Retroexcavadora', cantidad: 1, marca: 'John Deere', codigos: ['286752'], estado: 'operativo' },
@@ -93,5 +93,5 @@ export default {
     { tipo: 'Volquete', cantidad: 3, marca: 'Mercedes Benz', codigos: ['EGV-823', 'EGV-782', 'EGV-786'], estado: 'operativo' },
     { tipo: 'Volquete', cantidad: 6, marca: 'Scania', codigos: ['EGM-798', 'EGN-052', 'EGM-805', 'EGM-773', 'EGM-822', 'EGM-774'], estado: 'operativo' },
   ],
-  flotaTotal: 30,
+  flotaTotal: 28,
 }

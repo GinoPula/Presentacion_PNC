@@ -50,12 +50,14 @@ export default {
   ],
 
   flota: [
+    { tipo: 'Camión cisterna de agua', cantidad: 1, marca: 'Mercedes Benz', codigos: ['EGN-065'], estado: 'operativo' },
     { tipo: 'Camión de auxilio mecánico', cantidad: 1, marca: 'Hino', codigos: ['EAK-025'], estado: 'operativo' },
     { tipo: 'Camioneta', cantidad: 1, marca: 'Mitsubishi', codigos: ['EGO-047'], estado: 'operativo' },
     { tipo: 'Camión grúa', cantidad: 1, marca: 'Iveco', codigos: ['EGQ-983'], estado: 'operativo' },
-    { tipo: 'Cargador frontal', cantidad: 2, marca: 'Caterpillar', codigos: ['JLX00269', 'JLX00274'], estado: 'operativo' },
+    { tipo: 'Cargador frontal', cantidad: 2, marca: 'Caterpillar', codigos: ['JLX00274', 'JLX00269'], estado: 'operativo' },
     { tipo: 'Excavadora hidráulica', cantidad: 2, marca: 'Komatsu', codigos: ['A10911', '85514'], estado: 'operativo' },
     { tipo: 'Excavadora hidráulica', cantidad: 2, marca: 'Komatsu', codigos: ['A10885', 'A10890'], estado: 'inoperativo' },
+    { tipo: 'Mini cargador', cantidad: 1, marca: 'John Deere', codigos: ['282430'], estado: 'operativo' },
     { tipo: 'Motoniveladora', cantidad: 1, marca: 'Caterpillar', codigos: ['SZL03375'], estado: 'operativo' },
     { tipo: 'Plataforma (cama baja)', cantidad: 1, marca: 'RMB Sateci', codigos: ['EGM-972'], estado: 'operativo' },
     { tipo: 'Remolcador', cantidad: 1, marca: 'Mercedes Benz', codigos: ['EGO-032'], estado: 'operativo' },
@@ -64,7 +66,7 @@ export default {
     { tipo: 'Tractor sobre oruga', cantidad: 1, marca: 'Komatsu', codigos: ['81377'], estado: 'operativo' },
     { tipo: 'Volquete', cantidad: 3, marca: 'Mercedes Benz', codigos: ['EGV-793', 'EGV-781', 'EGV-805'], estado: 'operativo' },
     { tipo: 'Volquete', cantidad: 1, marca: 'Mercedes Benz', codigos: ['EGV-828'], estado: 'inoperativo' },
-    { tipo: 'Volquete', cantidad: 4, marca: 'Scania', codigos: ['EGM-926', 'EGM-881', 'EGM-817', 'EGM-791'], estado: 'operativo' },
+    { tipo: 'Volquete', cantidad: 4, marca: 'Scania', codigos: ['EGM-791', 'EGM-817', 'EGM-881', 'EGM-926'], estado: 'operativo' },
   ],
-  flotaTotal: 23,
+  flotaTotal: 25,
 }
