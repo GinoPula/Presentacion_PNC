@@ -2,11 +2,11 @@
 // Este archivo se sobreescribe completo en cada corrida del pipeline de datos.
 export default {
   ejecutadasPorTipo: [
-    { tipo: 'Emergencia', cantidad: 24, m3: 230549.0, km: 42.63, poblacion: 271453, provincias: ['Chanchamayo', 'Chupaca', 'Huancayo', 'Satipo', 'Tarma'] },
+    { tipo: 'Emergencia', cantidad: 24, m3: 232019.0, km: 42.67, poblacion: 271453, provincias: ['Chanchamayo', 'Chupaca', 'Huancayo', 'Satipo', 'Tarma'] },
     { tipo: 'Prevención', cantidad: 19, m3: 137195.0, km: 19.89, poblacion: 271090, provincias: ['Chanchamayo', 'Concepcion', 'Huancayo', 'Jauja', 'Satipo'] },
     { tipo: 'Urgente atención', cantidad: 1, m3: 120.0, km: 0.33, poblacion: 1580, provincias: ['Chupaca'] },
   ],
-  ejecutadasTotal: { cantidad: 44, m3: 367864.0, m3AguaPotable: 120.0, km: 62.86, poblacion: 544123 },
+  ejecutadasTotal: { cantidad: 44, m3: 369334.0, m3AguaPotable: 120.0, km: 62.9, poblacion: 544123 },
 
   anioAnterior: '2025',
   ejecutadasPorTipoAnioAnterior: [
