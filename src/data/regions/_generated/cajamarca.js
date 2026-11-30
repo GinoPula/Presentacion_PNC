@@ -27,10 +27,12 @@ export default {
   programadas: [
     { provincia: 'Cajabamba', distrito: 'Condebamba', cantidad: 1, metaVol: 15500.0, metaKm: 1.24, poblacion: 240 },
     { provincia: 'Cajamarca', distrito: 'Los Baños Del Inca', cantidad: 1, metaVol: 7500.0, metaKm: 0.5, poblacion: 500 },
+    { provincia: 'Cutervo', distrito: 'La Ramada', cantidad: 1, metaVol: 2342.52, metaKm: 2.89, poblacion: 233 },
   ],
-  programadasTotal: { cantidad: 2, metaVol: 23000.0, metaKm: 1.74, poblacion: 740 },
+  programadasTotal: { cantidad: 3, metaVol: 25342.52, metaKm: 4.63, poblacion: 973 },
 
   programadasDetalle: [
+    { provincia: 'Cutervo', distrito: 'La Ramada', sector: 'C.P. Los Puentes – C.P. Sinshahual', ficha: 'N°084– 2026 – MTVU -AMZ', descripcion: ' “MEJORAMIENTO DE LA TRANSITABILIDAD DE LA VIA: LOS PUENTES SINSHAHUAL, DISTRITO DE LA RAMADA, PROVINCIA DE CUTERVO, DEPARTAMENTO CAJAMARCA” ', fechaInicio: '30/11/2026', fechaFin: '19/12/2026', metaVol: 2342.52, metaKm: 2.89, poblacion: 233, poblacionSinDuplicar: 233 },
     { provincia: 'Cajabamba', distrito: 'Condebamba', sector: 'La Merced Y El Porvenir', ficha: 'FTI N° 002-2026-LD-P-CAJ', descripcion: '“CONFORMACIÓN Y REFORZAMIENTO DE DIQUE EN EL MARGEN DERECHO DEL RÍO CONDEBAMBA, DESDE LA PROG. KM 00+000 HASTA LA PROG. KM 01+240, EN LOS SECTORES LA MERCED Y EL PORVENIR, C.P. DE MALCAS, DISTRITO DE CONDEBAMBA, PROVINCIA DE CAJABAMBA, DEPARTAMENTO DE CAJAMARCA”.-00 \n(INTERVENCIÓN EJECUTADA EN EL 2025/SUJETO A INSPECCIÓN CON MD. DE CONDEBAMBA).            ', fechaInicio: '01/12/2026', fechaFin: '15/12/2026', metaVol: 15500.0, metaKm: 1.24, poblacion: 240, poblacionSinDuplicar: 240 },
     { provincia: 'Cajamarca', distrito: 'Los Baños Del Inca', sector: 'C.P. Otuzco', ficha: 'FTI N° 007-2026-LD-P-CAJ', descripcion: '“LIMPIEZA, DESCOLMATACIÓN Y ENCAUZAMIENTO DEL RÍO CHONTA, DESDE LA PROG. KM 00+000 HASTA LA PROG. KM 00+500, EN EL CENTRO POBLADO DE OTUZCO, DISTRITO DE BAÑOS DEL INCA, PROVINCIA DE CAJAMARCA, DEPARTAMENTO DE CAJAMARCA”.-00\n(NO SE RENOVO CONVENIO CON LA MD. BAÑOS DEL INCA - POSIBLE INTERVENCIÓN CON EL GORE/SUJETO A INSPECCIÓN)   ', fechaInicio: '02/12/2026', fechaFin: '16/12/2026', metaVol: 7500.0, metaKm: 0.5, poblacion: 500, poblacionSinDuplicar: 500 },
   ],
