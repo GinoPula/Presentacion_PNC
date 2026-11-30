@@ -29,15 +29,17 @@ export default {
 
   programadasCols: ['provincia', 'distrito'],
   programadas: [
+    { provincia: 'Canta', distrito: 'Santa Rosa De Quives', cantidad: 1, metaVol: 8811.0, metaKm: 0.18, poblacion: 380 },
     { provincia: 'Lima', distrito: 'Chaclacayo', cantidad: 1, metaVol: 2475.0, metaKm: 0.17, poblacion: 720 },
     { provincia: 'Lima', distrito: 'San Martin De Porres', cantidad: 1, metaVol: 3600.0, metaKm: 0.1, poblacion: 1500 },
     { provincia: 'Yauyos', distrito: 'Yauyos', cantidad: 1, metaVol: 10252.0, metaKm: 0.11, poblacion: 0 },
   ],
-  programadasTotal: { cantidad: 3, metaVol: 16327.0, metaKm: 0.38, poblacion: 2220 },
+  programadasTotal: { cantidad: 4, metaVol: 25138.0, metaKm: 0.55, poblacion: 2600 },
 
   programadasDetalle: [
     { provincia: 'Yauyos', distrito: 'Yauyos', sector: 'Sector Critico N° 03-Puente Auco', ficha: '128-2026-LDP-LIM', descripcion: 'LIMPIEZA, DESCOLMATACIÓN, ENCAUZAMIENTO Y CONFORMACIÓN DE DIQUES CON MATERIAL PROPIO EN AMBAS MÁRGENES DEL CAUCE DEL RÍO CAÑETE DESDE LA (PROGRESIVA 0+640 HASTA LA PROGRESIVA 0+750) KM, EN EL SECTOR CRÍTICO N°05: PUENTE AUCO, DISTRITO DE YAUYOS, PROVINCIA DE YAUYOS Y DEPARTAMENTO DE LIMA    ', fechaInicio: '27/11/2026', fechaFin: '07/12/2026', metaVol: 10252.0, metaKm: 0.11, poblacion: null, poblacionSinDuplicar: null },
     { provincia: 'Lima', distrito: 'San Martin De Porres', sector: 'Puente Chillón', ficha: '164-2026-LDP-LIM', descripcion: ' LIMPIEZA, DESCOLMATACIÓN Y CONFORMACIÓN DE DIQUES EN LA MARGEN IZQUIERDA EN EL CAUCE DEL RÍO CHILLÓN, SECTOR PUENTE CHILLÓN, DISTRITO DE SAN MARTÍN DE PORRES, PROVINCIA DE LIMA, DEPARTAMENTO DE LIMA   ', fechaInicio: '30/11/2026', fechaFin: '05/12/2026', metaVol: 3600.0, metaKm: 0.1, poblacion: 1500, poblacionSinDuplicar: 1500 },
+    { provincia: 'Canta', distrito: 'Santa Rosa De Quives', sector: 'Puente Trapiche – Río Chillón', ficha: '166-2026-LDP-LIM', descripcion: ' “LIMPIEZA, DESCOLMATACIÓN Y CONFORMACION DE DIQUE CON MATERIAL PROPIO DEL CAUCE DE LA RÍO CHILLÓN, SECTOR PUENTE TRAPICHE, DISTRITO DE SANTA ROSA DE QUIVES, PROVINCIA DE CANTA, DEPARTAMENTO DE LIMA”.', fechaInicio: '01/12/2026', fechaFin: '09/12/2026', metaVol: 8811.0, metaKm: 0.18, poblacion: 380, poblacionSinDuplicar: 380 },
     { provincia: 'Lima', distrito: 'Chaclacayo', sector: 'Los Cóndores - Tributario N.° 03', ficha: '162-2026-LDP-LIM', descripcion: ' “LIMPIEZA, DESCOLMATACIÓN Y CONFORMACIÓN DE DIQUES CON MATERIAL PROPIO EN EL CAUCE TRIBUTARIO N.° 03 (TRAMO 1) DE LA QUEBRADA LOS CÓNDORES, DISTRITO DE CHACLACAYO, PROVINCIA Y DEPARTAMENTO DE LIMA”. ', fechaInicio: '04/12/2026', fechaFin: '16/12/2026', metaVol: 2475.0, metaKm: 0.17, poblacion: 720, poblacionSinDuplicar: 720 },
   ],
 

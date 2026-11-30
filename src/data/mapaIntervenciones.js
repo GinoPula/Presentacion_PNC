@@ -12098,25 +12098,6 @@ const mapaIntervenciones = {
     "enlace": "https://drive.google.com/file/d/1dm-UGg_OMOCS2PJyQ8J8BkmpF8t5RJ1u/view?usp=drive_link"
   },
   {
-    "id": 9916,
-    "lat": -13.629946,
-    "lng": -73.167481,
-    "estado": "Ejecutada",
-    "tipo": "Prevención",
-    "provincia": "Andahuaylas",
-    "distrito": "Kishuara",
-    "sector": "Chilcapampa – Sotccomayo /Rio Sotccomayo",
-    "descripcion": " \" ENCAUZAMIENTO DEL RIO EN EL SECTOR DE CHILCAPAMPA – SOTCCOMAYO DEL DISTRITO DE KISHUARA, PROVINCIA DE ANDAHUAYLAS DEL DEPARTAMENTO DE APURIMAC \".             ",
-    "ficha": "FTI N° 035-2026-LDP-APU.",
-    "fechaInicio": "26/03/2026",
-    "fechaFin": "01/05/2026",
-    "poblacion": 700,
-    "poblacionSinDuplicar": 700,
-    "volumen": 14750,
-    "km": 1.55,
-    "enlace": null
-  },
-  {
     "id": 9634,
     "lat": -14.051171,
     "lng": -73.276859,
@@ -12133,6 +12114,25 @@ const mapaIntervenciones = {
     "poblacionSinDuplicar": 1200,
     "volumen": 10609.59,
     "km": 3.46,
+    "enlace": null
+  },
+  {
+    "id": 9916,
+    "lat": -13.629946,
+    "lng": -73.167481,
+    "estado": "Ejecutada",
+    "tipo": "Prevención",
+    "provincia": "Andahuaylas",
+    "distrito": "Kishuara",
+    "sector": "Chilcapampa – Sotccomayo /Rio Sotccomayo",
+    "descripcion": " \" ENCAUZAMIENTO DEL RIO EN EL SECTOR DE CHILCAPAMPA – SOTCCOMAYO DEL DISTRITO DE KISHUARA, PROVINCIA DE ANDAHUAYLAS DEL DEPARTAMENTO DE APURIMAC \".             ",
+    "ficha": "FTI N° 035-2026-LDP-APU.",
+    "fechaInicio": "26/03/2026",
+    "fechaFin": "01/05/2026",
+    "poblacion": 700,
+    "poblacionSinDuplicar": 700,
+    "volumen": 14750,
+    "km": 1.55,
     "enlace": null
   },
   {
@@ -12380,6 +12380,25 @@ const mapaIntervenciones = {
     "poblacionSinDuplicar": 650,
     "volumen": 1750,
     "km": 0.65,
+    "enlace": null
+  },
+  {
+    "id": 9762,
+    "lat": -14.147738,
+    "lng": -73.306357,
+    "estado": "En ejecución",
+    "tipo": "Prevención",
+    "provincia": "Aymaraes",
+    "distrito": "Capaya",
+    "sector": "Chacapuente/Rio Chalhuanca",
+    "descripcion": "\" ENCAUZAMIENTO Y REFORZAMIENTO DE DIQUES DEL CAUCE EN MARGEN IZQUIERDO Y DERECHO DEL RIO CHALHUANCA PROGRESIVA KM 0+000 A KM 0+350 EN EL SECTOR CHACAPUENTE, DISTRITO DE CAPAYA, PROVINCIA DE AYMARAES, REGIÓN APURIMAC\"              ",
+    "ficha": "FTI N° 025-2026-LDP-APU (FTR-MC-PREV N° 0432-2025-ANA-AAA.PA-ALA.MAP).",
+    "fechaInicio": "28/11/2026",
+    "fechaFin": "27/12/2026",
+    "poblacion": 300,
+    "poblacionSinDuplicar": 300,
+    "volumen": 8224.25,
+    "km": 0.35,
     "enlace": null
   }
 ],
