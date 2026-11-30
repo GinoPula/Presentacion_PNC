@@ -34,7 +34,7 @@ export default {
 
   conveniosCount: 3,
   conveniosVigentes: [
-    { entidad: 'Municipalidad Provincial Chachapoyas', detail: 'hasta 30/12/2026' },
+    { entidad: 'Municipalidad Provincial Chachapoyas', detail: 'vence 30/12/2026 (a un mes de caducar)' },
     { entidad: 'Municipalidad Distrital San Carlos', detail: 'hasta 13/03/2027' },
     { entidad: 'Municipalidad Distrital Omia', detail: 'hasta 18/06/2027' },
   ],
