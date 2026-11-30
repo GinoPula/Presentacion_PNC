@@ -10320,7 +10320,7 @@ const mapaIntervenciones = {
     "fechaFin": "10/12/2026",
     "poblacion": 1120,
     "poblacionSinDuplicar": 1120,
-    "volumen": 800,
+    "volumen": 600,
     "km": 0,
     "enlace": null
   },
