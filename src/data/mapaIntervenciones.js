@@ -2887,12 +2887,12 @@ const mapaIntervenciones = {
     "id": 10475,
     "lat": -17.794843,
     "lng": -70.49511,
-    "estado": "En ejecución",
+    "estado": "Ejecutada",
     "tipo": "Emergencia",
     "provincia": "Tacna",
     "distrito": "Inclan",
     "sector": "Inclan Y Anexos Iv Etapa",
-    "descripcion": "DISTRIBUCION TEMPORAL DE AGUA PARA CONSUMO HUMANO PARA LA POBLACION DE INCLAN Y ANEXOS IV ETAPA, DISTRITO DE INCLAN, PROVINCIA DE TACNA, REGION DE TACNA           ",
+    "descripcion": "DISTRIBUCION TEMPORAL DE AGUA PARA CONSUMO HUMANO PARA LA POBLACION DE INCLAN Y ANEXOS IV ETAPA, DISTRITO DE INCLAN, PROVINCIA DE TACNA, REGION DE TACNA            ",
     "ficha": "047-2026-DA-E-TAC",
     "fechaInicio": "20/10/2026",
     "fechaFin": "30/11/2026",
@@ -7276,8 +7276,8 @@ const mapaIntervenciones = {
     "fechaFin": "30/11/2026",
     "poblacion": 2078,
     "poblacionSinDuplicar": 2078,
-    "volumen": 39555,
-    "km": 0.592,
+    "volumen": 42455,
+    "km": 0.622,
     "enlace": null
   },
   {
@@ -11766,8 +11766,8 @@ const mapaIntervenciones = {
     "fechaFin": "21/11/2026",
     "poblacion": 8000,
     "poblacionSinDuplicar": 0,
-    "volumen": 4799.4,
-    "km": 0.92,
+    "volumen": 5573.99,
+    "km": 1.08,
     "enlace": null
   },
   {

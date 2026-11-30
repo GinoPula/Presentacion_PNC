@@ -2,11 +2,11 @@
 // Este archivo se sobreescribe completo en cada corrida del pipeline de datos.
 export default {
   ejecutadasPorTipo: [
-    { tipo: 'Emergencia', cantidad: 7, m3: 37110.0, km: 2.08, poblacion: 4864, provincias: ['Tacna'] },
+    { tipo: 'Emergencia', cantidad: 8, m3: 37500.0, km: 2.08, poblacion: 5414, provincias: ['Tacna'] },
     { tipo: 'Prevención', cantidad: 22, m3: 119560.0, km: 5.98, poblacion: 36753, provincias: ['Tacna'] },
     { tipo: 'Urgente atención', cantidad: 12, m3: 14228.8, km: 14.56, poblacion: 6248, provincias: ['Tacna'] },
   ],
-  ejecutadasTotal: { cantidad: 41, m3: 170898.8, m3AguaPotable: 5071.8, km: 22.62, poblacion: 47865 },
+  ejecutadasTotal: { cantidad: 42, m3: 171288.8, m3AguaPotable: 5461.8, km: 22.62, poblacion: 48415 },
 
   anioAnterior: '2025',
   ejecutadasPorTipoAnioAnterior: [
@@ -17,7 +17,6 @@ export default {
   ejecutadasTotalAnioAnterior: { cantidad: 54, m3: 250757.8, m3AguaPotable: 12987.8, km: 60.8, poblacion: 46847 },
 
   enEjecucion: [
-    { provincia: 'Tacna', distrito: 'Inclan', tipo: 'Emergencia', descripcion: 'DISTRIBUCION TEMPORAL DE AGUA PARA CONSUMO HUMANO PARA LA POBLACION DE INCLAN Y ANEXOS IV ETAPA, DISTRITO DE INCLAN, PROVINCIA DE TACNA, REGION DE TACNA           ', inicio: '20/10/2026', fin: '30/11/2026', volAcum: 390.0, kmAcum: 0.0, poblacion: 550, poblacionSinDuplicar: 550 },
     { provincia: 'Tacna', distrito: 'Pachia', tipo: 'Prevención', descripcion: ' LIMPIEZA Y DESCOLMATACION EN EL CAUCE DEL RIO CAPLINA, SECTOR BOCATOMA CHALLATA II ETAPA, DISTRITO DE PACHIA, PROVINCIA DE TACNA, REGION DE TACNA        ', inicio: '23/11/2026', fin: '12/12/2026', volAcum: 4400.0, kmAcum: 0.09, poblacion: 2389, poblacionSinDuplicar: 2389 },
   ],
 
