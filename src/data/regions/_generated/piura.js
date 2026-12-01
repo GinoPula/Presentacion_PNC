@@ -18,7 +18,7 @@ export default {
 
   enEjecucion: [
     { provincia: 'Huancabamba', distrito: 'San Miguel De El Faique', tipo: 'Emergencia', descripcion: ' LIMPIEZA, DESCOLMATACION Y CONFORMACION DE DIQUE CON MATERIAL PROPIO EN AMBAS MARGENES DE LA QUEBRADA SAN ANTONIO, DISTRITO DE SAN MIGUEL DE EL FAIQUE, PROVINCIA DE HUANCABAMBA DS180-P     ', inicio: '11/11/2026', fin: '12/12/2026', volAcum: 7700.0, kmAcum: 0.14, poblacion: 900, poblacionSinDuplicar: 900 },
-    { provincia: 'Morropon', distrito: 'Santo Domingo', tipo: 'Emergencia', descripcion: ' LIMPIEZA DE ESCOMBROS QUE INTERRUMPEN LA TRANSITABILIDAD EN LA VIA DEL TRAMO BOTIJAS - SAN PEDRO, DEL DISTRITO DE SANTO DOMINGO, PROVINCIA DE MORROPON-PIURA ', inicio: '14/11/2026', fin: '05/12/2026', volAcum: 1600.0, kmAcum: 0.72, poblacion: 300, poblacionSinDuplicar: 300 },
+    { provincia: 'Morropon', distrito: 'Santo Domingo', tipo: 'Emergencia', descripcion: ' LIMPIEZA DE ESCOMBROS QUE INTERRUMPEN LA TRANSITABILIDAD EN LA VIA DEL TRAMO BOTIJAS - SAN PEDRO, DEL DISTRITO DE SANTO DOMINGO, PROVINCIA DE MORROPON-PIURA ', inicio: '14/11/2026', fin: '05/12/2026', volAcum: 4000.0, kmAcum: 1.62, poblacion: 300, poblacionSinDuplicar: 300 },
   ],
 
   programadasCols: ['provincia', 'distrito'],
