@@ -6723,8 +6723,8 @@ const mapaIntervenciones = {
     "fechaFin": "13/12/2026",
     "poblacion": 593,
     "poblacionSinDuplicar": 593,
-    "volumen": 5800,
-    "km": 0.195,
+    "volumen": 8550,
+    "km": 0.845,
     "enlace": null
   },
   {
@@ -6742,8 +6742,8 @@ const mapaIntervenciones = {
     "fechaFin": "13/12/2026",
     "poblacion": 7500,
     "poblacionSinDuplicar": 7500,
-    "volumen": 540,
-    "km": 0.27,
+    "volumen": 820,
+    "km": 0.55,
     "enlace": null
   }
 ],
@@ -12518,25 +12518,6 @@ const mapaIntervenciones = {
     "enlace": "https://drive.google.com/drive/folders/1D_Iw4oYmE5Nxsy6AvCoDZzeY0E_6HBMF"
   },
   {
-    "id": 9875,
-    "lat": -12.410088,
-    "lng": -73.926453,
-    "estado": "Ejecutada",
-    "tipo": "Prevención",
-    "provincia": "Huanta",
-    "distrito": "Llochegua",
-    "sector": "Periavente Alta",
-    "descripcion": " LIMPIEZA, DESCOLMATACION Y CONFORMACION DE DIQUE CON MATERIAL PROPIO EN EL CAUCE DE RIO TINKUY MARGUEN DERECHA SECTOR PERIAVENTE ALTA DE CAPITAL DEL DISTRITO DE LLOCHEGUA, PROVINCIA DE HUANTA, REGIÓN AYACUCHO      ",
-    "ficha": "30-2026-LD-PI-AYAC",
-    "fechaInicio": "09/02/2026",
-    "fechaFin": "20/02/2026",
-    "poblacion": 1000,
-    "poblacionSinDuplicar": 1000,
-    "volumen": 5670,
-    "km": 0.315,
-    "enlace": "https://drive.google.com/drive/folders/1D_Iw4oYmE5Nxsy6AvCoDZzeY0E_6HBMF"
-  },
-  {
     "id": 9273,
     "lat": -12.464836,
     "lng": -73.882117,
@@ -12553,6 +12534,25 @@ const mapaIntervenciones = {
     "poblacionSinDuplicar": 100,
     "volumen": 4800,
     "km": 0.4,
+    "enlace": "https://drive.google.com/drive/folders/1D_Iw4oYmE5Nxsy6AvCoDZzeY0E_6HBMF"
+  },
+  {
+    "id": 9875,
+    "lat": -12.410088,
+    "lng": -73.926453,
+    "estado": "Ejecutada",
+    "tipo": "Prevención",
+    "provincia": "Huanta",
+    "distrito": "Llochegua",
+    "sector": "Periavente Alta",
+    "descripcion": " LIMPIEZA, DESCOLMATACION Y CONFORMACION DE DIQUE CON MATERIAL PROPIO EN EL CAUCE DE RIO TINKUY MARGUEN DERECHA SECTOR PERIAVENTE ALTA DE CAPITAL DEL DISTRITO DE LLOCHEGUA, PROVINCIA DE HUANTA, REGIÓN AYACUCHO      ",
+    "ficha": "30-2026-LD-PI-AYAC",
+    "fechaInicio": "09/02/2026",
+    "fechaFin": "20/02/2026",
+    "poblacion": 1000,
+    "poblacionSinDuplicar": 1000,
+    "volumen": 5670,
+    "km": 0.315,
     "enlace": "https://drive.google.com/drive/folders/1D_Iw4oYmE5Nxsy6AvCoDZzeY0E_6HBMF"
   },
   {
@@ -12613,25 +12613,6 @@ const mapaIntervenciones = {
     "enlace": "https://drive.google.com/drive/folders/1E-2a2BArVIBLWbAAHlTWwlYHYUeZjDJB"
   },
   {
-    "id": 9705,
-    "lat": -13.188399,
-    "lng": -74.21163,
-    "estado": "Ejecutada",
-    "tipo": "Prevención",
-    "provincia": "Huamanga",
-    "distrito": "San Juan Bautista",
-    "sector": "Chaquihuaycco",
-    "descripcion": "LIMPIEZA Y DESCOLMATACIÓN DE LA QUEBRADA CHAQUIHUAYCCO(TRAMO II) EN EL DISTRITO DE SAN JUAN BAUTISTA, PROVINCIA DE HUAMANGA, REGION AYACUCHO                 ",
-    "ficha": "15-2026- LD-PI-AYAC",
-    "fechaInicio": "11/03/2026",
-    "fechaFin": "20/03/2026",
-    "poblacion": 1200,
-    "poblacionSinDuplicar": 1200,
-    "volumen": 2232,
-    "km": 0.62,
-    "enlace": "https://drive.usercontent.google.com/download?id=1nBnvjtDabrEN-X0EbGr130KdH-NonKGQ&authuser=0&acrobatPromotionSource=gdrive_chrome-list"
-  },
-  {
     "id": 10007,
     "lat": -12.625635,
     "lng": -73.78998,
@@ -12649,6 +12630,25 @@ const mapaIntervenciones = {
     "volumen": 12710,
     "km": 0.29,
     "enlace": "https://drive.google.com/drive/folders/1E-2a2BArVIBLWbAAHlTWwlYHYUeZjDJB "
+  },
+  {
+    "id": 9705,
+    "lat": -13.188399,
+    "lng": -74.21163,
+    "estado": "Ejecutada",
+    "tipo": "Prevención",
+    "provincia": "Huamanga",
+    "distrito": "San Juan Bautista",
+    "sector": "Chaquihuaycco",
+    "descripcion": "LIMPIEZA Y DESCOLMATACIÓN DE LA QUEBRADA CHAQUIHUAYCCO(TRAMO II) EN EL DISTRITO DE SAN JUAN BAUTISTA, PROVINCIA DE HUAMANGA, REGION AYACUCHO                 ",
+    "ficha": "15-2026- LD-PI-AYAC",
+    "fechaInicio": "11/03/2026",
+    "fechaFin": "20/03/2026",
+    "poblacion": 1200,
+    "poblacionSinDuplicar": 1200,
+    "volumen": 2232,
+    "km": 0.62,
+    "enlace": "https://drive.usercontent.google.com/download?id=1nBnvjtDabrEN-X0EbGr130KdH-NonKGQ&authuser=0&acrobatPromotionSource=gdrive_chrome-list"
   },
   {
     "id": 10040,
@@ -13028,6 +13028,25 @@ const mapaIntervenciones = {
     "poblacionSinDuplicar": 30,
     "volumen": 4400,
     "km": 0.4,
+    "enlace": null
+  },
+  {
+    "id": 9508,
+    "lat": -13.097919,
+    "lng": -74.207209,
+    "estado": "En ejecución",
+    "tipo": "Prevención",
+    "provincia": "Huamanga",
+    "distrito": "Quinua",
+    "sector": "Chacco",
+    "descripcion": "LIMPIEZA,  DESCOLMATACIÓN  Y  ELIMINACIÓN  DE  MATERIAL  EXCEDENTE  DEL CAUCE  DEL  RIO  YUCAES  DEL  SECTOR  CHACCO  DEL  DISTRITO  DE  QUINUA, PROVINCIA DE HUAMANGA, DEPARTAMENTO DE AYACUCHO                ",
+    "ficha": "07-2026- LD-PI-AYAC",
+    "fechaInicio": "01/12/2026",
+    "fechaFin": "15/12/2026",
+    "poblacion": 158,
+    "poblacionSinDuplicar": 158,
+    "volumen": 2745.6,
+    "km": 0.26,
     "enlace": null
   }
 ],
