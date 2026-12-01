@@ -3,10 +3,10 @@
 export default {
   ejecutadasPorTipo: [
     { tipo: 'Emergencia', cantidad: 7, m3: 51780.85, km: 8.75, poblacion: 18930, provincias: ['Carlos Fermin Fitzcarrald', 'Huarmey', 'Santa'] },
-    { tipo: 'Prevención', cantidad: 60, m3: 213897.0, km: 23.0, poblacion: 57326, provincias: ['Bolognesi', 'Huaraz', 'Huarmey', 'Ocros', 'Recuay', 'Yungay'] },
+    { tipo: 'Prevención', cantidad: 62, m3: 244999.0, km: 26.26, poblacion: 66443, provincias: ['Bolognesi', 'Huaraz', 'Huarmey', 'Ocros', 'Recuay', 'Santa', 'Yungay'] },
     { tipo: 'Urgente atención', cantidad: 9, m3: 9448.0, km: 6.3, poblacion: 6071, provincias: ['Huaraz', 'Recuay'] },
   ],
-  ejecutadasTotal: { cantidad: 76, m3: 275125.85, m3AguaPotable: 570.0, km: 38.06, poblacion: 82327 },
+  ejecutadasTotal: { cantidad: 78, m3: 306227.85, m3AguaPotable: 570.0, km: 41.31, poblacion: 91444 },
 
   anioAnterior: '2025',
   ejecutadasPorTipoAnioAnterior: [
@@ -17,10 +17,10 @@ export default {
   ejecutadasTotalAnioAnterior: { cantidad: 70, m3: 200193.52, m3AguaPotable: 1135.73, km: 31.78, poblacion: 192641 },
 
   enEjecucion: [
-    { provincia: 'Santa', distrito: 'Chimbote', tipo: 'Prevención', descripcion: 'LIMPIEZA, DESCOLMATACIÓN Y ELIMINACIÓN DE MATERIAL EXCEDENTE DEL CAUCE DEL RÍO LACRAMARCA, SECTOR VILLA MARÍA – 3 DE OCTUBRE, DISTRITO DE CHIMBOTE, PROVINCIA DEL SANTA, DEPARTAMENTO DE ÁNCASH          ', inicio: '28/08/2026', fin: '30/11/2026', volAcum: 25075.0, kmAcum: 2.91, poblacion: 7456, poblacionSinDuplicar: 7456 },
     { provincia: 'Santa', distrito: 'Chimbote', tipo: 'Emergencia', descripcion: ' LIMPIEZA Y DESCOLMATACION DE LA QUEBRADA CASCAJAL SECTOR TAMBO REAL, DISTRITO DE CHIMBOTE, PROVINCIA DE SANTA, DEPARTAMENTO ANCASH  DS180-P    ', inicio: '18/11/2026', fin: '05/12/2026', volAcum: 10014.4, kmAcum: 2.01, poblacion: 350, poblacionSinDuplicar: 350 },
     { provincia: 'Recuay', distrito: 'Pararin', tipo: 'Prevención', descripcion: 'LIMPIEZA, DESCOLMATACION Y REFORZAMIENTO DE DIQUE DE LA QUEBRADA CUYASH - TRAMO I DEL CENTRO POBLADO DE MANDAHUAZ, DISTRITO DE PARARIN, PROVINCIA DE RECUAY, DEPARTAMENTO DE ANCASH', inicio: '19/11/2026', fin: '25/11/2026', volAcum: 3204.0, kmAcum: 0.3, poblacion: 89, poblacionSinDuplicar: 89 },
     { provincia: 'Santa', distrito: 'Nuevo Chimbote', tipo: 'Prevención', descripcion: 'LIMPIEZA, DESCOLMATACIÓN Y REFORZAMIENTO DE DIQUE EN EL RÍO LACRAMARCA EN LA LOCALIDAD DE 3 DE OCTUBRE, DISTRITO DE NUEVO CHIMBOTE, PROVINCIA DE SANTA, DEPARTAMENTO DE ÁNCASH', inicio: '01/12/2026', fin: '03/01/2027', volAcum: 0.0, kmAcum: 0.0, poblacion: 2080, poblacionSinDuplicar: 2080 },
+    { provincia: 'Huaraz', distrito: 'Huaraz', tipo: 'Prevención', descripcion: ' LIMPIEZA, DESCOLMATACIÓN Y ELIMINACION DE MATERIAL DEL RIO SECO - SECTOR TACLLAN BAJO, DISTRITO DE HUARAZ, PROVINCIA HUARAZ, REGIÓN ANCASH', inicio: '01/12/2026', fin: '15/12/2026', volAcum: 0.0, kmAcum: 0.0, poblacion: 127, poblacionSinDuplicar: 127 },
   ],
 
   programadasCols: ['provincia', 'distrito'],
