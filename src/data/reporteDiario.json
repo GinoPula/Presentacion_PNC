@@ -2,7 +2,7 @@
   "meta": {
     "fuente": "Consulta en vivo a bd_geovivienda (pnc.tb_em_intervencion), periodo 2026",
     "fechaCorte": "01/12/2026",
-    "horaCorte": "12:15",
+    "horaCorte": "12:46",
     "generadoDesc": "ESTADO = \"EN EJECUCIÓN\" sobre el reporte nacional de intervenciones del MAIN, las 23 UBO/departamentos."
   },
   "items": [
@@ -145,7 +145,7 @@
       "marcoLegal": "CONVENIO Nº015-2024-ADENDA 02",
       "descripcion": "ENCAUZAMIENTO Y REFORZAMIENTO DE DIQUES DEL CAUCE EN MARGEN IZQUIERDO Y DERECHO DEL RIO CHALHUANCA PROGRESIVA KM 0+000 A KM 0+350 EN EL SECTOR CHACAPUENTE, DISTRITO DE CAPAYA, PROVINCIA DE AYMARAES, REGIÓN APURIMAC",
       "fechaInicio": "28/11/2026",
-      "fechaFin": "27/12/2026",
+      "fechaFin": "20/12/2026",
       "maquinaria": [
         "VOLQUETE ( EGV-778)",
         "CARGADOR FRONTAL ( JLX00277)",
