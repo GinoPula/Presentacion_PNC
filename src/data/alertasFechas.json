@@ -2,31 +2,12 @@
   "meta": {
     "fuente": "Consulta en vivo a bd_geovivienda (pnc.tb_em_intervencion), periodo 2026",
     "fechaCorte": "01/12/2026",
-    "horaCorte": "10:13",
+    "horaCorte": "10:44",
     "generadoDesc": "PROGRAMADA con fecha_inicio vencida, o EN EJECUCIÓN con fecha_fin vencida, sin margen de días."
   },
   "items": [
     {
       "n": 1,
-      "idIntervencion": "10505",
-      "tipoAlerta": "EN_EJECUCION_ATRASADA",
-      "estado": "EN EJECUCIÓN",
-      "tipo": "PREVENCIÓN",
-      "departamento": "AREQUIPA",
-      "deptoLabel": "Arequipa",
-      "regionId": "arequipa",
-      "provincia": "Caraveli",
-      "distrito": "Caraveli",
-      "sector": "Tiñeria",
-      "ficha": "78-2026-LDP-ARE",
-      "descripcion": "“LIMPIEZA, DESCOLMATACIÓN Y REFORZAMIENTO DE DIQUE CON MATERIAL PROPIO DEL RÍO CARAVELÍ, SECTOR TIÑERIA, DISTRITO DE CARAVELÍ, PROVINCIA DE CARAVELÍ, DEPARTAMENTO AREQUIPA\".",
-      "marcoLegal": "CONVENIO N° 79-2025-VIVIENDA/VMVU/PNC",
-      "fechaInicio": "21/09/2026",
-      "fechaFin": "20/10/2026",
-      "diasAtraso": 42
-    },
-    {
-      "n": 2,
       "idIntervencion": "9154",
       "tipoAlerta": "PROGRAMADA_ATRASADA",
       "estado": "PROGRAMADA NOVIEMBRE",
@@ -45,7 +26,7 @@
       "diasAtraso": 37
     },
     {
-      "n": 3,
+      "n": 2,
       "idIntervencion": "9177",
       "tipoAlerta": "PROGRAMADA_ATRASADA",
       "estado": "PROGRAMADA DICIEMBRE",
@@ -64,7 +45,7 @@
       "diasAtraso": 34
     },
     {
-      "n": 4,
+      "n": 3,
       "idIntervencion": "9510",
       "tipoAlerta": "PROGRAMADA_ATRASADA",
       "estado": "PROGRAMADA DICIEMBRE",
@@ -83,7 +64,7 @@
       "diasAtraso": 29
     },
     {
-      "n": 5,
+      "n": 4,
       "idIntervencion": "10708",
       "tipoAlerta": "EN_EJECUCION_ATRASADA",
       "estado": "EN EJECUCIÓN",
@@ -102,7 +83,7 @@
       "diasAtraso": 12
     },
     {
-      "n": 6,
+      "n": 5,
       "idIntervencion": "10655",
       "tipoAlerta": "EN_EJECUCION_ATRASADA",
       "estado": "EN EJECUCIÓN",
@@ -121,7 +102,7 @@
       "diasAtraso": 10
     },
     {
-      "n": 7,
+      "n": 6,
       "idIntervencion": "10575",
       "tipoAlerta": "EN_EJECUCION_ATRASADA",
       "estado": "EN EJECUCIÓN",
@@ -140,7 +121,7 @@
       "diasAtraso": 9
     },
     {
-      "n": 8,
+      "n": 7,
       "idIntervencion": "9144",
       "tipoAlerta": "PROGRAMADA_ATRASADA",
       "estado": "PROGRAMADA NOVIEMBRE",
@@ -159,7 +140,7 @@
       "diasAtraso": 8
     },
     {
-      "n": 9,
+      "n": 8,
       "idIntervencion": "9441",
       "tipoAlerta": "PROGRAMADA_ATRASADA",
       "estado": "PROGRAMADA NOVIEMBRE",
@@ -178,7 +159,7 @@
       "diasAtraso": 7
     },
     {
-      "n": 10,
+      "n": 9,
       "idIntervencion": "9775",
       "tipoAlerta": "EN_EJECUCION_ATRASADA",
       "estado": "EN EJECUCIÓN",
@@ -197,7 +178,7 @@
       "diasAtraso": 7
     },
     {
-      "n": 11,
+      "n": 10,
       "idIntervencion": "10192",
       "tipoAlerta": "EN_EJECUCION_ATRASADA",
       "estado": "EN EJECUCIÓN",
@@ -216,7 +197,7 @@
       "diasAtraso": 6
     },
     {
-      "n": 12,
+      "n": 11,
       "idIntervencion": "10716",
       "tipoAlerta": "EN_EJECUCION_ATRASADA",
       "estado": "EN EJECUCIÓN",
@@ -235,83 +216,7 @@
       "diasAtraso": 6
     },
     {
-      "n": 13,
-      "idIntervencion": "10627",
-      "tipoAlerta": "PROGRAMADA_ATRASADA",
-      "estado": "PROGRAMADA NOVIEMBRE",
-      "tipo": "PREVENCIÓN",
-      "departamento": "CUSCO",
-      "deptoLabel": "Cusco",
-      "regionId": "cusco",
-      "provincia": "Quispicanchi",
-      "distrito": "Ocongate",
-      "sector": "C. P. Llullucha Y Palcca",
-      "ficha": "035-2026-LDP-CUS",
-      "descripcion": "LIMPIEZA Y DESCOLMATACIÓN DEL RÍO USPHAQAQA, EN EL SECTOR C. P. LLULLUCHA Y PALCCA, DESDE LA PROGRESIVA KM 0+000 HASTA LA PROGRESIVA KM 1+100, DISTRITO DE OCONGATE, PROVINCIA DE QUISPICANCHI, REGIÓN CUSCO",
-      "marcoLegal": "CONVENIO Nº019-2026",
-      "fechaInicio": "26/11/2026",
-      "fechaFin": "25/12/2026",
-      "diasAtraso": 5
-    },
-    {
-      "n": 14,
-      "idIntervencion": "10702",
-      "tipoAlerta": "EN_EJECUCION_ATRASADA",
-      "estado": "EN EJECUCIÓN",
-      "tipo": "URGENTE ATENCIÓN",
-      "departamento": "CAJAMARCA",
-      "deptoLabel": "Cajamarca",
-      "regionId": "cajamarca",
-      "provincia": "San Ignacio",
-      "distrito": "Chirinos",
-      "sector": "Caserio La Palma Y Sectores",
-      "ficha": "N°082-2025-MTVU-AMZ",
-      "descripcion": "“MEJORAMIENTO Y RECUPERACION DE LA TRANSITABILIDAD DE LAS VIAS DE ACCESO QUE UNE EL DISTRITO DE CHIRINOS, TRAMO: CASERIO LA PALMA Y SECTORES, DEL DISTRITO DE CHIRINOS, PROVINCIA DE SAN IGNACIO, DEPARTAMENTO DE CAJAMARCA”",
-      "marcoLegal": "ACUERDO DE CONCEJO N°039-2026-MDCH",
-      "fechaInicio": "11/11/2026",
-      "fechaFin": "26/11/2026",
-      "diasAtraso": 5
-    },
-    {
-      "n": 15,
-      "idIntervencion": "10647",
-      "tipoAlerta": "EN_EJECUCION_ATRASADA",
-      "estado": "EN EJECUCIÓN",
-      "tipo": "EMERGENCIA",
-      "departamento": "AREQUIPA",
-      "deptoLabel": "Arequipa",
-      "regionId": "arequipa",
-      "provincia": "Arequipa",
-      "distrito": "Cayma",
-      "sector": "Villa Paraiso Y Villa Continental",
-      "ficha": "FTI N°135-2026-LD-E-ARE",
-      "descripcion": "“LIMPIEZA Y DESCOLMATACIÓN DEL CAUCE DE LA QUEBRADA AZUFRAL, EN EL SECTOR VILLA PARAISO Y VILLA CONTINENTAL, DISTRITO DE CAYMA, PROVINCIA DE AREQUIPA, DEPARTAMENTO AREQUIPA\". DS180-R",
-      "marcoLegal": "D.S. N° 124-2026-PCM",
-      "fechaInicio": "05/11/2026",
-      "fechaFin": "26/11/2026",
-      "diasAtraso": 5
-    },
-    {
-      "n": 16,
-      "idIntervencion": "9851",
-      "tipoAlerta": "PROGRAMADA_ATRASADA",
-      "estado": "PROGRAMADA NOVIEMBRE",
-      "tipo": "PREVENCIÓN",
-      "departamento": "PUNO",
-      "deptoLabel": "Puno",
-      "regionId": "puno",
-      "provincia": "Azangaro",
-      "distrito": "Muñani",
-      "sector": "Muñani Chico",
-      "ficha": "FTI N° 037-2026-LDP-PUN",
-      "descripcion": "LIMPIEZA Y DESCOLMATACIÓN DEL RÍO HUARPO EN LA COMUNIDAD DE MUÑANI CHICO, SECTOR HUARPO- VILMOCCO, DISTRITO DE MUÑANI, PROVINCIA DE AZÁNGARO, DEPAR-TAMENTO PUNO",
-      "marcoLegal": "CONVENIO Nº069-2025",
-      "fechaInicio": "26/11/2026",
-      "fechaFin": "06/12/2026",
-      "diasAtraso": 5
-    },
-    {
-      "n": 17,
+      "n": 12,
       "idIntervencion": "10722",
       "tipoAlerta": "PROGRAMADA_ATRASADA",
       "estado": "PROGRAMADA NOVIEMBRE",
@@ -330,7 +235,83 @@
       "diasAtraso": 5
     },
     {
-      "n": 18,
+      "n": 13,
+      "idIntervencion": "10702",
+      "tipoAlerta": "EN_EJECUCION_ATRASADA",
+      "estado": "EN EJECUCIÓN",
+      "tipo": "URGENTE ATENCIÓN",
+      "departamento": "CAJAMARCA",
+      "deptoLabel": "Cajamarca",
+      "regionId": "cajamarca",
+      "provincia": "San Ignacio",
+      "distrito": "Chirinos",
+      "sector": "Caserio La Palma Y Sectores",
+      "ficha": "N°082-2025-MTVU-AMZ",
+      "descripcion": "“MEJORAMIENTO Y RECUPERACION DE LA TRANSITABILIDAD DE LAS VIAS DE ACCESO QUE UNE EL DISTRITO DE CHIRINOS, TRAMO: CASERIO LA PALMA Y SECTORES, DEL DISTRITO DE CHIRINOS, PROVINCIA DE SAN IGNACIO, DEPARTAMENTO DE CAJAMARCA”",
+      "marcoLegal": "ACUERDO DE CONCEJO N°039-2026-MDCH",
+      "fechaInicio": "11/11/2026",
+      "fechaFin": "26/11/2026",
+      "diasAtraso": 5
+    },
+    {
+      "n": 14,
+      "idIntervencion": "9851",
+      "tipoAlerta": "PROGRAMADA_ATRASADA",
+      "estado": "PROGRAMADA NOVIEMBRE",
+      "tipo": "PREVENCIÓN",
+      "departamento": "PUNO",
+      "deptoLabel": "Puno",
+      "regionId": "puno",
+      "provincia": "Azangaro",
+      "distrito": "Muñani",
+      "sector": "Muñani Chico",
+      "ficha": "FTI N° 037-2026-LDP-PUN",
+      "descripcion": "LIMPIEZA Y DESCOLMATACIÓN DEL RÍO HUARPO EN LA COMUNIDAD DE MUÑANI CHICO, SECTOR HUARPO- VILMOCCO, DISTRITO DE MUÑANI, PROVINCIA DE AZÁNGARO, DEPAR-TAMENTO PUNO",
+      "marcoLegal": "CONVENIO Nº069-2025",
+      "fechaInicio": "26/11/2026",
+      "fechaFin": "06/12/2026",
+      "diasAtraso": 5
+    },
+    {
+      "n": 15,
+      "idIntervencion": "10627",
+      "tipoAlerta": "PROGRAMADA_ATRASADA",
+      "estado": "PROGRAMADA NOVIEMBRE",
+      "tipo": "PREVENCIÓN",
+      "departamento": "CUSCO",
+      "deptoLabel": "Cusco",
+      "regionId": "cusco",
+      "provincia": "Quispicanchi",
+      "distrito": "Ocongate",
+      "sector": "C. P. Llullucha Y Palcca",
+      "ficha": "035-2026-LDP-CUS",
+      "descripcion": "LIMPIEZA Y DESCOLMATACIÓN DEL RÍO USPHAQAQA, EN EL SECTOR C. P. LLULLUCHA Y PALCCA, DESDE LA PROGRESIVA KM 0+000 HASTA LA PROGRESIVA KM 1+100, DISTRITO DE OCONGATE, PROVINCIA DE QUISPICANCHI, REGIÓN CUSCO",
+      "marcoLegal": "CONVENIO Nº019-2026",
+      "fechaInicio": "26/11/2026",
+      "fechaFin": "25/12/2026",
+      "diasAtraso": 5
+    },
+    {
+      "n": 16,
+      "idIntervencion": "10647",
+      "tipoAlerta": "EN_EJECUCION_ATRASADA",
+      "estado": "EN EJECUCIÓN",
+      "tipo": "EMERGENCIA",
+      "departamento": "AREQUIPA",
+      "deptoLabel": "Arequipa",
+      "regionId": "arequipa",
+      "provincia": "Arequipa",
+      "distrito": "Cayma",
+      "sector": "Villa Paraiso Y Villa Continental",
+      "ficha": "FTI N°135-2026-LD-E-ARE",
+      "descripcion": "“LIMPIEZA Y DESCOLMATACIÓN DEL CAUCE DE LA QUEBRADA AZUFRAL, EN EL SECTOR VILLA PARAISO Y VILLA CONTINENTAL, DISTRITO DE CAYMA, PROVINCIA DE AREQUIPA, DEPARTAMENTO AREQUIPA\". DS180-R",
+      "marcoLegal": "D.S. N° 124-2026-PCM",
+      "fechaInicio": "05/11/2026",
+      "fechaFin": "26/11/2026",
+      "diasAtraso": 5
+    },
+    {
+      "n": 17,
       "idIntervencion": "10732",
       "tipoAlerta": "PROGRAMADA_ATRASADA",
       "estado": "PROGRAMADA NOVIEMBRE",
@@ -349,7 +330,7 @@
       "diasAtraso": 4
     },
     {
-      "n": 19,
+      "n": 18,
       "idIntervencion": "10497",
       "tipoAlerta": "PROGRAMADA_ATRASADA",
       "estado": "PROGRAMADA NOVIEMBRE",
@@ -366,6 +347,25 @@
       "fechaInicio": "27/11/2026",
       "fechaFin": "07/12/2026",
       "diasAtraso": 4
+    },
+    {
+      "n": 19,
+      "idIntervencion": "10687",
+      "tipoAlerta": "PROGRAMADA_ATRASADA",
+      "estado": "PROGRAMADA NOVIEMBRE",
+      "tipo": "URGENTE ATENCIÓN",
+      "departamento": "LORETO",
+      "deptoLabel": "Loreto",
+      "regionId": "loreto",
+      "provincia": "Maynas",
+      "distrito": "San Juan Bautista",
+      "sector": "Aa.hh. 01 De Noviembre",
+      "ficha": "023-2026-LD-U-LOR",
+      "descripcion": "LIMPIEZA Y DESCOLMATACION DE CAUCES DE CANALES EN EL AA.HH. 01 DE NOVIEMBRE, DISTRITO DE SAN JUAN BAUTISTA, PROVINCIA DE MAYNAS, DEPARTAMENTO DE LORETO",
+      "marcoLegal": "INFORME TECNICO N° 094-2026-CAHT-SGIMV-MDSJB",
+      "fechaInicio": "28/11/2026",
+      "fechaFin": "17/12/2026",
+      "diasAtraso": 3
     },
     {
       "n": 20,
@@ -407,22 +407,22 @@
     },
     {
       "n": 22,
-      "idIntervencion": "10687",
+      "idIntervencion": "10723",
       "tipoAlerta": "PROGRAMADA_ATRASADA",
       "estado": "PROGRAMADA NOVIEMBRE",
-      "tipo": "URGENTE ATENCIÓN",
-      "departamento": "LORETO",
-      "deptoLabel": "Loreto",
-      "regionId": "loreto",
-      "provincia": "Maynas",
-      "distrito": "San Juan Bautista",
-      "sector": "Aa.hh. 01 De Noviembre",
-      "ficha": "023-2026-LD-U-LOR",
-      "descripcion": "LIMPIEZA Y DESCOLMATACION DE CAUCES DE CANALES EN EL AA.HH. 01 DE NOVIEMBRE, DISTRITO DE SAN JUAN BAUTISTA, PROVINCIA DE MAYNAS, DEPARTAMENTO DE LORETO",
-      "marcoLegal": "INFORME TECNICO N° 094-2026-CAHT-SGIMV-MDSJB",
-      "fechaInicio": "28/11/2026",
-      "fechaFin": "17/12/2026",
-      "diasAtraso": 3
+      "tipo": "PREVENCIÓN",
+      "departamento": "JUNIN",
+      "deptoLabel": "Junin",
+      "regionId": "junin",
+      "provincia": "Huancayo",
+      "distrito": "Quichuay",
+      "sector": "Zona Urbana",
+      "ficha": "078-2026-LD-P-JUN",
+      "descripcion": "LIMPIEZA, DESCOLMATACION Y ENCAUZAMIENTO CON MATERIAL PROPIO DEL RIO ACHAMAYO DE LA PROG. 0+000 A LA PROG. 0+636.92 KM, EN LA ZONA URBANA DEL DISTRITO DE QUICHUAY, PROVINCIA DE HUANCAYO, DEPARTAMENTO DE JUNIN",
+      "marcoLegal": "CONVENIO Nº021-2022-ADENDA 04",
+      "fechaInicio": "29/11/2026",
+      "fechaFin": "13/12/2026",
+      "diasAtraso": 2
     },
     {
       "n": 23,
@@ -445,25 +445,6 @@
     },
     {
       "n": 24,
-      "idIntervencion": "10723",
-      "tipoAlerta": "PROGRAMADA_ATRASADA",
-      "estado": "PROGRAMADA NOVIEMBRE",
-      "tipo": "PREVENCIÓN",
-      "departamento": "JUNIN",
-      "deptoLabel": "Junin",
-      "regionId": "junin",
-      "provincia": "Huancayo",
-      "distrito": "Quichuay",
-      "sector": "Zona Urbana",
-      "ficha": "078-2026-LD-P-JUN",
-      "descripcion": "LIMPIEZA, DESCOLMATACION Y ENCAUZAMIENTO CON MATERIAL PROPIO DEL RIO ACHAMAYO DE LA PROG. 0+000 A LA PROG. 0+636.92 KM, EN LA ZONA URBANA DEL DISTRITO DE QUICHUAY, PROVINCIA DE HUANCAYO, DEPARTAMENTO DE JUNIN",
-      "marcoLegal": "CONVENIO Nº021-2022-ADENDA 04",
-      "fechaInicio": "29/11/2026",
-      "fechaFin": "13/12/2026",
-      "diasAtraso": 2
-    },
-    {
-      "n": 25,
       "idIntervencion": "10721",
       "tipoAlerta": "EN_EJECUCION_ATRASADA",
       "estado": "EN EJECUCIÓN",
@@ -482,7 +463,7 @@
       "diasAtraso": 1
     },
     {
-      "n": 26,
+      "n": 25,
       "idIntervencion": "10729",
       "tipoAlerta": "PROGRAMADA_ATRASADA",
       "estado": "PROGRAMADA NOVIEMBRE",
@@ -501,7 +482,7 @@
       "diasAtraso": 1
     },
     {
-      "n": 27,
+      "n": 26,
       "idIntervencion": "10737",
       "tipoAlerta": "PROGRAMADA_ATRASADA",
       "estado": "PROGRAMADA NOVIEMBRE",
@@ -520,7 +501,7 @@
       "diasAtraso": 1
     },
     {
-      "n": 28,
+      "n": 27,
       "idIntervencion": "10462",
       "tipoAlerta": "EN_EJECUCION_ATRASADA",
       "estado": "EN EJECUCIÓN",
@@ -539,7 +520,7 @@
       "diasAtraso": 1
     },
     {
-      "n": 29,
+      "n": 28,
       "idIntervencion": "10681",
       "tipoAlerta": "EN_EJECUCION_ATRASADA",
       "estado": "EN EJECUCIÓN",
@@ -558,7 +539,7 @@
       "diasAtraso": 1
     },
     {
-      "n": 30,
+      "n": 29,
       "idIntervencion": "7640",
       "tipoAlerta": "PROGRAMADA_ATRASADA",
       "estado": "PROGRAMADA NOVIEMBRE",

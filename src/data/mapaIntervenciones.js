@@ -11418,10 +11418,10 @@ const mapaIntervenciones = {
     "provincia": "Caraveli",
     "distrito": "Caraveli",
     "sector": "Tiñeria",
-    "descripcion": "“LIMPIEZA, DESCOLMATACIÓN Y REFORZAMIENTO DE DIQUE CON MATERIAL PROPIO DEL RÍO CARAVELÍ, SECTOR TIÑERIA, DISTRITO DE CARAVELÍ, PROVINCIA DE CARAVELÍ, DEPARTAMENTO AREQUIPA\".        ",
+    "descripcion": "“LIMPIEZA, DESCOLMATACIÓN Y REFORZAMIENTO DE DIQUE CON MATERIAL PROPIO DEL RÍO CARAVELÍ, SECTOR TIÑERIA, DISTRITO DE CARAVELÍ, PROVINCIA DE CARAVELÍ, DEPARTAMENTO AREQUIPA\".         ",
     "ficha": "78-2026-LDP-ARE",
     "fechaInicio": "21/09/2026",
-    "fechaFin": "20/10/2026",
+    "fechaFin": "11/12/2026",
     "poblacion": 500,
     "poblacionSinDuplicar": 500,
     "volumen": 8520,
@@ -16000,8 +16000,8 @@ const mapaIntervenciones = {
     "fechaFin": "01/12/2026",
     "poblacion": 500,
     "poblacionSinDuplicar": 500,
-    "volumen": 2280.66,
-    "km": 0.304,
+    "volumen": 5748,
+    "km": 0.766,
     "enlace": null
   }
 ],
