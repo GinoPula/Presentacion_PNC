@@ -10453,8 +10453,8 @@ const mapaIntervenciones = {
     "fechaFin": "10/12/2026",
     "poblacion": null,
     "poblacionSinDuplicar": null,
-    "volumen": 7733.3,
-    "km": 0.11,
+    "volumen": 1198.5,
+    "km": 0.017,
     "enlace": null
   },
   {
@@ -14955,12 +14955,12 @@ const mapaIntervenciones = {
     "id": 10682,
     "lat": -7.186289,
     "lng": -78.454729,
-    "estado": "Ejecutada",
+    "estado": "En ejecución",
     "tipo": "Prevención",
     "provincia": "Cajamarca",
     "distrito": "Llacanora",
     "sector": "Huayrapongo Grande",
-    "descripcion": "“CONFORMACIÓN DE DIQUE (AMBOS MÁRGENES) Y LOSA DE DISIPACIÓN EN EL RÍO CHONTA, DESDE LA PROG. KM 00+000 HASTA LA PROG. KM 00+040, EN EL CASERÍO HUAYRAPONGO GRANDE, DISTRITO DE LLACANORA, PROVINCIA DE CAJAMARCA, DEPARTAMENTO DE CAJAMARCA”.      ",
+    "descripcion": "“CONFORMACIÓN DE DIQUE (AMBOS MÁRGENES) Y LOSA DE DISIPACIÓN EN EL RÍO CHONTA, DESDE LA PROG. KM 00+000 HASTA LA PROG. KM 00+040, EN EL CASERÍO HUAYRAPONGO GRANDE, DISTRITO DE LLACANORA, PROVINCIA DE CAJAMARCA, DEPARTAMENTO DE CAJAMARCA”.       ",
     "ficha": "FTI N° 062-2026-LD-PI-CAJ",
     "fechaInicio": "11/11/2026",
     "fechaFin": "27/11/2026",
@@ -14985,8 +14985,8 @@ const mapaIntervenciones = {
     "fechaFin": "30/11/2026",
     "poblacion": 700,
     "poblacionSinDuplicar": 700,
-    "volumen": 10200,
-    "km": 0.3,
+    "volumen": 9000,
+    "km": 0.26,
     "enlace": null
   },
   {
