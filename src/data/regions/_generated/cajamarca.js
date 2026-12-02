@@ -3,10 +3,10 @@
 export default {
   ejecutadasPorTipo: [
     { tipo: 'Emergencia', cantidad: 4, m3: 29550.0, km: 1.85, poblacion: 1892, provincias: ['San Ignacio'] },
-    { tipo: 'Prevención', cantidad: 29, m3: 193833.05, km: 12.53, poblacion: 17455, provincias: ['Cajabamba', 'Cajamarca', 'Contumaza', 'San Marcos', 'San Miguel'] },
+    { tipo: 'Prevención', cantidad: 30, m3: 194883.05, km: 12.57, poblacion: 17605, provincias: ['Cajabamba', 'Cajamarca', 'Contumaza', 'San Marcos', 'San Miguel'] },
     { tipo: 'Urgente atención', cantidad: 57, m3: 245046.11, km: 195.22, poblacion: 64884, provincias: ['Cajamarca', 'Celendin', 'Contumaza', 'Cutervo', 'Jaen', 'San Ignacio'] },
   ],
-  ejecutadasTotal: { cantidad: 90, m3: 468429.16, m3AguaPotable: 3540.0, km: 209.59, poblacion: 84231 },
+  ejecutadasTotal: { cantidad: 91, m3: 469479.16, m3AguaPotable: 3540.0, km: 209.63, poblacion: 84381 },
 
   anioAnterior: '2025',
   ejecutadasPorTipoAnioAnterior: [
@@ -18,8 +18,7 @@ export default {
 
   enEjecucion: [
     { provincia: 'San Ignacio', distrito: 'Chirinos', tipo: 'Urgente atención', descripcion: ' “MEJORAMIENTO Y RECUPERACION DE LA TRANSITABILIDAD DE LAS VIAS DE ACCESO QUE UNE EL DISTRITO DE CHIRINOS, TRAMO: CASERIO LA PALMA Y SECTORES, DEL DISTRITO DE CHIRINOS, PROVINCIA DE SAN IGNACIO, DEPARTAMENTO DE CAJAMARCA” ', inicio: '11/11/2026', fin: '26/11/2026', volAcum: 2175.0, kmAcum: 2.0, poblacion: 441, poblacionSinDuplicar: 441 },
-    { provincia: 'Cajamarca', distrito: 'Llacanora', tipo: 'Prevención', descripcion: '“CONFORMACIÓN DE DIQUE (AMBOS MÁRGENES) Y LOSA DE DISIPACIÓN EN EL RÍO CHONTA, DESDE LA PROG. KM 00+000 HASTA LA PROG. KM 00+040, EN EL CASERÍO HUAYRAPONGO GRANDE, DISTRITO DE LLACANORA, PROVINCIA DE CAJAMARCA, DEPARTAMENTO DE CAJAMARCA”.       ', inicio: '11/11/2026', fin: '27/11/2026', volAcum: 1180.0, kmAcum: 0.04, poblacion: 150, poblacionSinDuplicar: 150 },
-    { provincia: 'Cajamarca', distrito: 'Namora', tipo: 'Prevención', descripcion: '“LIMPIEZA, DESCOLMATACIÓN Y CONFORMACIÓN DE DIQUE EN LA QUEBRADA SARINMAYO, DESDE LA PROG. KM 00+000 HASTA LA PROG. KM 02+180, EN EL SECTOR ADACUCHO, DISTRITO DE NAMORA, PROVINCIA DE CAJAMARCA, DEPARTAMENTO DE CAJAMARCA”.   ', inicio: '16/11/2026', fin: '05/12/2026', volAcum: 1690.0, kmAcum: 0.92, poblacion: 240, poblacionSinDuplicar: 240 },
+    { provincia: 'Cajamarca', distrito: 'Namora', tipo: 'Prevención', descripcion: '“LIMPIEZA, DESCOLMATACIÓN Y CONFORMACIÓN DE DIQUE EN LA QUEBRADA SARINMAYO, DESDE LA PROG. KM 00+000 HASTA LA PROG. KM 02+180, EN EL SECTOR ADACUCHO, DISTRITO DE NAMORA, PROVINCIA DE CAJAMARCA, DEPARTAMENTO DE CAJAMARCA”.   ', inicio: '16/11/2026', fin: '05/12/2026', volAcum: 2760.0, kmAcum: 1.5, poblacion: 240, poblacionSinDuplicar: 240 },
     { provincia: 'San Ignacio', distrito: 'Chirinos', tipo: 'Urgente atención', descripcion: ' “REMOCION, LIMPIEZA DE ESCOMBROS Y RECUPERACION DE LA TRANSITABILIDAD DE LA VIA DE ACCESO QUE UNE EL CASERIO YUCARICA – SECTOR EL CHOLOQUE, DEL DISTRITO DE CHIRINOS, PROVINCIA DE SAN IGNACIO, REGIÓN CAJAMARCA” ', inicio: '20/11/2026', fin: '04/12/2026', volAcum: 0.0, kmAcum: 0.0, poblacion: 72, poblacionSinDuplicar: 72 },
   ],
 

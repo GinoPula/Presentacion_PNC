@@ -2,7 +2,7 @@
   "meta": {
     "fuente": "Consulta en vivo a bd_geovivienda (pnc.tb_em_intervencion), periodo 2026",
     "fechaCorte": "02/12/2026",
-    "horaCorte": "18:14",
+    "horaCorte": "18:45",
     "generadoDesc": "PROGRAMADA con fecha_inicio vencida, o EN EJECUCIÓN con fecha_fin vencida, sin margen de días."
   },
   "items": [
@@ -179,21 +179,21 @@
     },
     {
       "n": 10,
-      "idIntervencion": "9851",
+      "idIntervencion": "10627",
       "tipoAlerta": "PROGRAMADA_ATRASADA",
       "estado": "PROGRAMADA NOVIEMBRE",
       "tipo": "PREVENCIÓN",
-      "departamento": "PUNO",
-      "deptoLabel": "Puno",
-      "regionId": "puno",
-      "provincia": "Azangaro",
-      "distrito": "Muñani",
-      "sector": "Muñani Chico",
-      "ficha": "FTI N° 037-2026-LDP-PUN",
-      "descripcion": "LIMPIEZA Y DESCOLMATACIÓN DEL RÍO HUARPO EN LA COMUNIDAD DE MUÑANI CHICO, SECTOR HUARPO- VILMOCCO, DISTRITO DE MUÑANI, PROVINCIA DE AZÁNGARO, DEPAR-TAMENTO PUNO",
-      "marcoLegal": "CONVENIO Nº069-2025",
+      "departamento": "CUSCO",
+      "deptoLabel": "Cusco",
+      "regionId": "cusco",
+      "provincia": "Quispicanchi",
+      "distrito": "Ocongate",
+      "sector": "C. P. Llullucha Y Palcca",
+      "ficha": "035-2026-LDP-CUS",
+      "descripcion": "LIMPIEZA Y DESCOLMATACIÓN DEL RÍO USPHAQAQA, EN EL SECTOR C. P. LLULLUCHA Y PALCCA, DESDE LA PROGRESIVA KM 0+000 HASTA LA PROGRESIVA KM 1+100, DISTRITO DE OCONGATE, PROVINCIA DE QUISPICANCHI, REGIÓN CUSCO",
+      "marcoLegal": "CONVENIO Nº019-2026",
       "fechaInicio": "26/11/2026",
-      "fechaFin": "06/12/2026",
+      "fechaFin": "25/12/2026",
       "diasAtraso": 6
     },
     {
@@ -217,44 +217,25 @@
     },
     {
       "n": 12,
-      "idIntervencion": "10627",
+      "idIntervencion": "9851",
       "tipoAlerta": "PROGRAMADA_ATRASADA",
       "estado": "PROGRAMADA NOVIEMBRE",
       "tipo": "PREVENCIÓN",
-      "departamento": "CUSCO",
-      "deptoLabel": "Cusco",
-      "regionId": "cusco",
-      "provincia": "Quispicanchi",
-      "distrito": "Ocongate",
-      "sector": "C. P. Llullucha Y Palcca",
-      "ficha": "035-2026-LDP-CUS",
-      "descripcion": "LIMPIEZA Y DESCOLMATACIÓN DEL RÍO USPHAQAQA, EN EL SECTOR C. P. LLULLUCHA Y PALCCA, DESDE LA PROGRESIVA KM 0+000 HASTA LA PROGRESIVA KM 1+100, DISTRITO DE OCONGATE, PROVINCIA DE QUISPICANCHI, REGIÓN CUSCO",
-      "marcoLegal": "CONVENIO Nº019-2026",
+      "departamento": "PUNO",
+      "deptoLabel": "Puno",
+      "regionId": "puno",
+      "provincia": "Azangaro",
+      "distrito": "Muñani",
+      "sector": "Muñani Chico",
+      "ficha": "FTI N° 037-2026-LDP-PUN",
+      "descripcion": "LIMPIEZA Y DESCOLMATACIÓN DEL RÍO HUARPO EN LA COMUNIDAD DE MUÑANI CHICO, SECTOR HUARPO- VILMOCCO, DISTRITO DE MUÑANI, PROVINCIA DE AZÁNGARO, DEPAR-TAMENTO PUNO",
+      "marcoLegal": "CONVENIO Nº069-2025",
       "fechaInicio": "26/11/2026",
-      "fechaFin": "25/12/2026",
+      "fechaFin": "06/12/2026",
       "diasAtraso": 6
     },
     {
       "n": 13,
-      "idIntervencion": "10682",
-      "tipoAlerta": "EN_EJECUCION_ATRASADA",
-      "estado": "EN EJECUCIÓN",
-      "tipo": "PREVENCIÓN",
-      "departamento": "CAJAMARCA",
-      "deptoLabel": "Cajamarca",
-      "regionId": "cajamarca",
-      "provincia": "Cajamarca",
-      "distrito": "Llacanora",
-      "sector": "Huayrapongo Grande",
-      "ficha": "FTI N° 062-2026-LD-PI-CAJ",
-      "descripcion": "“CONFORMACIÓN DE DIQUE (AMBOS MÁRGENES) Y LOSA DE DISIPACIÓN EN EL RÍO CHONTA, DESDE LA PROG. KM 00+000 HASTA LA PROG. KM 00+040, EN EL CASERÍO HUAYRAPONGO GRANDE, DISTRITO DE LLACANORA, PROVINCIA DE CAJAMARCA, DEPARTAMENTO DE CAJAMARCA”.",
-      "marcoLegal": "CONVENIO N° 210-2019-VIVIENDA (ADENDA N° 07)",
-      "fechaInicio": "11/11/2026",
-      "fechaFin": "27/11/2026",
-      "diasAtraso": 5
-    },
-    {
-      "n": 14,
       "idIntervencion": "10732",
       "tipoAlerta": "PROGRAMADA_ATRASADA",
       "estado": "PROGRAMADA NOVIEMBRE",
@@ -273,7 +254,7 @@
       "diasAtraso": 5
     },
     {
-      "n": 15,
+      "n": 14,
       "idIntervencion": "10335",
       "tipoAlerta": "PROGRAMADA_ATRASADA",
       "estado": "PROGRAMADA NOVIEMBRE",
@@ -292,7 +273,7 @@
       "diasAtraso": 4
     },
     {
-      "n": 16,
+      "n": 15,
       "idIntervencion": "10723",
       "tipoAlerta": "PROGRAMADA_ATRASADA",
       "estado": "PROGRAMADA NOVIEMBRE",
@@ -311,7 +292,7 @@
       "diasAtraso": 3
     },
     {
-      "n": 17,
+      "n": 16,
       "idIntervencion": "10737",
       "tipoAlerta": "PROGRAMADA_ATRASADA",
       "estado": "PROGRAMADA NOVIEMBRE",
@@ -327,6 +308,25 @@
       "marcoLegal": "ACUERDO DE CONCEJO N° 016-2026-MDLR/CM",
       "fechaInicio": "30/11/2026",
       "fechaFin": "19/12/2026",
+      "diasAtraso": 2
+    },
+    {
+      "n": 17,
+      "idIntervencion": "10721",
+      "tipoAlerta": "EN_EJECUCION_ATRASADA",
+      "estado": "EN EJECUCIÓN",
+      "tipo": "PREVENCIÓN",
+      "departamento": "JUNIN",
+      "deptoLabel": "Junin",
+      "regionId": "junin",
+      "provincia": "Jauja",
+      "distrito": "Julcan",
+      "sector": "Zona Urbana",
+      "ficha": "079-2026-LD-P-JUN",
+      "descripcion": "LIMPIEZA, DESCOLMATACIÓN Y CONFORMACIÓN DE DIQUE CON MATERIAL PROPIO EN EL RÍO JULCÁN, PROG. 0+000 A LA PROG. 2+425.61 KM, MARGEN IZQUIERDA, EN LA ZONA URBANA DE JULCÁN, DISTRITO DE JULCÁN, PROVINCIA DE JAUJA, REGIÓN JUNÍN”",
+      "marcoLegal": "CONVENIO Nº021-2022-ADENDA 04",
+      "fechaInicio": "20/11/2026",
+      "fechaFin": "30/11/2026",
       "diasAtraso": 2
     },
     {
@@ -350,25 +350,6 @@
     },
     {
       "n": 19,
-      "idIntervencion": "10721",
-      "tipoAlerta": "EN_EJECUCION_ATRASADA",
-      "estado": "EN EJECUCIÓN",
-      "tipo": "PREVENCIÓN",
-      "departamento": "JUNIN",
-      "deptoLabel": "Junin",
-      "regionId": "junin",
-      "provincia": "Jauja",
-      "distrito": "Julcan",
-      "sector": "Zona Urbana",
-      "ficha": "079-2026-LD-P-JUN",
-      "descripcion": "LIMPIEZA, DESCOLMATACIÓN Y CONFORMACIÓN DE DIQUE CON MATERIAL PROPIO EN EL RÍO JULCÁN, PROG. 0+000 A LA PROG. 2+425.61 KM, MARGEN IZQUIERDA, EN LA ZONA URBANA DE JULCÁN, DISTRITO DE JULCÁN, PROVINCIA DE JAUJA, REGIÓN JUNÍN”",
-      "marcoLegal": "CONVENIO Nº021-2022-ADENDA 04",
-      "fechaInicio": "20/11/2026",
-      "fechaFin": "30/11/2026",
-      "diasAtraso": 2
-    },
-    {
-      "n": 20,
       "idIntervencion": "10619",
       "tipoAlerta": "PROGRAMADA_ATRASADA",
       "estado": "PROGRAMADA DICIEMBRE",
@@ -387,7 +368,7 @@
       "diasAtraso": 1
     },
     {
-      "n": 21,
+      "n": 20,
       "idIntervencion": "9530",
       "tipoAlerta": "PROGRAMADA_ATRASADA",
       "estado": "PROGRAMADA DICIEMBRE",
@@ -406,7 +387,7 @@
       "diasAtraso": 1
     },
     {
-      "n": 22,
+      "n": 21,
       "idIntervencion": "10208",
       "tipoAlerta": "PROGRAMADA_ATRASADA",
       "estado": "PROGRAMADA DICIEMBRE",
@@ -425,7 +406,7 @@
       "diasAtraso": 1
     },
     {
-      "n": 23,
+      "n": 22,
       "idIntervencion": "10604",
       "tipoAlerta": "PROGRAMADA_ATRASADA",
       "estado": "PROGRAMADA DICIEMBRE",
@@ -444,7 +425,7 @@
       "diasAtraso": 1
     },
     {
-      "n": 24,
+      "n": 23,
       "idIntervencion": "7636",
       "tipoAlerta": "PROGRAMADA_ATRASADA",
       "estado": "PROGRAMADA DICIEMBRE",
@@ -463,7 +444,7 @@
       "diasAtraso": 1
     },
     {
-      "n": 25,
+      "n": 24,
       "idIntervencion": "10647",
       "tipoAlerta": "EN_EJECUCION_ATRASADA",
       "estado": "EN EJECUCIÓN",
