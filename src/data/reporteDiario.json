@@ -2,7 +2,7 @@
   "meta": {
     "fuente": "Consulta en vivo a bd_geovivienda (pnc.tb_em_intervencion), periodo 2026",
     "fechaCorte": "02/12/2026",
-    "horaCorte": "16:13",
+    "horaCorte": "16:43",
     "generadoDesc": "ESTADO = \"EN EJECUCIÓN\" sobre el reporte nacional de intervenciones del MAIN, las 23 UBO/departamentos."
   },
   "items": [
@@ -685,7 +685,7 @@
       "marcoLegal": "CONVENIO Nº083-2023-ADENDA 02 /PLIA",
       "descripcion": "LIMPIEZA Y DESCOLMATACION DE LA QUEBRADA AVENDAñO SECTOR MENOCUCHO, DISTRITO LAREDO, PROVINCIA DE TRUJILLO, DEPARTAMENTO LA LIBERTAD-00",
       "fechaInicio": "25/11/2026",
-      "fechaFin": "01/12/2026",
+      "fechaFin": "02/12/2026",
       "maquinaria": [
         "CARGADOR FRONTAL ( D001604)",
         "REMOLCADOR ( EAJ-379)",
