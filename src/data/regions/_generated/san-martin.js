@@ -47,7 +47,7 @@ export default {
     { tipo: 'Excavadora hidráulica', cantidad: 1, marca: 'Komatsu', codigos: ['85469'], estado: 'inoperativo' },
     { tipo: 'Plataforma', cantidad: 1, marca: 'ACS', codigos: ['EGR-075'], estado: 'inoperativo' },
     { tipo: 'Plataforma', cantidad: 1, marca: 'ACS', codigos: ['EGR-074'], estado: 'operativo' },
-    { tipo: 'Retroexcavadora', cantidad: 1, marca: 'John Deere', codigos: ['286603'], estado: 'inoperativo' },
+    { tipo: 'Retroexcavadora', cantidad: 1, marca: 'John Deere', codigos: ['286603'], estado: 'operativo' },
     { tipo: 'Rodillo compactador', cantidad: 1, marca: 'Hamm', codigos: ['H1762467'], estado: 'operativo' },
     { tipo: 'Volquete', cantidad: 1, marca: 'Hino', codigos: ['EGR-389'], estado: 'operativo' },
     { tipo: 'Volquete', cantidad: 2, marca: 'Mercedes Benz', codigos: ['EGV-854', 'EGV-867'], estado: 'operativo' },
