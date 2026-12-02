@@ -4,9 +4,9 @@ export default {
   ejecutadasPorTipo: [
     { tipo: 'Emergencia', cantidad: 23, m3: 142797.53, km: 33.49, poblacion: 45538, provincias: ['Ayabaca', 'Huancabamba', 'Morropon', 'Talara'] },
     { tipo: 'Prevención', cantidad: 33, m3: 189602.4, km: 58.85, poblacion: 143097, provincias: ['Ayabaca', 'Huancabamba', 'Morropon', 'Piura', 'Sechura', 'Sullana', 'Talara'] },
-    { tipo: 'Urgente atención', cantidad: 12, m3: 40579.2, km: 35.83, poblacion: 16305, provincias: ['Huancabamba', 'Morropon', 'Talara'] },
+    { tipo: 'Urgente atención', cantidad: 12, m3: 40579.2, km: 35.83, poblacion: 16442, provincias: ['Huancabamba', 'Morropon', 'Talara'] },
   ],
-  ejecutadasTotal: { cantidad: 68, m3: 372979.13, m3AguaPotable: 300.0, km: 128.17, poblacion: 204940 },
+  ejecutadasTotal: { cantidad: 68, m3: 372979.13, m3AguaPotable: 300.0, km: 128.17, poblacion: 205077 },
 
   anioAnterior: '2025',
   ejecutadasPorTipoAnioAnterior: [
