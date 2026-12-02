@@ -31,10 +31,12 @@ export default {
   programadasCols: ['provincia', 'distrito'],
   programadas: [
     { provincia: 'Lima', distrito: 'Chaclacayo', cantidad: 1, metaVol: 2475.0, metaKm: 0.17, poblacion: 720 },
+    { provincia: 'Lima', distrito: 'San Bartolo', cantidad: 1, metaVol: 2600.0, metaKm: 0.26, poblacion: 9500 },
   ],
-  programadasTotal: { cantidad: 1, metaVol: 2475.0, metaKm: 0.17, poblacion: 720 },
+  programadasTotal: { cantidad: 2, metaVol: 5075.0, metaKm: 0.43, poblacion: 10220 },
 
   programadasDetalle: [
+    { provincia: 'Lima', distrito: 'San Bartolo', sector: 'Ribera Sur', ficha: '167-2026-MTV-U-LIM', descripcion: 'MEJORAMIENTO DE LA TRANSITABILIDAD EN EL MALECON RIBERA SUR DISTRITO DE SAN BARTOLO, PROVINCIA LIMA, DEPARTAMENTO LIMA ', fechaInicio: '03/12/2026', fechaFin: '13/12/2026', metaVol: 2600.0, metaKm: 0.26, poblacion: 9500, poblacionSinDuplicar: 9500 },
     { provincia: 'Lima', distrito: 'Chaclacayo', sector: 'Los Cóndores - Tributario N.° 03', ficha: '162-2026-LDP-LIM', descripcion: ' “LIMPIEZA, DESCOLMATACIÓN Y CONFORMACIÓN DE DIQUES CON MATERIAL PROPIO EN EL CAUCE TRIBUTARIO N.° 03 (TRAMO 1) DE LA QUEBRADA LOS CÓNDORES, DISTRITO DE CHACLACAYO, PROVINCIA Y DEPARTAMENTO DE LIMA”.  ', fechaInicio: '15/12/2026', fechaFin: '27/12/2026', metaVol: 2475.0, metaKm: 0.17, poblacion: 720, poblacionSinDuplicar: 720 },
   ],
 

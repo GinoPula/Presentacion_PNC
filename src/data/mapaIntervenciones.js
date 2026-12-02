@@ -13219,6 +13219,25 @@ const mapaIntervenciones = {
     "volumen": 2745.6,
     "km": 0.26,
     "enlace": null
+  },
+  {
+    "id": 9510,
+    "lat": -13.139576,
+    "lng": -74.219429,
+    "estado": "En ejecución",
+    "tipo": "Prevención",
+    "provincia": "Huamanga",
+    "distrito": "Jesus Nazareno",
+    "sector": "Huichccana Chico",
+    "descripcion": "LIMPIEZA, DESCOLMATACIÓN Y ELIMINACIÓN DE MATERIAL EXCEDENTE DEL CAUCE DE LA QUEBRADA SAN CARLOS TRAMO I, EN EL SECTOR HUICHCCANA DEL DISTRITO DE JESÚS NAZARENO, PROVINCIA DE HUAMANGA, REGIÓN AYACUCHO-00                   ",
+    "ficha": "08-2026-LD-PI-AYAC  ",
+    "fechaInicio": "02/12/2026",
+    "fechaFin": "08/12/2026",
+    "poblacion": 200,
+    "poblacionSinDuplicar": 200,
+    "volumen": 2700,
+    "km": 0.18,
+    "enlace": null
   }
 ],
   cajamarca: [
