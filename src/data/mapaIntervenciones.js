@@ -17543,8 +17543,27 @@ const mapaIntervenciones = {
     "fechaFin": "03/12/2026",
     "poblacion": 1000,
     "poblacionSinDuplicar": 1000,
-    "volumen": 530,
+    "volumen": 570,
     "km": 0,
+    "enlace": null
+  },
+  {
+    "id": 10688,
+    "lat": -3.829458,
+    "lng": -73.336526,
+    "estado": "En ejecución",
+    "tipo": "Urgente atención",
+    "provincia": "Maynas",
+    "distrito": "San Juan Bautista",
+    "sector": "Aa.Hh. 01 De Noviembre",
+    "descripcion": "CARGUÍO Y TRASLADO DE MATERIAL DE PRÉSTAMO PARA RELLENOS DE VÍAS DE ACCESO EN EL AA.HH. 01 DE NOVIEMBRE DEL DISTRITO DE SAN JUAN BAUTISTA, PROVINCIA DE MAYNAS, DEPARTAMENTO DE LORETO",
+    "ficha": "024-2026-CTMPV-U-LOR",
+    "fechaInicio": "01/12/2026",
+    "fechaFin": "15/12/2026",
+    "poblacion": 4900,
+    "poblacionSinDuplicar": 4900,
+    "volumen": 2506,
+    "km": 1.79,
     "enlace": null
   }
 ],
