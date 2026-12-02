@@ -3013,7 +3013,7 @@ const mapaIntervenciones = {
     "poblacion": 2389,
     "poblacionSinDuplicar": 2389,
     "volumen": 5000,
-    "km": 0.1,
+    "km": 0.09,
     "enlace": null
   },
   {
