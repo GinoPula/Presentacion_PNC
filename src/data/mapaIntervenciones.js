@@ -10149,8 +10149,8 @@ const mapaIntervenciones = {
     "fechaFin": "16/11/2026",
     "poblacion": 2500000,
     "poblacionSinDuplicar": 0,
-    "volumen": 20838.6,
-    "km": 0.354,
+    "volumen": 21097.8,
+    "km": 0.346,
     "enlace": null
   },
   {
@@ -16927,7 +16927,7 @@ const mapaIntervenciones = {
     "provincia": "Huancayo",
     "distrito": "Chupuro",
     "sector": "Zona Urbana",
-    "descripcion": " LIMPIEZA Y REMOCION DE ESCOMBROS A CONSECUENCIA DEL SISMO GRADO 5.1 DEL 18 DE JULIO DEL 2026 QUE INTERRUMPEN LA TRANSITABILIDAD EN EL DISTRITO DE CHUPURO DE LA PROGRESIVA 0+000 A LA PROGRESIVA 3+444.41, PROVINCIA DE HUANCAYO, REGION JUNIN    ",
+    "descripcion": " LIMPIEZA Y REMOCION DE ESCOMBROS A CONSECUENCIA DEL SISMO GRADO 5.1 DEL 18 DE JULIO DEL 2026 QUE INTERRUMPEN LA TRANSITABILIDAD EN EL DISTRITO DE CHUPURO DE LA PROGRESIVA 0+000 A LA PROGRESIVA 3+444.41, PROVINCIA DE HUANCAYO, REGION JUNIN     ",
     "ficha": "073-2026-LETV-E-JUN ",
     "fechaInicio": "22/10/2026",
     "fechaFin": "05/11/2026",

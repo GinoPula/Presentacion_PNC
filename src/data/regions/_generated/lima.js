@@ -3,10 +3,10 @@
 export default {
   ejecutadasPorTipo: [
     { tipo: 'Emergencia', cantidad: 9, m3: 51076.27, km: 1.88, poblacion: 19664, provincias: ['Cañete', 'Canta', 'Huarochiri', 'Lima'] },
-    { tipo: 'Prevención', cantidad: 86, m3: 697620.47, km: 25.15, poblacion: 2606522, provincias: ['Cañete', 'Canta', 'Huarochiri', 'Lima', 'Yauyos'] },
+    { tipo: 'Prevención', cantidad: 86, m3: 697879.67, km: 25.14, poblacion: 2606522, provincias: ['Cañete', 'Canta', 'Huarochiri', 'Lima', 'Yauyos'] },
     { tipo: 'Urgente atención', cantidad: 9, m3: 19947.1, km: 16.37, poblacion: 18834, provincias: ['Canta', 'Lima', 'Yauyos'] },
   ],
-  ejecutadasTotal: { cantidad: 104, m3: 768643.84, m3AguaPotable: 0.0, km: 43.4, poblacion: 2645020 },
+  ejecutadasTotal: { cantidad: 104, m3: 768903.04, m3AguaPotable: 0.0, km: 43.39, poblacion: 2645020 },
 
   anioAnterior: '2025',
   ejecutadasPorTipoAnioAnterior: [
