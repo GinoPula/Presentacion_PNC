@@ -2,7 +2,7 @@
   "meta": {
     "fuente": "Consulta en vivo a bd_geovivienda (pnc.tb_em_intervencion), periodo 2026",
     "fechaCorte": "02/12/2026",
-    "horaCorte": "19:46",
+    "horaCorte": "20:16",
     "generadoDesc": "PROGRAMADA con fecha_inicio vencida, o EN EJECUCIÓN con fecha_fin vencida, sin margen de días."
   },
   "items": [
@@ -103,25 +103,6 @@
     },
     {
       "n": 6,
-      "idIntervencion": "9441",
-      "tipoAlerta": "PROGRAMADA_ATRASADA",
-      "estado": "PROGRAMADA NOVIEMBRE",
-      "tipo": "URGENTE ATENCIÓN",
-      "departamento": "SAN MARTIN",
-      "deptoLabel": "San Martin",
-      "regionId": "san-martin",
-      "provincia": "Rioja",
-      "distrito": "Pardo Miguel",
-      "sector": "Centro, Los Angeles Y Miraflores",
-      "ficha": "009-2026-AA-U-SAM",
-      "descripcion": "ABASTECIMIENTO DE AGUA POTABLE PARA EL CONSUMO HUMANO EN EL SECTOR CENTRO, LOS ANGELES Y MIRAFLORES, DEL DISTRITO DE PARDO MIGUEL, PROVINCIA DE RIOJA, REGIÓN SAN MARTÍN",
-      "marcoLegal": "ACUERDO DE CONCEJO MUNICIPAL N°080-2025-CM/MDPM",
-      "fechaInicio": "24/11/2026",
-      "fechaFin": "23/12/2026",
-      "diasAtraso": 8
-    },
-    {
-      "n": 7,
       "idIntervencion": "9775",
       "tipoAlerta": "EN_EJECUCION_ATRASADA",
       "estado": "EN EJECUCIÓN",
@@ -137,6 +118,25 @@
       "marcoLegal": "CONVENIO Nº08-2026/ANA",
       "fechaInicio": "15/10/2026",
       "fechaFin": "24/11/2026",
+      "diasAtraso": 8
+    },
+    {
+      "n": 7,
+      "idIntervencion": "9441",
+      "tipoAlerta": "PROGRAMADA_ATRASADA",
+      "estado": "PROGRAMADA NOVIEMBRE",
+      "tipo": "URGENTE ATENCIÓN",
+      "departamento": "SAN MARTIN",
+      "deptoLabel": "San Martin",
+      "regionId": "san-martin",
+      "provincia": "Rioja",
+      "distrito": "Pardo Miguel",
+      "sector": "Centro, Los Angeles Y Miraflores",
+      "ficha": "009-2026-AA-U-SAM",
+      "descripcion": "ABASTECIMIENTO DE AGUA POTABLE PARA EL CONSUMO HUMANO EN EL SECTOR CENTRO, LOS ANGELES Y MIRAFLORES, DEL DISTRITO DE PARDO MIGUEL, PROVINCIA DE RIOJA, REGIÓN SAN MARTÍN",
+      "marcoLegal": "ACUERDO DE CONCEJO MUNICIPAL N°080-2025-CM/MDPM",
+      "fechaInicio": "24/11/2026",
+      "fechaFin": "23/12/2026",
       "diasAtraso": 8
     },
     {
@@ -198,25 +198,6 @@
     },
     {
       "n": 11,
-      "idIntervencion": "10702",
-      "tipoAlerta": "EN_EJECUCION_ATRASADA",
-      "estado": "EN EJECUCIÓN",
-      "tipo": "URGENTE ATENCIÓN",
-      "departamento": "CAJAMARCA",
-      "deptoLabel": "Cajamarca",
-      "regionId": "cajamarca",
-      "provincia": "San Ignacio",
-      "distrito": "Chirinos",
-      "sector": "Caserio La Palma Y Sectores",
-      "ficha": "N°082-2025-MTVU-AMZ",
-      "descripcion": "“MEJORAMIENTO Y RECUPERACION DE LA TRANSITABILIDAD DE LAS VIAS DE ACCESO QUE UNE EL DISTRITO DE CHIRINOS, TRAMO: CASERIO LA PALMA Y SECTORES, DEL DISTRITO DE CHIRINOS, PROVINCIA DE SAN IGNACIO, DEPARTAMENTO DE CAJAMARCA”",
-      "marcoLegal": "ACUERDO DE CONCEJO N°039-2026-MDCH",
-      "fechaInicio": "11/11/2026",
-      "fechaFin": "26/11/2026",
-      "diasAtraso": 6
-    },
-    {
-      "n": 12,
       "idIntervencion": "9851",
       "tipoAlerta": "PROGRAMADA_ATRASADA",
       "estado": "PROGRAMADA NOVIEMBRE",
@@ -232,6 +213,25 @@
       "marcoLegal": "CONVENIO Nº069-2025",
       "fechaInicio": "26/11/2026",
       "fechaFin": "06/12/2026",
+      "diasAtraso": 6
+    },
+    {
+      "n": 12,
+      "idIntervencion": "10702",
+      "tipoAlerta": "EN_EJECUCION_ATRASADA",
+      "estado": "EN EJECUCIÓN",
+      "tipo": "URGENTE ATENCIÓN",
+      "departamento": "CAJAMARCA",
+      "deptoLabel": "Cajamarca",
+      "regionId": "cajamarca",
+      "provincia": "San Ignacio",
+      "distrito": "Chirinos",
+      "sector": "Caserio La Palma Y Sectores",
+      "ficha": "N°082-2025-MTVU-AMZ",
+      "descripcion": "“MEJORAMIENTO Y RECUPERACION DE LA TRANSITABILIDAD DE LAS VIAS DE ACCESO QUE UNE EL DISTRITO DE CHIRINOS, TRAMO: CASERIO LA PALMA Y SECTORES, DEL DISTRITO DE CHIRINOS, PROVINCIA DE SAN IGNACIO, DEPARTAMENTO DE CAJAMARCA”",
+      "marcoLegal": "ACUERDO DE CONCEJO N°039-2026-MDCH",
+      "fechaInicio": "11/11/2026",
+      "fechaFin": "26/11/2026",
       "diasAtraso": 6
     },
     {
@@ -255,25 +255,6 @@
     },
     {
       "n": 14,
-      "idIntervencion": "10335",
-      "tipoAlerta": "PROGRAMADA_ATRASADA",
-      "estado": "PROGRAMADA NOVIEMBRE",
-      "tipo": "PREVENCIÓN",
-      "departamento": "LA LIBERTAD",
-      "deptoLabel": "La Libertad",
-      "regionId": "la-libertad",
-      "provincia": "Viru",
-      "distrito": "Chao",
-      "sector": "Tizal",
-      "ficha": "060-2026-LD-P-LIB",
-      "descripcion": "LIMPIEZA, DESCOLMATACION Y CONFORMACION DE DIQUE CON MATERIAL PROPIO DEL RIO CHOROBAL, SECTOR EL TIZAL, DISTRITO DE CHAO, PROVINCIA DE VIRU, DEPARTAMENTO DE LA LIBERTAD",
-      "marcoLegal": "CONVENIO Nº083-2023-ADENDA 03",
-      "fechaInicio": "28/11/2026",
-      "fechaFin": "12/12/2026",
-      "diasAtraso": 4
-    },
-    {
-      "n": 15,
       "idIntervencion": "10723",
       "tipoAlerta": "PROGRAMADA_ATRASADA",
       "estado": "PROGRAMADA NOVIEMBRE",
@@ -292,7 +273,7 @@
       "diasAtraso": 3
     },
     {
-      "n": 16,
+      "n": 15,
       "idIntervencion": "10737",
       "tipoAlerta": "PROGRAMADA_ATRASADA",
       "estado": "PROGRAMADA NOVIEMBRE",
@@ -308,6 +289,25 @@
       "marcoLegal": "ACUERDO DE CONCEJO N° 016-2026-MDLR/CM",
       "fechaInicio": "30/11/2026",
       "fechaFin": "19/12/2026",
+      "diasAtraso": 2
+    },
+    {
+      "n": 16,
+      "idIntervencion": "7640",
+      "tipoAlerta": "PROGRAMADA_ATRASADA",
+      "estado": "PROGRAMADA NOVIEMBRE",
+      "tipo": "PREVENCIÓN",
+      "departamento": "PUNO",
+      "deptoLabel": "Puno",
+      "regionId": "puno",
+      "provincia": "San Roman",
+      "distrito": "Cabana",
+      "sector": "Fundicion",
+      "ficha": "FTI N° 017-2026-LDP-PUN",
+      "descripcion": "REFORZAMIENTO DE TALUD IZQUIERDO DEL CAUCE DEL RIO ILLPA, EN EL SECTOR FUNDICION, DISTRITO DE CABANA, PROVINCIA SAN ROMAN, REGION PUNO",
+      "marcoLegal": "CONVENIO Nº017-2025 / PLIA",
+      "fechaInicio": "30/11/2026",
+      "fechaFin": "06/12/2026",
       "diasAtraso": 2
     },
     {
@@ -331,25 +331,6 @@
     },
     {
       "n": 18,
-      "idIntervencion": "7640",
-      "tipoAlerta": "PROGRAMADA_ATRASADA",
-      "estado": "PROGRAMADA NOVIEMBRE",
-      "tipo": "PREVENCIÓN",
-      "departamento": "PUNO",
-      "deptoLabel": "Puno",
-      "regionId": "puno",
-      "provincia": "San Roman",
-      "distrito": "Cabana",
-      "sector": "Fundicion",
-      "ficha": "FTI N° 017-2026-LDP-PUN",
-      "descripcion": "REFORZAMIENTO DE TALUD IZQUIERDO DEL CAUCE DEL RIO ILLPA, EN EL SECTOR FUNDICION, DISTRITO DE CABANA, PROVINCIA SAN ROMAN, REGION PUNO",
-      "marcoLegal": "CONVENIO Nº017-2025 / PLIA",
-      "fechaInicio": "30/11/2026",
-      "fechaFin": "06/12/2026",
-      "diasAtraso": 2
-    },
-    {
-      "n": 19,
       "idIntervencion": "10619",
       "tipoAlerta": "PROGRAMADA_ATRASADA",
       "estado": "PROGRAMADA DICIEMBRE",
@@ -368,7 +349,7 @@
       "diasAtraso": 1
     },
     {
-      "n": 20,
+      "n": 19,
       "idIntervencion": "9530",
       "tipoAlerta": "PROGRAMADA_ATRASADA",
       "estado": "PROGRAMADA DICIEMBRE",
@@ -387,7 +368,7 @@
       "diasAtraso": 1
     },
     {
-      "n": 21,
+      "n": 20,
       "idIntervencion": "10208",
       "tipoAlerta": "PROGRAMADA_ATRASADA",
       "estado": "PROGRAMADA DICIEMBRE",
@@ -406,7 +387,7 @@
       "diasAtraso": 1
     },
     {
-      "n": 22,
+      "n": 21,
       "idIntervencion": "10604",
       "tipoAlerta": "PROGRAMADA_ATRASADA",
       "estado": "PROGRAMADA DICIEMBRE",
@@ -425,7 +406,7 @@
       "diasAtraso": 1
     },
     {
-      "n": 23,
+      "n": 22,
       "idIntervencion": "7636",
       "tipoAlerta": "PROGRAMADA_ATRASADA",
       "estado": "PROGRAMADA DICIEMBRE",
@@ -444,7 +425,7 @@
       "diasAtraso": 1
     },
     {
-      "n": 24,
+      "n": 23,
       "idIntervencion": "10647",
       "tipoAlerta": "EN_EJECUCION_ATRASADA",
       "estado": "EN EJECUCIÓN",
