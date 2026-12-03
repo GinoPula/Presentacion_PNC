@@ -82,8 +82,8 @@ export default {
     { tipo: 'Tractor sobre oruga', cantidad: 1, marca: 'Komatsu', codigos: ['82541'], estado: 'operativo' },
     { tipo: 'Volquete', cantidad: 7, marca: 'Mercedes Benz', codigos: ['EGV-768', 'EGV-825', 'EGV-775', 'EGV-784', 'EGV-832', 'EGV-815', 'EGV-840'], estado: 'operativo' },
     { tipo: 'Volquete', cantidad: 3, marca: 'Mercedes Benz', codigos: ['EGV-811', 'EGV-843', 'EGV-794'], estado: 'inoperativo' },
-    { tipo: 'Volquete', cantidad: 4, marca: 'Scania', codigos: ['EGN-567', 'EGM-834', 'EGN-497', 'EGN-516'], estado: 'operativo' },
-    { tipo: 'Volquete', cantidad: 5, marca: 'Scania', codigos: ['EGM-923', 'EGM-810', 'EGN-031', 'EGN-505', 'EGN-520'], estado: 'inoperativo' },
+    { tipo: 'Volquete', cantidad: 5, marca: 'Scania', codigos: ['EGN-567', 'EGM-810', 'EGM-834', 'EGN-497', 'EGN-516'], estado: 'operativo' },
+    { tipo: 'Volquete', cantidad: 4, marca: 'Scania', codigos: ['EGM-923', 'EGN-031', 'EGN-505', 'EGN-520'], estado: 'inoperativo' },
   ],
   flotaTotal: 58,
 }
