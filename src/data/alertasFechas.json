@@ -2,7 +2,7 @@
   "meta": {
     "fuente": "Consulta en vivo a bd_geovivienda (pnc.tb_em_intervencion), periodo 2026",
     "fechaCorte": "03/12/2026",
-    "horaCorte": "08:58",
+    "horaCorte": "09:28",
     "generadoDesc": "PROGRAMADA con fecha_inicio vencida, o EN EJECUCIÓN con fecha_fin vencida, sin margen de días."
   },
   "items": [
@@ -46,25 +46,6 @@
     },
     {
       "n": 3,
-      "idIntervencion": "10575",
-      "tipoAlerta": "EN_EJECUCION_ATRASADA",
-      "estado": "EN EJECUCIÓN",
-      "tipo": "PREVENCIÓN",
-      "departamento": "LA LIBERTAD",
-      "deptoLabel": "La Libertad",
-      "regionId": "la-libertad",
-      "provincia": "Trujillo",
-      "distrito": "Huanchaco",
-      "sector": "Canal Norte",
-      "ficha": "074-2026-LD-P-LIB",
-      "descripcion": "CONFORMACIÓN DE DIQUE CON MATERIAL DE APORTE PARA LA ESTABILIZACIÓN DE TALUDES EN EL PROYECTO: QUEBRADA EL LEÓN, SECTOR CANAL NORTE, DISTRITO DE HUANCHACO, PROVINCIA DE TRUJILLO, DEPARTAMENTO DE LA LIBERTAD",
-      "marcoLegal": "CONVENIO N° 029-2026-VIVIENDA",
-      "fechaInicio": "09/10/2026",
-      "fechaFin": "22/11/2026",
-      "diasAtraso": 11
-    },
-    {
-      "n": 4,
       "idIntervencion": "9775",
       "tipoAlerta": "EN_EJECUCION_ATRASADA",
       "estado": "EN EJECUCIÓN",
@@ -83,7 +64,7 @@
       "diasAtraso": 9
     },
     {
-      "n": 5,
+      "n": 4,
       "idIntervencion": "9441",
       "tipoAlerta": "PROGRAMADA_ATRASADA",
       "estado": "PROGRAMADA NOVIEMBRE",
@@ -102,7 +83,7 @@
       "diasAtraso": 9
     },
     {
-      "n": 6,
+      "n": 5,
       "idIntervencion": "10716",
       "tipoAlerta": "EN_EJECUCION_ATRASADA",
       "estado": "EN EJECUCIÓN",
@@ -121,7 +102,7 @@
       "diasAtraso": 8
     },
     {
-      "n": 7,
+      "n": 6,
       "idIntervencion": "10192",
       "tipoAlerta": "EN_EJECUCION_ATRASADA",
       "estado": "EN EJECUCIÓN",
@@ -138,6 +119,25 @@
       "fechaInicio": "17/11/2026",
       "fechaFin": "25/11/2026",
       "diasAtraso": 8
+    },
+    {
+      "n": 7,
+      "idIntervencion": "9851",
+      "tipoAlerta": "PROGRAMADA_ATRASADA",
+      "estado": "PROGRAMADA NOVIEMBRE",
+      "tipo": "PREVENCIÓN",
+      "departamento": "PUNO",
+      "deptoLabel": "Puno",
+      "regionId": "puno",
+      "provincia": "Azangaro",
+      "distrito": "Muñani",
+      "sector": "Muñani Chico",
+      "ficha": "FTI N° 037-2026-LDP-PUN",
+      "descripcion": "LIMPIEZA Y DESCOLMATACIÓN DEL RÍO HUARPO EN LA COMUNIDAD DE MUÑANI CHICO, SECTOR HUARPO- VILMOCCO, DISTRITO DE MUÑANI, PROVINCIA DE AZÁNGARO, DEPAR-TAMENTO PUNO",
+      "marcoLegal": "CONVENIO Nº069-2025",
+      "fechaInicio": "26/11/2026",
+      "fechaFin": "06/12/2026",
+      "diasAtraso": 7
     },
     {
       "n": 8,
@@ -179,25 +179,6 @@
     },
     {
       "n": 10,
-      "idIntervencion": "9851",
-      "tipoAlerta": "PROGRAMADA_ATRASADA",
-      "estado": "PROGRAMADA NOVIEMBRE",
-      "tipo": "PREVENCIÓN",
-      "departamento": "PUNO",
-      "deptoLabel": "Puno",
-      "regionId": "puno",
-      "provincia": "Azangaro",
-      "distrito": "Muñani",
-      "sector": "Muñani Chico",
-      "ficha": "FTI N° 037-2026-LDP-PUN",
-      "descripcion": "LIMPIEZA Y DESCOLMATACIÓN DEL RÍO HUARPO EN LA COMUNIDAD DE MUÑANI CHICO, SECTOR HUARPO- VILMOCCO, DISTRITO DE MUÑANI, PROVINCIA DE AZÁNGARO, DEPAR-TAMENTO PUNO",
-      "marcoLegal": "CONVENIO Nº069-2025",
-      "fechaInicio": "26/11/2026",
-      "fechaFin": "06/12/2026",
-      "diasAtraso": 7
-    },
-    {
-      "n": 11,
       "idIntervencion": "10732",
       "tipoAlerta": "PROGRAMADA_ATRASADA",
       "estado": "PROGRAMADA NOVIEMBRE",
@@ -216,7 +197,7 @@
       "diasAtraso": 6
     },
     {
-      "n": 12,
+      "n": 11,
       "idIntervencion": "10723",
       "tipoAlerta": "PROGRAMADA_ATRASADA",
       "estado": "PROGRAMADA NOVIEMBRE",
@@ -233,6 +214,25 @@
       "fechaInicio": "29/11/2026",
       "fechaFin": "13/12/2026",
       "diasAtraso": 4
+    },
+    {
+      "n": 12,
+      "idIntervencion": "10721",
+      "tipoAlerta": "EN_EJECUCION_ATRASADA",
+      "estado": "EN EJECUCIÓN",
+      "tipo": "PREVENCIÓN",
+      "departamento": "JUNIN",
+      "deptoLabel": "Junin",
+      "regionId": "junin",
+      "provincia": "Jauja",
+      "distrito": "Julcan",
+      "sector": "Zona Urbana",
+      "ficha": "079-2026-LD-P-JUN",
+      "descripcion": "LIMPIEZA, DESCOLMATACIÓN Y CONFORMACIÓN DE DIQUE CON MATERIAL PROPIO EN EL RÍO JULCÁN, PROG. 0+000 A LA PROG. 2+425.61 KM, MARGEN IZQUIERDA, EN LA ZONA URBANA DE JULCÁN, DISTRITO DE JULCÁN, PROVINCIA DE JAUJA, REGIÓN JUNÍN”",
+      "marcoLegal": "CONVENIO Nº021-2022-ADENDA 04",
+      "fechaInicio": "20/11/2026",
+      "fechaFin": "30/11/2026",
+      "diasAtraso": 3
     },
     {
       "n": 13,
@@ -274,25 +274,6 @@
     },
     {
       "n": 15,
-      "idIntervencion": "10721",
-      "tipoAlerta": "EN_EJECUCION_ATRASADA",
-      "estado": "EN EJECUCIÓN",
-      "tipo": "PREVENCIÓN",
-      "departamento": "JUNIN",
-      "deptoLabel": "Junin",
-      "regionId": "junin",
-      "provincia": "Jauja",
-      "distrito": "Julcan",
-      "sector": "Zona Urbana",
-      "ficha": "079-2026-LD-P-JUN",
-      "descripcion": "LIMPIEZA, DESCOLMATACIÓN Y CONFORMACIÓN DE DIQUE CON MATERIAL PROPIO EN EL RÍO JULCÁN, PROG. 0+000 A LA PROG. 2+425.61 KM, MARGEN IZQUIERDA, EN LA ZONA URBANA DE JULCÁN, DISTRITO DE JULCÁN, PROVINCIA DE JAUJA, REGIÓN JUNÍN”",
-      "marcoLegal": "CONVENIO Nº021-2022-ADENDA 04",
-      "fechaInicio": "20/11/2026",
-      "fechaFin": "30/11/2026",
-      "diasAtraso": 3
-    },
-    {
-      "n": 16,
       "idIntervencion": "10619",
       "tipoAlerta": "PROGRAMADA_ATRASADA",
       "estado": "PROGRAMADA DICIEMBRE",
@@ -311,7 +292,7 @@
       "diasAtraso": 2
     },
     {
-      "n": 17,
+      "n": 16,
       "idIntervencion": "9530",
       "tipoAlerta": "PROGRAMADA_ATRASADA",
       "estado": "PROGRAMADA DICIEMBRE",
@@ -330,7 +311,7 @@
       "diasAtraso": 2
     },
     {
-      "n": 18,
+      "n": 17,
       "idIntervencion": "10208",
       "tipoAlerta": "PROGRAMADA_ATRASADA",
       "estado": "PROGRAMADA DICIEMBRE",
@@ -349,7 +330,7 @@
       "diasAtraso": 2
     },
     {
-      "n": 19,
+      "n": 18,
       "idIntervencion": "10604",
       "tipoAlerta": "PROGRAMADA_ATRASADA",
       "estado": "PROGRAMADA DICIEMBRE",
@@ -368,7 +349,7 @@
       "diasAtraso": 2
     },
     {
-      "n": 20,
+      "n": 19,
       "idIntervencion": "7636",
       "tipoAlerta": "PROGRAMADA_ATRASADA",
       "estado": "PROGRAMADA DICIEMBRE",
@@ -387,7 +368,7 @@
       "diasAtraso": 2
     },
     {
-      "n": 21,
+      "n": 20,
       "idIntervencion": "10647",
       "tipoAlerta": "EN_EJECUCION_ATRASADA",
       "estado": "EN EJECUCIÓN",
@@ -406,26 +387,26 @@
       "diasAtraso": 2
     },
     {
-      "n": 22,
-      "idIntervencion": "10632",
-      "tipoAlerta": "PROGRAMADA_ATRASADA",
-      "estado": "PROGRAMADA DICIEMBRE",
+      "n": 21,
+      "idIntervencion": "9716",
+      "tipoAlerta": "EN_EJECUCION_ATRASADA",
+      "estado": "EN EJECUCIÓN",
       "tipo": "PREVENCIÓN",
-      "departamento": "CUSCO",
-      "deptoLabel": "Cusco",
-      "regionId": "cusco",
-      "provincia": "Quispicanchi",
-      "distrito": "Urcos",
-      "sector": "Pampaccamara",
-      "ficha": "036-2025-LD-P-CUS",
-      "descripcion": "LIMPIEZA, DESCOLMATACIóN DE CAUCE DEL RIO CCATCCAMAYO, EN EL SECTOR PAMPACCAMARA, DE LA PROGRESIVA 0+000 KM A LA PROGRESIVA 0+850 KM, DISTRITO DE URCOS, PROVINCIA DE QUISPICANCHI, REGIóN CUSCO",
-      "marcoLegal": "CONVENIO Nº019-2026",
-      "fechaInicio": "02/12/2026",
-      "fechaFin": "15/12/2026",
+      "departamento": "LA LIBERTAD",
+      "deptoLabel": "La Libertad",
+      "regionId": "la-libertad",
+      "provincia": "Trujillo",
+      "distrito": "Laredo",
+      "sector": "Menocucho",
+      "ficha": "010-2026-LD-P-LIB",
+      "descripcion": "LIMPIEZA Y DESCOLMATACION DE LA QUEBRADA AVENDAñO SECTOR MENOCUCHO, DISTRITO LAREDO, PROVINCIA DE TRUJILLO, DEPARTAMENTO LA LIBERTAD-00",
+      "marcoLegal": "CONVENIO Nº083-2023-ADENDA 02 /PLIA",
+      "fechaInicio": "25/11/2026",
+      "fechaFin": "02/12/2026",
       "diasAtraso": 1
     },
     {
-      "n": 23,
+      "n": 22,
       "idIntervencion": "9448",
       "tipoAlerta": "PROGRAMADA_ATRASADA",
       "estado": "PROGRAMADA DICIEMBRE",
@@ -444,7 +425,7 @@
       "diasAtraso": 1
     },
     {
-      "n": 24,
+      "n": 23,
       "idIntervencion": "10655",
       "tipoAlerta": "EN_EJECUCION_ATRASADA",
       "estado": "EN EJECUCIÓN",
@@ -463,7 +444,7 @@
       "diasAtraso": 1
     },
     {
-      "n": 25,
+      "n": 24,
       "idIntervencion": "10667",
       "tipoAlerta": "EN_EJECUCION_ATRASADA",
       "estado": "EN EJECUCIÓN",
@@ -482,7 +463,7 @@
       "diasAtraso": 1
     },
     {
-      "n": 26,
+      "n": 25,
       "idIntervencion": "10523",
       "tipoAlerta": "PROGRAMADA_ATRASADA",
       "estado": "PROGRAMADA DICIEMBRE",
@@ -501,7 +482,7 @@
       "diasAtraso": 1
     },
     {
-      "n": 27,
+      "n": 26,
       "idIntervencion": "9539",
       "tipoAlerta": "PROGRAMADA_ATRASADA",
       "estado": "PROGRAMADA DICIEMBRE",
@@ -520,7 +501,7 @@
       "diasAtraso": 1
     },
     {
-      "n": 28,
+      "n": 27,
       "idIntervencion": "9854",
       "tipoAlerta": "PROGRAMADA_ATRASADA",
       "estado": "PROGRAMADA DICIEMBRE",
@@ -539,22 +520,22 @@
       "diasAtraso": 1
     },
     {
-      "n": 29,
-      "idIntervencion": "9716",
-      "tipoAlerta": "EN_EJECUCION_ATRASADA",
-      "estado": "EN EJECUCIÓN",
+      "n": 28,
+      "idIntervencion": "10632",
+      "tipoAlerta": "PROGRAMADA_ATRASADA",
+      "estado": "PROGRAMADA DICIEMBRE",
       "tipo": "PREVENCIÓN",
-      "departamento": "LA LIBERTAD",
-      "deptoLabel": "La Libertad",
-      "regionId": "la-libertad",
-      "provincia": "Trujillo",
-      "distrito": "Laredo",
-      "sector": "Menocucho",
-      "ficha": "010-2026-LD-P-LIB",
-      "descripcion": "LIMPIEZA Y DESCOLMATACION DE LA QUEBRADA AVENDAñO SECTOR MENOCUCHO, DISTRITO LAREDO, PROVINCIA DE TRUJILLO, DEPARTAMENTO LA LIBERTAD-00",
-      "marcoLegal": "CONVENIO Nº083-2023-ADENDA 02 /PLIA",
-      "fechaInicio": "25/11/2026",
-      "fechaFin": "02/12/2026",
+      "departamento": "CUSCO",
+      "deptoLabel": "Cusco",
+      "regionId": "cusco",
+      "provincia": "Quispicanchi",
+      "distrito": "Urcos",
+      "sector": "Pampaccamara",
+      "ficha": "036-2025-LD-P-CUS",
+      "descripcion": "LIMPIEZA, DESCOLMATACIóN DE CAUCE DEL RIO CCATCCAMAYO, EN EL SECTOR PAMPACCAMARA, DE LA PROGRESIVA 0+000 KM A LA PROGRESIVA 0+850 KM, DISTRITO DE URCOS, PROVINCIA DE QUISPICANCHI, REGIóN CUSCO",
+      "marcoLegal": "CONVENIO Nº019-2026",
+      "fechaInicio": "02/12/2026",
+      "fechaFin": "15/12/2026",
       "diasAtraso": 1
     }
   ]
