@@ -4385,6 +4385,25 @@ const mapaIntervenciones = {
     "volumen": 4000,
     "km": 1.62,
     "enlace": null
+  },
+  {
+    "id": 10760,
+    "lat": -5.550759,
+    "lng": -80.818494,
+    "estado": "En ejecución",
+    "tipo": "Prevención",
+    "provincia": "Sechura",
+    "distrito": "Sechura",
+    "sector": "San Pedro",
+    "descripcion": "LIMPIEZA Y DESCOLMATACIÓN DE LA ZONA URBANA DEL DREN SECHURA TRAMO SAN PEDRO, (PROG. KM 8+970 – KM 07+470), DISTRITO DE SECHURA, PROVINCIA DE SECHURA, DEPARTAMENTO DE PIURA",
+    "ficha": "FTI N°046-2026-LD-P-PIU  ",
+    "fechaInicio": "02/12/2026",
+    "fechaFin": "18/12/2026",
+    "poblacion": 15000,
+    "poblacionSinDuplicar": 15000,
+    "volumen": 9000,
+    "km": 1.5,
+    "enlace": null
   }
 ],
   ancash: [
@@ -12606,8 +12625,8 @@ const mapaIntervenciones = {
     "fechaFin": "10/12/2026",
     "poblacion": 650,
     "poblacionSinDuplicar": 650,
-    "volumen": 3400,
-    "km": 1.25,
+    "volumen": 4550,
+    "km": 1.6,
     "enlace": null
   },
   {
@@ -12625,8 +12644,8 @@ const mapaIntervenciones = {
     "fechaFin": "20/12/2026",
     "poblacion": 300,
     "poblacionSinDuplicar": 300,
-    "volumen": 0,
-    "km": 0,
+    "volumen": 1600,
+    "km": 0.08,
     "enlace": null
   }
 ],

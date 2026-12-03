@@ -31,12 +31,14 @@ export default {
   programadasCols: ['provincia', 'distrito'],
   programadas: [
     { provincia: 'Lima', distrito: 'Chaclacayo', cantidad: 1, metaVol: 2475.0, metaKm: 0.17, poblacion: 720 },
+    { provincia: 'Lima', distrito: 'Lurigancho', cantidad: 1, metaVol: 1200.0, metaKm: 0.2, poblacion: 873 },
     { provincia: 'Lima', distrito: 'San Bartolo', cantidad: 1, metaVol: 2600.0, metaKm: 0.26, poblacion: 9500 },
   ],
-  programadasTotal: { cantidad: 2, metaVol: 5075.0, metaKm: 0.43, poblacion: 10220 },
+  programadasTotal: { cantidad: 3, metaVol: 6275.0, metaKm: 0.62, poblacion: 11093 },
 
   programadasDetalle: [
     { provincia: 'Lima', distrito: 'San Bartolo', sector: 'Ribera Sur', ficha: '167-2026-MTV-U-LIM', descripcion: 'MEJORAMIENTO DE LA TRANSITABILIDAD EN EL MALECON RIBERA SUR DISTRITO DE SAN BARTOLO, PROVINCIA LIMA, DEPARTAMENTO LIMA ', fechaInicio: '03/12/2026', fechaFin: '13/12/2026', metaVol: 2600.0, metaKm: 0.26, poblacion: 9500, poblacionSinDuplicar: 9500 },
+    { provincia: 'Lima', distrito: 'Lurigancho', sector: 'Rivera', ficha: '168-2026-LDP-LIM', descripcion: ' “LIMPIEZA, DESCOLMATACIÓN E INSTALACIÓN DE DIQUE TRANSVERSAL EN LOS AFLUENTES DE LA QUEBRADA VIZCACHERA, AFLUENTE 8, SECTOR RIVERA, DISTRITO DE LURIGANCHO, PROVINCIA DE LIMA, DEPARTAMENTO DE LIMA”', fechaInicio: '04/12/2026', fechaFin: '11/12/2026', metaVol: 1200.0, metaKm: 0.2, poblacion: 873, poblacionSinDuplicar: 873 },
     { provincia: 'Lima', distrito: 'Chaclacayo', sector: 'Los Cóndores - Tributario N.° 03', ficha: '162-2026-LDP-LIM', descripcion: ' “LIMPIEZA, DESCOLMATACIÓN Y CONFORMACIÓN DE DIQUES CON MATERIAL PROPIO EN EL CAUCE TRIBUTARIO N.° 03 (TRAMO 1) DE LA QUEBRADA LOS CÓNDORES, DISTRITO DE CHACLACAYO, PROVINCIA Y DEPARTAMENTO DE LIMA”.  ', fechaInicio: '15/12/2026', fechaFin: '27/12/2026', metaVol: 2475.0, metaKm: 0.17, poblacion: 720, poblacionSinDuplicar: 720 },
   ],
 
