@@ -31,7 +31,7 @@ export default {
   programadasTotal: { cantidad: 2, metaVol: 7215.0, metaKm: 0.57, poblacion: 1314 },
 
   programadasDetalle: [
-    { provincia: 'Huaraz', distrito: 'Huaraz', sector: 'Quechcap', ficha: '141-2026-LDP-ANC', descripcion: ' LIMPIEZA, DESCOLMATACIÓN Y CONFORMACIÓN DE TALUD EN LA MARGEN DERECHA DEL RÍO SANTA, SECTOR PREDIO DOS – QUECHCAP TRAMO III, DISTRITO DE HUARAZ, PROVINCIA HUARAZ, REGIÓN ANCASH  ', fechaInicio: '04/12/2026', fechaFin: '08/12/2026', metaVol: 2400.0, metaKm: 0.12, poblacion: 432, poblacionSinDuplicar: 432 },
+    { provincia: 'Huaraz', distrito: 'Huaraz', sector: 'Quechcap', ficha: '141-2026-LDP-ANC', descripcion: ' LIMPIEZA, DESCOLMATACIÓN Y CONFORMACIÓN DE TALUD EN LA MARGEN DERECHA DEL RÍO SANTA, SECTOR PREDIO DOS – QUECHCAP TRAMO III, DISTRITO DE HUARAZ, PROVINCIA HUARAZ, REGIÓN ANCASH   ', fechaInicio: '04/12/2026', fechaFin: '08/12/2026', metaVol: 2400.0, metaKm: 0.12, poblacion: 432, poblacionSinDuplicar: 432 },
     { provincia: 'Recuay', distrito: 'Pararin', sector: 'Rinconada', ficha: '130-2026-LDP-ANC', descripcion: ' LIMPIEZA, DESCOLMATACION Y REFORZAMIENTO DE DIQUE DE LA QUEBRADA CORRALILLO - TRAMO I DEL CENTRO POBLADO DE RINCONADA, DISTRITO DE PARARIN, PROVINCIA DE RECUAY, DEPARTAMENTO DE ANCASH ', fechaInicio: '10/12/2026', fechaFin: '16/12/2026', metaVol: 4815.0, metaKm: 0.45, poblacion: 882, poblacionSinDuplicar: 882 },
   ],
 
