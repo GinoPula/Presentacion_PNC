@@ -950,7 +950,7 @@ const mapaIntervenciones = {
     "provincia": "Tumbes",
     "distrito": "San Jacinto",
     "sector": "Vista Hermosa",
-    "descripcion": "LIMPIEZA Y DESCOLMATACIÓN DEL CAUCE DE LA QUEBRADA RICA PLAYA, EN EL SECTOR VISTA HERMOSA DEL DISTRITO DE SAN JACINTO, PROVINCIA DE TUMBES, DEPARTAMENTO DE TUMBES  DS180-P         ",
+    "descripcion": "LIMPIEZA Y DESCOLMATACIÓN DEL CAUCE DE LA QUEBRADA RICA PLAYA, EN EL SECTOR VISTA HERMOSA DEL DISTRITO DE SAN JACINTO, PROVINCIA DE TUMBES, DEPARTAMENTO DE TUMBES  DS180-P          ",
     "ficha": "074-2026-LD-E-TUM",
     "fechaInicio": "25/09/2026",
     "fechaFin": "09/10/2026",
@@ -958,7 +958,7 @@ const mapaIntervenciones = {
     "poblacionSinDuplicar": 269,
     "volumen": 4200,
     "km": 0.247,
-    "enlace": null
+    "enlace": "https://drive.google.com/file/d/1g7ecXgofEdjpa3iIeTGo1mY34CLDLVP7/view?usp=drive_link"
   },
   {
     "id": 9524,
@@ -988,7 +988,7 @@ const mapaIntervenciones = {
     "provincia": "Tumbes",
     "distrito": "Corrales",
     "sector": "Malval",
-    "descripcion": "LIMPIEZA Y DESCOLMATACIÓN DEL CAUCE DE LA QUEBRADA BOLIVAR, EN EL SECTOR MALVAL DEL DISTRITO DE CORRALES, PROVINCIA DE TUMBES, DEPARTAMENTO DE TUMBES	DS180-P																				          ",
+    "descripcion": "LIMPIEZA Y DESCOLMATACIÓN DEL CAUCE DE LA QUEBRADA BOLIVAR, EN EL SECTOR MALVAL DEL DISTRITO DE CORRALES, PROVINCIA DE TUMBES, DEPARTAMENTO DE TUMBES	DS180-P																				           ",
     "ficha": "073-2026-LD-E-TUM",
     "fechaInicio": "10/10/2026",
     "fechaFin": "24/10/2026",
@@ -996,7 +996,7 @@ const mapaIntervenciones = {
     "poblacionSinDuplicar": 527,
     "volumen": 3200,
     "km": 0.44,
-    "enlace": null
+    "enlace": "https://drive.google.com/file/d/1_fzmV4alZ49RpN9CtC_ubOaGMUhpDYRC/view?usp=drive_link"
   },
   {
     "id": 10091,
@@ -17647,6 +17647,25 @@ const mapaIntervenciones = {
     "volumen": 9955,
     "km": 1.448,
     "enlace": "https://drive.google.com/file/d/1MVgaJWGSq0hkHmQCBgZ_XSroKAFpv49T/view?usp=drive_link"
+  },
+  {
+    "id": 10762,
+    "lat": -10.739227,
+    "lng": -75.261599,
+    "estado": "En ejecución",
+    "tipo": "Prevención",
+    "provincia": "Oxapampa",
+    "distrito": "Villa Rica",
+    "sector": "Zona Urbana",
+    "descripcion": " LIMPIEZA, DESCOLMATACION ENCAUZAMIENTO Y CONFORMACION DE DIQUES CON MATERIAL PROPIO, DEL CAUCE  DEL RIO ENTAZ DE LA ZONA INDUSTRIAL, TRAMO DESDE LA PROGRESIVA 0+000 AL 2+ 710.51 AMBAS MARGENES, DISTRITO DE VILLA RICA, PROVINCIA DE OXAPAMPA, REGION PASCO",
+    "ficha": "022-2026-LD-P-JUN",
+    "fechaInicio": "03/12/2026",
+    "fechaFin": "17/12/2026",
+    "poblacion": 1140,
+    "poblacionSinDuplicar": 1140,
+    "volumen": 6582.68,
+    "km": 2.711,
+    "enlace": null
   }
 ],
   "san-martin": [

@@ -13,6 +13,7 @@ export default {
   ejecutadasTotalAnioAnterior: { cantidad: 2, m3: 7590.0, m3AguaPotable: 0.0, km: 0.67, poblacion: 3180 },
 
   enEjecucion: [
+    { provincia: 'Oxapampa', distrito: 'Villa Rica', tipo: 'Prevención', descripcion: ' LIMPIEZA, DESCOLMATACION ENCAUZAMIENTO Y CONFORMACION DE DIQUES CON MATERIAL PROPIO, DEL CAUCE  DEL RIO ENTAZ DE LA ZONA INDUSTRIAL, TRAMO DESDE LA PROGRESIVA 0+000 AL 2+ 710.51 AMBAS MARGENES, DISTRITO DE VILLA RICA, PROVINCIA DE OXAPAMPA, REGION PASCO', inicio: '03/12/2026', fin: '17/12/2026', volAcum: 0.0, kmAcum: 0.0, poblacion: 1140, poblacionSinDuplicar: 1140 },
   ],
 
   programadasCols: ['provincia', 'distrito'],
