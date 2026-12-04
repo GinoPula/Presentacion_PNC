@@ -2835,7 +2835,7 @@ const mapaIntervenciones = {
     "provincia": "Tacna",
     "distrito": "Sama",
     "sector": "Sama Y Anexos V Etapa",
-    "descripcion": " DISTRIBUCION TEMPORAL DE AGUA PARA CONSUMO HUMANO PARA LA POBLACION DE SAMA Y ANEXOS - V ETAPA, DISTRITO DE SAMA, PROVINCIA DE TACNA, REGION DE TACNA            ",
+    "descripcion": " DISTRIBUCION TEMPORAL DE AGUA PARA CONSUMO HUMANO PARA LA POBLACION DE SAMA Y ANEXOS - V ETAPA, DISTRITO DE SAMA, PROVINCIA DE TACNA, REGION DE TACNA             ",
     "ficha": "048-2026-AA-U-TAC",
     "fechaInicio": "13/10/2026",
     "fechaFin": "30/11/2026",
@@ -10301,8 +10301,8 @@ const mapaIntervenciones = {
     "fechaFin": "10/12/2026",
     "poblacion": 400,
     "poblacionSinDuplicar": 400,
-    "volumen": 7470,
-    "km": 0.249,
+    "volumen": 8820,
+    "km": 0.294,
     "enlace": null
   },
   {
@@ -10415,8 +10415,8 @@ const mapaIntervenciones = {
     "fechaFin": "09/12/2026",
     "poblacion": 500,
     "poblacionSinDuplicar": 500,
-    "volumen": 3060,
-    "km": 0.051,
+    "volumen": 7416,
+    "km": 0.09,
     "enlace": null
   },
   {
@@ -10453,8 +10453,8 @@ const mapaIntervenciones = {
     "fechaFin": "11/12/2026",
     "poblacion": 400,
     "poblacionSinDuplicar": 400,
-    "volumen": 12120,
-    "km": 0.404,
+    "volumen": 2304,
+    "km": 0.064,
     "enlace": null
   },
   {
