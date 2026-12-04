@@ -2,7 +2,7 @@
   "meta": {
     "fuente": "Consulta en vivo a bd_geovivienda (pnc.tb_em_intervencion), periodo 2026",
     "fechaCorte": "04/12/2026",
-    "horaCorte": "12:58",
+    "horaCorte": "13:28",
     "generadoDesc": "ESTADO = \"EN EJECUCIÓN\" sobre el reporte nacional de intervenciones del MAIN, las 23 UBO/departamentos."
   },
   "items": [
@@ -61,9 +61,9 @@
       "fechaFin": "25/11/2026",
       "maquinaria": [
         "PLATAFORMA (CAMA BAJA) ( EAJ-572)",
+        "TRACTOR SOBRE ORUGA ( 82454)",
         "CAMIONETA ( EAJ-733)",
-        "REMOLCADOR ( EAJ-560)",
-        "TRACTOR SOBRE ORUGA ( 82454)"
+        "REMOLCADOR ( EAJ-560)"
       ]
     },
     {
@@ -335,8 +335,8 @@
       "fechaInicio": "20/11/2026",
       "fechaFin": "19/12/2026",
       "maquinaria": [
-        "CAMIONETA ( EGM-015)",
-        "CAMION CISTERNA DE AGUA ( EGN-005)"
+        "CAMION CISTERNA DE AGUA ( EGN-005)",
+        "CAMIONETA ( EGM-015)"
       ]
     },
     {
@@ -459,9 +459,9 @@
       "fechaInicio": "30/11/2026",
       "fechaFin": "19/12/2026",
       "maquinaria": [
-        "VOLQUETE ( EGV-819)",
+        "MOTONIVELADORA ( SZL03379)",
         "CARGADOR FRONTAL ( M5K00334)",
-        "MOTONIVELADORA ( SZL03379)"
+        "VOLQUETE ( EGV-819)"
       ]
     },
     {
@@ -479,10 +479,10 @@
       "fechaInicio": "11/11/2026",
       "fechaFin": "03/12/2026",
       "maquinaria": [
-        "VOLQUETE ( EGV-835)",
-        "VOLQUETE ( EGV-774)",
-        "RODILLO COMPACTADOR ( H1762462)",
         "CARGADOR FRONTAL ( JLX00219)",
+        "RODILLO COMPACTADOR ( H1762462)",
+        "VOLQUETE ( EGV-774)",
+        "VOLQUETE ( EGV-835)",
         "VOLQUETE ( EGV-848)"
       ]
     },
@@ -585,8 +585,8 @@
       "fechaInicio": "19/11/2026",
       "fechaFin": "03/12/2026",
       "maquinaria": [
-        "CARGADOR FRONTAL ( D001609)",
-        "VOLQUETE ( EGR-381)"
+        "VOLQUETE ( EGR-381)",
+        "CARGADOR FRONTAL ( D001609)"
       ]
     },
     {
@@ -603,7 +603,9 @@
       "descripcion": "LIMPIEZA, DESCOLMATACION Y ENCAUZAMIENTO CON MATERIAL PROPIO DEL RIO ACHAMAYO DE LA PROG. 0+000 A LA PROG. 0+636.92 KM, EN LA ZONA URBANA DEL DISTRITO DE QUICHUAY, PROVINCIA DE HUANCAYO, DEPARTAMENTO DE JUNIN",
       "fechaInicio": "04/12/2026",
       "fechaFin": "18/12/2026",
-      "maquinaria": []
+      "maquinaria": [
+        "EXCAVADORA HIDRAULICA ( 85515)"
+      ]
     },
     {
       "n": 31,
@@ -620,9 +622,9 @@
       "fechaInicio": "25/11/2026",
       "fechaFin": "04/12/2026",
       "maquinaria": [
-        "VOLQUETE ( EGM-832)",
+        "VOLQUETE ( EGV-796)",
         "CARGADOR FRONTAL ( D001612)",
-        "VOLQUETE ( EGV-796)"
+        "VOLQUETE ( EGM-832)"
       ]
     },
     {
@@ -816,8 +818,8 @@
       "fechaInicio": "26/11/2026",
       "fechaFin": "10/12/2026",
       "maquinaria": [
-        "VOLQUETE ( EGV-840)",
-        "EXCAVADORA HIDRAULICA ( TJT10120)"
+        "EXCAVADORA HIDRAULICA ( TJT10120)",
+        "VOLQUETE ( EGV-840)"
       ]
     },
     {
@@ -895,8 +897,8 @@
       "fechaInicio": "04/12/2026",
       "fechaFin": "11/12/2026",
       "maquinaria": [
-        "EXCAVADORA HIDRAULICA ( A10875)",
-        "VOLQUETE ( EGN-567)"
+        "VOLQUETE ( EGN-567)",
+        "EXCAVADORA HIDRAULICA ( A10875)"
       ]
     },
     {
@@ -1004,8 +1006,8 @@
       "fechaInicio": "03/12/2026",
       "fechaFin": "17/12/2026",
       "maquinaria": [
-        "CARGADOR FRONTAL ( M5K00335)",
-        "TRACTOR SOBRE ORUGA ( 81469)"
+        "TRACTOR SOBRE ORUGA ( 81469)",
+        "CARGADOR FRONTAL ( M5K00335)"
       ]
     },
     {
@@ -1062,8 +1064,8 @@
       "fechaFin": "18/12/2026",
       "maquinaria": [
         "VOLQUETE ( EAJ-390)",
-        "VOLQUETE ( EAJ-455)",
         "CARGADOR FRONTAL ( D001580)",
+        "VOLQUETE ( EAJ-455)",
         "EXCAVADORA HIDRAULICA ( 810139)"
       ]
     },
@@ -1193,11 +1195,11 @@
       "fechaInicio": "23/11/2026",
       "fechaFin": "06/12/2026",
       "maquinaria": [
+        "CARGADOR FRONTAL ( D001613)",
         "CAMIONETA ( EGM-052)",
         "REMOLCADOR ( EAJ-355)",
-        "CARGADOR FRONTAL ( D001613)",
-        "EXCAVADORA HIDRAULICA ( TJT10112)",
-        "VOLQUETE ( EGV-820)"
+        "VOLQUETE ( EGV-820)",
+        "EXCAVADORA HIDRAULICA ( TJT10112)"
       ]
     },
     {
@@ -1215,10 +1217,10 @@
       "fechaInicio": "27/11/2026",
       "fechaFin": "03/12/2026",
       "maquinaria": [
-        "REMOLCADOR ( EAJ-355)",
+        "CAMIONETA ( EGM-052)",
         "RETROEXCAVADORA ( 285283)",
         "CARGADOR FRONTAL ( D001608)",
-        "CAMIONETA ( EGM-052)"
+        "REMOLCADOR ( EAJ-355)"
       ]
     },
     {
@@ -1236,8 +1238,8 @@
       "fechaInicio": "28/11/2026",
       "fechaFin": "27/12/2026",
       "maquinaria": [
-        "CAMION CISTERNA DE AGUA ( EGM-976)",
-        "CAMIONETA ( EGM-052)"
+        "CAMIONETA ( EGM-052)",
+        "CAMION CISTERNA DE AGUA ( EGM-976)"
       ]
     },
     {
@@ -1275,9 +1277,9 @@
       "fechaFin": "04/12/2026",
       "maquinaria": [
         "VOLQUETE ( EAJ-392)",
-        "CAMIONETA ( EGM-052)",
+        "MINI CARGADOR ( G282149)",
         "REMOLCADOR ( EAJ-355)",
-        "MINI CARGADOR ( G282149)"
+        "CAMIONETA ( EGM-052)"
       ]
     },
     {
@@ -1322,12 +1324,12 @@
       "fechaInicio": "30/11/2026",
       "fechaFin": "14/12/2026",
       "maquinaria": [
-        "VOLQUETE ( EGV-838)",
-        "MINI CARGADOR ( G282145)",
-        "CAMIONETA ( EGM-052)",
         "REMOLCADOR ( EAJ-355)",
+        "CARGADOR FRONTAL ( D001608)",
+        "VOLQUETE ( EGV-838)",
         "VOLQUETE ( EGV-839)",
-        "CARGADOR FRONTAL ( D001608)"
+        "MINI CARGADOR ( G282145)",
+        "CAMIONETA ( EGM-052)"
       ]
     }
   ]
