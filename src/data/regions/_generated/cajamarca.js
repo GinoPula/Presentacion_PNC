@@ -26,15 +26,15 @@ export default {
   programadasCols: ['provincia', 'distrito'],
   programadas: [
     { provincia: 'Cajabamba', distrito: 'Condebamba', cantidad: 1, metaVol: 15500.0, metaKm: 1.24, poblacion: 240 },
-    { provincia: 'Cajamarca', distrito: 'Los Baños Del Inca', cantidad: 1, metaVol: 7500.0, metaKm: 0.5, poblacion: 500 },
+    { provincia: 'Cajamarca', distrito: 'Los Baños Del Inca', cantidad: 1, metaVol: 12523.5, metaKm: 1.14, poblacion: 2800 },
     { provincia: 'San Ignacio', distrito: 'Chirinos', cantidad: 1, metaVol: 3312.0, metaKm: 2.76, poblacion: 677 },
   ],
-  programadasTotal: { cantidad: 3, metaVol: 26312.0, metaKm: 4.5, poblacion: 1417 },
+  programadasTotal: { cantidad: 3, metaVol: 31335.5, metaKm: 5.14, poblacion: 3717 },
 
   programadasDetalle: [
     { provincia: 'Cajabamba', distrito: 'Condebamba', sector: 'La Merced Y El Porvenir', ficha: 'FTI N° 002-2026-LD-P-CAJ', descripcion: '“CONFORMACIÓN Y REFORZAMIENTO DE DIQUE EN EL MARGEN DERECHO DEL RÍO CONDEBAMBA, DESDE LA PROG. KM 00+000 HASTA LA PROG. KM 01+240, EN LOS SECTORES LA MERCED Y EL PORVENIR, C.P. DE MALCAS, DISTRITO DE CONDEBAMBA, PROVINCIA DE CAJABAMBA, DEPARTAMENTO DE CAJAMARCA”.-00 \n(INTERVENCIÓN EJECUTADA EN EL 2025/SUJETO A INSPECCIÓN CON MD. DE CONDEBAMBA).            ', fechaInicio: '01/12/2026', fechaFin: '15/12/2026', metaVol: 15500.0, metaKm: 1.24, poblacion: 240, poblacionSinDuplicar: 240 },
-    { provincia: 'Cajamarca', distrito: 'Los Baños Del Inca', sector: 'C.P. Otuzco', ficha: 'FTI N° 007-2026-LD-P-CAJ', descripcion: '“LIMPIEZA, DESCOLMATACIÓN Y ENCAUZAMIENTO DEL RÍO CHONTA, DESDE LA PROG. KM 00+000 HASTA LA PROG. KM 00+500, EN EL CENTRO POBLADO DE OTUZCO, DISTRITO DE BAÑOS DEL INCA, PROVINCIA DE CAJAMARCA, DEPARTAMENTO DE CAJAMARCA”.-00\n(NO SE RENOVO CONVENIO CON LA MD. BAÑOS DEL INCA - POSIBLE INTERVENCIÓN CON EL GORE/SUJETO A INSPECCIÓN)   ', fechaInicio: '02/12/2026', fechaFin: '16/12/2026', metaVol: 7500.0, metaKm: 0.5, poblacion: 500, poblacionSinDuplicar: 500 },
     { provincia: 'San Ignacio', distrito: 'Chirinos', sector: 'C.P Las Pirias Y Sector Vista Hermosa.', ficha: 'FTI N°085-2026-MTVU-AMZ', descripcion: ' “MEJORAMIENTO Y RECUPERACION DE LA TRANSITABILIDAD DE LAS VIAS DE ACCESO QUE UNE EL DISTRITO DE CHIRINOS, TRAMO: CENTRO POBLADO LAS PIRIAS-SECTOR VISTA HERMOSA, DEL DISTRITO DE CHIRINOS, PROVINCIA DE SAN IGNACIO, DEPARTAMENTO DE CAJAMARCA”', fechaInicio: '04/12/2026', fechaFin: '15/12/2026', metaVol: 3312.0, metaKm: 2.76, poblacion: 677, poblacionSinDuplicar: 677 },
+    { provincia: 'Cajamarca', distrito: 'Los Baños Del Inca', sector: 'Los Baños Del Inca', ficha: 'FTI N° 026-2026-LD-PI-CAJ', descripcion: '“LIMPIEZA, DESCOLMATACIÓN Y CONFORMACIÓN DE DIQUE EN EL RIO CHONTA, DESDE LA PROG. KM 00+000 HASTA LA PROG. KM 01+140, EN EL SECTOR LAS CASITAS, DISTRITO DE LOS BAÑOS DEL INCA, PROVINCIA DE CAJAMARCA, DEPARTAMENTO DE CAJAMARCA”.', fechaInicio: '07/12/2026', fechaFin: '21/12/2026', metaVol: 12523.5, metaKm: 1.14, poblacion: 2800, poblacionSinDuplicar: 2800 },
   ],
 
   puntosCriticos: [

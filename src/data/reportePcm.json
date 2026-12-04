@@ -2,7 +2,7 @@
   "meta": {
     "fuente": "Consulta en vivo a MAIN (producción), periodo 2026",
     "fechaCorte": "04/12/2026",
-    "horaCorte": "17:31",
+    "horaCorte": "18:01",
     "filtros": {
       "tipo": "Emergencia y Prevención",
       "estado": "En ejecución",
@@ -299,6 +299,20 @@
       "deptoLabel": "Arequipa",
       "provincia": "Arequipa",
       "distrito": "Cayma",
+      "ficha": "152-2026-LD-E-ARE",
+      "tipo": "EMERGENCIA",
+      "estado": "EN EJECUCIÓN",
+      "descripcion": "“LIMPIEZA Y DESCOLMATACIÓN DEL CAUCE DE LA QUEBRADA AZUFRAL, EN EL SECTOR AVENIDA 54, DISTRITO DE CAYMA, PROVINCIA DE AREQUIPA, DEPARTAMENTO AREQUIPA\". DS180-R",
+      "kmAcum": 0.61,
+      "volAcum": 3713.67,
+      "pob": 0,
+      "n": 21
+    },
+    {
+      "depto": "AREQUIPA",
+      "deptoLabel": "Arequipa",
+      "provincia": "Arequipa",
+      "distrito": "Cayma",
       "ficha": "173-2026-LD-E-ARE",
       "tipo": "EMERGENCIA",
       "estado": "EN EJECUCIÓN",
@@ -306,7 +320,7 @@
       "kmAcum": 0.23,
       "volAcum": 1315.02,
       "pob": 0,
-      "n": 21
+      "n": 22
     },
     {
       "depto": "AREQUIPA",
@@ -320,7 +334,7 @@
       "kmAcum": 1.19,
       "volAcum": 6032.26,
       "pob": 0,
-      "n": 22
+      "n": 23
     },
     {
       "depto": "AREQUIPA",
@@ -334,7 +348,7 @@
       "kmAcum": 0.165,
       "volAcum": 5430.0,
       "pob": 700,
-      "n": 23
+      "n": 24
     },
     {
       "depto": "AREQUIPA",
@@ -348,7 +362,7 @@
       "kmAcum": 1.005,
       "volAcum": 12090.0,
       "pob": 800,
-      "n": 24
+      "n": 25
     },
     {
       "depto": "AREQUIPA",
@@ -362,7 +376,7 @@
       "kmAcum": 0.425,
       "volAcum": 10750.0,
       "pob": 500,
-      "n": 25
+      "n": 26
     },
     {
       "depto": "LIMA",
@@ -376,7 +390,7 @@
       "kmAcum": 0.015,
       "volAcum": 742.5,
       "pob": 380,
-      "n": 26
+      "n": 27
     },
     {
       "depto": "LIMA",
@@ -390,7 +404,7 @@
       "kmAcum": 0.357,
       "volAcum": 5127.0,
       "pob": 2000,
-      "n": 27
+      "n": 28
     },
     {
       "depto": "LIMA",
@@ -404,7 +418,7 @@
       "kmAcum": 0.15,
       "volAcum": 2400.0,
       "pob": 1120,
-      "n": 28
+      "n": 29
     },
     {
       "depto": "LIMA",
@@ -418,7 +432,7 @@
       "kmAcum": 0.31,
       "volAcum": 9300.0,
       "pob": 400,
-      "n": 29
+      "n": 30
     },
     {
       "depto": "LIMA",
@@ -432,7 +446,7 @@
       "kmAcum": 0.087,
       "volAcum": 3132.0,
       "pob": 400,
-      "n": 30
+      "n": 31
     },
     {
       "depto": "LIMA",
@@ -446,7 +460,7 @@
       "kmAcum": 0.09,
       "volAcum": 7416.0,
       "pob": 500,
-      "n": 31
+      "n": 32
     },
     {
       "depto": "LIMA",
@@ -460,7 +474,7 @@
       "kmAcum": 0.0,
       "volAcum": 0.0,
       "pob": 873,
-      "n": 32
+      "n": 33
     },
     {
       "depto": "LIMA",
@@ -474,7 +488,7 @@
       "kmAcum": 0.017,
       "volAcum": 1198.5,
       "pob": 0,
-      "n": 33
+      "n": 34
     }
   ]
 }
