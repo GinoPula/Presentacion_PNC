@@ -2,7 +2,7 @@
   "meta": {
     "fuente": "Consulta en vivo a bd_geovivienda (pnc.tb_em_intervencion), periodo 2026",
     "fechaCorte": "04/12/2026",
-    "horaCorte": "10:26",
+    "horaCorte": "10:56",
     "generadoDesc": "PROGRAMADA con fecha_inicio vencida, o EN EJECUCIÓN con fecha_fin vencida, sin margen de días."
   },
   "items": [
@@ -616,6 +616,25 @@
     },
     {
       "n": 33,
+      "idIntervencion": "10668",
+      "tipoAlerta": "EN_EJECUCION_ATRASADA",
+      "estado": "EN EJECUCIÓN",
+      "tipo": "URGENTE ATENCIÓN",
+      "departamento": "LORETO",
+      "deptoLabel": "Loreto",
+      "regionId": "loreto",
+      "provincia": "Maynas",
+      "distrito": "San Juan Bautista",
+      "sector": "Nueva Ciudad De Belen - Varillalito",
+      "ficha": "028-2026-AA-U-LOR",
+      "descripcion": "ABASTECIMIENTO DE AGUA PARA CONSUMO HUMANO EN LA NUEVA CIUDAD DE BELÉN - VARILLALITO, DISTRITO DE SAN JUAN BAUTISTA, PROVINCIA DE MAYNAS, DEPARTAMENTO DE LORETO.",
+      "marcoLegal": "INFORME TECNICO N° 33-2026-GGA-MDSJB",
+      "fechaInicio": "04/11/2026",
+      "fechaFin": "03/12/2026",
+      "diasAtraso": 1
+    },
+    {
+      "n": 34,
       "idIntervencion": "9460",
       "tipoAlerta": "PROGRAMADA_ATRASADA",
       "estado": "PROGRAMADA DICIEMBRE",
@@ -634,7 +653,7 @@
       "diasAtraso": 1
     },
     {
-      "n": 34,
+      "n": 35,
       "idIntervencion": "10702",
       "tipoAlerta": "EN_EJECUCION_ATRASADA",
       "estado": "EN EJECUCIÓN",
@@ -653,7 +672,7 @@
       "diasAtraso": 1
     },
     {
-      "n": 35,
+      "n": 36,
       "idIntervencion": "9144",
       "tipoAlerta": "PROGRAMADA_ATRASADA",
       "estado": "PROGRAMADA DICIEMBRE",
@@ -672,7 +691,7 @@
       "diasAtraso": 1
     },
     {
-      "n": 36,
+      "n": 37,
       "idIntervencion": "10720",
       "tipoAlerta": "EN_EJECUCION_ATRASADA",
       "estado": "EN EJECUCIÓN",
@@ -691,7 +710,7 @@
       "diasAtraso": 1
     },
     {
-      "n": 37,
+      "n": 38,
       "idIntervencion": "10579",
       "tipoAlerta": "PROGRAMADA_ATRASADA",
       "estado": "PROGRAMADA DICIEMBRE",
@@ -710,7 +729,7 @@
       "diasAtraso": 1
     },
     {
-      "n": 38,
+      "n": 39,
       "idIntervencion": "10551",
       "tipoAlerta": "PROGRAMADA_ATRASADA",
       "estado": "PROGRAMADA DICIEMBRE",
