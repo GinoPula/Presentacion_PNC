@@ -24,15 +24,15 @@ import { Badge } from './UI'
 // página igual podría llegar a src/data/alertasFechas.json. El único que necesita entrar es
 // Franco mismo, como administrador.
 //
-// Para cambiar el usuario/clave: reemplaza ADMIN_USER, y genera un hash nuevo pegando esto en la
+// Para cambiar la clave: genera un hash nuevo pegando esto en la
 // consola del navegador (con la clave que quieras) y copiando el resultado en ADMIN_PASS_SHA256:
 //
 //   await crypto.subtle.digest('SHA-256', new TextEncoder().encode('tu-clave-nueva'))
 //     .then(b => [...new Uint8Array(b)].map(x => x.toString(16).padStart(2, '0')).join(''))
 //
-// Usuario/clave de fábrica (CAMBIAR antes de usar en serio): franco / PNC-Atrasos-2026
-const ADMIN_USER = 'franco'
-const ADMIN_PASS_SHA256 = '7cdfc8c0ad52fea4418814ae059a7b486696226d7ed9c841755511ba10079a6d'
+// 04/12/2026: a pedido de Franco el acceso quedó simplificado -- ya no pide usuario, solo la misma
+// clave del Reporte PCM (pnc2026), para revisar rápido. Se guarda solo el hash SHA-256.
+const ADMIN_PASS_SHA256 = 'cee05c8d7bf69c16e56f72ec3f680e24b187116a4536b34a0590d98d052b0297'
 const SESSION_KEY = 'pnc_alertas_admin_v1'
 
 async function sha256Hex(text) {
@@ -66,7 +66,6 @@ function cerrarSesion() {
 }
 
 function AdminLogin({ onSuccess }) {
-  const [user, setUser] = useState('')
   const [pass, setPass] = useState('')
   const [error, setError] = useState('')
   const [verificando, setVerificando] = useState(false)
@@ -78,11 +77,11 @@ function AdminLogin({ onSuccess }) {
     setError('')
     try {
       const hash = await sha256Hex(pass)
-      if (user.trim().toLowerCase() === ADMIN_USER && hash === ADMIN_PASS_SHA256) {
+      if (hash === ADMIN_PASS_SHA256) {
         guardarSesion()
         onSuccess()
       } else {
-        setError('Usuario o contraseña incorrectos.')
+        setError('Clave incorrecta.')
       }
     } finally {
       setVerificando(false)
@@ -97,22 +96,12 @@ function AdminLogin({ onSuccess }) {
         </div>
         <h2 className="mt-4 font-display text-xl font-semibold text-ink">Acceso restringido</h2>
         <p className="mt-1.5 text-sm leading-relaxed text-ink-dim">
-          Esta información es de uso interno. Ingresa con tu usuario y contraseña de administrador para verla.
+          Esta información es de uso interno. Ingresa la clave para verla.
         </p>
 
         <form onSubmit={handleSubmit} className="mt-6 flex w-full flex-col gap-3 text-left">
           <div>
-            <label className="mb-1.5 block text-xs font-semibold uppercase tracking-wide text-ink-mute">Usuario</label>
-            <input
-              type="text"
-              value={user}
-              onChange={(e) => setUser(e.target.value)}
-              autoComplete="username"
-              className="w-full rounded-xl border border-white/10 bg-white/[0.03] px-3.5 py-2.5 text-sm text-ink outline-none focus:border-brand/50"
-            />
-          </div>
-          <div>
-            <label className="mb-1.5 block text-xs font-semibold uppercase tracking-wide text-ink-mute">Contraseña</label>
+            <label className="mb-1.5 block text-xs font-semibold uppercase tracking-wide text-ink-mute">Clave</label>
             <div className="flex items-center gap-2 rounded-xl border border-white/10 bg-white/[0.03] px-3.5 py-2.5 focus-within:border-brand/50">
               <HiOutlineKey className="shrink-0 text-ink-mute" size={16} />
               <input
@@ -120,6 +109,7 @@ function AdminLogin({ onSuccess }) {
                 value={pass}
                 onChange={(e) => setPass(e.target.value)}
                 autoComplete="current-password"
+                autoFocus
                 className="w-full bg-transparent text-sm text-ink outline-none"
               />
             </div>
@@ -134,7 +124,7 @@ function AdminLogin({ onSuccess }) {
 
           <button
             type="submit"
-            disabled={!user.trim() || !pass || verificando}
+            disabled={!pass || verificando}
             className="mt-1 flex w-full items-center justify-center gap-2 rounded-full bg-brand px-4 py-2.5 text-sm font-semibold text-white transition-colors hover:bg-brand-dim disabled:cursor-not-allowed disabled:opacity-50"
           >
             {verificando ? 'Verificando…' : 'Entrar'}
