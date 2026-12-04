@@ -10529,8 +10529,8 @@ const mapaIntervenciones = {
     "fechaFin": "14/12/2026",
     "poblacion": 9500,
     "poblacionSinDuplicar": 9500,
-    "volumen": 2600,
-    "km": 0.26,
+    "volumen": 0,
+    "km": 0,
     "enlace": null
   },
   {
@@ -15009,25 +15009,6 @@ const mapaIntervenciones = {
     "enlace": null
   },
   {
-    "id": 10702,
-    "lat": -5.26488,
-    "lng": -78.952244,
-    "estado": "En ejecución",
-    "tipo": "Urgente atención",
-    "provincia": "San Ignacio",
-    "distrito": "Chirinos",
-    "sector": "Caserio La Palma Y Sectores",
-    "descripcion": " “MEJORAMIENTO Y RECUPERACION DE LA TRANSITABILIDAD DE LAS VIAS DE ACCESO QUE UNE EL DISTRITO DE CHIRINOS, TRAMO: CASERIO LA PALMA Y SECTORES, DEL DISTRITO DE CHIRINOS, PROVINCIA DE SAN IGNACIO, DEPARTAMENTO DE CAJAMARCA”  ",
-    "ficha": "N°082-2025-MTVU-AMZ",
-    "fechaInicio": "11/11/2026",
-    "fechaFin": "03/12/2026",
-    "poblacion": 441,
-    "poblacionSinDuplicar": 441,
-    "volumen": 2175,
-    "km": 2,
-    "enlace": null
-  },
-  {
     "id": 10682,
     "lat": -7.186289,
     "lng": -78.454729,
@@ -15047,6 +15028,25 @@ const mapaIntervenciones = {
     "enlace": null
   },
   {
+    "id": 10702,
+    "lat": -5.26488,
+    "lng": -78.952244,
+    "estado": "En ejecución",
+    "tipo": "Urgente atención",
+    "provincia": "San Ignacio",
+    "distrito": "Chirinos",
+    "sector": "Caserio La Palma Y Sectores",
+    "descripcion": " “MEJORAMIENTO Y RECUPERACION DE LA TRANSITABILIDAD DE LAS VIAS DE ACCESO QUE UNE EL DISTRITO DE CHIRINOS, TRAMO: CASERIO LA PALMA Y SECTORES, DEL DISTRITO DE CHIRINOS, PROVINCIA DE SAN IGNACIO, DEPARTAMENTO DE CAJAMARCA”  ",
+    "ficha": "N°082-2025-MTVU-AMZ",
+    "fechaInicio": "11/11/2026",
+    "fechaFin": "03/12/2026",
+    "poblacion": 441,
+    "poblacionSinDuplicar": 441,
+    "volumen": 2175,
+    "km": 2,
+    "enlace": null
+  },
+  {
     "id": 10681,
     "lat": -7.532213,
     "lng": -78.183484,
@@ -15055,7 +15055,7 @@ const mapaIntervenciones = {
     "provincia": "Cajabamba",
     "distrito": "Cachachi",
     "sector": "Chimin-Tabacal",
-    "descripcion": "“LIMPIEZA, DESCOLMATACIÓN Y CONFORMACIÓN DE DIQUE EN EL RÍO CHIMÍN, DESDE LA PROGRESIVA KM 00+000 HASTA LA PROGRESIVA KM 00+500, EN EL SECTOR CHIMÍN, C.P. TABACAL, DISTRITO DE CACHACHI, PROVINCIA DE CAJABAMBA, DEPARTAMENTO DE CAJAMARCA”.        ",
+    "descripcion": "“LIMPIEZA, DESCOLMATACIÓN Y CONFORMACIÓN DE DIQUE EN EL RÍO CHIMÍN, DESDE LA PROGRESIVA KM 00+000 HASTA LA PROGRESIVA KM 00+500, EN EL SECTOR CHIMÍN, C.P. TABACAL, DISTRITO DE CACHACHI, PROVINCIA DE CAJABAMBA, DEPARTAMENTO DE CAJAMARCA”.         ",
     "ficha": "FTI N° 061-2026-LD-PI-CAJ",
     "fechaInicio": "12/11/2026",
     "fechaFin": "30/11/2026",
