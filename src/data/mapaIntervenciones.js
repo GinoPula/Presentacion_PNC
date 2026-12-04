@@ -10510,8 +10510,8 @@ const mapaIntervenciones = {
     "fechaFin": "09/12/2026",
     "poblacion": 380,
     "poblacionSinDuplicar": 380,
-    "volumen": 8811,
-    "km": 0.178,
+    "volumen": 742.5,
+    "km": 0.015,
     "enlace": null
   },
   {
@@ -16938,25 +16938,6 @@ const mapaIntervenciones = {
     "enlace": null
   },
   {
-    "id": 10598,
-    "lat": -12.315375,
-    "lng": -75.293053,
-    "estado": "Ejecutada",
-    "tipo": "Emergencia",
-    "provincia": "Huancayo",
-    "distrito": "Chongos Alto",
-    "sector": "Zona Urbana",
-    "descripcion": " LIMPIEZA Y REMOCION DE ESCOMBROS PARA LA TRANSITABILIDAD DE VIAS EN LA ZONA URBANA DEL DISTRITO DE CHONGOS ALTO, PROVINCIA DE HUANCAYO, REGION JUNIN   ",
-    "ficha": "072-2026-LETV-E-JUN ",
-    "fechaInicio": "12/10/2026",
-    "fechaFin": "21/10/2026",
-    "poblacion": 70,
-    "poblacionSinDuplicar": 70,
-    "volumen": 3940,
-    "km": 7.266,
-    "enlace": null
-  },
-  {
     "id": 9457,
     "lat": -11.886127,
     "lng": -75.37247,
@@ -16973,6 +16954,25 @@ const mapaIntervenciones = {
     "poblacionSinDuplicar": 2495,
     "volumen": 11370,
     "km": 2.341,
+    "enlace": null
+  },
+  {
+    "id": 10598,
+    "lat": -12.315375,
+    "lng": -75.293053,
+    "estado": "Ejecutada",
+    "tipo": "Emergencia",
+    "provincia": "Huancayo",
+    "distrito": "Chongos Alto",
+    "sector": "Zona Urbana",
+    "descripcion": " LIMPIEZA Y REMOCION DE ESCOMBROS PARA LA TRANSITABILIDAD DE VIAS EN LA ZONA URBANA DEL DISTRITO DE CHONGOS ALTO, PROVINCIA DE HUANCAYO, REGION JUNIN   ",
+    "ficha": "072-2026-LETV-E-JUN ",
+    "fechaInicio": "12/10/2026",
+    "fechaFin": "21/10/2026",
+    "poblacion": 70,
+    "poblacionSinDuplicar": 70,
+    "volumen": 3940,
+    "km": 7.266,
     "enlace": null
   },
   {
@@ -17066,27 +17066,27 @@ const mapaIntervenciones = {
     "fechaFin": "03/12/2026",
     "poblacion": 1000,
     "poblacionSinDuplicar": 1000,
-    "volumen": 2870,
-    "km": 0.64,
+    "volumen": 5570,
+    "km": 0.833,
     "enlace": null
   },
   {
     "id": 10721,
     "lat": null,
     "lng": null,
-    "estado": "En ejecución",
+    "estado": "Ejecutada",
     "tipo": "Prevención",
     "provincia": "Jauja",
     "distrito": "Julcan",
     "sector": "Zona Urbana",
-    "descripcion": " LIMPIEZA, DESCOLMATACIÓN Y CONFORMACIÓN DE DIQUE CON MATERIAL PROPIO EN EL RÍO JULCÁN, PROG. 0+000 A LA PROG. 2+425.61 KM, MARGEN IZQUIERDA, EN LA ZONA URBANA DE JULCÁN, DISTRITO DE JULCÁN, PROVINCIA DE JAUJA, REGIÓN JUNÍN” ",
+    "descripcion": " LIMPIEZA, DESCOLMATACIÓN Y CONFORMACIÓN DE DIQUE CON MATERIAL PROPIO EN EL RÍO JULCÁN, PROG. 0+000 A LA PROG. 2+425.61 KM, MARGEN IZQUIERDA, EN LA ZONA URBANA DE JULCÁN, DISTRITO DE JULCÁN, PROVINCIA DE JAUJA, REGIÓN JUNÍN”  ",
     "ficha": "079-2026-LD-P-JUN",
     "fechaInicio": "20/11/2026",
     "fechaFin": "30/11/2026",
     "poblacion": 15000,
     "poblacionSinDuplicar": 15000,
     "volumen": 8600,
-    "km": 2.98,
+    "km": 2.426,
     "enlace": null
   },
   {
@@ -17123,8 +17123,8 @@ const mapaIntervenciones = {
     "fechaFin": "10/12/2026",
     "poblacion": 720,
     "poblacionSinDuplicar": 720,
-    "volumen": 8215.97,
-    "km": 0.625,
+    "volumen": 1500,
+    "km": 0.11,
     "enlace": null
   }
 ],
