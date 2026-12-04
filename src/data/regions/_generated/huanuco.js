@@ -17,18 +17,17 @@ export default {
   ejecutadasTotalAnioAnterior: { cantidad: 34, m3: 288049.0, m3AguaPotable: 0.0, km: 27.26, poblacion: 26226 },
 
   enEjecucion: [
+    { provincia: 'Dos De Mayo', distrito: 'La Union', tipo: 'Prevención', descripcion: ' LIMPIEZA, DESCOLMATACIóN, ENCAUZAMIENTO Y CONFORMACION DE DIQUES EN AMBAS MARGENES DEL RIO CHACAMAYO, ENTRE EL KM 00+000 Y EL KM 00+330, SECTOR URBANO, DISTRITO DE LA UNION, PROVINCIA DE DOS DE MAYO, DEPARTAMENTO DE HUáNUCO       ', inicio: '04/12/2026', fin: '18/12/2026', volAcum: 0.0, kmAcum: 0.0, poblacion: 150, poblacionSinDuplicar: 150 },
   ],
 
   programadasCols: ['provincia', 'distrito'],
   programadas: [
-    { provincia: 'Dos De Mayo', distrito: 'La Union', cantidad: 1, metaVol: 5775.0, metaKm: 0.33, poblacion: 150 },
     { provincia: 'Huanuco', distrito: 'Huanuco', cantidad: 1, metaVol: 4940.0, metaKm: 1.14, poblacion: 480 },
     { provincia: 'Puerto Inca', distrito: 'Codo Del Pozuzo', cantidad: 3, metaVol: 20004.0, metaKm: 1.72, poblacion: 830 },
   ],
-  programadasTotal: { cantidad: 5, metaVol: 30719.0, metaKm: 3.19, poblacion: 1460 },
+  programadasTotal: { cantidad: 4, metaVol: 24944.0, metaKm: 2.86, poblacion: 1310 },
 
   programadasDetalle: [
-    { provincia: 'Dos De Mayo', distrito: 'La Union', sector: 'Sector Urbano', ficha: '051-2026-LD-P-HCO', descripcion: ' LIMPIEZA, DESCOLMATACIóN, ENCAUZAMIENTO Y CONFORMACION DE DIQUES EN AMBAS MARGENES DEL RIO CHACAMAYO, ENTRE EL KM 00+000 Y EL KM 00+330, SECTOR URBANO, DISTRITO DE LA UNION, PROVINCIA DE DOS DE MAYO, DEPARTAMENTO DE HUáNUCO      ', fechaInicio: '04/12/2026', fechaFin: '18/12/2026', metaVol: 5775.0, metaKm: 0.33, poblacion: 150, poblacionSinDuplicar: 150 },
     { provincia: 'Puerto Inca', distrito: 'Codo Del Pozuzo', sector: 'Cp Huitoyacu', ficha: '036-2026-LD-P-HCO.', descripcion: ' LIMPIEZA, DESCOLMATACIÓN Y ENCAUZAMIENTO EN EL RIO HUITO, TRAMO I - ENTRE EL KM 00+000 Y EL KM 00+608, SECTOR HUITOYACU, DISTRITO DE CODO DEL POZUZO, PROVINCIA DE PUERTO INCA, DEPARTAMENTO DE HUANUCO  ', fechaInicio: '09/12/2026', fechaFin: '23/12/2026', metaVol: 8512.0, metaKm: 0.61, poblacion: 250, poblacionSinDuplicar: 250 },
     { provincia: 'Huanuco', distrito: 'Huanuco', sector: 'Rio Higuieras', ficha: '053-2026-LD-P-HCO', descripcion: 'LIMPIEZA, DESCOLMATACIóN Y ELIMINACION DE MATERIAL DESCOLMATADO, DEL RíO HIGUERAS, DE LA PROG. 0+000 A LA PROG. 1+140, DEL SECTOR PUENTE TINGO, EN LA ZONA URBANA DE LA PROVINCIA DE HUáNUCO, REGION HUáNUCO   ', fechaInicio: '09/12/2026', fechaFin: '23/12/2026', metaVol: 4940.0, metaKm: 1.14, poblacion: 480, poblacionSinDuplicar: 480 },
     { provincia: 'Puerto Inca', distrito: 'Codo Del Pozuzo', sector: 'Huampal', ficha: 'N° 056-2026-LD-P-HCO', descripcion: ' "LIMPIEZA, DESCOLMATACIÓN Y ELIMINACIÓN DE MATERIAL DESCOLMATADO DEL CAUCE DEL RÍO HUAMPAL, DE LA PROGRESIVA 0+000 A LA PROGRESIVA 0+465, MARGEN DERECHA, EN LA ZONA URBANA DEL DISTRITO DE CODO DEL POZUZO, PROVINCIA PUERTO INCA, REGIÓN HUÁNUCO"          ', fechaInicio: '09/12/2026', fechaFin: '23/12/2026', metaVol: 4960.0, metaKm: 0.47, poblacion: 330, poblacionSinDuplicar: 330 },

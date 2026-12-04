@@ -16212,6 +16212,25 @@ const mapaIntervenciones = {
     "volumen": 6150,
     "km": 0.82,
     "enlace": null
+  },
+  {
+    "id": 10697,
+    "lat": -9.820551,
+    "lng": -76.800138,
+    "estado": "En ejecución",
+    "tipo": "Prevención",
+    "provincia": "Dos De Mayo",
+    "distrito": "La Union",
+    "sector": "Sector Urbano",
+    "descripcion": " LIMPIEZA, DESCOLMATACIóN, ENCAUZAMIENTO Y CONFORMACION DE DIQUES EN AMBAS MARGENES DEL RIO CHACAMAYO, ENTRE EL KM 00+000 Y EL KM 00+330, SECTOR URBANO, DISTRITO DE LA UNION, PROVINCIA DE DOS DE MAYO, DEPARTAMENTO DE HUáNUCO       ",
+    "ficha": "051-2026-LD-P-HCO",
+    "fechaInicio": "04/12/2026",
+    "fechaFin": "18/12/2026",
+    "poblacion": 150,
+    "poblacionSinDuplicar": 150,
+    "volumen": 5775,
+    "km": 0.33,
+    "enlace": null
   }
 ],
   junin: [
