@@ -3,7 +3,7 @@
 // acumulados y población beneficiada sin duplicar. Datos: src/data/reportePcm.json (lo escribe el pipeline).
 import { useMemo, useState } from 'react'
 import { AnimatePresence, motion } from 'framer-motion'
-import { HiOutlineX, HiOutlineDownload, HiOutlineDocumentText, HiOutlineExclamationCircle, HiOutlineSearch } from 'react-icons/hi'
+import { HiOutlineX, HiOutlineDownload, HiOutlineDocumentText, HiOutlineExclamationCircle, HiOutlineSearch, HiOutlineLockClosed, HiOutlineKey } from 'react-icons/hi'
 import reportePcm from '../data/reportePcm.json'
 import { exportarReportePcmExcel, exportarReportePcmPdf, resumenPorDepto, totales } from '../lib/exportReportePcm'
 
@@ -29,7 +29,7 @@ function Chip({ active, onClick, children }) {
   )
 }
 
-export default function ReportePcmModal({ open, onClose }) {
+function ReportePcmContenido({ open, onClose }) {
   const { meta, items: todos } = reportePcm
   const [q, setQ] = useState('')
   const [deptosSel, setDeptosSel] = useState([])
@@ -286,4 +286,134 @@ export default function ReportePcmModal({ open, onClose }) {
       </motion.div>
     </AnimatePresence>
   )
+}
+
+// ---------------------------------------------------------------------------
+// Candado de acceso -- 04/12/2026, a pedido de Franco: el reporte solo lo ve el equipo interno para
+// poder subsanar los avances antes de enviarlo a PCM. Es un candado de navegador (la clave se compara
+// por hash SHA-256), NO seguridad real: el sitio es estático y alguien que revise el código fuente
+// podría llegar a src/data/reportePcm.json. Sirve para que un visitante casual no lo vea.
+//
+// Para cambiar la clave, pega esto en la consola del navegador y copia el resultado en PASS_SHA256:
+//   await crypto.subtle.digest('SHA-256', new TextEncoder().encode('clave-nueva'))
+//     .then(b => [...new Uint8Array(b)].map(x => x.toString(16).padStart(2, '0')).join(''))
+const PASS_SHA256 = 'cee05c8d7bf69c16e56f72ec3f680e24b187116a4536b34a0590d98d052b0297'
+const SESSION_KEY = 'pnc_reporte_pcm_v1'
+
+async function sha256Hex(text) {
+  const buf = await window.crypto.subtle.digest('SHA-256', new TextEncoder().encode(text))
+  return [...new Uint8Array(buf)].map((b) => b.toString(16).padStart(2, '0')).join('')
+}
+
+function sesionActiva() {
+  try {
+    return sessionStorage.getItem(SESSION_KEY) === '1'
+  } catch {
+    return false
+  }
+}
+
+function guardarSesion() {
+  try {
+    sessionStorage.setItem(SESSION_KEY, '1')
+  } catch {
+    // sin sessionStorage (modo privado estricto): se pedirá la clave de nuevo, no es grave.
+  }
+}
+
+function ClaveForm({ onSuccess, onClose }) {
+  const [pass, setPass] = useState('')
+  const [error, setError] = useState('')
+  const [verificando, setVerificando] = useState(false)
+
+  async function handleSubmit(e) {
+    e.preventDefault()
+    if (verificando) return
+    setVerificando(true)
+    setError('')
+    try {
+      if ((await sha256Hex(pass)) === PASS_SHA256) {
+        guardarSesion()
+        onSuccess()
+      } else {
+        setError('Clave incorrecta.')
+      }
+    } finally {
+      setVerificando(false)
+    }
+  }
+
+  return (
+    <AnimatePresence>
+      <motion.div
+        initial={{ opacity: 0 }}
+        animate={{ opacity: 1 }}
+        exit={{ opacity: 0 }}
+        className="fixed inset-0 z-[70] flex items-start justify-center overflow-y-auto bg-black/80 p-4 backdrop-blur-sm sm:p-8"
+        onClick={onClose}
+      >
+        <motion.div
+          initial={{ opacity: 0, scale: 0.96, y: 12 }}
+          animate={{ opacity: 1, scale: 1, y: 0 }}
+          exit={{ opacity: 0, scale: 0.97, y: 8 }}
+          transition={{ duration: 0.22, ease: [0.16, 1, 0.3, 1] }}
+          onClick={(e) => e.stopPropagation()}
+          className="relative mt-16 w-full max-w-md overflow-hidden rounded-2xl border border-white/10 bg-surface-0 shadow-2xl"
+        >
+          <button
+            onClick={onClose}
+            aria-label="Cerrar"
+            className="absolute right-4 top-4 grid h-9 w-9 place-items-center rounded-full border border-white/10 bg-white/[0.04] text-ink-dim transition-colors hover:bg-white/[0.08] hover:text-ink"
+          >
+            <HiOutlineX size={16} />
+          </button>
+          <div className="px-6 py-10 sm:px-10">
+            <div className="mx-auto flex max-w-sm flex-col items-center text-center">
+              <div className="grid h-12 w-12 place-items-center rounded-full border border-white/10 bg-white/[0.04] text-ink-dim">
+                <HiOutlineLockClosed size={22} />
+              </div>
+              <h2 className="mt-4 font-display text-xl font-semibold text-ink">Acceso restringido</h2>
+              <p className="mt-1.5 text-sm leading-relaxed text-ink-dim">
+                El Reporte PCM es de uso interno. Ingresa la clave para verlo.
+              </p>
+              <form onSubmit={handleSubmit} className="mt-6 flex w-full flex-col gap-3 text-left">
+                <div className="flex items-center gap-2 rounded-xl border border-white/10 bg-white/[0.03] px-3.5 py-2.5 focus-within:border-brand/50">
+                  <HiOutlineKey className="shrink-0 text-ink-mute" size={16} />
+                  <input
+                    type="password"
+                    value={pass}
+                    onChange={(e) => setPass(e.target.value)}
+                    autoFocus
+                    autoComplete="current-password"
+                    placeholder="Clave"
+                    className="w-full bg-transparent text-sm text-ink outline-none placeholder:text-ink-mute"
+                  />
+                </div>
+                {error && (
+                  <div className="flex items-start gap-2 rounded-xl border border-critical/30 bg-critical/[0.08] px-3.5 py-2.5 text-xs text-[#ff8080]">
+                    <HiOutlineExclamationCircle className="mt-0.5 shrink-0" />
+                    {error}
+                  </div>
+                )}
+                <button
+                  type="submit"
+                  disabled={!pass || verificando}
+                  className="mt-1 flex w-full items-center justify-center gap-2 rounded-full bg-brand px-4 py-2.5 text-sm font-semibold text-white transition-colors hover:bg-brand-dim disabled:cursor-not-allowed disabled:opacity-50"
+                >
+                  {verificando ? 'Verificando…' : 'Entrar'}
+                </button>
+              </form>
+            </div>
+          </div>
+        </motion.div>
+      </motion.div>
+    </AnimatePresence>
+  )
+}
+
+export default function ReportePcmModal({ open, onClose }) {
+  const [authed, setAuthed] = useState(sesionActiva)
+  if (!open) return null
+  if (!authed) return <ClaveForm onSuccess={() => setAuthed(true)} onClose={onClose} />
+  return <ReportePcmContenido open={open} onClose={onClose} />
 }
