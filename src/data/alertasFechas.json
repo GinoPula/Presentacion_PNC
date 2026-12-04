@@ -2,7 +2,7 @@
   "meta": {
     "fuente": "Consulta en vivo a bd_geovivienda (pnc.tb_em_intervencion), periodo 2026",
     "fechaCorte": "04/12/2026",
-    "horaCorte": "09:24",
+    "horaCorte": "09:55",
     "generadoDesc": "PROGRAMADA con fecha_inicio vencida, o EN EJECUCIÓN con fecha_fin vencida, sin margen de días."
   },
   "items": [
@@ -236,6 +236,25 @@
     },
     {
       "n": 13,
+      "idIntervencion": "10604",
+      "tipoAlerta": "PROGRAMADA_ATRASADA",
+      "estado": "PROGRAMADA DICIEMBRE",
+      "tipo": "EMERGENCIA",
+      "departamento": "PIURA",
+      "deptoLabel": "Piura",
+      "regionId": "piura",
+      "provincia": "Huancabamba",
+      "distrito": "Canchaque",
+      "sector": "Shuturumbe",
+      "ficha": "FTI N° 158-2026-LD-E-PIU.",
+      "descripcion": "LIMPIEZA, DESCOLMATACIÓN Y CONFORMACION DE DIQUE CON MATERIAL PROPIO A AMBOS MARGENES DEL CAUCE DE LA QUEBRADA SHUTURUMBE, DEL SECTOR SHUTURUMBE, DISTRITO DE CANCHAQUE, PROVINCIA HUANCABAMBA, DEPARTAMENTO PIURA DS180-R",
+      "marcoLegal": "D.S N°149-2026-PCM",
+      "fechaInicio": "01/12/2026",
+      "fechaFin": "30/12/2026",
+      "diasAtraso": 3
+    },
+    {
+      "n": 14,
       "idIntervencion": "10619",
       "tipoAlerta": "PROGRAMADA_ATRASADA",
       "estado": "PROGRAMADA DICIEMBRE",
@@ -251,25 +270,6 @@
       "marcoLegal": "CONVENIO Nº015-2024-ADENDA 02",
       "fechaInicio": "01/12/2026",
       "fechaFin": "25/12/2026",
-      "diasAtraso": 3
-    },
-    {
-      "n": 14,
-      "idIntervencion": "10604",
-      "tipoAlerta": "PROGRAMADA_ATRASADA",
-      "estado": "PROGRAMADA DICIEMBRE",
-      "tipo": "EMERGENCIA",
-      "departamento": "PIURA",
-      "deptoLabel": "Piura",
-      "regionId": "piura",
-      "provincia": "Huancabamba",
-      "distrito": "Canchaque",
-      "sector": "Shuturumbe",
-      "ficha": "FTI N° 158-2026-LD-E-PIU.",
-      "descripcion": "LIMPIEZA, DESCOLMATACIÓN Y CONFORMACION DE DIQUE CON MATERIAL PROPIO A AMBOS MARGENES DEL CAUCE DE LA QUEBRADA SHUTURUMBE, DEL SECTOR SHUTURUMBE, DISTRITO DE CANCHAQUE, PROVINCIA HUANCABAMBA, DEPARTAMENTO PIURA DS180-R",
-      "marcoLegal": "D.S N°124-2026-PCM",
-      "fechaInicio": "01/12/2026",
-      "fechaFin": "30/12/2026",
       "diasAtraso": 3
     },
     {
@@ -616,25 +616,6 @@
     },
     {
       "n": 33,
-      "idIntervencion": "10668",
-      "tipoAlerta": "EN_EJECUCION_ATRASADA",
-      "estado": "EN EJECUCIÓN",
-      "tipo": "URGENTE ATENCIÓN",
-      "departamento": "LORETO",
-      "deptoLabel": "Loreto",
-      "regionId": "loreto",
-      "provincia": "Maynas",
-      "distrito": "San Juan Bautista",
-      "sector": "Nueva Ciudad De Belen - Varillalito",
-      "ficha": "028-2026-AA-U-LOR",
-      "descripcion": "ABASTECIMIENTO DE AGUA PARA CONSUMO HUMANO EN LA NUEVA CIUDAD DE BELÉN - VARILLALITO, DISTRITO DE SAN JUAN BAUTISTA, PROVINCIA DE MAYNAS, DEPARTAMENTO DE LORETO.",
-      "marcoLegal": "INFORME TECNICO N° 33-2026-GGA-MDSJB",
-      "fechaInicio": "04/11/2026",
-      "fechaFin": "03/12/2026",
-      "diasAtraso": 1
-    },
-    {
-      "n": 34,
       "idIntervencion": "9460",
       "tipoAlerta": "PROGRAMADA_ATRASADA",
       "estado": "PROGRAMADA DICIEMBRE",
@@ -653,7 +634,7 @@
       "diasAtraso": 1
     },
     {
-      "n": 35,
+      "n": 34,
       "idIntervencion": "10702",
       "tipoAlerta": "EN_EJECUCION_ATRASADA",
       "estado": "EN EJECUCIÓN",
@@ -672,7 +653,7 @@
       "diasAtraso": 1
     },
     {
-      "n": 36,
+      "n": 35,
       "idIntervencion": "9144",
       "tipoAlerta": "PROGRAMADA_ATRASADA",
       "estado": "PROGRAMADA DICIEMBRE",
@@ -691,7 +672,7 @@
       "diasAtraso": 1
     },
     {
-      "n": 37,
+      "n": 36,
       "idIntervencion": "10720",
       "tipoAlerta": "EN_EJECUCION_ATRASADA",
       "estado": "EN EJECUCIÓN",
@@ -710,7 +691,7 @@
       "diasAtraso": 1
     },
     {
-      "n": 38,
+      "n": 37,
       "idIntervencion": "10579",
       "tipoAlerta": "PROGRAMADA_ATRASADA",
       "estado": "PROGRAMADA DICIEMBRE",
@@ -723,13 +704,13 @@
       "sector": "Coyona",
       "ficha": "FTI N° 157-2026-LD-E-PIU",
       "descripcion": "LIMPIEZA, DESCOLMATACIÓN Y CONFORMACION DE DIQUE CON MATERIAL PROPIO A AMBOS DEL CAUCES DE LA QUEBRADA SINGUCATE, DEL SECTOR COYONA, DISTRITO DE CANCHAQUE, PROVINCIA HUANCABAMBA, DEPARTAMENTO PIURA DS180-R",
-      "marcoLegal": "DECRETO SUPREMO N°124-2026-PCM",
+      "marcoLegal": "DECRETO SUPREMO N°149-2026-PCM",
       "fechaInicio": "03/12/2026",
       "fechaFin": "01/01/2027",
       "diasAtraso": 1
     },
     {
-      "n": 39,
+      "n": 38,
       "idIntervencion": "10551",
       "tipoAlerta": "PROGRAMADA_ATRASADA",
       "estado": "PROGRAMADA DICIEMBRE",
@@ -742,7 +723,7 @@
       "sector": "Hualcas",
       "ficha": "FTI N° 159-2026-LD-E-PIU",
       "descripcion": "LIMPIEZA, DESCOLMATACION Y CONFORMACION DE DIQUE CON MATERIAL PROPIO EN AMBAS MARGENES DE LA QUEBRADA CEMENTERIO, SECTOR HUALCAS, DISTRITO HUARMACA, PROVINCIA HUANCABAMBA, DEPARTAMENTO DE PIURA DS180-R",
-      "marcoLegal": "DECRETO SUPREMO N°124-2026-PCM",
+      "marcoLegal": "DECRETO SUPREMO N°149-2026-PCM",
       "fechaInicio": "03/12/2026",
       "fechaFin": "25/12/2026",
       "diasAtraso": 1

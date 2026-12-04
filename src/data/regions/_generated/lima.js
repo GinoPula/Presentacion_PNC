@@ -26,18 +26,17 @@ export default {
     { provincia: 'Yauyos', distrito: 'Yauyos', tipo: 'Prevención', descripcion: 'LIMPIEZA, DESCOLMATACIÓN, ENCAUZAMIENTO Y CONFORMACIÓN DE DIQUES CON MATERIAL PROPIO EN AMBAS MÁRGENES DEL CAUCE DEL RÍO CAÑETE DESDE LA (PROGRESIVA 0+640 HASTA LA PROGRESIVA 0+750) KM, EN EL SECTOR CRÍTICO N°05: PUENTE AUCO, DISTRITO DE YAUYOS, PROVINCIA DE YAUYOS Y DEPARTAMENTO DE LIMA      ', inicio: '30/11/2026', fin: '10/12/2026', volAcum: 1198.5, kmAcum: 0.02, poblacion: null, poblacionSinDuplicar: null },
     { provincia: 'Lima', distrito: 'San Martin De Porres', tipo: 'Prevención', descripcion: ' LIMPIEZA, DESCOLMATACIÓN Y CONFORMACIÓN DE DIQUES EN LA MARGEN IZQUIERDA EN EL CAUCE DEL RÍO CHILLÓN, SECTOR PUENTE CHILLÓN, DISTRITO DE SAN MARTÍN DE PORRES, PROVINCIA DE LIMA, DEPARTAMENTO DE LIMA     ', inicio: '01/12/2026', fin: '06/12/2026', volAcum: 0.0, kmAcum: 0.0, poblacion: 1500, poblacionSinDuplicar: 1500 },
     { provincia: 'Canta', distrito: 'Santa Rosa De Quives', tipo: 'Prevención', descripcion: ' “LIMPIEZA, DESCOLMATACIÓN Y CONFORMACION DE DIQUE CON MATERIAL PROPIO DEL CAUCE DE LA RÍO CHILLÓN, SECTOR PUENTE TRAPICHE, DISTRITO DE SANTA ROSA DE QUIVES, PROVINCIA DE CANTA, DEPARTAMENTO DE LIMA”. ', inicio: '01/12/2026', fin: '09/12/2026', volAcum: 0.0, kmAcum: 0.0, poblacion: 380, poblacionSinDuplicar: 380 },
+    { provincia: 'Lima', distrito: 'San Bartolo', tipo: 'Urgente atención', descripcion: 'MEJORAMIENTO DE LA TRANSITABILIDAD EN EL MALECON RIBERA SUR DISTRITO DE SAN BARTOLO, PROVINCIA LIMA, DEPARTAMENTO LIMA   ', inicio: '04/12/2026', fin: '14/12/2026', volAcum: 0.0, kmAcum: 0.0, poblacion: 9500, poblacionSinDuplicar: 9500 },
   ],
 
   programadasCols: ['provincia', 'distrito'],
   programadas: [
     { provincia: 'Lima', distrito: 'Chaclacayo', cantidad: 1, metaVol: 2475.0, metaKm: 0.17, poblacion: 720 },
     { provincia: 'Lima', distrito: 'Lurigancho', cantidad: 1, metaVol: 1200.0, metaKm: 0.2, poblacion: 873 },
-    { provincia: 'Lima', distrito: 'San Bartolo', cantidad: 1, metaVol: 2600.0, metaKm: 0.26, poblacion: 9500 },
   ],
-  programadasTotal: { cantidad: 3, metaVol: 6275.0, metaKm: 0.62, poblacion: 11093 },
+  programadasTotal: { cantidad: 2, metaVol: 3675.0, metaKm: 0.36, poblacion: 1593 },
 
   programadasDetalle: [
-    { provincia: 'Lima', distrito: 'San Bartolo', sector: 'Ribera Sur', ficha: '167-2026-MTV-U-LIM', descripcion: 'MEJORAMIENTO DE LA TRANSITABILIDAD EN EL MALECON RIBERA SUR DISTRITO DE SAN BARTOLO, PROVINCIA LIMA, DEPARTAMENTO LIMA  ', fechaInicio: '04/12/2026', fechaFin: '14/12/2026', metaVol: 2600.0, metaKm: 0.26, poblacion: 9500, poblacionSinDuplicar: 9500 },
     { provincia: 'Lima', distrito: 'Lurigancho', sector: 'Rivera', ficha: '168-2026-LDP-LIM', descripcion: ' “LIMPIEZA, DESCOLMATACIÓN E INSTALACIÓN DE DIQUE TRANSVERSAL EN LOS AFLUENTES DE LA QUEBRADA VIZCACHERA, AFLUENTE 8, SECTOR RIVERA, DISTRITO DE LURIGANCHO, PROVINCIA DE LIMA, DEPARTAMENTO DE LIMA”', fechaInicio: '04/12/2026', fechaFin: '11/12/2026', metaVol: 1200.0, metaKm: 0.2, poblacion: 873, poblacionSinDuplicar: 873 },
     { provincia: 'Lima', distrito: 'Chaclacayo', sector: 'Los Cóndores - Tributario N.° 03', ficha: '162-2026-LDP-LIM', descripcion: ' “LIMPIEZA, DESCOLMATACIÓN Y CONFORMACIÓN DE DIQUES CON MATERIAL PROPIO EN EL CAUCE TRIBUTARIO N.° 03 (TRAMO 1) DE LA QUEBRADA LOS CÓNDORES, DISTRITO DE CHACLACAYO, PROVINCIA Y DEPARTAMENTO DE LIMA”.  ', fechaInicio: '15/12/2026', fechaFin: '27/12/2026', metaVol: 2475.0, metaKm: 0.17, poblacion: 720, poblacionSinDuplicar: 720 },
   ],
