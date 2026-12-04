@@ -2892,7 +2892,7 @@ const mapaIntervenciones = {
     "provincia": "Tacna",
     "distrito": "Inclan",
     "sector": "Inclan Y Anexos Iv Etapa",
-    "descripcion": "DISTRIBUCION TEMPORAL DE AGUA PARA CONSUMO HUMANO PARA LA POBLACION DE INCLAN Y ANEXOS IV ETAPA, DISTRITO DE INCLAN, PROVINCIA DE TACNA, REGION DE TACNA            ",
+    "descripcion": "DISTRIBUCION TEMPORAL DE AGUA PARA CONSUMO HUMANO PARA LA POBLACION DE INCLAN Y ANEXOS IV ETAPA, DISTRITO DE INCLAN, PROVINCIA DE TACNA, REGION DE TACNA             ",
     "ficha": "047-2026-DA-E-TAC",
     "fechaInicio": "20/10/2026",
     "fechaFin": "30/11/2026",
@@ -10301,8 +10301,8 @@ const mapaIntervenciones = {
     "fechaFin": "10/12/2026",
     "poblacion": 400,
     "poblacionSinDuplicar": 400,
-    "volumen": 8820,
-    "km": 0.294,
+    "volumen": 9300,
+    "km": 0.31,
     "enlace": null
   },
   {
@@ -10434,8 +10434,8 @@ const mapaIntervenciones = {
     "fechaFin": "10/12/2026",
     "poblacion": 1120,
     "poblacionSinDuplicar": 1120,
-    "volumen": 600,
-    "km": 0,
+    "volumen": 2400,
+    "km": 0.15,
     "enlace": null
   },
   {
@@ -10453,8 +10453,8 @@ const mapaIntervenciones = {
     "fechaFin": "11/12/2026",
     "poblacion": 400,
     "poblacionSinDuplicar": 400,
-    "volumen": 2304,
-    "km": 0.064,
+    "volumen": 3132,
+    "km": 0.087,
     "enlace": null
   },
   {
@@ -10480,19 +10480,19 @@ const mapaIntervenciones = {
     "id": 10729,
     "lat": -11.917661,
     "lng": -77.073583,
-    "estado": "En ejecución",
+    "estado": "Ejecutada",
     "tipo": "Prevención",
     "provincia": "Lima",
     "distrito": "San Martin De Porres",
     "sector": "Puente Chillón",
-    "descripcion": " LIMPIEZA, DESCOLMATACIÓN Y CONFORMACIÓN DE DIQUES EN LA MARGEN IZQUIERDA EN EL CAUCE DEL RÍO CHILLÓN, SECTOR PUENTE CHILLÓN, DISTRITO DE SAN MARTÍN DE PORRES, PROVINCIA DE LIMA, DEPARTAMENTO DE LIMA     ",
+    "descripcion": " LIMPIEZA, DESCOLMATACIÓN Y CONFORMACIÓN DE DIQUES EN LA MARGEN IZQUIERDA EN EL CAUCE DEL RÍO CHILLÓN, SECTOR PUENTE CHILLÓN, DISTRITO DE SAN MARTÍN DE PORRES, PROVINCIA DE LIMA, DEPARTAMENTO DE LIMA      ",
     "ficha": "164-2026-LDP-LIM",
     "fechaInicio": "01/12/2026",
-    "fechaFin": "06/12/2026",
+    "fechaFin": "02/12/2026",
     "poblacion": 1500,
     "poblacionSinDuplicar": 1500,
-    "volumen": 3600,
-    "km": 0.1,
+    "volumen": 360,
+    "km": 0,
     "enlace": null
   },
   {
