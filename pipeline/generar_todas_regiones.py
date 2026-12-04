@@ -1753,6 +1753,20 @@ def main():
 
     # 14/09/2026 -- Alertas de fechas vencidas (nacional), misma conexión/corrida que todo lo
     # demás -- ver el comentario grande junto a consultar_alertas_fechas_vencidas().
+    # 04/12/2026 -- Reporte PCM (FEN): intervenciones EN EJECUCIÓN de Emergencia y Prevención en las
+    # regiones FEN, con km/m3 acumulados y población sin duplicar -> src/data/reportePcm.json (lo lee el
+    # botón "Reporte PCM" del sitio). Vive en generar_reporte_pcm.py (mismo directorio); si algo falla,
+    # solo se avisa y el resto de la corrida sigue.
+    try:
+        sys.modules.setdefault("generar_todas_regiones", sys.modules[__name__])
+        import generar_reporte_pcm as _pcm
+        _ruta_pcm, _, _ = _pcm.generar_json(cur, repo, args.periodo)
+        archivos_escritos.append(_ruta_pcm)
+    except Exception as e:
+        cur.connection.rollback()
+        avisar(f"Reporte PCM no se pudo generar ({e.__class__.__name__}: {e}). El resto de la corrida sigue.")
+    print()
+
     print("--- Alertas de fechas vencidas (nacional) ---")
     filas_alertas = consultar_alertas_fechas_vencidas(cur, args.periodo)
     ruta_alertas = escribir_alertas_fechas(repo, args.periodo, filas_alertas)

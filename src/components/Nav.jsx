@@ -11,17 +11,23 @@ import {
 } from 'react-icons/hi'
 import RegionSwitcher from './RegionSwitcher'
 import ReporteDiarioModal from './ReporteDiarioModal'
+import ReportePcmModal from './ReportePcmModal'
 import AyudaMemoriaFiltroModal from './AyudaMemoriaFiltroModal'
 import AlertasFechasModal from './AlertasFechasModal'
 import { descargarAyudaMemoria, obtenerAmbitoDisponible } from '../lib/ayudaMemoria'
 import { getAlertasFechas } from '../lib/alertasFechas'
 import { GLOBAL_ID } from '../data/regions'
 
+// 03/12/2026, a pedido de Franco: la opción "Reporte Diario" queda deshabilitada (botón de escritorio,
+// botón del menú móvil y modal). Para volver a activarla basta poner esta constante en true.
+const REPORTE_DIARIO_HABILITADO = false
+
 export default function Nav({ data, regionId, onRegionChange }) {
   const [scrolled, setScrolled] = useState(false)
   const [open, setOpen] = useState(false)
   const [generando, setGenerando] = useState(false)
   const [reporteAbierto, setReporteAbierto] = useState(false)
+  const [pcmAbierto, setPcmAbierto] = useState(false)
   const [filtroAbierto, setFiltroAbierto] = useState(false)
   const [alertasAbierto, setAlertasAbierto] = useState(false)
   const isGlobal = regionId === GLOBAL_ID
@@ -123,14 +129,25 @@ export default function Nav({ data, regionId, onRegionChange }) {
 
         <div className="hidden shrink-0 items-center gap-2 lg:flex">
           <button
-            onClick={() => setReporteAbierto(true)}
-            title="Reporte Diario"
-            aria-label="Ver Reporte Diario"
+            onClick={() => setPcmAbierto(true)}
+            title="Reporte PCM (FEN)"
+            aria-label="Ver Reporte PCM (FEN)"
             className="flex items-center gap-1.5 whitespace-nowrap rounded-full border border-brand/30 bg-brand/10 px-3 py-2 text-[13px] font-medium text-brand-soft transition-colors hover:bg-brand/15 2xl:px-3.5"
           >
             <HiOutlineClipboardList size={16} />
-            <span className="hidden 2xl:inline">Reporte Diario</span>
+            <span className="hidden 2xl:inline">Reporte PCM</span>
           </button>
+          {REPORTE_DIARIO_HABILITADO && (
+            <button
+              onClick={() => setReporteAbierto(true)}
+              title="Reporte Diario"
+              aria-label="Ver Reporte Diario"
+              className="flex items-center gap-1.5 whitespace-nowrap rounded-full border border-brand/30 bg-brand/10 px-3 py-2 text-[13px] font-medium text-brand-soft transition-colors hover:bg-brand/15 2xl:px-3.5"
+            >
+              <HiOutlineClipboardList size={16} />
+              <span className="hidden 2xl:inline">Reporte Diario</span>
+            </button>
+          )}
           <button
             onClick={() => setAlertasAbierto(true)}
             title="Alertas de fechas vencidas (uso interno)"
@@ -204,13 +221,25 @@ export default function Nav({ data, regionId, onRegionChange }) {
               <button
                 onClick={() => {
                   setOpen(false)
-                  setReporteAbierto(true)
+                  setPcmAbierto(true)
                 }}
                 className="flex items-center justify-center gap-1.5 rounded-lg border border-brand/30 bg-brand/10 px-3 py-2.5 text-sm font-medium text-brand-soft"
               >
                 <HiOutlineClipboardList size={16} />
-                Reporte Diario
+                Reporte PCM
               </button>
+              {REPORTE_DIARIO_HABILITADO && (
+                <button
+                  onClick={() => {
+                    setOpen(false)
+                    setReporteAbierto(true)
+                  }}
+                  className="flex items-center justify-center gap-1.5 rounded-lg border border-brand/30 bg-brand/10 px-3 py-2.5 text-sm font-medium text-brand-soft"
+                >
+                  <HiOutlineClipboardList size={16} />
+                  Reporte Diario
+                </button>
+              )}
               <button
                 onClick={() => {
                   setOpen(false)
@@ -275,12 +304,16 @@ export default function Nav({ data, regionId, onRegionChange }) {
       </AnimatePresence>
       </header>
 
-      <ReporteDiarioModal
-        open={reporteAbierto}
-        onClose={() => setReporteAbierto(false)}
-        regionId={reporteRegionId}
-        regionLabel={reporteRegionLabel}
-      />
+      {REPORTE_DIARIO_HABILITADO && (
+        <ReporteDiarioModal
+          open={reporteAbierto}
+          onClose={() => setReporteAbierto(false)}
+          regionId={reporteRegionId}
+          regionLabel={reporteRegionLabel}
+        />
+      )}
+
+      <ReportePcmModal open={pcmAbierto} onClose={() => setPcmAbierto(false)} />
 
       <AlertasFechasModal
         open={alertasAbierto}
