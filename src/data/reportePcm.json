@@ -2,7 +2,7 @@
   "meta": {
     "fuente": "Consulta en vivo a MAIN (producción), periodo 2026",
     "fechaCorte": "04/12/2026",
-    "horaCorte": "16:34",
+    "horaCorte": "17:31",
     "filtros": {
       "tipo": "Emergencia y Prevención",
       "estado": "En ejecución",
@@ -10,8 +10,7 @@
     },
     "avisos": [
       "Lima 131-2026-LDE-LIM: avance con fecha futura 28/12/2026 (no se suma)",
-      "Lima 131-2026-LDE-LIM: avance con fecha futura 30/12/2026 (no se suma)",
-      "Piura 161-2026-LETV-E-PIU: avance con fecha futura 29/12/2026 (no se suma)"
+      "Lima 131-2026-LDE-LIM: avance con fecha futura 30/12/2026 (no se suma)"
     ]
   },
   "items": [
@@ -38,8 +37,8 @@
       "tipo": "EMERGENCIA",
       "estado": "EN EJECUCIÓN",
       "descripcion": "LIMPIEZA DE ESCOMBROS QUE INTERRUMPEN LA TRANSITABILIDAD EN LA VIA DEL TRAMO BOTIJAS - SAN PEDRO, DEL DISTRITO DE SANTO DOMINGO, PROVINCIA DE MORROPON-PIURA",
-      "kmAcum": 1.62,
-      "volAcum": 4000.0,
+      "kmAcum": 1.92,
+      "volAcum": 4800.0,
       "pob": 300,
       "n": 2
     },
