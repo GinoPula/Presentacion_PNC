@@ -6621,8 +6621,8 @@ const mapaIntervenciones = {
     "tipo": "Prevención",
     "provincia": "Lambayeque",
     "distrito": "Chochope",
-    "sector": "",
-    "descripcion": "\"LIMPIEZA Y DESCOLMATACIÓN DE 1.20 KM. DE LA QUEBRADA “TINEO” EN EL SECTOR “CHICLAYITO” DEL DISTRITO DE CHOCHOPE, PROVINCIA DE LAMBAYEQUE, REGIÓN LAMBAYEQUE\"    ",
+    "sector": "Sector “Chiclayito”",
+    "descripcion": "\"LIMPIEZA Y DESCOLMATACIÓN DE 1.20 KM. DE LA QUEBRADA “TINEO” EN EL SECTOR “CHICLAYITO” DEL DISTRITO DE CHOCHOPE, PROVINCIA DE LAMBAYEQUE, REGIÓN LAMBAYEQUE\"     ",
     "ficha": "034-2026 -LD-PI-LAM",
     "fechaInicio": "17/08/2026",
     "fechaFin": "21/08/2026",
@@ -6630,7 +6630,7 @@ const mapaIntervenciones = {
     "poblacionSinDuplicar": 1200,
     "volumen": 3240,
     "km": 1.2,
-    "enlace": null
+    "enlace": "https://drive.google.com/file/d/1rw_y5E69Ptdpe6hRrn0OjI7zmbXF-Wxc/view?usp=drive_link"
   },
   {
     "id": 9176,
@@ -6641,7 +6641,7 @@ const mapaIntervenciones = {
     "provincia": "Chiclayo",
     "distrito": "Pimentel",
     "sector": "Urb. Ingeniero I , Ii Y La Pradera",
-    "descripcion": "LIMPIEZA Y DESCOLMATACIÓN DEL CANAL “PRENDIMIENTO” EN LOS SECTORES DE LAS URB. INGENIERO I Y II Y LA PRADERA, DISTRITO DE PIMENTEL, PROVINCIA DE CHICLAYO, REGIÓN LAMBAYEQUE-00                    ",
+    "descripcion": "LIMPIEZA Y DESCOLMATACIÓN DEL CANAL “PRENDIMIENTO” EN LOS SECTORES DE LAS URB. INGENIERO I Y II Y LA PRADERA, DISTRITO DE PIMENTEL, PROVINCIA DE CHICLAYO, REGIÓN LAMBAYEQUE-00                     ",
     "ficha": "032-2026 -LD-P-LAM",
     "fechaInicio": "18/08/2026",
     "fechaFin": "31/08/2026",
@@ -6649,7 +6649,7 @@ const mapaIntervenciones = {
     "poblacionSinDuplicar": 10200,
     "volumen": 1240,
     "km": 0.76,
-    "enlace": null
+    "enlace": "https://drive.google.com/file/d/1Skbx8RMCy0czyPo662QFq3moka6VCZk5/view?usp=drive_link"
   },
   {
     "id": 9170,
