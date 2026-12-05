@@ -2,7 +2,7 @@
   "meta": {
     "fuente": "Consulta en vivo a MAIN (producción), periodo 2026",
     "fechaCorte": "05/12/2026",
-    "horaCorte": "08:44",
+    "horaCorte": "09:15",
     "filtros": {
       "tipo": "Emergencia y Prevención",
       "estado": "En ejecución",
@@ -233,8 +233,8 @@
       "tipo": "EMERGENCIA",
       "estado": "EN EJECUCIÓN",
       "descripcion": "“LIMPIEZA Y DESCOLMATACIÓN DEL CAUCE DE LA QUEBRADA PASTO RAÍZ, EN EL SECTOR URB. ALTO CAYMA - URB. LAS MALVINAS, DISTRITO DE CAYMA, PROVINCIA DE AREQUIPA, DEPARTAMENTO AREQUIPA\". DS180-R",
-      "kmAcum": 0.36,
-      "volAcum": 635.1,
+      "kmAcum": 0.46,
+      "volAcum": 888.34,
       "pob": 8000,
       "n": 16
     },
@@ -247,8 +247,8 @@
       "tipo": "EMERGENCIA",
       "estado": "EN EJECUCIÓN",
       "descripcion": "LIMPIEZA Y DESCOLMATACION DE CAUCE DE QUEBRADA SAN PEDRO, SECTOR DEAN VALDIVIA, DISTRITO DE CAYMA, PROVINCIA DE AREQUIPA, DEPARTAMENTO AREQUIPA”. DS180-R",
-      "kmAcum": 1.12,
-      "volAcum": 8252.24,
+      "kmAcum": 1.22,
+      "volAcum": 9121.84,
       "pob": 1380,
       "n": 17
     },
@@ -275,8 +275,8 @@
       "tipo": "EMERGENCIA",
       "estado": "EN EJECUCIÓN",
       "descripcion": "“LIMPIEZA Y DESCOLMATACIÓN DEL CAUCE DE LA QUEBRADA AZUFRAL, EN EL SECTOR AVENIDA 54, DISTRITO DE CAYMA, PROVINCIA DE AREQUIPA, DEPARTAMENTO AREQUIPA\". DS180-R",
-      "kmAcum": 0.61,
-      "volAcum": 3713.67,
+      "kmAcum": 0.74,
+      "volAcum": 4413.67,
       "pob": 0,
       "n": 19
     },
@@ -289,8 +289,8 @@
       "tipo": "EMERGENCIA",
       "estado": "EN EJECUCIÓN",
       "descripcion": "“LIMPIEZA Y DESCOLMATACIÓN DEL CAUCE DE LA QUEBRADA PASTO RAÍZ, EN EL SECTOR ASOCIACIÓN 1° DE JUNIO, DISTRITO DE CAYMA, PROVINCIA DE AREQUIPA, DEPARTAMENTO AREQUIPA\". DS180-R",
-      "kmAcum": 0.475,
-      "volAcum": 2827.29,
+      "kmAcum": 0.59,
+      "volAcum": 4142.31,
       "pob": 0,
       "n": 20
     },
@@ -303,8 +303,8 @@
       "tipo": "EMERGENCIA",
       "estado": "EN EJECUCIÓN",
       "descripcion": "“LIMPIEZA Y DESCOLMATACIÓN DEL CAUCE DE LA QUEBRADA PASTO RAÍZ, EN EL SECTOR ASOCIACIÓN RAFAEL BELAUNDE DIEZ CANSECO, DISTRITO DE CAYMA, PROVINCIA DE AREQUIPA, DEPARTAMENTO AREQUIPA\". DS180-R",
-      "kmAcum": 1.19,
-      "volAcum": 6032.26,
+      "kmAcum": 1.22,
+      "volAcum": 6147.71,
       "pob": 0,
       "n": 21
     },
