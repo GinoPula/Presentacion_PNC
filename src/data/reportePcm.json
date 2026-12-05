@@ -2,7 +2,7 @@
   "meta": {
     "fuente": "Consulta en vivo a MAIN (producción), periodo 2026",
     "fechaCorte": "04/12/2026",
-    "horaCorte": "20:03",
+    "horaCorte": "20:34",
     "filtros": {
       "tipo": "Emergencia y Prevención",
       "estado": "En ejecución",
@@ -60,29 +60,15 @@
       "depto": "TUMBES",
       "deptoLabel": "Tumbes",
       "provincia": "Contralmirante Villar",
-      "distrito": "Canoas De Punta Sal",
-      "ficha": "085-2026-LD-PI-TUM",
-      "tipo": "PREVENCIÓN",
-      "estado": "EN EJECUCIÓN",
-      "descripcion": "LIMPIEZA Y DESCOOLMATACIÓN DEL CAUCE DE LA QUEBRADA EL BALNEARIO, EN EL SECTOR BALNEARIO TURISTICO PUNTA SAL DEL DISTRITO DE CANOAS DE PUNTA SAL, PROVINCIA DE CONTRALMIRANTE VILLAR, DEPARTAMENTO DE TUMBES",
-      "kmAcum": 0.64,
-      "volAcum": 7200.0,
-      "pob": 1043,
-      "n": 4
-    },
-    {
-      "depto": "TUMBES",
-      "deptoLabel": "Tumbes",
-      "provincia": "Contralmirante Villar",
       "distrito": "Casitas",
       "ficha": "088-2026-LETV-E-TUM",
       "tipo": "EMERGENCIA",
       "estado": "EN EJECUCIÓN",
       "descripcion": "ATENCIÓN DE LA TRANSITABILIDAD DE LA VÍA EN LOS SECTORES CAÑAVERAL - EL PALMO - BELLAVISTA DEL DISTRITO DE CASITAS, PROVINCIA DE CONTRALMIRANTE VILLAR, DEPARTAMENTO DE TUMBES",
-      "kmAcum": 0.0,
-      "volAcum": 0.0,
+      "kmAcum": 2.5,
+      "volAcum": 2500.0,
       "pob": 1516,
-      "n": 5
+      "n": 4
     },
     {
       "depto": "TUMBES",
@@ -96,7 +82,7 @@
       "kmAcum": 0.0,
       "volAcum": 0.0,
       "pob": 1516,
-      "n": 6
+      "n": 5
     },
     {
       "depto": "TUMBES",
@@ -110,7 +96,7 @@
       "kmAcum": 0.12,
       "volAcum": 1400.0,
       "pob": 400,
-      "n": 7
+      "n": 6
     },
     {
       "depto": "TUMBES",
@@ -124,7 +110,7 @@
       "kmAcum": 0.0,
       "volAcum": 0.0,
       "pob": 204,
-      "n": 8
+      "n": 7
     },
     {
       "depto": "TUMBES",
@@ -138,7 +124,7 @@
       "kmAcum": 0.0,
       "volAcum": 0.0,
       "pob": 816,
-      "n": 9
+      "n": 8
     },
     {
       "depto": "LAMBAYEQUE",
@@ -152,7 +138,7 @@
       "kmAcum": 0.82,
       "volAcum": 1120.0,
       "pob": 7500,
-      "n": 10
+      "n": 9
     },
     {
       "depto": "LAMBAYEQUE",
@@ -166,7 +152,7 @@
       "kmAcum": 0.845,
       "volAcum": 8550.0,
       "pob": 593,
-      "n": 11
+      "n": 10
     },
     {
       "depto": "LA LIBERTAD",
@@ -180,7 +166,7 @@
       "kmAcum": 0.03,
       "volAcum": 110.0,
       "pob": 80,
-      "n": 12
+      "n": 11
     },
     {
       "depto": "LA LIBERTAD",
@@ -194,7 +180,7 @@
       "kmAcum": 0.038,
       "volAcum": 1640.0,
       "pob": 45024,
-      "n": 13
+      "n": 12
     },
     {
       "depto": "LA LIBERTAD",
@@ -208,7 +194,7 @@
       "kmAcum": 0.0,
       "volAcum": 0.0,
       "pob": 500,
-      "n": 14
+      "n": 13
     },
     {
       "depto": "ANCASH",
@@ -222,7 +208,7 @@
       "kmAcum": 0.0,
       "volAcum": 0.0,
       "pob": 127,
-      "n": 15
+      "n": 14
     },
     {
       "depto": "ANCASH",
@@ -236,7 +222,7 @@
       "kmAcum": 0.45,
       "volAcum": 4815.0,
       "pob": 89,
-      "n": 16
+      "n": 15
     },
     {
       "depto": "ANCASH",
@@ -250,7 +236,7 @@
       "kmAcum": 2.507,
       "volAcum": 12978.4,
       "pob": 350,
-      "n": 17
+      "n": 16
     },
     {
       "depto": "ANCASH",
@@ -264,7 +250,7 @@
       "kmAcum": 0.0,
       "volAcum": 0.0,
       "pob": 2080,
-      "n": 18
+      "n": 17
     },
     {
       "depto": "AREQUIPA",
@@ -278,7 +264,7 @@
       "kmAcum": 0.36,
       "volAcum": 635.1,
       "pob": 8000,
-      "n": 19
+      "n": 18
     },
     {
       "depto": "AREQUIPA",
@@ -292,7 +278,7 @@
       "kmAcum": 1.12,
       "volAcum": 8252.24,
       "pob": 1380,
-      "n": 20
+      "n": 19
     },
     {
       "depto": "AREQUIPA",
@@ -306,7 +292,7 @@
       "kmAcum": 1.94,
       "volAcum": 10178.77,
       "pob": 0,
-      "n": 21
+      "n": 20
     },
     {
       "depto": "AREQUIPA",
@@ -320,7 +306,7 @@
       "kmAcum": 0.61,
       "volAcum": 3713.67,
       "pob": 0,
-      "n": 22
+      "n": 21
     },
     {
       "depto": "AREQUIPA",
@@ -334,7 +320,7 @@
       "kmAcum": 0.23,
       "volAcum": 1315.02,
       "pob": 0,
-      "n": 23
+      "n": 22
     },
     {
       "depto": "AREQUIPA",
@@ -348,7 +334,7 @@
       "kmAcum": 1.19,
       "volAcum": 6032.26,
       "pob": 0,
-      "n": 24
+      "n": 23
     },
     {
       "depto": "AREQUIPA",
@@ -362,7 +348,7 @@
       "kmAcum": 0.165,
       "volAcum": 5430.0,
       "pob": 700,
-      "n": 25
+      "n": 24
     },
     {
       "depto": "AREQUIPA",
@@ -376,7 +362,7 @@
       "kmAcum": 1.005,
       "volAcum": 12090.0,
       "pob": 800,
-      "n": 26
+      "n": 25
     },
     {
       "depto": "AREQUIPA",
@@ -390,7 +376,7 @@
       "kmAcum": 0.425,
       "volAcum": 10750.0,
       "pob": 500,
-      "n": 27
+      "n": 26
     },
     {
       "depto": "LIMA",
@@ -404,7 +390,7 @@
       "kmAcum": 0.015,
       "volAcum": 742.5,
       "pob": 380,
-      "n": 28
+      "n": 27
     },
     {
       "depto": "LIMA",
@@ -415,10 +401,10 @@
       "tipo": "EMERGENCIA",
       "estado": "EN EJECUCIÓN",
       "descripcion": "LIMPIEZA Y DESCOLMATACIÓN Y COMFORMACION DE DIQUE CON MATERIAL PROPIO EN EL CAUCE DE LA QUEBRADA GUAYABO, SECTOR CORCONA, DISTRITO DE SANTA CRUZ DE COCACHACRA, PROVINCIA DE HUAROCHIRI DEPARTAMENTO DE LIMA - DS180-R",
-      "kmAcum": 0.461,
-      "volAcum": 5862.0,
+      "kmAcum": 0.559,
+      "volAcum": 6477.0,
       "pob": 2000,
-      "n": 29
+      "n": 28
     },
     {
       "depto": "LIMA",
@@ -432,7 +418,7 @@
       "kmAcum": 0.15,
       "volAcum": 2400.0,
       "pob": 1120,
-      "n": 30
+      "n": 29
     },
     {
       "depto": "LIMA",
@@ -446,7 +432,7 @@
       "kmAcum": 0.31,
       "volAcum": 9300.0,
       "pob": 400,
-      "n": 31
+      "n": 30
     },
     {
       "depto": "LIMA",
@@ -460,7 +446,7 @@
       "kmAcum": 0.087,
       "volAcum": 3132.0,
       "pob": 400,
-      "n": 32
+      "n": 31
     },
     {
       "depto": "LIMA",
@@ -474,7 +460,7 @@
       "kmAcum": 0.09,
       "volAcum": 7416.0,
       "pob": 500,
-      "n": 33
+      "n": 32
     },
     {
       "depto": "LIMA",
@@ -488,7 +474,7 @@
       "kmAcum": 0.0,
       "volAcum": 0.0,
       "pob": 873,
-      "n": 34
+      "n": 33
     },
     {
       "depto": "LIMA",
@@ -502,7 +488,7 @@
       "kmAcum": 0.029,
       "volAcum": 2044.5,
       "pob": 0,
-      "n": 35
+      "n": 34
     }
   ]
 }

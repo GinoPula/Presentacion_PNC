@@ -1173,19 +1173,19 @@ const mapaIntervenciones = {
     "id": 10725,
     "lat": -3.984825,
     "lng": -80.981326,
-    "estado": "En ejecución",
+    "estado": "Ejecutada",
     "tipo": "Prevención",
     "provincia": "Contralmirante Villar",
     "distrito": "Canoas De Punta Sal",
     "sector": "Balneario Turistico Punta Sal",
-    "descripcion": "LIMPIEZA Y DESCOOLMATACIÓN DEL CAUCE DE LA QUEBRADA EL BALNEARIO, EN EL SECTOR BALNEARIO TURISTICO PUNTA SAL DEL DISTRITO DE CANOAS DE PUNTA SAL, PROVINCIA DE CONTRALMIRANTE VILLAR, DEPARTAMENTO DE TUMBES   ",
+    "descripcion": "LIMPIEZA Y DESCOOLMATACIÓN DEL CAUCE DE LA QUEBRADA EL BALNEARIO, EN EL SECTOR BALNEARIO TURISTICO PUNTA SAL DEL DISTRITO DE CANOAS DE PUNTA SAL, PROVINCIA DE CONTRALMIRANTE VILLAR, DEPARTAMENTO DE TUMBES    ",
     "ficha": "085-2026-LD-PI-TUM",
     "fechaInicio": "23/11/2026",
     "fechaFin": "01/12/2026",
     "poblacion": 1043,
     "poblacionSinDuplicar": 1043,
-    "volumen": 7200,
-    "km": 0.64,
+    "volumen": 8800,
+    "km": 1,
     "enlace": null
   },
   {
@@ -1241,8 +1241,8 @@ const mapaIntervenciones = {
     "fechaFin": "03/12/2026",
     "poblacion": 1516,
     "poblacionSinDuplicar": 1516,
-    "volumen": 0,
-    "km": 0,
+    "volumen": 2500,
+    "km": 2.5,
     "enlace": null
   },
   {
@@ -10358,8 +10358,8 @@ const mapaIntervenciones = {
     "fechaFin": "12/12/2026",
     "poblacion": 2000,
     "poblacionSinDuplicar": 2000,
-    "volumen": 6889,
-    "km": 0.528,
+    "volumen": 7504,
+    "km": 0.626,
     "enlace": null
   },
   {
@@ -13330,8 +13330,8 @@ const mapaIntervenciones = {
     "fechaFin": "11/12/2026",
     "poblacion": 200,
     "poblacionSinDuplicar": 200,
-    "volumen": 2700,
-    "km": 0.18,
+    "volumen": 380,
+    "km": 0.02,
     "enlace": null
   }
 ],
