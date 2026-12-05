@@ -6736,7 +6736,7 @@ const mapaIntervenciones = {
     "provincia": "Chiclayo",
     "distrito": "Chongoyape",
     "sector": "Cuculi",
-    "descripcion": "\"LIMPIEZA Y DESCOLMATACIÓN DE LA QUEBRADA “CHUMILLAN”, EN EL CENTRO POBLADO “CUCULI” DEL DISTRITO DE CHONGOYAPE, PROVINCIA DE CHICLAYO, REGION LAMBAYEQUE \"   DS180-P        ",
+    "descripcion": "\"LIMPIEZA Y DESCOLMATACIÓN DE LA QUEBRADA “CHUMILLAN”, EN EL CENTRO POBLADO “CUCULI” DEL DISTRITO DE CHONGOYAPE, PROVINCIA DE CHICLAYO, REGION LAMBAYEQUE \"   DS180-P         ",
     "ficha": "060-2026 -LD-E-LAM",
     "fechaInicio": "25/09/2026",
     "fechaFin": "16/10/2026",
@@ -6744,7 +6744,7 @@ const mapaIntervenciones = {
     "poblacionSinDuplicar": 1422,
     "volumen": 19215,
     "km": 1.83,
-    "enlace": null
+    "enlace": "https://drive.google.com/file/d/1GPAAtHYNM1_-ceIE8hVrW1OCm_muUkpX/view?usp=drive_link"
   },
   {
     "id": 10434,
