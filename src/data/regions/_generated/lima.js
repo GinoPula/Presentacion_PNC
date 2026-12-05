@@ -3,10 +3,10 @@
 export default {
   ejecutadasPorTipo: [
     { tipo: 'Emergencia', cantidad: 9, m3: 51076.27, km: 1.88, poblacion: 19664, provincias: ['Cañete', 'Canta', 'Huarochiri', 'Lima'] },
-    { tipo: 'Prevención', cantidad: 88, m3: 700583.67, km: 25.24, poblacion: 2608506, provincias: ['Cañete', 'Canta', 'Huarochiri', 'Lima', 'Yauyos'] },
+    { tipo: 'Prevención', cantidad: 89, m3: 703583.67, km: 25.44, poblacion: 2609626, provincias: ['Cañete', 'Canta', 'Huarochiri', 'Lima', 'Yauyos'] },
     { tipo: 'Urgente atención', cantidad: 9, m3: 19947.1, km: 16.37, poblacion: 18834, provincias: ['Canta', 'Lima', 'Yauyos'] },
   ],
-  ejecutadasTotal: { cantidad: 106, m3: 771607.04, m3AguaPotable: 0.0, km: 43.49, poblacion: 2647004 },
+  ejecutadasTotal: { cantidad: 107, m3: 774607.04, m3AguaPotable: 0.0, km: 43.69, poblacion: 2648124 },
 
   anioAnterior: '2025',
   ejecutadasPorTipoAnioAnterior: [
@@ -20,23 +20,21 @@ export default {
     { provincia: 'Lima', distrito: 'Cieneguilla', tipo: 'Prevención', descripcion: ' “LIMPIEZA, DESCOLMATACIÓN Y CONFORMACION DE DIQUE CON MATERIAL PROPIO EN AMBAS MÁRGENES DEL RÍO LURÍN DE LA PROGRESIVA 0+000 HASTA 0+404, SECTOR PUENTE MOLLE (RANCHITO), DISTRITO DE CIENEGUILLA, PROVINCIA LIMA – DEPARTAMENTO LIMA”   ', inicio: '11/11/2026', fin: '10/12/2026', volAcum: 9300.0, kmAcum: 0.31, poblacion: 400, poblacionSinDuplicar: 400 },
     { provincia: 'Huarochiri', distrito: 'Santa Cruz De Cocachacra', tipo: 'Emergencia', descripcion: ' LIMPIEZA Y DESCOLMATACIÓN Y COMFORMACION DE DIQUE CON MATERIAL PROPIO EN EL CAUCE DE LA QUEBRADA GUAYABO, SECTOR CORCONA, DISTRITO DE SANTA CRUZ DE COCACHACRA, PROVINCIA DE HUAROCHIRI DEPARTAMENTO DE LIMA - DS180-R    ', inicio: '12/11/2026', fin: '12/12/2026', volAcum: 7504.0, kmAcum: 0.63, poblacion: 2000, poblacionSinDuplicar: 2000 },
     { provincia: 'Lima', distrito: 'Comas', tipo: 'Prevención', descripcion: ' “LIMPIEZA, DESCOLMATACIÓN Y CONFORMACIÓN DE DIQUE CON MATERIAL PROPIO EN EL CAUCE DEL RIO CHILLÓN, SECTOR MALECON CHILLÓN – BRISAS DEL CHILLÓN, DISTRITO DE COMAS PROVINCIA DE LIMA, DEPARTAMENTO DE LIMA”      ', inicio: '25/11/2026', fin: '09/12/2026', volAcum: 7416.0, kmAcum: 0.09, poblacion: 500, poblacionSinDuplicar: 500 },
-    { provincia: 'Lima', distrito: 'Ate', tipo: 'Prevención', descripcion: ' LIMPIEZA, DESCOLMATACIÓN Y ELIMINACIÓN DE MATERIAL EXCEDENTE EN EL CAUCE DE LA QUEBRADA – ZONA R: TRAMO 1, SECTOR SANTA ROSA ATE-PROVINCIA DE LIMA – DEPARTAMENTO DE LIMA    ', inicio: '26/11/2026', fin: '10/12/2026', volAcum: 2400.0, kmAcum: 0.15, poblacion: 1120, poblacionSinDuplicar: 1120 },
     { provincia: 'Lima', distrito: 'Cieneguilla', tipo: 'Prevención', descripcion: ' “LIMPIEZA, DESCOLMATACIÓN Y CONFORMACION DE DIQUE CON MATERIAL PROPIO EN AMBAS MÁRGENES DEL RÍO LURÍN DE LA PROGRESIVA 0+404 HASTA 0+808, SECTOR PUENTE MOLLE (RANCHITO) TRAMO 2, DISTRITO DE CIENEGUILLA, PROVINCIA LIMA – DEPARTAMENTO LIMA”. ', inicio: '27/11/2026', fin: '11/12/2026', volAcum: 3132.0, kmAcum: 0.09, poblacion: 400, poblacionSinDuplicar: 400 },
     { provincia: 'Yauyos', distrito: 'Yauyos', tipo: 'Prevención', descripcion: 'LIMPIEZA, DESCOLMATACIÓN, ENCAUZAMIENTO Y CONFORMACIÓN DE DIQUES CON MATERIAL PROPIO EN AMBAS MÁRGENES DEL CAUCE DEL RÍO CAÑETE DESDE LA (PROGRESIVA 0+640 HASTA LA PROGRESIVA 0+750) KM, EN EL SECTOR CRÍTICO N°05: PUENTE AUCO, DISTRITO DE YAUYOS, PROVINCIA DE YAUYOS Y DEPARTAMENTO DE LIMA      ', inicio: '30/11/2026', fin: '10/12/2026', volAcum: 2044.5, kmAcum: 0.03, poblacion: null, poblacionSinDuplicar: null },
     { provincia: 'Canta', distrito: 'Santa Rosa De Quives', tipo: 'Prevención', descripcion: ' “LIMPIEZA, DESCOLMATACIÓN Y CONFORMACION DE DIQUE CON MATERIAL PROPIO DEL CAUCE DE LA RÍO CHILLÓN, SECTOR PUENTE TRAPICHE, DISTRITO DE SANTA ROSA DE QUIVES, PROVINCIA DE CANTA, DEPARTAMENTO DE LIMA”. ', inicio: '01/12/2026', fin: '09/12/2026', volAcum: 742.5, kmAcum: 0.01, poblacion: 380, poblacionSinDuplicar: 380 },
     { provincia: 'Lima', distrito: 'San Bartolo', tipo: 'Urgente atención', descripcion: 'MEJORAMIENTO DE LA TRANSITABILIDAD EN EL MALECON RIBERA SUR DISTRITO DE SAN BARTOLO, PROVINCIA LIMA, DEPARTAMENTO LIMA   ', inicio: '04/12/2026', fin: '14/12/2026', volAcum: 0.0, kmAcum: 0.0, poblacion: 9500, poblacionSinDuplicar: 9500 },
     { provincia: 'Lima', distrito: 'Lurigancho', tipo: 'Prevención', descripcion: ' “LIMPIEZA, DESCOLMATACIÓN E INSTALACIÓN DE DIQUE TRANSVERSAL EN LOS AFLUENTES DE LA QUEBRADA VIZCACHERA, AFLUENTE 8, SECTOR RIVERA, DISTRITO DE LURIGANCHO, PROVINCIA DE LIMA, DEPARTAMENTO DE LIMA” ', inicio: '04/12/2026', fin: '11/12/2026', volAcum: 0.0, kmAcum: 0.0, poblacion: 873, poblacionSinDuplicar: 873 },
+    { provincia: 'Lima', distrito: 'Ate', tipo: 'Prevención', descripcion: ' “LIMPIEZA, DESCOLMATACIÓN Y ELIMINACIÓN DE MATERIAL EXCEDENTE EN EL CAUCE DE LA QUEBRADA – ZONA R: TRAMO 1, SECTOR UCV 205 F ATE-PROVINCIA DE LIMA – DEPARTAMENTO DE LIMA” ', inicio: '05/12/2026', fin: '19/12/2026', volAcum: 0.0, kmAcum: 0.0, poblacion: 940, poblacionSinDuplicar: 940 },
   ],
 
   programadasCols: ['provincia', 'distrito'],
   programadas: [
-    { provincia: 'Lima', distrito: 'Ate', cantidad: 1, metaVol: 2450.22, metaKm: 0.19, poblacion: 940 },
     { provincia: 'Lima', distrito: 'Chaclacayo', cantidad: 1, metaVol: 2475.0, metaKm: 0.17, poblacion: 720 },
   ],
-  programadasTotal: { cantidad: 2, metaVol: 4925.22, metaKm: 0.35, poblacion: 1660 },
+  programadasTotal: { cantidad: 1, metaVol: 2475.0, metaKm: 0.17, poblacion: 720 },
 
   programadasDetalle: [
-    { provincia: 'Lima', distrito: 'Ate', sector: 'Ucv 205 F', ficha: '169-2026-LDP-LIM', descripcion: ' “LIMPIEZA, DESCOLMATACIÓN Y ELIMINACIÓN DE MATERIAL EXCEDENTE EN EL CAUCE DE LA QUEBRADA – ZONA R: TRAMO 1, SECTOR UCV 205 F ATE-PROVINCIA DE LIMA – DEPARTAMENTO DE LIMA”', fechaInicio: '05/12/2026', fechaFin: '19/12/2026', metaVol: 2450.22, metaKm: 0.19, poblacion: 940, poblacionSinDuplicar: 940 },
     { provincia: 'Lima', distrito: 'Chaclacayo', sector: 'Los Cóndores - Tributario N.° 03', ficha: '162-2026-LDP-LIM', descripcion: ' “LIMPIEZA, DESCOLMATACIÓN Y CONFORMACIÓN DE DIQUES CON MATERIAL PROPIO EN EL CAUCE TRIBUTARIO N.° 03 (TRAMO 1) DE LA QUEBRADA LOS CÓNDORES, DISTRITO DE CHACLACAYO, PROVINCIA Y DEPARTAMENTO DE LIMA”.  ', fechaInicio: '15/12/2026', fechaFin: '27/12/2026', metaVol: 2475.0, metaKm: 0.17, poblacion: 720, poblacionSinDuplicar: 720 },
   ],
 

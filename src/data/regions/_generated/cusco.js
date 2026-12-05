@@ -17,19 +17,19 @@ export default {
 
   enEjecucion: [
     { provincia: 'Quispicanchi', distrito: 'Urcos', tipo: 'Prevención', descripcion: 'LIMPIEZA, DESCOLMATACIÓN DE CAUCE DEL RIO VILCANOTA Y CONFORMACIÓN DE DIQUE CON MATERIAL PROPIO, EN EL SECTOR BARRIO MOLLEBAMBA BAJO, DE LA PROGRESIVA 0+000 KM A LA PROGRESIVA 0+450 KM, DISTRITO DE URCOS, PROVINCIA DE QUISPICANCHI, REGION CUSCO   ', inicio: '26/11/2026', fin: '15/12/2026', volAcum: 0.0, kmAcum: 0.0, poblacion: 485, poblacionSinDuplicar: 485 },
+    { provincia: 'Quispicanchi', distrito: 'Ocongate', tipo: 'Prevención', descripcion: 'LIMPIEZA Y DESCOLMATACIÓN DEL RÍO USPHAQAQA,  EN EL SECTOR C. P. LLULLUCHA Y PALCCA, DESDE LA PROGRESIVA KM 0+000 HASTA LA PROGRESIVA KM 1+100, DISTRITO DE OCONGATE, PROVINCIA DE QUISPICANCHI, REGIÓN CUSCO    ', inicio: '26/11/2026', fin: '25/12/2026', volAcum: 0.0, kmAcum: 0.0, poblacion: 90, poblacionSinDuplicar: 90 },
+    { provincia: 'La Convencion', distrito: 'Kimbiri', tipo: 'Emergencia', descripcion: ' LIMPIEZA Y REMOCIÓN DE ESCOMBROS EN LA COMUNIDAD NATIVA POMORENI, AFECTADA POR EL DESBORDE DEL RÍO KIMBIRI ALTO, DESDE LA PROGRESIVA KM 0+000 HASTA LA PROGRESIVA KM 0+160, DISTRITO DE KIMBIRI, PROVINCIA DE LA CONVENCIÓN, REGIÓN CUSCO ', inicio: '02/12/2026', fin: '15/12/2026', volAcum: 0.0, kmAcum: 0.0, poblacion: 78, poblacionSinDuplicar: 78 },
   ],
 
   programadasCols: ['provincia', 'distrito'],
   programadas: [
     { provincia: 'Anta', distrito: 'Limatambo', cantidad: 1, metaVol: 7100.0, metaKm: 0.5, poblacion: 50 },
-    { provincia: 'Quispicanchi', distrito: 'Ocongate', cantidad: 1, metaVol: 16170.0, metaKm: 1.1, poblacion: 90 },
     { provincia: 'Quispicanchi', distrito: 'Urcos', cantidad: 1, metaVol: 9800.0, metaKm: 0.85, poblacion: 110 },
   ],
-  programadasTotal: { cantidad: 3, metaVol: 33070.0, metaKm: 2.45, poblacion: 250 },
+  programadasTotal: { cantidad: 2, metaVol: 16900.0, metaKm: 1.35, poblacion: 160 },
 
   programadasDetalle: [
-    { provincia: 'Quispicanchi', distrito: 'Ocongate', sector: 'C. P. Llullucha Y Palcca', ficha: '035-2026-LDP-CUS', descripcion: 'LIMPIEZA Y DESCOLMATACIÓN DEL RÍO USPHAQAQA,  EN EL SECTOR C. P. LLULLUCHA Y PALCCA, DESDE LA PROGRESIVA KM 0+000 HASTA LA PROGRESIVA KM 1+100, DISTRITO DE OCONGATE, PROVINCIA DE QUISPICANCHI, REGIÓN CUSCO   ', fechaInicio: '26/11/2026', fechaFin: '25/12/2026', metaVol: 16170.0, metaKm: 1.1, poblacion: 90, poblacionSinDuplicar: 90 },
-    { provincia: 'Quispicanchi', distrito: 'Urcos', sector: 'Pampaccamara', ficha: '036-2025-LD-P-CUS', descripcion: ' LIMPIEZA, DESCOLMATACIóN DE CAUCE DEL RIO CCATCCAMAYO, EN EL SECTOR PAMPACCAMARA, DE LA PROGRESIVA 0+000 KM A LA PROGRESIVA 0+850 KM, DISTRITO DE URCOS, PROVINCIA DE QUISPICANCHI, REGIóN CUSCO ', fechaInicio: '10/12/2026', fechaFin: '23/12/2026', metaVol: 9800.0, metaKm: 0.85, poblacion: 110, poblacionSinDuplicar: 110 },
+    { provincia: 'Quispicanchi', distrito: 'Urcos', sector: 'Pampaccamara', ficha: '036-2026-LD-P-CUS', descripcion: ' LIMPIEZA, DESCOLMATACIóN DE CAUCE DEL RIO CCATCCAMAYO, EN EL SECTOR PAMPACCAMARA, DE LA PROGRESIVA 0+000 KM A LA PROGRESIVA 0+850 KM, DISTRITO DE URCOS, PROVINCIA DE QUISPICANCHI, REGIóN CUSCO  ', fechaInicio: '10/12/2026', fechaFin: '23/12/2026', metaVol: 9800.0, metaKm: 0.85, poblacion: 110, poblacionSinDuplicar: 110 },
     { provincia: 'Anta', distrito: 'Limatambo', sector: 'Challabamba', ficha: '025-2026-LDP-CUS', descripcion: ' LIMPIEZA Y DESCOLMATACIôN DEL CAUCE DEL RìO CHALLABAMBA,  EN EL SECTOR CHALLABAMBA, DE LA PROGRESIVA 0+00 KM A LA PROGRESIVA 0+500 KM, DISTRITO DE LIMATAMBO, PROVINCIA ANTA, REGIôN CUSCO-00     ', fechaInicio: '15/12/2026', fechaFin: '27/12/2026', metaVol: 7100.0, metaKm: 0.5, poblacion: 50, poblacionSinDuplicar: 50 },
   ],
 
