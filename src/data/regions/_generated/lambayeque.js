@@ -40,7 +40,7 @@ export default {
 
   puntosCriticos: [
     { provincia: 'Chiclayo', distrito: 'Chongoyape', sector: 'Cuculi', fichaTecnica: '060-2026-LD-E-LAM', descripcion: '"LIMPIEZA Y DESCOLMATACIÓN DE LA QUEBRADA “CHUMILLAN”, EN EL CENTRO POBLADO “CUCULI” DEL DISTRITO DE CHONGOYAPE, PROVINCIA DE CHICLAYO, REGION LAMBAYEQUE "   DS180-P        ', estado: 'Ejecutada', mes: '', metaKm: 1.83, metaVol: 19215.0, poblacion: 1422 },
-    { provincia: 'Chiclayo', distrito: 'Patapo', sector: 'La Cria', fichaTecnica: '061-2026-LD-E-LAM', descripcion: 'LIMPIEZA, DESCOLMATACION Y CONFORMACION DE DIQUE CON MATERIAL PROPIO EN LA MARGEN IZQUIERDA DE LA QUEBRADA “LA CRIA” EN EL CENTRO POBLADO “LA CRIA” EN EL DISTRITO DE PATAPO, PROVINCIA DE CHICLAYO, REGION LAMBAYEQUE  DS180-P        ', estado: 'Ejecutada', mes: '', metaKm: 0.29, metaVol: 10042.7, poblacion: 2886 },
+    { provincia: 'Chiclayo', distrito: 'Patapo', sector: 'La Cria', fichaTecnica: '061-2026-LD-E-LAM', descripcion: 'LIMPIEZA, DESCOLMATACION Y CONFORMACION DE DIQUE CON MATERIAL PROPIO EN LA MARGEN IZQUIERDA DE LA QUEBRADA “LA CRIA” EN EL CENTRO POBLADO “LA CRIA” EN EL DISTRITO DE PATAPO, PROVINCIA DE CHICLAYO, REGION LAMBAYEQUE  DS180-P         ', estado: 'Ejecutada', mes: '', metaKm: 0.29, metaVol: 10042.7, poblacion: 2886 },
   ],
 
   conveniosCount: 2,

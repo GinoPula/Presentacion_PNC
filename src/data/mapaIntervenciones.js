@@ -6717,7 +6717,7 @@ const mapaIntervenciones = {
     "provincia": "Chiclayo",
     "distrito": "Lagunas",
     "sector": "Centros Poblados: Nuevo Mocupe, Tupac Amaru, Agropecuario, Peroles, La Libertad, Cerro La Guitarra, San Juan De Miraflores, La Molina, 11 De Mayo",
-    "descripcion": "ABASTECIMIENTO DE AGUA POTABLE A DIFERENTES SECTORES DEL DISTRITO DE LAGUNAS, PROVINCIA DE CHICLAYO, REGION LAMBAYEQUE.   ",
+    "descripcion": "ABASTECIMIENTO DE AGUA POTABLE A DIFERENTES SECTORES DEL DISTRITO DE LAGUNAS, PROVINCIA DE CHICLAYO, REGION LAMBAYEQUE.    ",
     "ficha": "065-2026 -AA-U-LAM",
     "fechaInicio": "17/09/2026",
     "fechaFin": "26/10/2026",
@@ -6725,7 +6725,7 @@ const mapaIntervenciones = {
     "poblacionSinDuplicar": 1100,
     "volumen": 1211,
     "km": 0,
-    "enlace": null
+    "enlace": "https://drive.google.com/file/d/1e0FQy7Z4HH08g0LMj-bib2ySK92sZyhF/view?usp=drive_link"
   },
   {
     "id": 10432,
@@ -6793,7 +6793,7 @@ const mapaIntervenciones = {
     "provincia": "Chiclayo",
     "distrito": "Patapo",
     "sector": "La Cria",
-    "descripcion": "LIMPIEZA, DESCOLMATACION Y CONFORMACION DE DIQUE CON MATERIAL PROPIO EN LA MARGEN IZQUIERDA DE LA QUEBRADA “LA CRIA” EN EL CENTRO POBLADO “LA CRIA” EN EL DISTRITO DE PATAPO, PROVINCIA DE CHICLAYO, REGION LAMBAYEQUE  DS180-P        ",
+    "descripcion": "LIMPIEZA, DESCOLMATACION Y CONFORMACION DE DIQUE CON MATERIAL PROPIO EN LA MARGEN IZQUIERDA DE LA QUEBRADA “LA CRIA” EN EL CENTRO POBLADO “LA CRIA” EN EL DISTRITO DE PATAPO, PROVINCIA DE CHICLAYO, REGION LAMBAYEQUE  DS180-P         ",
     "ficha": "061-2026 -LD-E-LAM",
     "fechaInicio": "19/10/2026",
     "fechaFin": "05/11/2026",
@@ -6801,7 +6801,7 @@ const mapaIntervenciones = {
     "poblacionSinDuplicar": 2886,
     "volumen": 9406.75,
     "km": 0.26,
-    "enlace": null
+    "enlace": "https://drive.google.com/file/d/1Jzs484dE45wjGhEne30lU6ZM9H_pPgh_/view?usp=drive_link"
   },
   {
     "id": 9155,
