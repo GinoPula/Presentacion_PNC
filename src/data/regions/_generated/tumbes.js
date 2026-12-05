@@ -2,11 +2,11 @@
 // Este archivo se sobreescribe completo en cada corrida del pipeline de datos.
 export default {
   ejecutadasPorTipo: [
-    { tipo: 'Emergencia', cantidad: 14, m3: 49819.45, km: 18.05, poblacion: 14275, provincias: ['Contralmirante Villar', 'Tumbes', 'Zarumilla'] },
-    { tipo: 'Prevención', cantidad: 33, m3: 120916.95, km: 16.13, poblacion: 36982, provincias: ['Contralmirante Villar', 'Tumbes'] },
+    { tipo: 'Emergencia', cantidad: 13, m3: 49819.45, km: 18.05, poblacion: 12759, provincias: ['Contralmirante Villar', 'Tumbes', 'Zarumilla'] },
+    { tipo: 'Prevención', cantidad: 31, m3: 112316.95, km: 15.37, poblacion: 35539, provincias: ['Contralmirante Villar', 'Tumbes'] },
     { tipo: 'Urgente atención', cantidad: 17, m3: 10710.0, km: null, poblacion: 23197, provincias: ['Tumbes'] },
   ],
-  ejecutadasTotal: { cantidad: 64, m3: 181446.4, m3AguaPotable: 10710.0, km: 34.18, poblacion: 74454 },
+  ejecutadasTotal: { cantidad: 61, m3: 172846.4, m3AguaPotable: 10710.0, km: 33.42, poblacion: 71495 },
 
   anioAnterior: '2025',
   ejecutadasPorTipoAnioAnterior: [
@@ -17,10 +17,14 @@ export default {
   ejecutadasTotalAnioAnterior: { cantidad: 76, m3: 194862.73, m3AguaPotable: 8550.0, km: 43.19, poblacion: 93958 },
 
   enEjecucion: [
+    { provincia: 'Contralmirante Villar', distrito: 'Canoas De Punta Sal', tipo: 'Prevención', descripcion: 'LIMPIEZA Y DESCOOLMATACIÓN DEL CAUCE DE LA QUEBRADA EL BALNEARIO, EN EL SECTOR BALNEARIO TURISTICO PUNTA SAL DEL DISTRITO DE CANOAS DE PUNTA SAL, PROVINCIA DE CONTRALMIRANTE VILLAR, DEPARTAMENTO DE TUMBES   ', inicio: '23/11/2026', fin: '01/12/2026', volAcum: 7200.0, kmAcum: 0.64, poblacion: 1043, poblacionSinDuplicar: 1043 },
+    { provincia: 'Tumbes', distrito: 'La Cruz', tipo: 'Prevención', descripcion: 'LIMPIEZA Y DESCOLMATACIÓN DEL CAUCE DE LA QUEBRADA BANCHERO ROSSI, EN EL DISTRITO DE LA CRUZ, PROVINCIA DE TUMBES, DEPARTAMENTO DE TUMBES  ', inicio: '27/11/2026', fin: '30/11/2026', volAcum: 1400.0, kmAcum: 0.12, poblacion: 400, poblacionSinDuplicar: 400 },
     { provincia: 'Tumbes', distrito: 'Corrales', tipo: 'Urgente atención', descripcion: 'ABASTECIMIENTO DE AGUA PARA CONSUMO HUMANO EN EL DISTRITO DE CORRALES, PROVINCIA DE TUMBES, DEPARTAMENTO DE TUMBES ', inicio: '27/11/2026', fin: '26/12/2026', volAcum: 30.0, kmAcum: 0.0, poblacion: 1356, poblacionSinDuplicar: 1356 },
+    { provincia: 'Contralmirante Villar', distrito: 'Casitas', tipo: 'Emergencia', descripcion: 'ATENCIÓN DE LA TRANSITABILIDAD DE LA VÍA EN LOS SECTORES CAÑAVERAL - EL PALMO - BELLAVISTA DEL DISTRITO DE CASITAS, PROVINCIA DE CONTRALMIRANTE VILLAR, DEPARTAMENTO DE TUMBES  ', inicio: '27/11/2026', fin: '03/12/2026', volAcum: 0.0, kmAcum: 0.0, poblacion: 1516, poblacionSinDuplicar: 1516 },
     { provincia: 'Tumbes', distrito: 'Corrales', tipo: 'Urgente atención', descripcion: 'ABASTECIMIENTO DE AGUA PARA CONSUMO HUMANO EN EL SECTOR DE SAN ISIDRO DEL DISTRITO DE CORRALES, PROVINCIA DE TUMBES, DEPARTAMENTO DE TUMBES', inicio: '28/11/2026', fin: '27/12/2026', volAcum: 0.0, kmAcum: 0.0, poblacion: 1350, poblacionSinDuplicar: 1350 },
     { provincia: 'Zarumilla', distrito: 'Aguas Verdes', tipo: 'Emergencia', descripcion: ' ENCAUZAMIENTO Y REFORZAMIENTO DE DIQUES DE LA QUEBRADA PIEDRITAS, EN EL SECTOR AGUAS ABAJO MARGEN DERECHA DEL DISTRITO DE AGUAS VERDES, PROVINCIA DE ZARUMILLA, DEPARTAMENTO DE TUMBES  ', inicio: '30/11/2026', fin: '14/12/2026', volAcum: 0.0, kmAcum: 0.0, poblacion: 204, poblacionSinDuplicar: 204 },
     { provincia: 'Zarumilla', distrito: 'Aguas Verdes', tipo: 'Emergencia', descripcion: ' LIMPIEZA DE ESCOMBROS Y RECUPERACION DE LA TRANSITABILIDAD EN LOS SECTORES EL CANARIO - SAN MARTIN DEL DISTRITO DE AGUAS VERDES, PROVINCIA DE ZARUMILLA, DEPARTAMENTO DE TUMBES  ', inicio: '30/11/2026', fin: '14/12/2026', volAcum: 0.0, kmAcum: 0.0, poblacion: 816, poblacionSinDuplicar: 816 },
+    { provincia: 'Contralmirante Villar', distrito: 'Casitas', tipo: 'Emergencia', descripcion: 'ATENCIÓN DE LA TRANSITABILIDAD DE LA VÍA EN EL SECTOR TACNA LIBRE DEL DISTRITO DE CASITAS, PROVINCIA DE CONTRALMIRANTE VILLAR, DEPARTAMENTO DE TUMBES', inicio: '04/12/2026', fin: '10/12/2026', volAcum: 0.0, kmAcum: 0.0, poblacion: 1516, poblacionSinDuplicar: 1516 },
   ],
 
   programadasCols: ['provincia', 'distrito'],

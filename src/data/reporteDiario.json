@@ -2,7 +2,7 @@
   "meta": {
     "fuente": "Consulta en vivo a bd_geovivienda (pnc.tb_em_intervencion), periodo 2026",
     "fechaCorte": "04/12/2026",
-    "horaCorte": "19:33",
+    "horaCorte": "20:03",
     "generadoDesc": "ESTADO = \"EN EJECUCIÓN\" sobre el reporte nacional de intervenciones del MAIN, las 23 UBO/departamentos."
   },
   "items": [
@@ -39,10 +39,10 @@
       "fechaInicio": "01/12/2026",
       "fechaFin": "15/12/2026",
       "maquinaria": [
-        "REMOLCADOR ( EAJ-560)",
-        "CAMIONETA ( EAJ-733)",
         "CARGADOR FRONTAL ( D001597)",
-        "PLATAFORMA (CAMA BAJA) ( EAJ-572)"
+        "PLATAFORMA (CAMA BAJA) ( EAJ-572)",
+        "REMOLCADOR ( EAJ-560)",
+        "CAMIONETA ( EAJ-733)"
       ]
     },
     {
@@ -60,10 +60,10 @@
       "fechaInicio": "19/11/2026",
       "fechaFin": "25/11/2026",
       "maquinaria": [
-        "REMOLCADOR ( EAJ-560)",
-        "CAMIONETA ( EAJ-733)",
         "TRACTOR SOBRE ORUGA ( 82454)",
-        "PLATAFORMA (CAMA BAJA) ( EAJ-572)"
+        "REMOLCADOR ( EAJ-560)",
+        "PLATAFORMA (CAMA BAJA) ( EAJ-572)",
+        "CAMIONETA ( EAJ-733)"
       ]
     },
     {
@@ -81,8 +81,8 @@
       "fechaInicio": "18/11/2026",
       "fechaFin": "05/12/2026",
       "maquinaria": [
-        "REMOLCADOR ( EAJ-560)",
         "CAMIONETA ( EAJ-733)",
+        "REMOLCADOR ( EAJ-560)",
         "EXCAVADORA HIDRAULICA ( D523228)",
         "PLATAFORMA (CAMA BAJA) ( EAJ-572)"
       ]
@@ -286,12 +286,12 @@
       "fechaInicio": "19/11/2026",
       "fechaFin": "08/12/2026",
       "maquinaria": [
-        "VOLQUETE ( EGM-773)",
-        "REMOLCADOR ( EGM-982)",
         "PLATAFORMA (CAMA BAJA) ( EGO-464)",
         "CAMIONETA ( EGM-015)",
+        "VOLQUETE ( EGM-822)",
+        "VOLQUETE ( EGM-773)",
         "EXCAVADORA HIDRAULICA ( D523227)",
-        "VOLQUETE ( EGM-822)"
+        "REMOLCADOR ( EGM-982)"
       ]
     },
     {
@@ -309,12 +309,12 @@
       "fechaInicio": "11/11/2026",
       "fechaFin": "10/12/2026",
       "maquinaria": [
-        "VOLQUETE ( EGV-782)",
-        "REMOLCADOR ( EGM-982)",
-        "PLATAFORMA (CAMA BAJA) ( EGO-464)",
         "CAMIONETA ( EGM-015)",
+        "EXCAVADORA HIDRAULICA ( D523227)",
+        "REMOLCADOR ( EGM-982)",
         "VOLQUETE ( EGN-052)",
-        "EXCAVADORA HIDRAULICA ( D523227)"
+        "VOLQUETE ( EGV-782)",
+        "PLATAFORMA (CAMA BAJA) ( EGO-464)"
       ]
     },
     {
@@ -411,10 +411,10 @@
       "fechaInicio": "02/12/2026",
       "fechaFin": "11/12/2026",
       "maquinaria": [
-        "VOLQUETE ( EGM-796)",
         "TRACTOR SOBRE ORUGA ( 81395)",
-        "EXCAVADORA HIDRAULICA ( TJT10119)",
-        "VOLQUETE ( EGN-501)"
+        "VOLQUETE ( EGM-796)",
+        "VOLQUETE ( EGN-501)",
+        "EXCAVADORA HIDRAULICA ( TJT10119)"
       ]
     },
     {
@@ -432,11 +432,11 @@
       "fechaInicio": "01/12/2026",
       "fechaFin": "15/12/2026",
       "maquinaria": [
-        "TRACTOR SOBRE ORUGA ( 81395)",
+        "VOLQUETE ( EGM-790)",
         "REMOLCADOR ( EGM-983)",
-        "VOLQUETE ( EGM-836)",
+        "TRACTOR SOBRE ORUGA ( 81395)",
         "EXCAVADORA HIDRAULICA ( TJT10125)",
-        "VOLQUETE ( EGM-790)"
+        "VOLQUETE ( EGM-836)"
       ]
     },
     {
@@ -455,8 +455,8 @@
       "fechaFin": "05/12/2026",
       "maquinaria": [
         "CAMIONETA ( EGL-971)",
-        "PLATAFORMA (CAMA BAJA) ( EGO-137)",
         "REMOLCADOR ( EGO-046)",
+        "PLATAFORMA (CAMA BAJA) ( EGO-137)",
         "RETROEXCAVADORA ( 284442)"
       ]
     },
@@ -495,11 +495,11 @@
       "fechaInicio": "11/11/2026",
       "fechaFin": "03/12/2026",
       "maquinaria": [
-        "VOLQUETE ( EGV-848)",
-        "CARGADOR FRONTAL ( JLX00219)",
-        "RODILLO COMPACTADOR ( H1762462)",
         "VOLQUETE ( EGV-774)",
-        "VOLQUETE ( EGV-835)"
+        "CARGADOR FRONTAL ( JLX00219)",
+        "VOLQUETE ( EGV-835)",
+        "VOLQUETE ( EGV-848)",
+        "RODILLO COMPACTADOR ( H1762462)"
       ]
     },
     {
@@ -631,9 +631,9 @@
       "fechaInicio": "25/11/2026",
       "fechaFin": "04/12/2026",
       "maquinaria": [
+        "VOLQUETE ( EGV-796)",
         "CARGADOR FRONTAL ( D001612)",
-        "VOLQUETE ( EGM-832)",
-        "VOLQUETE ( EGV-796)"
+        "VOLQUETE ( EGM-832)"
       ]
     },
     {
@@ -671,11 +671,11 @@
       "fechaInicio": "09/10/2026",
       "fechaFin": "24/12/2026",
       "maquinaria": [
-        "VOLQUETE ( EAJ-393)",
-        "VOLQUETE ( EAJ-398)",
         "REMOLCADOR ( EAJ-379)",
         "EXCAVADORA HIDRAULICA ( TJT10075)",
-        "CARGADOR FRONTAL ( D001607)"
+        "CARGADOR FRONTAL ( D001607)",
+        "VOLQUETE ( EAJ-393)",
+        "VOLQUETE ( EAJ-398)"
       ]
     },
     {
@@ -732,11 +732,11 @@
       "fechaFin": "13/12/2026",
       "maquinaria": [
         "VOLQUETE ( EGV-821)",
+        "VOLQUETE ( EGV-824)",
+        "CAMIONETA ( EGL-972)",
         "CARGADOR FRONTAL ( D001614)",
         "RETROEXCAVADORA ( 286748)",
-        "VOLQUETE ( EGV-788)",
-        "VOLQUETE ( EGV-824)",
-        "CAMIONETA ( EGL-972)"
+        "VOLQUETE ( EGV-788)"
       ]
     },
     {
@@ -754,10 +754,10 @@
       "fechaInicio": "18/11/2026",
       "fechaFin": "13/12/2026",
       "maquinaria": [
-        "TRACTOR SOBRE ORUGA ( AE800570)",
+        "PLATAFORMA (CAMA BAJA) ( EGW-174)",
         "REMOLCADOR ( EGV-721)",
-        "CAMIONETA ( EGL-972)",
-        "PLATAFORMA (CAMA BAJA) ( EGW-174)"
+        "TRACTOR SOBRE ORUGA ( AE800570)",
+        "CAMIONETA ( EGL-972)"
       ]
     },
     {
@@ -827,8 +827,8 @@
       "fechaInicio": "26/11/2026",
       "fechaFin": "10/12/2026",
       "maquinaria": [
-        "VOLQUETE ( EGV-840)",
-        "EXCAVADORA HIDRAULICA ( TJT10120)"
+        "EXCAVADORA HIDRAULICA ( TJT10120)",
+        "VOLQUETE ( EGV-840)"
       ]
     },
     {
@@ -848,8 +848,8 @@
       "maquinaria": [
         "VOLQUETE ( EGV-768)",
         "CARGADOR FRONTAL ( JLX00293)",
-        "VOLQUETE ( EGM-834)",
-        "EXCAVADORA HIDRAULICA ( A10891)"
+        "EXCAVADORA HIDRAULICA ( A10891)",
+        "VOLQUETE ( EGM-834)"
       ]
     },
     {
@@ -885,10 +885,10 @@
       "fechaInicio": "25/11/2026",
       "fechaFin": "09/12/2026",
       "maquinaria": [
-        "CARGADOR FRONTAL ( D001610)",
         "EXCAVADORA HIDRAULICA ( TJT10116)",
         "VOLQUETE ( EGV-832)",
-        "VOLQUETE ( EGV-825)"
+        "VOLQUETE ( EGV-825)",
+        "CARGADOR FRONTAL ( D001610)"
       ]
     },
     {
@@ -998,9 +998,9 @@
       "fechaInicio": "01/12/2026",
       "fechaFin": "15/12/2026",
       "maquinaria": [
-        "VOLQUETE ( EGP-009)",
         "CARGADOR FRONTAL ( JLX00249)",
-        "VOLQUETE ( EGV-806)"
+        "VOLQUETE ( EGV-806)",
+        "VOLQUETE ( EGP-009)"
       ]
     },
     {
@@ -1018,8 +1018,8 @@
       "fechaInicio": "03/12/2026",
       "fechaFin": "17/12/2026",
       "maquinaria": [
-        "CARGADOR FRONTAL ( M5K00335)",
-        "TRACTOR SOBRE ORUGA ( 81469)"
+        "TRACTOR SOBRE ORUGA ( 81469)",
+        "CARGADOR FRONTAL ( M5K00335)"
       ]
     },
     {
@@ -1037,8 +1037,8 @@
       "fechaInicio": "11/11/2026",
       "fechaFin": "12/12/2026",
       "maquinaria": [
-        "TRACTOR SOBRE ORUGA ( J8B05113)",
         "EXCAVADORA HIDRAULICA ( TJT10095)",
+        "TRACTOR SOBRE ORUGA ( J8B05113)",
         "EXCAVADORA HIDRAULICA ( TJT10107)"
       ]
     },
@@ -1075,10 +1075,10 @@
       "fechaInicio": "02/12/2026",
       "fechaFin": "18/12/2026",
       "maquinaria": [
-        "VOLQUETE ( EAJ-390)",
-        "VOLQUETE ( EAJ-455)",
+        "EXCAVADORA HIDRAULICA ( 810139)",
         "CARGADOR FRONTAL ( D001580)",
-        "EXCAVADORA HIDRAULICA ( 810139)"
+        "VOLQUETE ( EAJ-455)",
+        "VOLQUETE ( EAJ-390)"
       ]
     },
     {
@@ -1131,8 +1131,8 @@
         "VOLQUETE ( EGN-589)",
         "VOLQUETE ( EGR-389)",
         "RODILLO COMPACTADOR ( H1762467)",
-        "CARGADOR FRONTAL ( 70J12945)",
-        "VOLQUETE ( EGV-867)"
+        "VOLQUETE ( EGV-867)",
+        "CARGADOR FRONTAL ( 70J12945)"
       ]
     },
     {
@@ -1194,6 +1194,70 @@
     },
     {
       "n": 62,
+      "idIntervencion": "10725",
+      "departamento": "TUMBES",
+      "deptoLabel": "Tumbes",
+      "regionId": "tumbes",
+      "provincia": "Contralmirante Villar",
+      "distrito": "Canoas De Punta Sal",
+      "sector": "Balneario Turistico Punta Sal",
+      "tipo": "PREVENCIÓN",
+      "marcoLegal": "CONVENIO Nº033-2026",
+      "descripcion": "LIMPIEZA Y DESCOOLMATACIÓN DEL CAUCE DE LA QUEBRADA EL BALNEARIO, EN EL SECTOR BALNEARIO TURISTICO PUNTA SAL DEL DISTRITO DE CANOAS DE PUNTA SAL, PROVINCIA DE CONTRALMIRANTE VILLAR, DEPARTAMENTO DE TUMBES",
+      "fechaInicio": "23/11/2026",
+      "fechaFin": "01/12/2026",
+      "maquinaria": [
+        "CARGADOR FRONTAL ( D001613)",
+        "REMOLCADOR ( EAJ-355)",
+        "VOLQUETE ( EGV-820)",
+        "EXCAVADORA HIDRAULICA ( TJT10112)",
+        "CAMIONETA ( EGM-052)"
+      ]
+    },
+    {
+      "n": 63,
+      "idIntervencion": "10767",
+      "departamento": "TUMBES",
+      "deptoLabel": "Tumbes",
+      "regionId": "tumbes",
+      "provincia": "Contralmirante Villar",
+      "distrito": "Casitas",
+      "sector": "Tacna Libre",
+      "tipo": "EMERGENCIA",
+      "marcoLegal": "DECRETO SUPREMO N°149-2026-PCM",
+      "descripcion": "ATENCIÓN DE LA TRANSITABILIDAD DE LA VÍA EN EL SECTOR TACNA LIBRE DEL DISTRITO DE CASITAS, PROVINCIA DE CONTRALMIRANTE VILLAR, DEPARTAMENTO DE TUMBES",
+      "fechaInicio": "04/12/2026",
+      "fechaFin": "10/12/2026",
+      "maquinaria": [
+        "CAMIONETA ( EGM-052)",
+        "REMOLCADOR ( EAJ-355)",
+        "RETROEXCAVADORA ( 285283)",
+        "CARGADOR FRONTAL ( D001613)"
+      ]
+    },
+    {
+      "n": 64,
+      "idIntervencion": "10735",
+      "departamento": "TUMBES",
+      "deptoLabel": "Tumbes",
+      "regionId": "tumbes",
+      "provincia": "Contralmirante Villar",
+      "distrito": "Casitas",
+      "sector": "Cañaveral - El Palmo - Bellavista",
+      "tipo": "EMERGENCIA",
+      "marcoLegal": "DECRETO SUPREMO N°149-2026-PCM",
+      "descripcion": "ATENCIÓN DE LA TRANSITABILIDAD DE LA VÍA EN LOS SECTORES CAÑAVERAL - EL PALMO - BELLAVISTA DEL DISTRITO DE CASITAS, PROVINCIA DE CONTRALMIRANTE VILLAR, DEPARTAMENTO DE TUMBES",
+      "fechaInicio": "27/11/2026",
+      "fechaFin": "03/12/2026",
+      "maquinaria": [
+        "CAMIONETA ( EGM-052)",
+        "CARGADOR FRONTAL ( D001608)",
+        "RETROEXCAVADORA ( 285283)",
+        "REMOLCADOR ( EAJ-355)"
+      ]
+    },
+    {
+      "n": 65,
       "idIntervencion": "10734",
       "departamento": "TUMBES",
       "deptoLabel": "Tumbes",
@@ -1212,7 +1276,7 @@
       ]
     },
     {
-      "n": 63,
+      "n": 66,
       "idIntervencion": "10733",
       "departamento": "TUMBES",
       "deptoLabel": "Tumbes",
@@ -1231,30 +1295,28 @@
       ]
     },
     {
-      "n": 64,
-      "idIntervencion": "10709",
+      "n": 67,
+      "idIntervencion": "10736",
       "departamento": "TUMBES",
       "deptoLabel": "Tumbes",
       "regionId": "tumbes",
-      "provincia": "Zarumilla",
-      "distrito": "Aguas Verdes",
-      "sector": "El Canario - San Martin",
-      "tipo": "EMERGENCIA",
-      "marcoLegal": "D.S. N° 149-2026-PCM",
-      "descripcion": "LIMPIEZA DE ESCOMBROS Y RECUPERACION DE LA TRANSITABILIDAD EN LOS SECTORES EL CANARIO - SAN MARTIN DEL DISTRITO DE AGUAS VERDES, PROVINCIA DE ZARUMILLA, DEPARTAMENTO DE TUMBES",
-      "fechaInicio": "30/11/2026",
-      "fechaFin": "14/12/2026",
+      "provincia": "Tumbes",
+      "distrito": "La Cruz",
+      "sector": "",
+      "tipo": "PREVENCIÓN",
+      "marcoLegal": "CONVENIO N° 029-2026-VIVIENDA/VMVU/PNC",
+      "descripcion": "LIMPIEZA Y DESCOLMATACIÓN DEL CAUCE DE LA QUEBRADA BANCHERO ROSSI, EN EL DISTRITO DE LA CRUZ, PROVINCIA DE TUMBES, DEPARTAMENTO DE TUMBES",
+      "fechaInicio": "27/11/2026",
+      "fechaFin": "30/11/2026",
       "maquinaria": [
         "CAMIONETA ( EGM-052)",
-        "MINI CARGADOR ( G282145)",
-        "CARGADOR FRONTAL ( D001608)",
-        "VOLQUETE ( EGV-839)",
-        "VOLQUETE ( EGV-838)",
-        "REMOLCADOR ( EAJ-355)"
+        "REMOLCADOR ( EAJ-355)",
+        "MINI CARGADOR ( G282149)",
+        "VOLQUETE ( EAJ-392)"
       ]
     },
     {
-      "n": 65,
+      "n": 68,
       "idIntervencion": "10691",
       "departamento": "TUMBES",
       "deptoLabel": "Tumbes",
@@ -1278,6 +1340,29 @@
         "VOLQUETE ( EAJ-392)",
         "VOLQUETE ( EAJ-394)",
         "VOLQUETE ( EAJ-395)"
+      ]
+    },
+    {
+      "n": 69,
+      "idIntervencion": "10709",
+      "departamento": "TUMBES",
+      "deptoLabel": "Tumbes",
+      "regionId": "tumbes",
+      "provincia": "Zarumilla",
+      "distrito": "Aguas Verdes",
+      "sector": "El Canario - San Martin",
+      "tipo": "EMERGENCIA",
+      "marcoLegal": "D.S. N° 149-2026-PCM",
+      "descripcion": "LIMPIEZA DE ESCOMBROS Y RECUPERACION DE LA TRANSITABILIDAD EN LOS SECTORES EL CANARIO - SAN MARTIN DEL DISTRITO DE AGUAS VERDES, PROVINCIA DE ZARUMILLA, DEPARTAMENTO DE TUMBES",
+      "fechaInicio": "30/11/2026",
+      "fechaFin": "14/12/2026",
+      "maquinaria": [
+        "VOLQUETE ( EGV-838)",
+        "CARGADOR FRONTAL ( D001608)",
+        "MINI CARGADOR ( G282145)",
+        "CAMIONETA ( EGM-052)",
+        "REMOLCADOR ( EAJ-355)",
+        "VOLQUETE ( EGV-839)"
       ]
     }
   ]
