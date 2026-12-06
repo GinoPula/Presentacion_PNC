@@ -42,11 +42,11 @@ export default {
   puntosCriticos: [
   ],
 
-  conveniosCount: 19,
+  conveniosCount: 18,
   conveniosVigentes: [
     { entidad: 'Gobierno Regional', detail: '1 convenio vigente' },
     { entidad: 'Municipalidad Provincial', detail: '4 convenios vigentes' },
-    { entidad: 'Municipalidad Distrital', detail: '14 convenios vigentes' },
+    { entidad: 'Municipalidad Distrital', detail: '13 convenios vigentes' },
   ],
 
   flota: [
