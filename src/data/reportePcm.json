@@ -2,7 +2,7 @@
   "meta": {
     "fuente": "Consulta en vivo a MAIN (producción), periodo 2026",
     "fechaCorte": "07/12/2026",
-    "horaCorte": "16:10",
+    "horaCorte": "16:40",
     "filtros": {
       "tipo": "Emergencia y Prevención",
       "estado": "En ejecución",
@@ -11,6 +11,20 @@
     "avisos": []
   },
   "items": [
+    {
+      "depto": "PIURA",
+      "deptoLabel": "Piura",
+      "provincia": "Huancabamba",
+      "distrito": "San Miguel De El Faique",
+      "ficha": "153-2026-LD-E-PIU",
+      "tipo": "EMERGENCIA",
+      "estado": "EN EJECUCIÓN",
+      "descripcion": "LIMPIEZA, DESCOLMATACION Y CONFORMACION DE DIQUE CON MATERIAL PROPIO EN AMBAS MARGENES DE LA QUEBRADA SAN ANTONIO, DISTRITO DE SAN MIGUEL DE EL FAIQUE, PROVINCIA DE HUANCABAMBA DS180-P",
+      "kmAcum": 0.143,
+      "volAcum": 7700.0,
+      "pob": 900,
+      "n": 1
+    },
     {
       "depto": "PIURA",
       "deptoLabel": "Piura",
@@ -23,7 +37,7 @@
       "kmAcum": 1.92,
       "volAcum": 4800.0,
       "pob": 300,
-      "n": 1
+      "n": 2
     },
     {
       "depto": "PIURA",
@@ -37,7 +51,7 @@
       "kmAcum": 0.6,
       "volAcum": 2700.0,
       "pob": 15000,
-      "n": 2
+      "n": 3
     },
     {
       "depto": "TUMBES",
@@ -51,7 +65,7 @@
       "kmAcum": 0.0,
       "volAcum": 0.0,
       "pob": 1516,
-      "n": 3
+      "n": 4
     },
     {
       "depto": "TUMBES",
@@ -65,7 +79,7 @@
       "kmAcum": 0.12,
       "volAcum": 1785.0,
       "pob": 204,
-      "n": 4
+      "n": 5
     },
     {
       "depto": "TUMBES",
@@ -79,7 +93,7 @@
       "kmAcum": 0.56,
       "volAcum": 1200.0,
       "pob": 816,
-      "n": 5
+      "n": 6
     },
     {
       "depto": "LAMBAYEQUE",
@@ -93,7 +107,7 @@
       "kmAcum": 0.0,
       "volAcum": 0.0,
       "pob": 13250,
-      "n": 6
+      "n": 7
     },
     {
       "depto": "LAMBAYEQUE",
@@ -107,7 +121,7 @@
       "kmAcum": 1.53,
       "volAcum": 1750.0,
       "pob": 7500,
-      "n": 7
+      "n": 8
     },
     {
       "depto": "LAMBAYEQUE",
@@ -121,7 +135,21 @@
       "kmAcum": 0.0,
       "volAcum": 0.0,
       "pob": 800,
-      "n": 8
+      "n": 9
+    },
+    {
+      "depto": "LA LIBERTAD",
+      "deptoLabel": "La Libertad",
+      "provincia": "Sanchez Carrion",
+      "distrito": "Cochorco",
+      "ficha": "079-2026-LD-E-LIB",
+      "tipo": "EMERGENCIA",
+      "estado": "EN EJECUCIÓN",
+      "descripcion": "LIMPIEZA, DESCOLMATACIÓN Y ELIMINACION DE MATERIAL EXCEDENTE DE LA QUEBRADA CAFE, SECTOR CORRALES, DISTRITO DE COCHORCO, PROVINCIA DE SANCHEZ CARRION, DEPARTAMENTO DE LA LIBERTAD. DS180-P",
+      "kmAcum": 0.0,
+      "volAcum": 0.0,
+      "pob": 120,
+      "n": 10
     },
     {
       "depto": "LA LIBERTAD",
@@ -135,7 +163,7 @@
       "kmAcum": 0.03,
       "volAcum": 110.0,
       "pob": 80,
-      "n": 9
+      "n": 11
     },
     {
       "depto": "LA LIBERTAD",
@@ -149,7 +177,7 @@
       "kmAcum": 0.038,
       "volAcum": 1640.0,
       "pob": 45024,
-      "n": 10
+      "n": 12
     },
     {
       "depto": "LA LIBERTAD",
@@ -163,7 +191,7 @@
       "kmAcum": 0.0,
       "volAcum": 0.0,
       "pob": 500,
-      "n": 11
+      "n": 13
     },
     {
       "depto": "ANCASH",
@@ -177,7 +205,7 @@
       "kmAcum": 0.0,
       "volAcum": 0.0,
       "pob": 432,
-      "n": 12
+      "n": 14
     },
     {
       "depto": "ANCASH",
@@ -191,7 +219,7 @@
       "kmAcum": 2.742,
       "volAcum": 14388.4,
       "pob": 350,
-      "n": 13
+      "n": 15
     },
     {
       "depto": "ANCASH",
@@ -205,7 +233,7 @@
       "kmAcum": 0.0,
       "volAcum": 0.0,
       "pob": 2080,
-      "n": 14
+      "n": 16
     },
     {
       "depto": "AREQUIPA",
@@ -219,7 +247,7 @@
       "kmAcum": 0.52,
       "volAcum": 1019.27,
       "pob": 8000,
-      "n": 15
+      "n": 17
     },
     {
       "depto": "AREQUIPA",
@@ -233,7 +261,7 @@
       "kmAcum": 0.765,
       "volAcum": 4713.67,
       "pob": 0,
-      "n": 16
+      "n": 18
     },
     {
       "depto": "AREQUIPA",
@@ -247,7 +275,7 @@
       "kmAcum": 0.655,
       "volAcum": 4519.51,
       "pob": 0,
-      "n": 17
+      "n": 19
     },
     {
       "depto": "AREQUIPA",
@@ -261,7 +289,7 @@
       "kmAcum": 0.2,
       "volAcum": 8850.0,
       "pob": 700,
-      "n": 18
+      "n": 20
     },
     {
       "depto": "AREQUIPA",
@@ -275,7 +303,7 @@
       "kmAcum": 0.0,
       "volAcum": 0.0,
       "pob": 900,
-      "n": 19
+      "n": 21
     },
     {
       "depto": "AREQUIPA",
@@ -289,7 +317,7 @@
       "kmAcum": 0.405,
       "volAcum": 10040.0,
       "pob": 500,
-      "n": 20
+      "n": 22
     },
     {
       "depto": "LIMA",
@@ -303,7 +331,7 @@
       "kmAcum": 0.039,
       "volAcum": 1930.2,
       "pob": 380,
-      "n": 21
+      "n": 23
     },
     {
       "depto": "LIMA",
@@ -317,7 +345,7 @@
       "kmAcum": 0.0,
       "volAcum": 0.0,
       "pob": 940,
-      "n": 22
+      "n": 24
     },
     {
       "depto": "LIMA",
@@ -331,7 +359,7 @@
       "kmAcum": 0.31,
       "volAcum": 9300.0,
       "pob": 400,
-      "n": 23
+      "n": 25
     },
     {
       "depto": "LIMA",
@@ -345,7 +373,7 @@
       "kmAcum": 0.087,
       "volAcum": 3132.0,
       "pob": 400,
-      "n": 24
+      "n": 26
     },
     {
       "depto": "LIMA",
@@ -359,7 +387,7 @@
       "kmAcum": 0.118,
       "volAcum": 8088.0,
       "pob": 500,
-      "n": 25
+      "n": 27
     },
     {
       "depto": "LIMA",
@@ -373,7 +401,7 @@
       "kmAcum": 0.005,
       "volAcum": 105.0,
       "pob": 873,
-      "n": 26
+      "n": 28
     },
     {
       "depto": "LIMA",
@@ -387,7 +415,7 @@
       "kmAcum": 0.029,
       "volAcum": 2044.5,
       "pob": 0,
-      "n": 27
+      "n": 29
     }
   ]
 }
