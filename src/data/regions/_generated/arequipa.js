@@ -3,10 +3,10 @@
 export default {
   ejecutadasPorTipo: [
     { tipo: 'Emergencia', cantidad: 25, m3: 234511.06, km: 67.12, poblacion: 34890, provincias: ['Arequipa', 'Caraveli', 'La Union'] },
-    { tipo: 'Prevención', cantidad: 16, m3: 187956.66, km: 9.62, poblacion: 12200, provincias: ['Arequipa', 'Caraveli', 'La Union'] },
+    { tipo: 'Prevención', cantidad: 17, m3: 200440.42, km: 10.66, poblacion: 13000, provincias: ['Arequipa', 'Caraveli', 'La Union'] },
     { tipo: 'Urgente atención', cantidad: 31, m3: 19970.0, km: 0.15, poblacion: 18183, provincias: ['Arequipa', 'Camana', 'Caraveli', 'Condesuyos'] },
   ],
-  ejecutadasTotal: { cantidad: 72, m3: 442437.72, m3AguaPotable: 19580.0, km: 76.89, poblacion: 65273 },
+  ejecutadasTotal: { cantidad: 73, m3: 454921.48, m3AguaPotable: 19580.0, km: 77.93, poblacion: 66073 },
 
   anioAnterior: '2025',
   ejecutadasPorTipoAnioAnterior: [
@@ -20,7 +20,6 @@ export default {
     { provincia: 'Caraveli', distrito: 'Caraveli', tipo: 'Prevención', descripcion: '“LIMPIEZA, DESCOLMATACIÓN Y REFORZAMIENTO DE DIQUE CON MATERIAL PROPIO DEL RÍO CARAVELÍ, SECTOR TIÑERIA, DISTRITO DE CARAVELÍ, PROVINCIA DE CARAVELÍ, DEPARTAMENTO AREQUIPA".         ', inicio: '21/09/2026', fin: '11/12/2026', volAcum: 11850.0, kmAcum: 0.46, poblacion: 500, poblacionSinDuplicar: 500 },
     { provincia: 'Arequipa', distrito: 'Cayma', tipo: 'Emergencia', descripcion: ' “LIMPIEZA Y DESCOLMATACIÓN DEL CAUCE DE LA QUEBRADA AZUFRAL, EN EL SECTOR AVENIDA 54, DISTRITO DE CAYMA, PROVINCIA DE AREQUIPA, DEPARTAMENTO AREQUIPA".   DS180-R       ', inicio: '05/11/2026', fin: '06/12/2026', volAcum: 4413.67, kmAcum: 0.74, poblacion: 8000, poblacionSinDuplicar: 0 },
     { provincia: 'Camana', distrito: 'Camana', tipo: 'Urgente atención', descripcion: ' ABASTECIMIENTO DE AGUA PARA CONSUMO HUMANO PARA LA POBLACIÓN DE LOS ANEXOS DE HUANTAY, PANARCANA, CHIGUAY, HUARANGAL, ALTO MOLLEBAMBA, HUALLA, CHULE, ALTO OCOÑA, CHIRA Y LA PLANCHADA, DEL DISTRITO DE OCOÑA, PROVINCIA DE CAMANÁ, DEPARTAMENTO AREQUIPA', inicio: '10/11/2026', fin: '09/12/2026', volAcum: 660.0, kmAcum: 0.0, poblacion: 525, poblacionSinDuplicar: 525 },
-    { provincia: 'Arequipa', distrito: 'Mariano Melgar', tipo: 'Prevención', descripcion: '“LIMPIEZA Y DESCOLMATACIÓN DE CAUCE DE QUEBRADA, EN EL SECTOR SAN JERONIMO-DESEMBOCADURA CANAL SR. DE HUANCA, DISTRITO DE MARIANO MELGAR, PROVINCIA DE AREQUIPA, DEPARTAMENTO DE AREQUIPA”.     ', inicio: '11/11/2026', fin: '10/12/2026', volAcum: 12483.76, kmAcum: 1.04, poblacion: 800, poblacionSinDuplicar: 800 },
     { provincia: 'Arequipa', distrito: 'Cayma', tipo: 'Emergencia', descripcion: ' “LIMPIEZA Y DESCOLMATACIÓN DEL CAUCE DE LA QUEBRADA PASTO RAÍZ, EN EL SECTOR ASOCIACIÓN RAFAEL BELAUNDE DIEZ CANSECO, DISTRITO DE CAYMA, PROVINCIA DE AREQUIPA, DEPARTAMENTO AREQUIPA".    DS180-R     ', inicio: '12/11/2026', fin: '02/12/2026', volAcum: 6147.71, kmAcum: 1.22, poblacion: 8000, poblacionSinDuplicar: 0 },
     { provincia: 'Caraveli', distrito: 'Caraveli', tipo: 'Urgente atención', descripcion: ' “ABASTECIMIENTO DE AGUA PARA CONSUMO HUMANO PARA LA POBLACIÓN DEL A.H. ISIDORO BERROCAL, DEL DISTRITO DE CARAVELÍ, PROVINCIA DE CARAVELÍ, DEPARTAMENTO AREQUIPA ', inicio: '16/11/2026', fin: '15/12/2026', volAcum: 390.0, kmAcum: 0.0, poblacion: 640, poblacionSinDuplicar: 640 },
     { provincia: 'Arequipa', distrito: 'Cayma', tipo: 'Emergencia', descripcion: '"LIMPIEZA Y DESCOLMATACION DE CAUCE DE QUEBRADA SAN PEDRO, SECTOR DEAN VALDIVIA, DISTRITO DE CAYMA, PROVINCIA DE AREQUIPA, DEPARTAMENTO AREQUIPA”. DS180-R    ', inicio: '17/11/2026', fin: '07/12/2026', volAcum: 9121.84, kmAcum: 1.22, poblacion: 1380, poblacionSinDuplicar: 1380 },
@@ -28,18 +27,17 @@ export default {
     { provincia: 'Camana', distrito: 'Mariano Nicolas Valcarcel', tipo: 'Urgente atención', descripcion: '“ABASTECIMIENTO DE AGUA PARA CONSUMO HUMANO PARA LA POBLACIÓN DE LOS SECTORES DE ANCHALO HUACAN, SURITA, LA TRANCA PLATANAL, CERRO BARROSO, INFIERNILLO, LA I.E.I. CARLOS PORTOCARRERO DONGO, LA I.E. RICARDO PALMA, Y EL PUESTO DE SALUD DEL C.P. SECOCHA, DISTRITO DE MARIANO NICOLÁS VALCÁRCEL, PROVINCIA DE CAMANÁ, DEPARTAMENTO AREQUIPA”.    ', inicio: '20/11/2026', fin: '19/12/2026', volAcum: 315.0, kmAcum: 0.0, poblacion: 504, poblacionSinDuplicar: 504 },
     { provincia: 'Arequipa', distrito: 'Cayma', tipo: 'Emergencia', descripcion: ' “LIMPIEZA Y DESCOLMATACIÓN DEL CAUCE DE LA QUEBRADA PASTO RAÍZ, EN EL SECTOR ASOCIACIÓN 1° DE JUNIO, DISTRITO DE CAYMA, PROVINCIA DE AREQUIPA, DEPARTAMENTO AREQUIPA".   DS180-R       ', inicio: '26/11/2026', fin: '09/12/2026', volAcum: 4142.31, kmAcum: 0.59, poblacion: 8000, poblacionSinDuplicar: 0 },
     { provincia: 'Arequipa', distrito: 'Arequipa', tipo: 'Emergencia', descripcion: ' “LIMPIEZA Y DESCOLMATACIÓN DEL CAUCE DE LA QUEBRADA PASTO RAÍZ, EN EL SECTOR URB. ALTO CAYMA - URB. LAS MALVINAS, DISTRITO DE CAYMA, PROVINCIA DE AREQUIPA, DEPARTAMENTO AREQUIPA".   DS180-R       ', inicio: '30/11/2026', fin: '09/12/2026', volAcum: 888.34, kmAcum: 0.46, poblacion: 8000, poblacionSinDuplicar: 8000 },
+    { provincia: 'Arequipa', distrito: 'Mariano Melgar', tipo: 'Prevención', descripcion: '“LIMPIEZA Y DESCOLMATACIÓN DE CAUCE DE QUEBRADA, EN EL SECTOR   ASOCIACIÓN MANUEL MANRIQUE Y P.J SR. DE HUANCA, DISTRITO DE MARIANO MELGAR, PROVINCIA DE AREQUIPA, DEPARTAMENTO DE AREQUIPA”.       ', inicio: '06/12/2026', fin: '30/12/2026', volAcum: 0.0, kmAcum: 0.0, poblacion: 900, poblacionSinDuplicar: 900 },
   ],
 
   programadasCols: ['provincia', 'distrito'],
   programadas: [
     { provincia: 'Arequipa', distrito: 'Characato', cantidad: 1, metaVol: 8524.32, metaKm: 0.21, poblacion: 380 },
-    { provincia: 'Arequipa', distrito: 'Mariano Melgar', cantidad: 1, metaVol: 8403.51, metaKm: 0.84, poblacion: 900 },
     { provincia: 'Arequipa', distrito: 'Yanahuara', cantidad: 2, metaVol: 789.68, metaKm: 1.28, poblacion: 680 },
   ],
-  programadasTotal: { cantidad: 4, metaVol: 17717.51, metaKm: 2.33, poblacion: 1960 },
+  programadasTotal: { cantidad: 3, metaVol: 9314.0, metaKm: 1.49, poblacion: 1060 },
 
   programadasDetalle: [
-    { provincia: 'Arequipa', distrito: 'Mariano Melgar', sector: 'Asociación Manuel Manrique Y P.J Sr. De Huanca', ficha: '86-2026-LDP-ARE', descripcion: '“LIMPIEZA Y DESCOLMATACIÓN DE CAUCE DE QUEBRADA, EN EL SECTOR   ASOCIACIÓN MANUEL MANRIQUE Y P.J SR. DE HUANCA, DISTRITO DE MARIANO MELGAR, PROVINCIA DE AREQUIPA, DEPARTAMENTO DE AREQUIPA”.      ', fechaInicio: '06/12/2026', fechaFin: '30/12/2026', metaVol: 8403.51, metaKm: 0.84, poblacion: 900, poblacionSinDuplicar: 900 },
     { provincia: 'Arequipa', distrito: 'Characato', sector: 'Yanayaco Y Buenavista', ficha: '82-2026-LDP-ARE', descripcion: '"LIMPIEZA, DESCOLMATACIÓN Y REFORZAMIENTO DE TALUDES CON MATERIAL PROPIO DE LA QUEBRADA LA HUAYLLA, EN LOS SECTORES DE YANAYACO Y BUENAVISTA, DISTRITO DE CHARACATO, PROVINCIA DE AREQUIPA, DEPARTAMENTO AREQUIPA".  \n\n     ', fechaInicio: '09/12/2026', fechaFin: '30/12/2026', metaVol: 8524.32, metaKm: 0.21, poblacion: 380, poblacionSinDuplicar: 380 },
     { provincia: 'Arequipa', distrito: 'Yanahuara', sector: 'Urb. San Rafael - Puente Concordia Aguas Abajo,', ficha: '115-2026-LDE-ARE', descripcion: ' LIMPIEZA Y DESCOLMATACIÓN DEL CAUCE DE LA QUEBRADA CHULLO, EN EL SECTOR URB. SAN RAFAEL - PUENTE CONCORDIA AGUAS ABAJO, DISTRITO DE YANAHUARA, PROVINCIA DE AREQUIPA, DEPARTAMENTO AREQUIPA  DS180-P', fechaInicio: '10/12/2026', fechaFin: '14/12/2026', metaVol: 423.53, metaKm: 0.6, poblacion: 680, poblacionSinDuplicar: 680 },
     { provincia: 'Arequipa', distrito: 'Yanahuara', sector: '', ficha: '122-2026-LDE-ARE', descripcion: 'LIMPIEZA Y DESCOLMATACIÓN DEL CAUCE DE LA QUEBRADA CHULLO, EN EL SECTOR URB. MAGISTERIAL 3RA ETAPA, DISTRITO DE YANAHUARA, PROVINCIA DE AREQUIPA, DEPARTAMENTO AREQUIPA DS180-P ', fechaInicio: '15/12/2026', fechaFin: '19/12/2026', metaVol: 366.15, metaKm: 0.68, poblacion: null, poblacionSinDuplicar: null },

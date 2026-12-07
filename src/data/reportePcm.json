@@ -2,7 +2,7 @@
   "meta": {
     "fuente": "Consulta en vivo a MAIN (producción), periodo 2026",
     "fechaCorte": "07/12/2026",
-    "horaCorte": "08:02",
+    "horaCorte": "08:33",
     "filtros": {
       "tipo": "Emergencia y Prevención",
       "estado": "En ejecución",
@@ -327,13 +327,13 @@
       "deptoLabel": "Arequipa",
       "provincia": "Arequipa",
       "distrito": "Mariano Melgar",
-      "ficha": "87-2026-LDP-ARE",
+      "ficha": "86-2026-LDP-ARE",
       "tipo": "PREVENCIÓN",
       "estado": "EN EJECUCIÓN",
-      "descripcion": "“LIMPIEZA Y DESCOLMATACIÓN DE CAUCE DE QUEBRADA, EN EL SECTOR SAN JERONIMO-DESEMBOCADURA CANAL SR. DE HUANCA, DISTRITO DE MARIANO MELGAR, PROVINCIA DE AREQUIPA, DEPARTAMENTO DE AREQUIPA”.",
-      "kmAcum": 1.04,
-      "volAcum": 12483.76,
-      "pob": 800,
+      "descripcion": "“LIMPIEZA Y DESCOLMATACIÓN DE CAUCE DE QUEBRADA, EN EL SECTOR ASOCIACIÓN MANUEL MANRIQUE Y P.J SR. DE HUANCA, DISTRITO DE MARIANO MELGAR, PROVINCIA DE AREQUIPA, DEPARTAMENTO DE AREQUIPA”.",
+      "kmAcum": 0.0,
+      "volAcum": 0.0,
+      "pob": 900,
       "n": 23
     },
     {
