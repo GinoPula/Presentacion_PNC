@@ -2,7 +2,7 @@
   "meta": {
     "fuente": "Consulta en vivo a bd_geovivienda (pnc.tb_em_intervencion), periodo 2026",
     "fechaCorte": "07/12/2026",
-    "horaCorte": "15:10",
+    "horaCorte": "15:40",
     "generadoDesc": "PROGRAMADA con fecha_inicio vencida, o EN EJECUCIÓN con fecha_fin vencida, sin margen de días."
   },
   "items": [
@@ -46,25 +46,6 @@
     },
     {
       "n": 3,
-      "idIntervencion": "9775",
-      "tipoAlerta": "EN_EJECUCION_ATRASADA",
-      "estado": "EN EJECUCIÓN",
-      "tipo": "PREVENCIÓN",
-      "departamento": "APURIMAC",
-      "deptoLabel": "Apurimac",
-      "regionId": "apurimac",
-      "provincia": "Antabamba",
-      "distrito": "Juan Espinoza Medrano",
-      "sector": "Mollebamba/rio Mollebamba",
-      "ficha": "FTI N° 027-2026-LDP-APU (FTR-MC-PREV N° 0541-2025-ANA-AAA.PA-ALA.MAP )",
-      "descripcion": "LIMPIEZA, DESCOLMATACIóN Y CONFORMACIóN DE BORDOS CON MATERIAL PROPIO, DEL CAUCE DEL RíO MOLLEBAMBA, SECTOR MOLLEBAMBA, DEL KM 0+00 AL KM 2+180 DEL DISTRITO DE JUAN ESPINOZA MEDRANO- PROV. ANTABAMBA-DEPARTAMENTO APURIMAC\".",
-      "marcoLegal": "CONVENIO Nº08-2026/ANA",
-      "fechaInicio": "15/10/2026",
-      "fechaFin": "24/11/2026",
-      "diasAtraso": 13
-    },
-    {
-      "n": 4,
       "idIntervencion": "10192",
       "tipoAlerta": "EN_EJECUCION_ATRASADA",
       "estado": "EN EJECUCIÓN",
@@ -83,7 +64,7 @@
       "diasAtraso": 12
     },
     {
-      "n": 5,
+      "n": 4,
       "idIntervencion": "9851",
       "tipoAlerta": "PROGRAMADA_ATRASADA",
       "estado": "PROGRAMADA NOVIEMBRE",
@@ -102,7 +83,7 @@
       "diasAtraso": 11
     },
     {
-      "n": 6,
+      "n": 5,
       "idIntervencion": "10732",
       "tipoAlerta": "PROGRAMADA_ATRASADA",
       "estado": "PROGRAMADA NOVIEMBRE",
@@ -121,7 +102,7 @@
       "diasAtraso": 10
     },
     {
-      "n": 7,
+      "n": 6,
       "idIntervencion": "10723",
       "tipoAlerta": "PROGRAMADA_ATRASADA",
       "estado": "PROGRAMADA NOVIEMBRE",
@@ -140,7 +121,7 @@
       "diasAtraso": 8
     },
     {
-      "n": 8,
+      "n": 7,
       "idIntervencion": "7640",
       "tipoAlerta": "PROGRAMADA_ATRASADA",
       "estado": "PROGRAMADA NOVIEMBRE",
@@ -159,7 +140,7 @@
       "diasAtraso": 7
     },
     {
-      "n": 9,
+      "n": 8,
       "idIntervencion": "7636",
       "tipoAlerta": "PROGRAMADA_ATRASADA",
       "estado": "PROGRAMADA DICIEMBRE",
@@ -178,7 +159,7 @@
       "diasAtraso": 6
     },
     {
-      "n": 10,
+      "n": 9,
       "idIntervencion": "9530",
       "tipoAlerta": "PROGRAMADA_ATRASADA",
       "estado": "PROGRAMADA DICIEMBRE",
@@ -197,7 +178,7 @@
       "diasAtraso": 6
     },
     {
-      "n": 11,
+      "n": 10,
       "idIntervencion": "10619",
       "tipoAlerta": "PROGRAMADA_ATRASADA",
       "estado": "PROGRAMADA DICIEMBRE",
@@ -216,26 +197,7 @@
       "diasAtraso": 6
     },
     {
-      "n": 12,
-      "idIntervencion": "10523",
-      "tipoAlerta": "PROGRAMADA_ATRASADA",
-      "estado": "PROGRAMADA DICIEMBRE",
-      "tipo": "PREVENCIÓN",
-      "departamento": "JUNIN",
-      "deptoLabel": "Junin",
-      "regionId": "junin",
-      "provincia": "Chanchamayo",
-      "distrito": "Chanchamayo",
-      "sector": "Zona Urbana",
-      "ficha": "068-2026-LD-P-JUN",
-      "descripcion": "LIMPIEZA, DESCOLMATACION Y ENCAUZAMIENTO DEL RIO GAROU, PROG. 0+000 A LA PROG. 1+897.11 KM TRAMO III DE LAZONA URBANA DE LA MERCED, DISTRITO Y PROVINCIA DE CHANCHAMAYO-REGION JUNIN",
-      "marcoLegal": "CONVENIO Nº021-2022-ADENDA 04",
-      "fechaInicio": "02/12/2026",
-      "fechaFin": "16/12/2026",
-      "diasAtraso": 5
-    },
-    {
-      "n": 13,
+      "n": 11,
       "idIntervencion": "9854",
       "tipoAlerta": "PROGRAMADA_ATRASADA",
       "estado": "PROGRAMADA DICIEMBRE",
@@ -254,7 +216,7 @@
       "diasAtraso": 5
     },
     {
-      "n": 14,
+      "n": 12,
       "idIntervencion": "9448",
       "tipoAlerta": "PROGRAMADA_ATRASADA",
       "estado": "PROGRAMADA DICIEMBRE",
@@ -273,7 +235,7 @@
       "diasAtraso": 5
     },
     {
-      "n": 15,
+      "n": 13,
       "idIntervencion": "9716",
       "tipoAlerta": "EN_EJECUCION_ATRASADA",
       "estado": "EN EJECUCIÓN",
@@ -292,7 +254,7 @@
       "diasAtraso": 5
     },
     {
-      "n": 16,
+      "n": 14,
       "idIntervencion": "10546",
       "tipoAlerta": "EN_EJECUCION_ATRASADA",
       "estado": "EN EJECUCIÓN",
@@ -311,7 +273,26 @@
       "diasAtraso": 5
     },
     {
-      "n": 17,
+      "n": 15,
+      "idIntervencion": "10523",
+      "tipoAlerta": "PROGRAMADA_ATRASADA",
+      "estado": "PROGRAMADA DICIEMBRE",
+      "tipo": "PREVENCIÓN",
+      "departamento": "JUNIN",
+      "deptoLabel": "Junin",
+      "regionId": "junin",
+      "provincia": "Chanchamayo",
+      "distrito": "Chanchamayo",
+      "sector": "Zona Urbana",
+      "ficha": "068-2026-LD-P-JUN",
+      "descripcion": "LIMPIEZA, DESCOLMATACION Y ENCAUZAMIENTO DEL RIO GAROU, PROG. 0+000 A LA PROG. 1+897.11 KM TRAMO III DE LAZONA URBANA DE LA MERCED, DISTRITO Y PROVINCIA DE CHANCHAMAYO-REGION JUNIN",
+      "marcoLegal": "CONVENIO Nº021-2022-ADENDA 04",
+      "fechaInicio": "02/12/2026",
+      "fechaFin": "16/12/2026",
+      "diasAtraso": 5
+    },
+    {
+      "n": 16,
       "idIntervencion": "10668",
       "tipoAlerta": "EN_EJECUCION_ATRASADA",
       "estado": "EN EJECUCIÓN",
@@ -330,26 +311,7 @@
       "diasAtraso": 4
     },
     {
-      "n": 18,
-      "idIntervencion": "10702",
-      "tipoAlerta": "EN_EJECUCION_ATRASADA",
-      "estado": "EN EJECUCIÓN",
-      "tipo": "URGENTE ATENCIÓN",
-      "departamento": "CAJAMARCA",
-      "deptoLabel": "Cajamarca",
-      "regionId": "cajamarca",
-      "provincia": "San Ignacio",
-      "distrito": "Chirinos",
-      "sector": "Caserio La Palma Y Sectores",
-      "ficha": "N°082-2025-MTVU-AMZ",
-      "descripcion": "“MEJORAMIENTO Y RECUPERACION DE LA TRANSITABILIDAD DE LAS VIAS DE ACCESO QUE UNE EL DISTRITO DE CHIRINOS, TRAMO: CASERIO LA PALMA Y SECTORES, DEL DISTRITO DE CHIRINOS, PROVINCIA DE SAN IGNACIO, DEPARTAMENTO DE CAJAMARCA”",
-      "marcoLegal": "ACUERDO DE CONCEJO N°039-2026-MDCH",
-      "fechaInicio": "11/11/2026",
-      "fechaFin": "03/12/2026",
-      "diasAtraso": 4
-    },
-    {
-      "n": 19,
+      "n": 17,
       "idIntervencion": "9460",
       "tipoAlerta": "PROGRAMADA_ATRASADA",
       "estado": "PROGRAMADA DICIEMBRE",
@@ -368,26 +330,7 @@
       "diasAtraso": 4
     },
     {
-      "n": 20,
-      "idIntervencion": "10631",
-      "tipoAlerta": "EN_EJECUCION_ATRASADA",
-      "estado": "EN EJECUCIÓN",
-      "tipo": "URGENTE ATENCIÓN",
-      "departamento": "SAN MARTIN",
-      "deptoLabel": "San Martin",
-      "regionId": "san-martin",
-      "provincia": "Moyobamba",
-      "distrito": "Soritor",
-      "sector": "Luz Del Oriente",
-      "ficha": "044-2026-MTV-U-SAM",
-      "descripcion": "MEJORAMIENTO DE LA TRANSITABILIDAD DE LA VÍA DE ACCESO AL CASERÍO LUZ DEL ORIENTE, DISTRITO DE SORITOR, PROVINCIA DE MOYOBAMBA, REGIÓN SAN MARTIN",
-      "marcoLegal": "ACUERDO DE CONCEJO",
-      "fechaInicio": "27/10/2026",
-      "fechaFin": "03/12/2026",
-      "diasAtraso": 4
-    },
-    {
-      "n": 21,
+      "n": 18,
       "idIntervencion": "7634",
       "tipoAlerta": "PROGRAMADA_ATRASADA",
       "estado": "PROGRAMADA DICIEMBRE",
@@ -406,7 +349,45 @@
       "diasAtraso": 4
     },
     {
-      "n": 22,
+      "n": 19,
+      "idIntervencion": "10631",
+      "tipoAlerta": "EN_EJECUCION_ATRASADA",
+      "estado": "EN EJECUCIÓN",
+      "tipo": "URGENTE ATENCIÓN",
+      "departamento": "SAN MARTIN",
+      "deptoLabel": "San Martin",
+      "regionId": "san-martin",
+      "provincia": "Moyobamba",
+      "distrito": "Soritor",
+      "sector": "Luz Del Oriente",
+      "ficha": "044-2026-MTV-U-SAM",
+      "descripcion": "MEJORAMIENTO DE LA TRANSITABILIDAD DE LA VÍA DE ACCESO AL CASERÍO LUZ DEL ORIENTE, DISTRITO DE SORITOR, PROVINCIA DE MOYOBAMBA, REGIÓN SAN MARTIN",
+      "marcoLegal": "ACUERDO DE CONCEJO",
+      "fechaInicio": "27/10/2026",
+      "fechaFin": "03/12/2026",
+      "diasAtraso": 4
+    },
+    {
+      "n": 20,
+      "idIntervencion": "10702",
+      "tipoAlerta": "EN_EJECUCION_ATRASADA",
+      "estado": "EN EJECUCIÓN",
+      "tipo": "URGENTE ATENCIÓN",
+      "departamento": "CAJAMARCA",
+      "deptoLabel": "Cajamarca",
+      "regionId": "cajamarca",
+      "provincia": "San Ignacio",
+      "distrito": "Chirinos",
+      "sector": "Caserio La Palma Y Sectores",
+      "ficha": "N°082-2025-MTVU-AMZ",
+      "descripcion": "“MEJORAMIENTO Y RECUPERACION DE LA TRANSITABILIDAD DE LAS VIAS DE ACCESO QUE UNE EL DISTRITO DE CHIRINOS, TRAMO: CASERIO LA PALMA Y SECTORES, DEL DISTRITO DE CHIRINOS, PROVINCIA DE SAN IGNACIO, DEPARTAMENTO DE CAJAMARCA”",
+      "marcoLegal": "ACUERDO DE CONCEJO N°039-2026-MDCH",
+      "fechaInicio": "11/11/2026",
+      "fechaFin": "03/12/2026",
+      "diasAtraso": 4
+    },
+    {
+      "n": 21,
       "idIntervencion": "10727",
       "tipoAlerta": "EN_EJECUCION_ATRASADA",
       "estado": "EN EJECUCIÓN",
@@ -425,45 +406,26 @@
       "diasAtraso": 3
     },
     {
-      "n": 23,
-      "idIntervencion": "10578",
-      "tipoAlerta": "PROGRAMADA_ATRASADA",
-      "estado": "PROGRAMADA DICIEMBRE",
-      "tipo": "EMERGENCIA",
-      "departamento": "PIURA",
-      "deptoLabel": "Piura",
-      "regionId": "piura",
-      "provincia": "Huancabamba",
-      "distrito": "Canchaque",
-      "sector": "Potreros",
-      "ficha": "FTI N° 156-2026-LD-E-PIU",
-      "descripcion": "LIMPIEZA, DESCOLMATACIÓN Y CONFORMACION DE DIQUE CON MATERIAL PROPIO DEL CAUCE DE LA QUEBRADA LOS POTREROS, SECTOR POTREROS, DISTRITO CANCHAQUE, PROVINCIA HUANCABAMBA, DEPARTAMENTO PIURA DS180-R",
-      "marcoLegal": "DECRETO SUPREMO N°149-2026-PCM",
-      "fechaInicio": "05/12/2026",
-      "fechaFin": "06/01/2027",
-      "diasAtraso": 2
-    },
-    {
-      "n": 24,
-      "idIntervencion": "9451",
+      "n": 22,
+      "idIntervencion": "10724",
       "tipoAlerta": "PROGRAMADA_ATRASADA",
       "estado": "PROGRAMADA DICIEMBRE",
       "tipo": "PREVENCIÓN",
-      "departamento": "PASCO",
-      "deptoLabel": "Pasco",
-      "regionId": "pasco",
-      "provincia": "Pasco",
-      "distrito": "Paucartambo",
-      "sector": "Zona Urbana",
-      "ficha": "017-2026-LD-P-JUN",
-      "descripcion": "LIMPIEZA, DESCOLMATACION, ENCAUZAMIENTO Y CONFORMACION DE DIQUES CON MATERIAL PROPIO EN EL RIO PAUCARTAMBO, DE LA PROG 0+000 A LA PROG. 0+700, AMBAS MARGENES, DISTRITO DE PAUCARTAMBO, PROVINCIA DE PASCO, DEPARTAMENTO PASCO-00",
-      "marcoLegal": "NO TIENE CONVENIO/PLIA",
+      "departamento": "JUNIN",
+      "deptoLabel": "Junin",
+      "regionId": "junin",
+      "provincia": "Huancayo",
+      "distrito": "Chilca",
+      "sector": "Río Ali",
+      "ficha": "082-2026-LD-P-JUN",
+      "descripcion": "LIMPIEZA, DESCOLMATACION Y ELIMINACIÓN DE MATERIAL DESCOLMATADO DEL CAUCE DEL RÍO ALI, DE LA PROG. 0+300 A LA PROG. 0+980, AMBAS MÁRGENES, EN LA ZONA URBANA DEL DISTRITO DE CHILCA, PROVINCIA DE HUANCAYO, REGION JUNIN",
+      "marcoLegal": "CONVENIO Nº021-2022-ADENDA 04",
       "fechaInicio": "05/12/2026",
-      "fechaFin": "18/12/2026",
+      "fechaFin": "19/12/2026",
       "diasAtraso": 2
     },
     {
-      "n": 25,
+      "n": 23,
       "idIntervencion": "10766",
       "tipoAlerta": "PROGRAMADA_ATRASADA",
       "estado": "PROGRAMADA DICIEMBRE",
@@ -482,22 +444,41 @@
       "diasAtraso": 2
     },
     {
-      "n": 26,
-      "idIntervencion": "10724",
+      "n": 24,
+      "idIntervencion": "10578",
+      "tipoAlerta": "PROGRAMADA_ATRASADA",
+      "estado": "PROGRAMADA DICIEMBRE",
+      "tipo": "EMERGENCIA",
+      "departamento": "PIURA",
+      "deptoLabel": "Piura",
+      "regionId": "piura",
+      "provincia": "Huancabamba",
+      "distrito": "Canchaque",
+      "sector": "Potreros",
+      "ficha": "FTI N° 156-2026-LD-E-PIU",
+      "descripcion": "LIMPIEZA, DESCOLMATACIÓN Y CONFORMACION DE DIQUE CON MATERIAL PROPIO DEL CAUCE DE LA QUEBRADA LOS POTREROS, SECTOR POTREROS, DISTRITO CANCHAQUE, PROVINCIA HUANCABAMBA, DEPARTAMENTO PIURA DS180-R",
+      "marcoLegal": "DECRETO SUPREMO N°149-2026-PCM",
+      "fechaInicio": "05/12/2026",
+      "fechaFin": "06/01/2027",
+      "diasAtraso": 2
+    },
+    {
+      "n": 25,
+      "idIntervencion": "9451",
       "tipoAlerta": "PROGRAMADA_ATRASADA",
       "estado": "PROGRAMADA DICIEMBRE",
       "tipo": "PREVENCIÓN",
-      "departamento": "JUNIN",
-      "deptoLabel": "Junin",
-      "regionId": "junin",
-      "provincia": "Huancayo",
-      "distrito": "Chilca",
-      "sector": "Río Ali",
-      "ficha": "082-2026-LD-P-JUN",
-      "descripcion": "LIMPIEZA, DESCOLMATACION Y ELIMINACIÓN DE MATERIAL DESCOLMATADO DEL CAUCE DEL RÍO ALI, DE LA PROG. 0+300 A LA PROG. 0+980, AMBAS MÁRGENES, EN LA ZONA URBANA DEL DISTRITO DE CHILCA, PROVINCIA DE HUANCAYO, REGION JUNIN",
-      "marcoLegal": "CONVENIO Nº021-2022-ADENDA 04",
+      "departamento": "PASCO",
+      "deptoLabel": "Pasco",
+      "regionId": "pasco",
+      "provincia": "Pasco",
+      "distrito": "Paucartambo",
+      "sector": "Zona Urbana",
+      "ficha": "017-2026-LD-P-JUN",
+      "descripcion": "LIMPIEZA, DESCOLMATACION, ENCAUZAMIENTO Y CONFORMACION DE DIQUES CON MATERIAL PROPIO EN EL RIO PAUCARTAMBO, DE LA PROG 0+000 A LA PROG. 0+700, AMBAS MARGENES, DISTRITO DE PAUCARTAMBO, PROVINCIA DE PASCO, DEPARTAMENTO PASCO-00",
+      "marcoLegal": "NO TIENE CONVENIO/PLIA",
       "fechaInicio": "05/12/2026",
-      "fechaFin": "19/12/2026",
+      "fechaFin": "18/12/2026",
       "diasAtraso": 2
     }
   ]

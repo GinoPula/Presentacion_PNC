@@ -3,9 +3,9 @@
 export default {
   ejecutadasPorTipo: [
     { tipo: 'Emergencia', cantidad: 6, m3: 23970.0, km: 1.93, poblacion: 2120, provincias: ['Abancay', 'Andahuaylas', 'Aymaraes'] },
-    { tipo: 'Prevención', cantidad: 16, m3: 109966.96, km: 19.39, poblacion: 9330, provincias: ['Abancay', 'Andahuaylas', 'Aymaraes'] },
+    { tipo: 'Prevención', cantidad: 17, m3: 124266.96, km: 21.27, poblacion: 9380, provincias: ['Abancay', 'Andahuaylas', 'Antabamba', 'Aymaraes'] },
   ],
-  ejecutadasTotal: { cantidad: 22, m3: 133936.96, m3AguaPotable: 0.0, km: 21.32, poblacion: 11450 },
+  ejecutadasTotal: { cantidad: 23, m3: 148236.96, m3AguaPotable: 0.0, km: 23.2, poblacion: 11500 },
 
   anioAnterior: '2025',
   ejecutadasPorTipoAnioAnterior: [
@@ -16,7 +16,6 @@ export default {
   ejecutadasTotalAnioAnterior: { cantidad: 26, m3: 240071.42, m3AguaPotable: 0.0, km: 18.12, poblacion: 17398 },
 
   enEjecucion: [
-    { provincia: 'Antabamba', distrito: 'Juan Espinoza Medrano', tipo: 'Prevención', descripcion: '" LIMPIEZA, DESCOLMATACIóN Y CONFORMACIóN DE BORDOS CON MATERIAL PROPIO, DEL CAUCE DEL RíO MOLLEBAMBA, SECTOR MOLLEBAMBA, DEL KM 0+00 AL KM 2+180 DEL DISTRITO DE JUAN ESPINOZA MEDRANO- PROV. ANTABAMBA-DEPARTAMENTO APURIMAC".                      ', inicio: '15/10/2026', fin: '24/11/2026', volAcum: 12700.0, kmAcum: 1.6, poblacion: 50, poblacionSinDuplicar: 50 },
     { provincia: 'Andahuaylas', distrito: 'San Jeronimo', tipo: 'Prevención', descripcion: 'LIMPIEZA Y DESCOLMATACIÓN DEL CAUCE DEL RIO CHUMBAO DEL KILOMETRO 0+000 AL KM 2+650 (PUENTE CCOYAHUACHO – PUENTE CATATAY) DISTRITO SAN JERÓNIMO, PROVINCIA DE ANDAHUAYLAS, DEPARTAMENTO APURÍMAC-00              ', inicio: '20/11/2026', fin: '10/12/2026', volAcum: 6300.0, kmAcum: 2.05, poblacion: 650, poblacionSinDuplicar: 650 },
     { provincia: 'Aymaraes', distrito: 'Capaya', tipo: 'Prevención', descripcion: '" ENCAUZAMIENTO Y REFORZAMIENTO DE DIQUES DEL CAUCE EN MARGEN IZQUIERDO Y DERECHO DEL RIO CHALHUANCA PROGRESIVA KM 0+000 A KM 0+350 EN EL SECTOR CHACAPUENTE, DISTRITO DE CAPAYA, PROVINCIA DE AYMARAES, REGIÓN APURIMAC"               ', inicio: '28/11/2026', fin: '20/12/2026', volAcum: 2900.0, kmAcum: 0.14, poblacion: 300, poblacionSinDuplicar: 300 },
   ],
