@@ -15901,8 +15901,8 @@ const mapaIntervenciones = {
     "fechaFin": "21/12/2026",
     "poblacion": 90,
     "poblacionSinDuplicar": 90,
-    "volumen": 5410,
-    "km": 0.359,
+    "volumen": 5550,
+    "km": 0.368,
     "enlace": null
   },
   {
@@ -15920,8 +15920,8 @@ const mapaIntervenciones = {
     "fechaFin": "15/12/2026",
     "poblacion": 670,
     "poblacionSinDuplicar": 670,
-    "volumen": 3986.5,
-    "km": 0.67,
+    "volumen": 670,
+    "km": 0.112,
     "enlace": null
   },
   {
@@ -17893,18 +17893,18 @@ const mapaIntervenciones = {
     "id": 10668,
     "lat": -3.877251,
     "lng": -73.356951,
-    "estado": "En ejecución",
+    "estado": "Ejecutada",
     "tipo": "Urgente atención",
     "provincia": "Maynas",
     "distrito": "San Juan Bautista",
     "sector": "Nueva Ciudad De Belen - Varillalito",
-    "descripcion": "ABASTECIMIENTO DE AGUA PARA CONSUMO HUMANO EN LA NUEVA CIUDAD DE BELÉN - VARILLALITO, DISTRITO DE SAN JUAN BAUTISTA, PROVINCIA DE MAYNAS, DEPARTAMENTO DE LORETO.   ",
+    "descripcion": "ABASTECIMIENTO DE AGUA PARA CONSUMO HUMANO EN LA NUEVA CIUDAD DE BELÉN - VARILLALITO, DISTRITO DE SAN JUAN BAUTISTA, PROVINCIA DE MAYNAS, DEPARTAMENTO DE LORETO.    ",
     "ficha": "028-2026-AA-U-LOR",
     "fechaInicio": "04/11/2026",
     "fechaFin": "03/12/2026",
     "poblacion": 1000,
     "poblacionSinDuplicar": 1000,
-    "volumen": 690,
+    "volumen": 720,
     "km": 0,
     "enlace": null
   },
