@@ -2,7 +2,7 @@
   "meta": {
     "fuente": "Consulta en vivo a MAIN (producción), periodo 2026",
     "fechaCorte": "07/12/2026",
-    "horaCorte": "09:03",
+    "horaCorte": "09:34",
     "filtros": {
       "tipo": "Emergencia y Prevención",
       "estado": "En ejecución",
@@ -121,8 +121,8 @@
       "tipo": "EMERGENCIA",
       "estado": "EN EJECUCIÓN",
       "descripcion": "“LIMPIEZA, DESCOLMATACIÓN Y REFORZAMIENTO DE MARGENES EROSIONADAS DEL RIO “CHINIAMA”, SECTOR “RIO SECO” DEL CENTRO POBLADO EL ARROZAL DEL DISTRITO DE MOTUPE, PROVINCIA DE LAMBAYEQUE, REGIÓN LAMBAYEQUE”",
-      "kmAcum": 0.845,
-      "volAcum": 8550.0,
+      "kmAcum": 1.04,
+      "volAcum": 12075.0,
       "pob": 593,
       "n": 8
     },
