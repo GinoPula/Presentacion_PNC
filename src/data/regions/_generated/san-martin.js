@@ -4,9 +4,9 @@ export default {
   ejecutadasPorTipo: [
     { tipo: 'Emergencia', cantidad: 4, m3: 14139.15, km: 7.17, poblacion: 1400, provincias: ['Moyobamba', 'Picota'] },
     { tipo: 'Prevención', cantidad: 2, m3: 5250.0, km: 0.55, poblacion: 900, provincias: ['Picota'] },
-    { tipo: 'Urgente atención', cantidad: 17, m3: 28119.6, km: 24.83, poblacion: 13000, provincias: ['Bellavista', 'Lamas', 'Moyobamba', 'Rioja', 'San Martin'] },
+    { tipo: 'Urgente atención', cantidad: 18, m3: 29439.6, km: 27.03, poblacion: 13700, provincias: ['Bellavista', 'Lamas', 'Moyobamba', 'Rioja', 'San Martin'] },
   ],
-  ejecutadasTotal: { cantidad: 23, m3: 47508.75, m3AguaPotable: 8595.0, km: 32.54, poblacion: 15300 },
+  ejecutadasTotal: { cantidad: 24, m3: 48828.75, m3AguaPotable: 8595.0, km: 34.74, poblacion: 16000 },
 
   anioAnterior: '2025',
   ejecutadasPorTipoAnioAnterior: [
@@ -17,7 +17,6 @@ export default {
   ejecutadasTotalAnioAnterior: { cantidad: 35, m3: 64710.24, m3AguaPotable: 10890.0, km: 35.22, poblacion: 19836 },
 
   enEjecucion: [
-    { provincia: 'Moyobamba', distrito: 'Soritor', tipo: 'Urgente atención', descripcion: ' MEJORAMIENTO DE LA TRANSITABILIDAD DE LA VÍA DE ACCESO AL CASERÍO LUZ DEL ORIENTE, DISTRITO DE SORITOR, PROVINCIA DE MOYOBAMBA, REGIÓN SAN MARTIN        ', inicio: '27/10/2026', fin: '03/12/2026', volAcum: 1320.0, kmAcum: 2.2, poblacion: 700, poblacionSinDuplicar: 700 },
   ],
 
   programadasCols: ['provincia', 'distrito'],

@@ -3,9 +3,9 @@
 export default {
   ejecutadasPorTipo: [
     { tipo: 'Emergencia', cantidad: 14, m3: 110585.0, km: 11.65, poblacion: 5664, provincias: ['Anta', 'Calca', 'Canchis', 'Cusco', 'La Convencion', 'Quispicanchi'] },
-    { tipo: 'Prevención', cantidad: 16, m3: 154899.0, km: 8.85, poblacion: 4014, provincias: ['Anta', 'Calca', 'Canas', 'La Convencion', 'Quispicanchi'] },
+    { tipo: 'Prevención', cantidad: 17, m3: 166319.0, km: 9.2, poblacion: 4134, provincias: ['Anta', 'Calca', 'Canas', 'Canchis', 'La Convencion', 'Quispicanchi'] },
   ],
-  ejecutadasTotal: { cantidad: 30, m3: 265484.0, m3AguaPotable: 0.0, km: 20.49, poblacion: 9678 },
+  ejecutadasTotal: { cantidad: 31, m3: 276904.0, m3AguaPotable: 0.0, km: 20.84, poblacion: 9798 },
 
   anioAnterior: '2025',
   ejecutadasPorTipoAnioAnterior: [
@@ -16,7 +16,7 @@ export default {
   ejecutadasTotalAnioAnterior: { cantidad: 42, m3: 333821.0, m3AguaPotable: 0.0, km: 17.96, poblacion: 14146 },
 
   enEjecucion: [
-    { provincia: 'Quispicanchi', distrito: 'Urcos', tipo: 'Prevención', descripcion: 'LIMPIEZA, DESCOLMATACIÓN DE CAUCE DEL RIO VILCANOTA Y CONFORMACIÓN DE DIQUE CON MATERIAL PROPIO, EN EL SECTOR BARRIO MOLLEBAMBA BAJO, DE LA PROGRESIVA 0+000 KM A LA PROGRESIVA 0+450 KM, DISTRITO DE URCOS, PROVINCIA DE QUISPICANCHI, REGION CUSCO   ', inicio: '26/11/2026', fin: '15/12/2026', volAcum: 0.0, kmAcum: 0.0, poblacion: 485, poblacionSinDuplicar: 485 },
+    { provincia: 'Quispicanchi', distrito: 'Urcos', tipo: 'Prevención', descripcion: 'LIMPIEZA, DESCOLMATACIÓN DE CAUCE DEL RIO VILCANOTA Y CONFORMACIÓN DE DIQUE CON MATERIAL PROPIO, EN EL SECTOR BARRIO MOLLEBAMBA BAJO, DE LA PROGRESIVA 0+000 KM A LA PROGRESIVA 0+450 KM, DISTRITO DE URCOS, PROVINCIA DE QUISPICANCHI, REGION CUSCO   ', inicio: '26/11/2026', fin: '15/12/2026', volAcum: 8680.0, kmAcum: 0.23, poblacion: 485, poblacionSinDuplicar: 485 },
     { provincia: 'Quispicanchi', distrito: 'Ocongate', tipo: 'Prevención', descripcion: 'LIMPIEZA Y DESCOLMATACIÓN DEL RÍO USPHAQAQA,  EN EL SECTOR C. P.  LULLUCHA Y PALCCA, DESDE LA PROGRESIVA KM 0+000 HASTA LA PROGRESIVA KM 1+100, DISTRITO DE OCONGATE, PROVINCIA DE QUISPICANCHI, REGIÓN CUSCO      ', inicio: '30/11/2026', fin: '21/12/2026', volAcum: 0.0, kmAcum: 0.0, poblacion: 90, poblacionSinDuplicar: 90 },
     { provincia: 'Quispicanchi', distrito: 'Urcos', tipo: 'Prevención', descripcion: ' LIMPIEZA, DESCOLMATACIÓN DE CAUCE DE LA QUEBRADA CANCHAURAN, EN EL BARRIO CENTENARIO, DE LA PROGRESIVA 0+000 KM A LA PROGRESIVA 0+670 KM, DISTRITO DE URCOS, PROVINCIA DE QUISPICANCHI, REGION CUSCO', inicio: '02/12/2026', fin: '15/12/2026', volAcum: 0.0, kmAcum: 0.0, poblacion: 670, poblacionSinDuplicar: 670 },
     { provincia: 'La Convencion', distrito: 'Kimbiri', tipo: 'Emergencia', descripcion: ' LIMPIEZA Y REMOCIÓN DE ESCOMBROS EN LA COMUNIDAD NATIVA POMORENI, AFECTADA POR EL DESBORDE DEL RÍO KIMBIRI ALTO, DESDE LA PROGRESIVA KM 0+000 HASTA LA PROGRESIVA KM 0+160, DISTRITO DE KIMBIRI, PROVINCIA DE LA CONVENCIÓN, REGIÓN CUSCO    ', inicio: '02/12/2026', fin: '15/12/2026', volAcum: 0.0, kmAcum: 0.0, poblacion: 78, poblacionSinDuplicar: 78 },
