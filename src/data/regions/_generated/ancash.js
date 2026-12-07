@@ -3,10 +3,10 @@
 export default {
   ejecutadasPorTipo: [
     { tipo: 'Emergencia', cantidad: 7, m3: 51780.85, km: 8.75, poblacion: 18930, provincias: ['Carlos Fermin Fitzcarrald', 'Huarmey', 'Santa'] },
-    { tipo: 'Prevención', cantidad: 63, m3: 249814.0, km: 26.71, poblacion: 66532, provincias: ['Bolognesi', 'Huaraz', 'Huarmey', 'Ocros', 'Recuay', 'Santa', 'Yungay'] },
+    { tipo: 'Prevención', cantidad: 64, m3: 251494.0, km: 26.85, poblacion: 66659, provincias: ['Bolognesi', 'Huaraz', 'Huarmey', 'Ocros', 'Recuay', 'Santa', 'Yungay'] },
     { tipo: 'Urgente atención', cantidad: 9, m3: 9448.0, km: 6.3, poblacion: 6071, provincias: ['Huaraz', 'Recuay'] },
   ],
-  ejecutadasTotal: { cantidad: 79, m3: 311042.85, m3AguaPotable: 570.0, km: 41.76, poblacion: 91533 },
+  ejecutadasTotal: { cantidad: 80, m3: 312722.85, m3AguaPotable: 570.0, km: 41.9, poblacion: 91660 },
 
   anioAnterior: '2025',
   ejecutadasPorTipoAnioAnterior: [
@@ -19,18 +19,16 @@ export default {
   enEjecucion: [
     { provincia: 'Santa', distrito: 'Chimbote', tipo: 'Emergencia', descripcion: ' LIMPIEZA Y DESCOLMATACION DE LA QUEBRADA CASCAJAL SECTOR TAMBO REAL, DISTRITO DE CHIMBOTE, PROVINCIA DE SANTA, DEPARTAMENTO ANCASH  DS180-P     ', inicio: '18/11/2026', fin: '15/12/2026', volAcum: 14388.4, kmAcum: 2.74, poblacion: 350, poblacionSinDuplicar: 350 },
     { provincia: 'Santa', distrito: 'Nuevo Chimbote', tipo: 'Prevención', descripcion: 'LIMPIEZA, DESCOLMATACIÓN Y REFORZAMIENTO DE DIQUE EN EL RÍO LACRAMARCA EN LA LOCALIDAD DE 3 DE OCTUBRE, DISTRITO DE NUEVO CHIMBOTE, PROVINCIA DE SANTA, DEPARTAMENTO DE ÁNCASH', inicio: '01/12/2026', fin: '03/01/2027', volAcum: 0.0, kmAcum: 0.0, poblacion: 2080, poblacionSinDuplicar: 2080 },
-    { provincia: 'Huaraz', distrito: 'Huaraz', tipo: 'Prevención', descripcion: ' LIMPIEZA, DESCOLMATACIÓN Y ELIMINACION DE MATERIAL DEL RIO SECO - SECTOR TACLLAN BAJO, DISTRITO DE HUARAZ, PROVINCIA HUARAZ, REGIÓN ANCASH', inicio: '01/12/2026', fin: '15/12/2026', volAcum: 600.0, kmAcum: 0.05, poblacion: 127, poblacionSinDuplicar: 127 },
+    { provincia: 'Huaraz', distrito: 'Huaraz', tipo: 'Prevención', descripcion: ' LIMPIEZA, DESCOLMATACIÓN Y CONFORMACIÓN DE TALUD EN LA MARGEN DERECHA DEL RÍO SANTA, SECTOR PREDIO DOS – QUECHCAP TRAMO III, DISTRITO DE HUARAZ, PROVINCIA HUARAZ, REGIÓN ANCASH    ', inicio: '04/12/2026', fin: '08/12/2026', volAcum: 0.0, kmAcum: 0.0, poblacion: 432, poblacionSinDuplicar: 432 },
   ],
 
   programadasCols: ['provincia', 'distrito'],
   programadas: [
-    { provincia: 'Huaraz', distrito: 'Huaraz', cantidad: 1, metaVol: 2400.0, metaKm: 0.12, poblacion: 432 },
     { provincia: 'Recuay', distrito: 'Pararin', cantidad: 1, metaVol: 4815.0, metaKm: 0.45, poblacion: 882 },
   ],
-  programadasTotal: { cantidad: 2, metaVol: 7215.0, metaKm: 0.57, poblacion: 1314 },
+  programadasTotal: { cantidad: 1, metaVol: 4815.0, metaKm: 0.45, poblacion: 882 },
 
   programadasDetalle: [
-    { provincia: 'Huaraz', distrito: 'Huaraz', sector: 'Quechcap', ficha: '141-2026-LDP-ANC', descripcion: ' LIMPIEZA, DESCOLMATACIÓN Y CONFORMACIÓN DE TALUD EN LA MARGEN DERECHA DEL RÍO SANTA, SECTOR PREDIO DOS – QUECHCAP TRAMO III, DISTRITO DE HUARAZ, PROVINCIA HUARAZ, REGIÓN ANCASH   ', fechaInicio: '04/12/2026', fechaFin: '08/12/2026', metaVol: 2400.0, metaKm: 0.12, poblacion: 432, poblacionSinDuplicar: 432 },
     { provincia: 'Recuay', distrito: 'Pararin', sector: 'Rinconada', ficha: '130-2026-LDP-ANC', descripcion: ' LIMPIEZA, DESCOLMATACION Y REFORZAMIENTO DE DIQUE DE LA QUEBRADA CORRALILLO - TRAMO I DEL CENTRO POBLADO DE RINCONADA, DISTRITO DE PARARIN, PROVINCIA DE RECUAY, DEPARTAMENTO DE ANCASH ', fechaInicio: '10/12/2026', fechaFin: '16/12/2026', metaVol: 4815.0, metaKm: 0.45, poblacion: 882, poblacionSinDuplicar: 882 },
   ],
 
