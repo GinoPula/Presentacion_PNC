@@ -21,18 +21,17 @@ export default {
     { provincia: 'San Ignacio', distrito: 'Chirinos', tipo: 'Urgente atención', descripcion: ' “REMOCION, LIMPIEZA DE ESCOMBROS Y RECUPERACION DE LA TRANSITABILIDAD DE LA VIA DE ACCESO QUE UNE EL CASERIO YUCARICA – SECTOR EL CHOLOQUE, DEL DISTRITO DE CHIRINOS, PROVINCIA DE SAN IGNACIO, REGIÓN CAJAMARCA” ', inicio: '20/11/2026', fin: '04/12/2026', volAcum: 0.0, kmAcum: 0.0, poblacion: 72, poblacionSinDuplicar: 72 },
     { provincia: 'Cutervo', distrito: 'La Ramada', tipo: 'Urgente atención', descripcion: ' “MEJORAMIENTO DE LA TRANSITABILIDAD DE LA VIA: LOS PUENTES SINSHAHUAL, DISTRITO DE LA RAMADA, PROVINCIA DE CUTERVO, DEPARTAMENTO CAJAMARCA”  ', inicio: '30/11/2026', fin: '19/12/2026', volAcum: 0.0, kmAcum: 0.0, poblacion: 233, poblacionSinDuplicar: 233 },
     { provincia: 'San Ignacio', distrito: 'Chirinos', tipo: 'Urgente atención', descripcion: ' “MEJORAMIENTO Y RECUPERACION DE LA TRANSITABILIDAD DE LAS VIAS DE ACCESO QUE UNE EL DISTRITO DE CHIRINOS, TRAMO: CENTRO POBLADO LAS PIRIAS-SECTOR VISTA HERMOSA, DEL DISTRITO DE CHIRINOS, PROVINCIA DE SAN IGNACIO, DEPARTAMENTO DE CAJAMARCA” ', inicio: '04/12/2026', fin: '15/12/2026', volAcum: 0.0, kmAcum: 0.0, poblacion: 677, poblacionSinDuplicar: 677 },
+    { provincia: 'Cajamarca', distrito: 'Los Baños Del Inca', tipo: 'Prevención', descripcion: '“LIMPIEZA, DESCOLMATACIÓN Y CONFORMACIÓN DE DIQUE EN EL RIO CHONTA, DESDE LA PROG. KM 00+000 HASTA LA PROG. KM 01+140, EN EL SECTOR LAS CASITAS, DISTRITO DE LOS BAÑOS DEL INCA, PROVINCIA DE CAJAMARCA, DEPARTAMENTO DE CAJAMARCA”. ', inicio: '07/12/2026', fin: '21/12/2026', volAcum: 0.0, kmAcum: 0.0, poblacion: 2800, poblacionSinDuplicar: 2800 },
   ],
 
   programadasCols: ['provincia', 'distrito'],
   programadas: [
     { provincia: 'Cajabamba', distrito: 'Condebamba', cantidad: 1, metaVol: 15500.0, metaKm: 1.24, poblacion: 240 },
-    { provincia: 'Cajamarca', distrito: 'Los Baños Del Inca', cantidad: 1, metaVol: 12523.5, metaKm: 1.14, poblacion: 2800 },
   ],
-  programadasTotal: { cantidad: 2, metaVol: 28023.5, metaKm: 2.38, poblacion: 3040 },
+  programadasTotal: { cantidad: 1, metaVol: 15500.0, metaKm: 1.24, poblacion: 240 },
 
   programadasDetalle: [
     { provincia: 'Cajabamba', distrito: 'Condebamba', sector: 'La Merced Y El Porvenir', ficha: 'FTI N° 002-2026-LD-P-CAJ', descripcion: '“CONFORMACIÓN Y REFORZAMIENTO DE DIQUE EN EL MARGEN DERECHO DEL RÍO CONDEBAMBA, DESDE LA PROG. KM 00+000 HASTA LA PROG. KM 01+240, EN LOS SECTORES LA MERCED Y EL PORVENIR, C.P. DE MALCAS, DISTRITO DE CONDEBAMBA, PROVINCIA DE CAJABAMBA, DEPARTAMENTO DE CAJAMARCA”.-00 \n(INTERVENCIÓN EJECUTADA EN EL 2025/SUJETO A INSPECCIÓN CON MD. DE CONDEBAMBA).            ', fechaInicio: '01/12/2026', fechaFin: '15/12/2026', metaVol: 15500.0, metaKm: 1.24, poblacion: 240, poblacionSinDuplicar: 240 },
-    { provincia: 'Cajamarca', distrito: 'Los Baños Del Inca', sector: 'Los Baños Del Inca', ficha: 'FTI N° 026-2026-LD-PI-CAJ', descripcion: '“LIMPIEZA, DESCOLMATACIÓN Y CONFORMACIÓN DE DIQUE EN EL RIO CHONTA, DESDE LA PROG. KM 00+000 HASTA LA PROG. KM 01+140, EN EL SECTOR LAS CASITAS, DISTRITO DE LOS BAÑOS DEL INCA, PROVINCIA DE CAJAMARCA, DEPARTAMENTO DE CAJAMARCA”.', fechaInicio: '07/12/2026', fechaFin: '21/12/2026', metaVol: 12523.5, metaKm: 1.14, poblacion: 2800, poblacionSinDuplicar: 2800 },
   ],
 
   puntosCriticos: [

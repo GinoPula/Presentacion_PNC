@@ -2,7 +2,7 @@
   "meta": {
     "fuente": "Consulta en vivo a MAIN (producción), periodo 2026",
     "fechaCorte": "07/12/2026",
-    "horaCorte": "17:11",
+    "horaCorte": "17:42",
     "filtros": {
       "tipo": "Emergencia y Prevención",
       "estado": "En ejecución",
@@ -202,8 +202,8 @@
       "tipo": "PREVENCIÓN",
       "estado": "EN EJECUCIÓN",
       "descripcion": "LIMPIEZA, DESCOLMATACIÓN Y CONFORMACIÓN DE TALUD EN LA MARGEN DERECHA DEL RÍO SANTA, SECTOR PREDIO DOS – QUECHCAP TRAMO III, DISTRITO DE HUARAZ, PROVINCIA HUARAZ, REGIÓN ANCASH",
-      "kmAcum": 0.0,
-      "volAcum": 0.0,
+      "kmAcum": 0.03,
+      "volAcum": 600.0,
       "pob": 432,
       "n": 14
     },

@@ -5999,8 +5999,8 @@ const mapaIntervenciones = {
     "fechaFin": "08/12/2026",
     "poblacion": 432,
     "poblacionSinDuplicar": 432,
-    "volumen": 2400,
-    "km": 0.12,
+    "volumen": 600,
+    "km": 0.03,
     "enlace": null
   }
 ],
@@ -13736,25 +13736,6 @@ const mapaIntervenciones = {
     "enlace": "https://drive.google.com/file/d/1sB9RJSg-9SI1P8Dz7gKHkdLxk-ooFiNb/view?usp=drive_link"
   },
   {
-    "id": 9665,
-    "lat": -7.229149,
-    "lng": -78.423568,
-    "estado": "Ejecutada",
-    "tipo": "Prevención",
-    "provincia": "Cajamarca",
-    "distrito": "Jesus",
-    "sector": "Yanamanguito",
-    "descripcion": "“LIMPIEZA, DESCOLMATACIÓN Y ENCAUZAMIENTO DE LA QUEBRADA ANDADEN, DESDE LA PROG. KM 00+000 HASTA LA PROG. KM 00+500, EN EL CASERÍO YANAMANGUITO, DISTRITO DE JESÚS, PROVINCIA DE CAJAMARCA, DEPARTAMENTO DE CAJAMARCA”.        ",
-    "ficha": "FTI N° 020-2026-LD-PI-CAJ",
-    "fechaInicio": "06/03/2026",
-    "fechaFin": "16/03/2026",
-    "poblacion": 80,
-    "poblacionSinDuplicar": 80,
-    "volumen": 4500,
-    "km": 0.5,
-    "enlace": "https://drive.google.com/file/d/1_dpGw-Wc3pFgWP3oQkiyiXWvuiPICAR5/view?usp=drive_link"
-  },
-  {
     "id": 9968,
     "lat": -6.505026,
     "lng": -78.292252,
@@ -13772,6 +13753,25 @@ const mapaIntervenciones = {
     "volumen": 2850.5,
     "km": 9.1,
     "enlace": null
+  },
+  {
+    "id": 9665,
+    "lat": -7.229149,
+    "lng": -78.423568,
+    "estado": "Ejecutada",
+    "tipo": "Prevención",
+    "provincia": "Cajamarca",
+    "distrito": "Jesus",
+    "sector": "Yanamanguito",
+    "descripcion": "“LIMPIEZA, DESCOLMATACIÓN Y ENCAUZAMIENTO DE LA QUEBRADA ANDADEN, DESDE LA PROG. KM 00+000 HASTA LA PROG. KM 00+500, EN EL CASERÍO YANAMANGUITO, DISTRITO DE JESÚS, PROVINCIA DE CAJAMARCA, DEPARTAMENTO DE CAJAMARCA”.        ",
+    "ficha": "FTI N° 020-2026-LD-PI-CAJ",
+    "fechaInicio": "06/03/2026",
+    "fechaFin": "16/03/2026",
+    "poblacion": 80,
+    "poblacionSinDuplicar": 80,
+    "volumen": 4500,
+    "km": 0.5,
+    "enlace": "https://drive.google.com/file/d/1_dpGw-Wc3pFgWP3oQkiyiXWvuiPICAR5/view?usp=drive_link"
   },
   {
     "id": 9967,
@@ -13850,25 +13850,6 @@ const mapaIntervenciones = {
     "enlace": "https://drive.google.com/file/d/1Le_7RIHr7ItaeTz3DCtuK3JsX3Ai4dsa/view?usp=drive_link"
   },
   {
-    "id": 10001,
-    "lat": -5.327405,
-    "lng": -78.93903,
-    "estado": "Ejecutada",
-    "tipo": "Urgente atención",
-    "provincia": "San Ignacio",
-    "distrito": "Chirinos",
-    "sector": "Caseríos El Limon, Pacasmayo Y Pueblo Libre.",
-    "descripcion": " “REMOCION, LIMPIEZA DE ESCOMBROS QUE IRRUMPEN LA TRANSITABILIDAD DE VÍAS EN EL CASERÍO EL LIMON, CASERÍO PACASMAYO, CASERÍO PUEBLO LIBRE DEL DISTRITO DE CHIRINOS, PROVINCIA DE SAN IGNACIO, REGIÓN CAJAMARCA”         ",
-    "ficha": "N°029-2026-RLEU-AMZ",
-    "fechaInicio": "16/03/2026",
-    "fechaFin": "22/04/2026",
-    "poblacion": 498,
-    "poblacionSinDuplicar": 498,
-    "volumen": 1995,
-    "km": 0,
-    "enlace": "https://drive.google.com/file/d/1X6XuvJKPzFMyL-7NHxZyTPTHOV_pIDvL/view?usp=drive_link"
-  },
-  {
     "id": 10044,
     "lat": -6.177059,
     "lng": -78.919664,
@@ -13886,6 +13867,25 @@ const mapaIntervenciones = {
     "volumen": 3855,
     "km": 4.53,
     "enlace": "https://drive.google.com/file/d/18-4_m7lxR7BLEQBqMkBn6Kz6tydOKLkk/view?usp=drive_link"
+  },
+  {
+    "id": 10001,
+    "lat": -5.327405,
+    "lng": -78.93903,
+    "estado": "Ejecutada",
+    "tipo": "Urgente atención",
+    "provincia": "San Ignacio",
+    "distrito": "Chirinos",
+    "sector": "Caseríos El Limon, Pacasmayo Y Pueblo Libre.",
+    "descripcion": " “REMOCION, LIMPIEZA DE ESCOMBROS QUE IRRUMPEN LA TRANSITABILIDAD DE VÍAS EN EL CASERÍO EL LIMON, CASERÍO PACASMAYO, CASERÍO PUEBLO LIBRE DEL DISTRITO DE CHIRINOS, PROVINCIA DE SAN IGNACIO, REGIÓN CAJAMARCA”         ",
+    "ficha": "N°029-2026-RLEU-AMZ",
+    "fechaInicio": "16/03/2026",
+    "fechaFin": "22/04/2026",
+    "poblacion": 498,
+    "poblacionSinDuplicar": 498,
+    "volumen": 1995,
+    "km": 0,
+    "enlace": "https://drive.google.com/file/d/1X6XuvJKPzFMyL-7NHxZyTPTHOV_pIDvL/view?usp=drive_link"
   },
   {
     "id": 9664,
@@ -13907,25 +13907,6 @@ const mapaIntervenciones = {
     "enlace": "https://drive.google.com/file/d/1KM3fvSxJKHkHmZYGBTXvzZ-p8eprvg3z/view?usp=drive_link"
   },
   {
-    "id": 8859,
-    "lat": -5.691199,
-    "lng": -78.774925,
-    "estado": "Ejecutada",
-    "tipo": "Urgente atención",
-    "provincia": "Jaen",
-    "distrito": "Jaen",
-    "sector": "El Pongo, Fila Alta, Chamaya, Molino  Chamaya, Palo Blanco, La Pushura,  San Agustin",
-    "descripcion": "“ABASTECIMIENTO Y DISTRIBUCION DE AGUA PARA CONSUMO HUMANO EN LOS SECTORES EL PONGO, FILA ALTA, CHAMAYA, MOLINO CHAMAYA, PALO BLANCO, LA PUSHURA, SAN AGUSTIN ETAPA II DEL DISTRITO DE JAEN, PROVINCIA JAEN, REGION CAJAMARCA”       ",
-    "ficha": "N°003-2026-AAU-AMZ",
-    "fechaInicio": "19/03/2026",
-    "fechaFin": "09/05/2026",
-    "poblacion": 375,
-    "poblacionSinDuplicar": 375,
-    "volumen": 660,
-    "km": 0,
-    "enlace": "https://drive.google.com/file/d/19HdTrLW2jBs2XgZ5Jxy8UYBrhNxsv-mB/view?usp=drive_link"
-  },
-  {
     "id": 10033,
     "lat": -7.343699,
     "lng": -78.470842,
@@ -13943,6 +13924,25 @@ const mapaIntervenciones = {
     "volumen": 2170,
     "km": 2,
     "enlace": "https://drive.google.com/file/d/1V0Rhq6Rk5XkIiOGlFSYICOdD-wBs4A2u/view?usp=drive_link"
+  },
+  {
+    "id": 8859,
+    "lat": -5.691199,
+    "lng": -78.774925,
+    "estado": "Ejecutada",
+    "tipo": "Urgente atención",
+    "provincia": "Jaen",
+    "distrito": "Jaen",
+    "sector": "El Pongo, Fila Alta, Chamaya, Molino  Chamaya, Palo Blanco, La Pushura,  San Agustin",
+    "descripcion": "“ABASTECIMIENTO Y DISTRIBUCION DE AGUA PARA CONSUMO HUMANO EN LOS SECTORES EL PONGO, FILA ALTA, CHAMAYA, MOLINO CHAMAYA, PALO BLANCO, LA PUSHURA, SAN AGUSTIN ETAPA II DEL DISTRITO DE JAEN, PROVINCIA JAEN, REGION CAJAMARCA”       ",
+    "ficha": "N°003-2026-AAU-AMZ",
+    "fechaInicio": "19/03/2026",
+    "fechaFin": "09/05/2026",
+    "poblacion": 375,
+    "poblacionSinDuplicar": 375,
+    "volumen": 660,
+    "km": 0,
+    "enlace": "https://drive.google.com/file/d/19HdTrLW2jBs2XgZ5Jxy8UYBrhNxsv-mB/view?usp=drive_link"
   },
   {
     "id": 10039,
@@ -14667,25 +14667,6 @@ const mapaIntervenciones = {
     "enlace": null
   },
   {
-    "id": 10410,
-    "lat": null,
-    "lng": null,
-    "estado": "Ejecutada",
-    "tipo": "Urgente atención",
-    "provincia": "San Ignacio",
-    "distrito": "La Coipa",
-    "sector": "Coipa-Barro Negro",
-    "descripcion": " “MEJORAMIENTO Y RECUPERACION DE LA TRANSITABILIDAD DE VIAS QUE UNEN EL DISTRITO DE LA COIPA CON CENTRO POBLADO BARRO NEGRO, DISTRITO DE LA COIPA, PROVINCIA DE SAN IGNACIO, REGION CAJAMARCA”   ",
-    "ficha": "N°059-2026-MTVU-AMZ",
-    "fechaInicio": "05/08/2026",
-    "fechaFin": "20/08/2026",
-    "poblacion": 280,
-    "poblacionSinDuplicar": 280,
-    "volumen": 465,
-    "km": 1.275,
-    "enlace": null
-  },
-  {
     "id": 9662,
     "lat": -7.236923,
     "lng": -78.412845,
@@ -14702,6 +14683,25 @@ const mapaIntervenciones = {
     "poblacionSinDuplicar": 625,
     "volumen": 2845.5,
     "km": 0.8,
+    "enlace": null
+  },
+  {
+    "id": 10410,
+    "lat": null,
+    "lng": null,
+    "estado": "Ejecutada",
+    "tipo": "Urgente atención",
+    "provincia": "San Ignacio",
+    "distrito": "La Coipa",
+    "sector": "Coipa-Barro Negro",
+    "descripcion": " “MEJORAMIENTO Y RECUPERACION DE LA TRANSITABILIDAD DE VIAS QUE UNEN EL DISTRITO DE LA COIPA CON CENTRO POBLADO BARRO NEGRO, DISTRITO DE LA COIPA, PROVINCIA DE SAN IGNACIO, REGION CAJAMARCA”   ",
+    "ficha": "N°059-2026-MTVU-AMZ",
+    "fechaInicio": "05/08/2026",
+    "fechaFin": "20/08/2026",
+    "poblacion": 280,
+    "poblacionSinDuplicar": 280,
+    "volumen": 465,
+    "km": 1.275,
     "enlace": null
   },
   {
@@ -14762,25 +14762,6 @@ const mapaIntervenciones = {
     "enlace": null
   },
   {
-    "id": 10465,
-    "lat": -6.216043,
-    "lng": -78.735235,
-    "estado": "Ejecutada",
-    "tipo": "Urgente atención",
-    "provincia": "Cutervo",
-    "distrito": "San Andres De Cutervo",
-    "sector": "C.P. Pajonal Y Cp. Chorro Blanco",
-    "descripcion": " “MEJORAMIENTO Y RECUPERACION DE LA TRANSITABILIDAD DE VIAS Y ACCESO DE LOS C.P. PAJONAL Y CP. CHORRO BLANCO, DEL DISTRITO DE SAN ANDRES PROVINCIA DE CUTERVO, DEPARTAMENTO DE CAJAMRCA”   ",
-    "ficha": "N°064-2026-MTVU-AMZ",
-    "fechaInicio": "27/08/2026",
-    "fechaFin": "04/10/2026",
-    "poblacion": 426,
-    "poblacionSinDuplicar": 426,
-    "volumen": 630,
-    "km": 0.63,
-    "enlace": null
-  },
-  {
     "id": 10156,
     "lat": -7.238658,
     "lng": -78.415921,
@@ -14797,6 +14778,25 @@ const mapaIntervenciones = {
     "poblacionSinDuplicar": 750,
     "volumen": 3960,
     "km": 0.4,
+    "enlace": null
+  },
+  {
+    "id": 10465,
+    "lat": -6.216043,
+    "lng": -78.735235,
+    "estado": "Ejecutada",
+    "tipo": "Urgente atención",
+    "provincia": "Cutervo",
+    "distrito": "San Andres De Cutervo",
+    "sector": "C.P. Pajonal Y Cp. Chorro Blanco",
+    "descripcion": " “MEJORAMIENTO Y RECUPERACION DE LA TRANSITABILIDAD DE VIAS Y ACCESO DE LOS C.P. PAJONAL Y CP. CHORRO BLANCO, DEL DISTRITO DE SAN ANDRES PROVINCIA DE CUTERVO, DEPARTAMENTO DE CAJAMRCA”   ",
+    "ficha": "N°064-2026-MTVU-AMZ",
+    "fechaInicio": "27/08/2026",
+    "fechaFin": "04/10/2026",
+    "poblacion": 426,
+    "poblacionSinDuplicar": 426,
+    "volumen": 630,
+    "km": 0.63,
     "enlace": null
   },
   {
@@ -15272,6 +15272,25 @@ const mapaIntervenciones = {
     "poblacionSinDuplicar": 677,
     "volumen": 3312,
     "km": 2.76,
+    "enlace": null
+  },
+  {
+    "id": 9784,
+    "lat": -7.155145,
+    "lng": -78.465941,
+    "estado": "En ejecución",
+    "tipo": "Prevención",
+    "provincia": "Cajamarca",
+    "distrito": "Los Baños Del Inca",
+    "sector": "Los Baños Del Inca",
+    "descripcion": "“LIMPIEZA, DESCOLMATACIÓN Y CONFORMACIÓN DE DIQUE EN EL RIO CHONTA, DESDE LA PROG. KM 00+000 HASTA LA PROG. KM 01+140, EN EL SECTOR LAS CASITAS, DISTRITO DE LOS BAÑOS DEL INCA, PROVINCIA DE CAJAMARCA, DEPARTAMENTO DE CAJAMARCA”. ",
+    "ficha": "FTI N° 026-2026-LD-PI-CAJ",
+    "fechaInicio": "07/12/2026",
+    "fechaFin": "21/12/2026",
+    "poblacion": 2800,
+    "poblacionSinDuplicar": 2800,
+    "volumen": 12523.5,
+    "km": 1.14,
     "enlace": null
   }
 ],
@@ -15920,8 +15939,8 @@ const mapaIntervenciones = {
     "fechaFin": "15/12/2026",
     "poblacion": 670,
     "poblacionSinDuplicar": 670,
-    "volumen": 670,
-    "km": 0.112,
+    "volumen": 1590,
+    "km": 0.267,
     "enlace": null
   },
   {
@@ -17923,8 +17942,8 @@ const mapaIntervenciones = {
     "fechaFin": "15/12/2026",
     "poblacion": 4900,
     "poblacionSinDuplicar": 4900,
-    "volumen": 630,
-    "km": 0.45,
+    "volumen": 1134,
+    "km": 0.81,
     "enlace": null
   },
   {
