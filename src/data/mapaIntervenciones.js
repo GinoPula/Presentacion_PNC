@@ -5917,10 +5917,10 @@ const mapaIntervenciones = {
     "provincia": "Santa",
     "distrito": "Chimbote",
     "sector": "Tambo Real",
-    "descripcion": " LIMPIEZA Y DESCOLMATACION DE LA QUEBRADA CASCAJAL SECTOR TAMBO REAL, DISTRITO DE CHIMBOTE, PROVINCIA DE SANTA, DEPARTAMENTO ANCASH  DS180-P    ",
+    "descripcion": " LIMPIEZA Y DESCOLMATACION DE LA QUEBRADA CASCAJAL SECTOR TAMBO REAL, DISTRITO DE CHIMBOTE, PROVINCIA DE SANTA, DEPARTAMENTO ANCASH  DS180-P     ",
     "ficha": "118-2026-LDE-ANC",
     "fechaInicio": "18/11/2026",
-    "fechaFin": "05/12/2026",
+    "fechaFin": "15/12/2026",
     "poblacion": 350,
     "poblacionSinDuplicar": 350,
     "volumen": 14388.4,
@@ -5961,8 +5961,8 @@ const mapaIntervenciones = {
     "fechaFin": "15/12/2026",
     "poblacion": 127,
     "poblacionSinDuplicar": 127,
-    "volumen": 2280,
-    "km": 0.19,
+    "volumen": 600,
+    "km": 0.05,
     "enlace": null
   },
   {
@@ -8393,10 +8393,10 @@ const mapaIntervenciones = {
     "provincia": "Santiago De Chuco",
     "distrito": "Sitabamba",
     "sector": "Chagabara",
-    "descripcion": " LIMPIEZA, DESCOLMATACIÓN Y ELIMINACION DE MATERIAL EXCEDENTE DE LA QUEBRADA CHAGAVARA CHICA, SECTOR CHAGAVARA, DISTRITO DE SITABAMBA, PROVINCIA DE SANTIAGO DE CHUCO, DEPARTAMENTO DE LA LIBERTAD. DS180-P                ",
+    "descripcion": " LIMPIEZA, DESCOLMATACIÓN Y ELIMINACION DE MATERIAL EXCEDENTE DE LA QUEBRADA CHAGAVARA CHICA, SECTOR CHAGAVARA, DISTRITO DE SITABAMBA, PROVINCIA DE SANTIAGO DE CHUCO, DEPARTAMENTO DE LA LIBERTAD. DS180-P                 ",
     "ficha": "081-2026-LD-E-LIB",
     "fechaInicio": "24/11/2026",
-    "fechaFin": "05/12/2026",
+    "fechaFin": "02/12/2026",
     "poblacion": 80,
     "poblacionSinDuplicar": 80,
     "volumen": 110,
@@ -11671,8 +11671,8 @@ const mapaIntervenciones = {
     "fechaFin": "11/12/2026",
     "poblacion": 500,
     "poblacionSinDuplicar": 500,
-    "volumen": 11850,
-    "km": 0.46,
+    "volumen": 10040,
+    "km": 0.405,
     "enlace": null
   },
   {
@@ -12013,7 +12013,7 @@ const mapaIntervenciones = {
     "fechaFin": "09/12/2026",
     "poblacion": 525,
     "poblacionSinDuplicar": 525,
-    "volumen": 660,
+    "volumen": 690,
     "km": 0,
     "enlace": null
   },
@@ -12127,8 +12127,8 @@ const mapaIntervenciones = {
     "fechaFin": "07/12/2026",
     "poblacion": 1380,
     "poblacionSinDuplicar": 1380,
-    "volumen": 9477.04,
-    "km": 1.26,
+    "volumen": 11311.04,
+    "km": 1.6,
     "enlace": null
   },
   {
@@ -12146,8 +12146,8 @@ const mapaIntervenciones = {
     "fechaFin": "08/12/2026",
     "poblacion": 700,
     "poblacionSinDuplicar": 700,
-    "volumen": 7380,
-    "km": 0.225,
+    "volumen": 8850,
+    "km": 0.2,
     "enlace": null
   },
   {

@@ -2,7 +2,7 @@
   "meta": {
     "fuente": "Consulta en vivo a bd_geovivienda (pnc.tb_em_intervencion), periodo 2026",
     "fechaCorte": "07/12/2026",
-    "horaCorte": "14:09",
+    "horaCorte": "14:39",
     "generadoDesc": "ESTADO = \"EN EJECUCIÓN\" sobre el reporte nacional de intervenciones del MAIN, las 23 UBO/departamentos."
   },
   "items": [
@@ -58,7 +58,7 @@
       "marcoLegal": "DECRETO SUPREMO N°124-2026-PCM",
       "descripcion": "LIMPIEZA Y DESCOLMATACION DE LA QUEBRADA CASCAJAL SECTOR TAMBO REAL, DISTRITO DE CHIMBOTE, PROVINCIA DE SANTA, DEPARTAMENTO ANCASH DS180-P",
       "fechaInicio": "18/11/2026",
-      "fechaFin": "05/12/2026",
+      "fechaFin": "15/12/2026",
       "maquinaria": [
         "CAMIONETA ( EAJ-733)",
         "REMOLCADOR ( EAJ-560)",
@@ -636,7 +636,7 @@
       "marcoLegal": "D.S. N° 124-2026-PCM",
       "descripcion": "LIMPIEZA, DESCOLMATACIÓN Y ELIMINACION DE MATERIAL EXCEDENTE DE LA QUEBRADA CHAGAVARA CHICA, SECTOR CHAGAVARA, DISTRITO DE SITABAMBA, PROVINCIA DE SANTIAGO DE CHUCO, DEPARTAMENTO DE LA LIBERTAD. DS180-P",
       "fechaInicio": "24/11/2026",
-      "fechaFin": "05/12/2026",
+      "fechaFin": "02/12/2026",
       "maquinaria": [
         "RETROEXCAVADORA ( 286754)",
         "CAMION GRUA ( EGQ-986)",
