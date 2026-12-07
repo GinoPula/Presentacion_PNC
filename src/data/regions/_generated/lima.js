@@ -2,11 +2,11 @@
 // Este archivo se sobreescribe completo en cada corrida del pipeline de datos.
 export default {
   ejecutadasPorTipo: [
-    { tipo: 'Emergencia', cantidad: 9, m3: 51076.27, km: 1.88, poblacion: 19664, provincias: ['Cañete', 'Canta', 'Huarochiri', 'Lima'] },
+    { tipo: 'Emergencia', cantidad: 10, m3: 58580.27, km: 2.51, poblacion: 21664, provincias: ['Cañete', 'Canta', 'Huarochiri', 'Lima'] },
     { tipo: 'Prevención', cantidad: 89, m3: 703583.67, km: 25.44, poblacion: 2609626, provincias: ['Cañete', 'Canta', 'Huarochiri', 'Lima', 'Yauyos'] },
     { tipo: 'Urgente atención', cantidad: 9, m3: 19947.1, km: 16.37, poblacion: 18834, provincias: ['Canta', 'Lima', 'Yauyos'] },
   ],
-  ejecutadasTotal: { cantidad: 107, m3: 774607.04, m3AguaPotable: 0.0, km: 43.69, poblacion: 2648124 },
+  ejecutadasTotal: { cantidad: 108, m3: 782111.04, m3AguaPotable: 0.0, km: 44.32, poblacion: 2650124 },
 
   anioAnterior: '2025',
   ejecutadasPorTipoAnioAnterior: [
@@ -18,7 +18,6 @@ export default {
 
   enEjecucion: [
     { provincia: 'Lima', distrito: 'Cieneguilla', tipo: 'Prevención', descripcion: ' “LIMPIEZA, DESCOLMATACIÓN Y CONFORMACION DE DIQUE CON MATERIAL PROPIO EN AMBAS MÁRGENES DEL RÍO LURÍN DE LA PROGRESIVA 0+000 HASTA 0+404, SECTOR PUENTE MOLLE (RANCHITO), DISTRITO DE CIENEGUILLA, PROVINCIA LIMA – DEPARTAMENTO LIMA”   ', inicio: '11/11/2026', fin: '10/12/2026', volAcum: 9300.0, kmAcum: 0.31, poblacion: 400, poblacionSinDuplicar: 400 },
-    { provincia: 'Huarochiri', distrito: 'Santa Cruz De Cocachacra', tipo: 'Emergencia', descripcion: ' LIMPIEZA Y DESCOLMATACIÓN Y COMFORMACION DE DIQUE CON MATERIAL PROPIO EN EL CAUCE DE LA QUEBRADA GUAYABO, SECTOR CORCONA, DISTRITO DE SANTA CRUZ DE COCACHACRA, PROVINCIA DE HUAROCHIRI DEPARTAMENTO DE LIMA - DS180-R    ', inicio: '12/11/2026', fin: '12/12/2026', volAcum: 7504.0, kmAcum: 0.63, poblacion: 2000, poblacionSinDuplicar: 2000 },
     { provincia: 'Lima', distrito: 'Comas', tipo: 'Prevención', descripcion: ' “LIMPIEZA, DESCOLMATACIÓN Y CONFORMACIÓN DE DIQUE CON MATERIAL PROPIO EN EL CAUCE DEL RIO CHILLÓN, SECTOR MALECON CHILLÓN – BRISAS DEL CHILLÓN, DISTRITO DE COMAS PROVINCIA DE LIMA, DEPARTAMENTO DE LIMA”      ', inicio: '25/11/2026', fin: '09/12/2026', volAcum: 8088.0, kmAcum: 0.12, poblacion: 500, poblacionSinDuplicar: 500 },
     { provincia: 'Lima', distrito: 'Cieneguilla', tipo: 'Prevención', descripcion: ' “LIMPIEZA, DESCOLMATACIÓN Y CONFORMACION DE DIQUE CON MATERIAL PROPIO EN AMBAS MÁRGENES DEL RÍO LURÍN DE LA PROGRESIVA 0+404 HASTA 0+808, SECTOR PUENTE MOLLE (RANCHITO) TRAMO 2, DISTRITO DE CIENEGUILLA, PROVINCIA LIMA – DEPARTAMENTO LIMA”. ', inicio: '27/11/2026', fin: '11/12/2026', volAcum: 3132.0, kmAcum: 0.09, poblacion: 400, poblacionSinDuplicar: 400 },
     { provincia: 'Yauyos', distrito: 'Yauyos', tipo: 'Prevención', descripcion: 'LIMPIEZA, DESCOLMATACIÓN, ENCAUZAMIENTO Y CONFORMACIÓN DE DIQUES CON MATERIAL PROPIO EN AMBAS MÁRGENES DEL CAUCE DEL RÍO CAÑETE DESDE LA (PROGRESIVA 0+640 HASTA LA PROGRESIVA 0+750) KM, EN EL SECTOR CRÍTICO N°05: PUENTE AUCO, DISTRITO DE YAUYOS, PROVINCIA DE YAUYOS Y DEPARTAMENTO DE LIMA      ', inicio: '30/11/2026', fin: '10/12/2026', volAcum: 2044.5, kmAcum: 0.03, poblacion: null, poblacionSinDuplicar: null },
@@ -41,7 +40,7 @@ export default {
   puntosCriticos: [
     { provincia: 'Huarochiri', distrito: 'Huachupampa', sector: 'Pongo', fichaTecnica: '132-2026-LDE-LIM', descripcion: ' LIMPIEZA, DESCOLMATACIÓN Y CONFORMACIÓN DE DIQUE CON MATERIAL PROPIO EN AMBAS MARGENES DE LA QUEBRADA MAQUERHUA, SECTOR PONGO, DISTRITO DE HUACHUPAMPA, PROVINCIA DE HUAROCHIRI, DEPARTAMENTO DE LIMA - DS180-R   ', estado: 'Ejecutada', mes: '', metaKm: 0.43, metaVol: 9675.0, poblacion: 50 },
     { provincia: 'Huarochiri', distrito: 'Ricardo Palma', sector: 'Pascana Iii', fichaTecnica: '139-2026-LDE-LIM', descripcion: ' LIMPIEZA, DESCOLMATACIÓN Y CONFORMACIÓN DE DIQUE CON MATERIAL PROPIO EN LA QUEBRADA HUAYCO, SECTOR PASCANA III, DISTRITO DE RICARDO PALMA, PROVINCIA DE HUAROCHIRÍ, DEPARTAMENTO DE LIMA DS180-R   ', estado: 'Ejecutada', mes: '', metaKm: 0.49, metaVol: 10736.0, poblacion: 269 },
-    { provincia: 'Huarochiri', distrito: 'Santa Cruz De Cocachacra', sector: 'Corcona', fichaTecnica: '131-2026-LDE-LIM', descripcion: ' LIMPIEZA Y DESCOLMATACIÓN Y COMFORMACION DE DIQUE CON MATERIAL PROPIO EN EL CAUCE DE LA QUEBRADA GUAYABO, SECTOR CORCONA, DISTRITO DE SANTA CRUZ DE COCACHACRA, PROVINCIA DE HUAROCHIRI DEPARTAMENTO DE LIMA - DS180-R    ', estado: 'En ejecución', mes: '', metaKm: 0.5, metaVol: 25000.0, poblacion: 2000 },
+    { provincia: 'Huarochiri', distrito: 'Santa Cruz De Cocachacra', sector: 'Corcona', fichaTecnica: '131-2026-LDE-LIM', descripcion: ' LIMPIEZA Y DESCOLMATACIÓN Y COMFORMACION DE DIQUE CON MATERIAL PROPIO EN EL CAUCE DE LA QUEBRADA GUAYABO, SECTOR CORCONA, DISTRITO DE SANTA CRUZ DE COCACHACRA, PROVINCIA DE HUAROCHIRI DEPARTAMENTO DE LIMA - DS180-R     ', estado: 'Ejecutada', mes: '', metaKm: 0.5, metaVol: 25000.0, poblacion: 2000 },
   ],
 
   conveniosCount: 17,

@@ -2,11 +2,11 @@
 // Este archivo se sobreescribe completo en cada corrida del pipeline de datos.
 export default {
   ejecutadasPorTipo: [
-    { tipo: 'Emergencia', cantidad: 10, m3: 103948.75, km: 9.66, poblacion: 18546, provincias: ['Chiclayo', 'Lambayeque'] },
+    { tipo: 'Emergencia', cantidad: 11, m3: 116023.75, km: 10.7, poblacion: 19139, provincias: ['Chiclayo', 'Lambayeque'] },
     { tipo: 'Prevención', cantidad: 26, m3: 153226.35, km: 57.48, poblacion: 64810, provincias: ['Chiclayo', 'Ferreñafe', 'Lambayeque'] },
     { tipo: 'Urgente atención', cantidad: 7, m3: 6332.0, km: null, poblacion: 14931, provincias: ['Chiclayo', 'Lambayeque'] },
   ],
-  ejecutadasTotal: { cantidad: 43, m3: 263507.1, m3AguaPotable: 6332.0, km: 67.14, poblacion: 98287 },
+  ejecutadasTotal: { cantidad: 44, m3: 275582.1, m3AguaPotable: 6332.0, km: 68.18, poblacion: 98880 },
 
   anioAnterior: '2025',
   ejecutadasPorTipoAnioAnterior: [
@@ -19,22 +19,20 @@ export default {
   enEjecucion: [
     { provincia: 'Lambayeque', distrito: 'Olmos', tipo: 'Urgente atención', descripcion: 'ABASTECIMIENTO Y DISTRIBUCION DE AGUA POTABLE A DIFERENTES CASERIOS DEL DISTRITO DE OLMOS, PROVINCIA DE LAMBAYEQUE, REGION LAMBAYEQUE.     ', inicio: '16/10/2026', fin: '14/12/2026', volAcum: 382.0, kmAcum: 0.0, poblacion: 3350, poblacionSinDuplicar: 3350 },
     { provincia: 'Chiclayo', distrito: 'Lagunas', tipo: 'Urgente atención', descripcion: ' ABASTECIMIENTO DE AGUA POTABLE A DIFERENTES SECTORES DEL DISTRITO DE LAGUNAS, PROVINCIA DE CHICLAYO, REGION LAMBAYEQUE   ', inicio: '12/11/2026', fin: '29/12/2026', volAcum: 525.0, kmAcum: 0.0, poblacion: 1100, poblacionSinDuplicar: 1100 },
-    { provincia: 'Lambayeque', distrito: 'Motupe', tipo: 'Emergencia', descripcion: '“LIMPIEZA, DESCOLMATACIÓN Y REFORZAMIENTO DE MARGENES EROSIONADAS DEL RIO “CHINIAMA”, SECTOR “RIO SECO”  DEL CENTRO POBLADO EL ARROZAL DEL DISTRITO DE MOTUPE, PROVINCIA DE LAMBAYEQUE, REGIÓN LAMBAYEQUE”    ', inicio: '18/11/2026', fin: '05/12/2026', volAcum: 12075.0, kmAcum: 1.04, poblacion: 593, poblacionSinDuplicar: 593 },
-    { provincia: 'Chiclayo', distrito: 'La Victoria', tipo: 'Prevención', descripcion: '  LIMPIEZA Y DESCOLMATACION DE 3.22 KM DEL CANAL TOCNOPE, ENTRE LOS SECTORES CHACUPE Y URB SANTA ROSA, EN EL DISTRITO DE LA VICTORIA, PROVINCIA DE CHICLAYO, REGION LAMBAYEQUE -00          ', inicio: '21/11/2026', fin: '13/12/2026', volAcum: 1120.0, kmAcum: 0.82, poblacion: 7500, poblacionSinDuplicar: 7500 },
+    { provincia: 'Chiclayo', distrito: 'La Victoria', tipo: 'Prevención', descripcion: '  LIMPIEZA Y DESCOLMATACION DE 3.22 KM DEL CANAL TOCNOPE, ENTRE LOS SECTORES CHACUPE Y URB SANTA ROSA, EN EL DISTRITO DE LA VICTORIA, PROVINCIA DE CHICLAYO, REGION LAMBAYEQUE -00          ', inicio: '21/11/2026', fin: '13/12/2026', volAcum: 1750.0, kmAcum: 1.53, poblacion: 7500, poblacionSinDuplicar: 7500 },
     { provincia: 'Lambayeque', distrito: 'Olmos', tipo: 'Emergencia', descripcion: '“LIMPIEZA Y DESCOLMATACIÓN DE 0.50 KM DE LA QUEBRADA “GRANDE” EN EL CASERIO “NICHIPO” DEL DISTRITO DE OLMOS, PROVINCIA DE LAMBAYEQUE, REGIÓN LAMBAYEQUE”                  ', inicio: '04/12/2026', fin: '19/12/2026', volAcum: 0.0, kmAcum: 0.0, poblacion: 800, poblacionSinDuplicar: 800 },
+    { provincia: 'Chiclayo', distrito: 'Chiclayo', tipo: 'Prevención', descripcion: ' “LIMPIEZA Y DESCOLMATACIÓN DE 1.60 KM DEL CANAL “COIS” ENTRE LOS SECTORES PP. JJ. SANTO TORIBIO DE MOGROVEJO, URB. MIRAFLORES, ALOJAMIENTO DERRAMA MAGISTERIAL, URB. CIUDAD DE CHOFER Y PRADERAS DEL SOL, EN EL DISTRITO Y PROVINCIA DE CHICLAYO, REGIÓN LAMBAYEQUE”   ', inicio: '15/12/2026', fin: '22/12/2026', volAcum: 0.0, kmAcum: 0.0, poblacion: 13250, poblacionSinDuplicar: 13250 },
   ],
 
   programadasCols: ['provincia', 'distrito'],
   programadas: [
-    { provincia: 'Chiclayo', distrito: 'Chiclayo', cantidad: 1, metaVol: 8200.0, metaKm: 1.6, poblacion: 13250 },
     { provincia: 'Chiclayo', distrito: 'Pimentel', cantidad: 1, metaVol: 2078.45, metaKm: 7.2, poblacion: 0 },
     { provincia: 'Lambayeque', distrito: 'Olmos', cantidad: 1, metaVol: 7500.0, metaKm: 0.75, poblacion: 2000 },
   ],
-  programadasTotal: { cantidad: 3, metaVol: 17778.45, metaKm: 9.55, poblacion: 15250 },
+  programadasTotal: { cantidad: 2, metaVol: 9578.45, metaKm: 7.95, poblacion: 2000 },
 
   programadasDetalle: [
     { provincia: 'Lambayeque', distrito: 'Olmos', sector: 'Caserio Nichipo', ficha: '023-2026 -LD-E-LAM', descripcion: '“LIMPIEZA Y DESCOLMATACIÓN DE 0.75 KM DE LA QUEBRADA “PALO BLANCO” EN EL CASERIO “NICHIPO” DEL DISTRITO DE OLMOS, PROVINCIA DE LAMBAYEQUE, REGIÓN LAMBAYEQUE”         ', fechaInicio: '10/12/2026', fechaFin: '21/12/2026', metaVol: 7500.0, metaKm: 0.75, poblacion: 2000, poblacionSinDuplicar: 2000 },
-    { provincia: 'Chiclayo', distrito: 'Chiclayo', sector: 'Sectores Pp. Jj. Santo Toribio De Mogrovejo, Urb. Miraflores, Alojamiento Derrama Magisterial, Urb. Ciudad De Chofer Y Praderas Del Sol', ficha: '030-2026 -LD-P-LAM', descripcion: ' “LIMPIEZA Y DESCOLMATACIÓN DE 1.60 KM DEL CANAL “COIS” ENTRE LOS SECTORES PP. JJ. SANTO TORIBIO DE MOGROVEJO, URB. MIRAFLORES, ALOJAMIENTO DERRAMA MAGISTERIAL, URB. CIUDAD DE CHOFER Y PRADERAS DEL SOL, EN EL DISTRITO Y PROVINCIA DE CHICLAYO, REGIÓN LAMBAYEQUE”  ', fechaInicio: '15/12/2026', fechaFin: '22/12/2026', metaVol: 8200.0, metaKm: 1.6, poblacion: 13250, poblacionSinDuplicar: 13250 },
     { provincia: 'Chiclayo', distrito: 'Pimentel', sector: '', ficha: '063-2026 -LD-P-LAM', descripcion: ' “LIMPIEZA Y DESCOLMATACIÓN DEL CANAL  "ESCUTE” ENTRE LOS SECTORES PP. JJ. AMPLIACIÓN VICTOR RAÚL HAYA DE LA TORRE, URB. SANTA MARGARITA, CONDOMINIO VILLA CLUB PALMERAS, CONDOMINO NUESTRA SEÑORA DE LA PAZ, CONDOMINIO VILLA LOS SAUCES, URBANIZACIÓN EL SANTUARIO, URB. LOS TREBOLES, URB. LAS LOMAS DE PIMENTEL, LA GARITA I Y II, CONDOMINO LA JOYITA, LA JOYITA I Y II, CONDOMINIO ALAMEDA, CONDOMINO REAL, RESIDENCIAL LOMAS DE SAN AGUSTIN, URB. SOL DE PIMENTEL, EN EL DISTRITO DE PIMENTEL, PROVINCIA DE CHICLAYO, REGIÓN LAMBAYEQUE”     ', fechaInicio: '16/12/2026', fechaFin: '14/01/2027', metaVol: 2078.45, metaKm: 7.2, poblacion: null, poblacionSinDuplicar: null },
   ],
 
