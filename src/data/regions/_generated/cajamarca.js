@@ -3,10 +3,10 @@
 export default {
   ejecutadasPorTipo: [
     { tipo: 'Emergencia', cantidad: 4, m3: 29550.0, km: 1.85, poblacion: 1892, provincias: ['San Ignacio'] },
-    { tipo: 'Prevención', cantidad: 30, m3: 194883.05, km: 12.57, poblacion: 17605, provincias: ['Cajabamba', 'Cajamarca', 'Contumaza', 'San Marcos', 'San Miguel'] },
+    { tipo: 'Prevención', cantidad: 31, m3: 198887.05, km: 14.75, poblacion: 17845, provincias: ['Cajabamba', 'Cajamarca', 'Contumaza', 'San Marcos', 'San Miguel'] },
     { tipo: 'Urgente atención', cantidad: 57, m3: 245046.11, km: 195.22, poblacion: 64884, provincias: ['Cajamarca', 'Celendin', 'Contumaza', 'Cutervo', 'Jaen', 'San Ignacio'] },
   ],
-  ejecutadasTotal: { cantidad: 91, m3: 469479.16, m3AguaPotable: 3540.0, km: 209.63, poblacion: 84381 },
+  ejecutadasTotal: { cantidad: 92, m3: 473483.16, m3AguaPotable: 3540.0, km: 211.81, poblacion: 84621 },
 
   anioAnterior: '2025',
   ejecutadasPorTipoAnioAnterior: [
@@ -18,7 +18,6 @@ export default {
 
   enEjecucion: [
     { provincia: 'San Ignacio', distrito: 'Chirinos', tipo: 'Urgente atención', descripcion: ' “MEJORAMIENTO Y RECUPERACION DE LA TRANSITABILIDAD DE LAS VIAS DE ACCESO QUE UNE EL DISTRITO DE CHIRINOS, TRAMO: CASERIO LA PALMA Y SECTORES, DEL DISTRITO DE CHIRINOS, PROVINCIA DE SAN IGNACIO, DEPARTAMENTO DE CAJAMARCA”  ', inicio: '11/11/2026', fin: '03/12/2026', volAcum: 2175.0, kmAcum: 2.0, poblacion: 441, poblacionSinDuplicar: 441 },
-    { provincia: 'Cajamarca', distrito: 'Namora', tipo: 'Prevención', descripcion: '“LIMPIEZA, DESCOLMATACIÓN Y CONFORMACIÓN DE DIQUE EN LA QUEBRADA SARINMAYO, DESDE LA PROG. KM 00+000 HASTA LA PROG. KM 02+180, EN EL SECTOR ADACUCHO, DISTRITO DE NAMORA, PROVINCIA DE CAJAMARCA, DEPARTAMENTO DE CAJAMARCA”.   ', inicio: '16/11/2026', fin: '05/12/2026', volAcum: 2760.0, kmAcum: 1.5, poblacion: 240, poblacionSinDuplicar: 240 },
     { provincia: 'San Ignacio', distrito: 'Chirinos', tipo: 'Urgente atención', descripcion: ' “REMOCION, LIMPIEZA DE ESCOMBROS Y RECUPERACION DE LA TRANSITABILIDAD DE LA VIA DE ACCESO QUE UNE EL CASERIO YUCARICA – SECTOR EL CHOLOQUE, DEL DISTRITO DE CHIRINOS, PROVINCIA DE SAN IGNACIO, REGIÓN CAJAMARCA” ', inicio: '20/11/2026', fin: '04/12/2026', volAcum: 0.0, kmAcum: 0.0, poblacion: 72, poblacionSinDuplicar: 72 },
     { provincia: 'Cutervo', distrito: 'La Ramada', tipo: 'Urgente atención', descripcion: ' “MEJORAMIENTO DE LA TRANSITABILIDAD DE LA VIA: LOS PUENTES SINSHAHUAL, DISTRITO DE LA RAMADA, PROVINCIA DE CUTERVO, DEPARTAMENTO CAJAMARCA”  ', inicio: '30/11/2026', fin: '19/12/2026', volAcum: 0.0, kmAcum: 0.0, poblacion: 233, poblacionSinDuplicar: 233 },
   ],
