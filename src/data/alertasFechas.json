@@ -1,8 +1,8 @@
 {
   "meta": {
     "fuente": "Consulta en vivo a bd_geovivienda (pnc.tb_em_intervencion), periodo 2026",
-    "fechaCorte": "06/12/2026",
-    "horaCorte": "23:53",
+    "fechaCorte": "07/12/2026",
+    "horaCorte": "00:23",
     "generadoDesc": "PROGRAMADA con fecha_inicio vencida, o EN EJECUCIÓN con fecha_fin vencida, sin margen de días."
   },
   "items": [
@@ -23,29 +23,10 @@
       "marcoLegal": "ACUERDO DE CONCEJO N° 025-2026-MDC/A",
       "fechaInicio": "13/11/2026",
       "fechaFin": "19/11/2026",
-      "diasAtraso": 17
+      "diasAtraso": 18
     },
     {
       "n": 2,
-      "idIntervencion": "9441",
-      "tipoAlerta": "PROGRAMADA_ATRASADA",
-      "estado": "PROGRAMADA NOVIEMBRE",
-      "tipo": "URGENTE ATENCIÓN",
-      "departamento": "SAN MARTIN",
-      "deptoLabel": "San Martin",
-      "regionId": "san-martin",
-      "provincia": "Rioja",
-      "distrito": "Pardo Miguel",
-      "sector": "Centro, Los Angeles Y Miraflores",
-      "ficha": "009-2026-AA-U-SAM",
-      "descripcion": "ABASTECIMIENTO DE AGUA POTABLE PARA EL CONSUMO HUMANO EN EL SECTOR CENTRO, LOS ANGELES Y MIRAFLORES, DEL DISTRITO DE PARDO MIGUEL, PROVINCIA DE RIOJA, REGIÓN SAN MARTÍN",
-      "marcoLegal": "ACUERDO DE CONCEJO MUNICIPAL N°080-2025-CM/MDPM",
-      "fechaInicio": "24/11/2026",
-      "fechaFin": "23/12/2026",
-      "diasAtraso": 12
-    },
-    {
-      "n": 3,
       "idIntervencion": "9775",
       "tipoAlerta": "EN_EJECUCION_ATRASADA",
       "estado": "EN EJECUCIÓN",
@@ -61,7 +42,26 @@
       "marcoLegal": "CONVENIO Nº08-2026/ANA",
       "fechaInicio": "15/10/2026",
       "fechaFin": "24/11/2026",
-      "diasAtraso": 12
+      "diasAtraso": 13
+    },
+    {
+      "n": 3,
+      "idIntervencion": "9441",
+      "tipoAlerta": "PROGRAMADA_ATRASADA",
+      "estado": "PROGRAMADA NOVIEMBRE",
+      "tipo": "URGENTE ATENCIÓN",
+      "departamento": "SAN MARTIN",
+      "deptoLabel": "San Martin",
+      "regionId": "san-martin",
+      "provincia": "Rioja",
+      "distrito": "Pardo Miguel",
+      "sector": "Centro, Los Angeles Y Miraflores",
+      "ficha": "009-2026-AA-U-SAM",
+      "descripcion": "ABASTECIMIENTO DE AGUA POTABLE PARA EL CONSUMO HUMANO EN EL SECTOR CENTRO, LOS ANGELES Y MIRAFLORES, DEL DISTRITO DE PARDO MIGUEL, PROVINCIA DE RIOJA, REGIÓN SAN MARTÍN",
+      "marcoLegal": "ACUERDO DE CONCEJO MUNICIPAL N°080-2025-CM/MDPM",
+      "fechaInicio": "24/11/2026",
+      "fechaFin": "23/12/2026",
+      "diasAtraso": 13
     },
     {
       "n": 4,
@@ -80,7 +80,7 @@
       "marcoLegal": "CONVENIO Nº037-2025-ADENDA 01",
       "fechaInicio": "17/11/2026",
       "fechaFin": "25/11/2026",
-      "diasAtraso": 11
+      "diasAtraso": 12
     },
     {
       "n": 5,
@@ -99,7 +99,7 @@
       "marcoLegal": "CONVENIO Nº003-2022-ADENDA 04",
       "fechaInicio": "19/11/2026",
       "fechaFin": "25/11/2026",
-      "diasAtraso": 11
+      "diasAtraso": 12
     },
     {
       "n": 6,
@@ -118,7 +118,7 @@
       "marcoLegal": "CONVENIO Nº069-2025",
       "fechaInicio": "26/11/2026",
       "fechaFin": "06/12/2026",
-      "diasAtraso": 10
+      "diasAtraso": 11
     },
     {
       "n": 7,
@@ -137,7 +137,7 @@
       "marcoLegal": "CONVENIO Nº027-2026",
       "fechaInicio": "27/11/2026",
       "fechaFin": "11/12/2026",
-      "diasAtraso": 9
+      "diasAtraso": 10
     },
     {
       "n": 8,
@@ -156,7 +156,7 @@
       "marcoLegal": "CONVENIO Nº021-2022-ADENDA 04",
       "fechaInicio": "29/11/2026",
       "fechaFin": "13/12/2026",
-      "diasAtraso": 7
+      "diasAtraso": 8
     },
     {
       "n": 9,
@@ -175,29 +175,10 @@
       "marcoLegal": "CONVENIO Nº017-2025 / PLIA",
       "fechaInicio": "30/11/2026",
       "fechaFin": "06/12/2026",
-      "diasAtraso": 6
+      "diasAtraso": 7
     },
     {
       "n": 10,
-      "idIntervencion": "9530",
-      "tipoAlerta": "PROGRAMADA_ATRASADA",
-      "estado": "PROGRAMADA DICIEMBRE",
-      "tipo": "PREVENCIÓN",
-      "departamento": "CAJAMARCA",
-      "deptoLabel": "Cajamarca",
-      "regionId": "cajamarca",
-      "provincia": "Cajabamba",
-      "distrito": "Condebamba",
-      "sector": "La Merced Y El Porvenir",
-      "ficha": "FTI N° 002-2026-LD-P-CAJ",
-      "descripcion": "“CONFORMACIÓN Y REFORZAMIENTO DE DIQUE EN EL MARGEN DERECHO DEL RÍO CONDEBAMBA, DESDE LA PROG. KM 00+000 HASTA LA PROG. KM 01+240, EN LOS SECTORES LA MERCED Y EL PORVENIR, C.P. DE MALCAS, DISTRITO DE CONDEBAMBA, PROVINCIA DE CAJABAMBA, DEPARTAMENTO DE CAJAMARCA”.-00 (INTERVENCIÓN EJECUTADA EN EL 2025/SUJETO A INSPECCIÓN CON MD. DE CONDEBAMBA).",
-      "marcoLegal": "CONVENIO N° 210-2019-VIVIENDA (ADENDA N° 6)/PLIA",
-      "fechaInicio": "01/12/2026",
-      "fechaFin": "15/12/2026",
-      "diasAtraso": 5
-    },
-    {
-      "n": 11,
       "idIntervencion": "10619",
       "tipoAlerta": "PROGRAMADA_ATRASADA",
       "estado": "PROGRAMADA DICIEMBRE",
@@ -213,7 +194,26 @@
       "marcoLegal": "CONVENIO Nº015-2024-ADENDA 02",
       "fechaInicio": "01/12/2026",
       "fechaFin": "25/12/2026",
-      "diasAtraso": 5
+      "diasAtraso": 6
+    },
+    {
+      "n": 11,
+      "idIntervencion": "9530",
+      "tipoAlerta": "PROGRAMADA_ATRASADA",
+      "estado": "PROGRAMADA DICIEMBRE",
+      "tipo": "PREVENCIÓN",
+      "departamento": "CAJAMARCA",
+      "deptoLabel": "Cajamarca",
+      "regionId": "cajamarca",
+      "provincia": "Cajabamba",
+      "distrito": "Condebamba",
+      "sector": "La Merced Y El Porvenir",
+      "ficha": "FTI N° 002-2026-LD-P-CAJ",
+      "descripcion": "“CONFORMACIÓN Y REFORZAMIENTO DE DIQUE EN EL MARGEN DERECHO DEL RÍO CONDEBAMBA, DESDE LA PROG. KM 00+000 HASTA LA PROG. KM 01+240, EN LOS SECTORES LA MERCED Y EL PORVENIR, C.P. DE MALCAS, DISTRITO DE CONDEBAMBA, PROVINCIA DE CAJABAMBA, DEPARTAMENTO DE CAJAMARCA”.-00 (INTERVENCIÓN EJECUTADA EN EL 2025/SUJETO A INSPECCIÓN CON MD. DE CONDEBAMBA).",
+      "marcoLegal": "CONVENIO N° 210-2019-VIVIENDA (ADENDA N° 6)/PLIA",
+      "fechaInicio": "01/12/2026",
+      "fechaFin": "15/12/2026",
+      "diasAtraso": 6
     },
     {
       "n": 12,
@@ -232,7 +232,7 @@
       "marcoLegal": "D.S. N° 149-2026-PCM",
       "fechaInicio": "01/12/2026",
       "fechaFin": "10/12/2026",
-      "diasAtraso": 5
+      "diasAtraso": 6
     },
     {
       "n": 13,
@@ -251,7 +251,7 @@
       "marcoLegal": "D.S. N° 149-2026-PCM",
       "fechaInicio": "12/11/2026",
       "fechaFin": "02/12/2026",
-      "diasAtraso": 4
+      "diasAtraso": 5
     },
     {
       "n": 14,
@@ -270,7 +270,7 @@
       "marcoLegal": "CONVENIO Nº021-2022-ADENDA 04",
       "fechaInicio": "02/12/2026",
       "fechaFin": "16/12/2026",
-      "diasAtraso": 4
+      "diasAtraso": 5
     },
     {
       "n": 15,
@@ -289,7 +289,7 @@
       "marcoLegal": "D.S. N° 149-2026-PCM",
       "fechaInicio": "02/12/2026",
       "fechaFin": "06/12/2026",
-      "diasAtraso": 4
+      "diasAtraso": 5
     },
     {
       "n": 16,
@@ -308,7 +308,7 @@
       "marcoLegal": "CONVENIO Nº021-2022-ADENDA 04",
       "fechaInicio": "02/12/2026",
       "fechaFin": "16/12/2026",
-      "diasAtraso": 4
+      "diasAtraso": 5
     },
     {
       "n": 17,
@@ -327,10 +327,29 @@
       "marcoLegal": "CONVENIO Nº083-2023-ADENDA 02 /PLIA",
       "fechaInicio": "25/11/2026",
       "fechaFin": "02/12/2026",
-      "diasAtraso": 4
+      "diasAtraso": 5
     },
     {
       "n": 18,
+      "idIntervencion": "10668",
+      "tipoAlerta": "EN_EJECUCION_ATRASADA",
+      "estado": "EN EJECUCIÓN",
+      "tipo": "URGENTE ATENCIÓN",
+      "departamento": "LORETO",
+      "deptoLabel": "Loreto",
+      "regionId": "loreto",
+      "provincia": "Maynas",
+      "distrito": "San Juan Bautista",
+      "sector": "Nueva Ciudad De Belen - Varillalito",
+      "ficha": "028-2026-AA-U-LOR",
+      "descripcion": "ABASTECIMIENTO DE AGUA PARA CONSUMO HUMANO EN LA NUEVA CIUDAD DE BELÉN - VARILLALITO, DISTRITO DE SAN JUAN BAUTISTA, PROVINCIA DE MAYNAS, DEPARTAMENTO DE LORETO.",
+      "marcoLegal": "INFORME TECNICO N° 33-2026-GGA-MDSJB",
+      "fechaInicio": "04/11/2026",
+      "fechaFin": "03/12/2026",
+      "diasAtraso": 4
+    },
+    {
+      "n": 19,
       "idIntervencion": "9460",
       "tipoAlerta": "PROGRAMADA_ATRASADA",
       "estado": "PROGRAMADA DICIEMBRE",
@@ -346,48 +365,10 @@
       "marcoLegal": "CONVENIO 109-2025-VIVIENDA_VMVU_PNC",
       "fechaInicio": "03/12/2026",
       "fechaFin": "17/12/2026",
-      "diasAtraso": 3
-    },
-    {
-      "n": 19,
-      "idIntervencion": "10702",
-      "tipoAlerta": "EN_EJECUCION_ATRASADA",
-      "estado": "EN EJECUCIÓN",
-      "tipo": "URGENTE ATENCIÓN",
-      "departamento": "CAJAMARCA",
-      "deptoLabel": "Cajamarca",
-      "regionId": "cajamarca",
-      "provincia": "San Ignacio",
-      "distrito": "Chirinos",
-      "sector": "Caserio La Palma Y Sectores",
-      "ficha": "N°082-2025-MTVU-AMZ",
-      "descripcion": "“MEJORAMIENTO Y RECUPERACION DE LA TRANSITABILIDAD DE LAS VIAS DE ACCESO QUE UNE EL DISTRITO DE CHIRINOS, TRAMO: CASERIO LA PALMA Y SECTORES, DEL DISTRITO DE CHIRINOS, PROVINCIA DE SAN IGNACIO, DEPARTAMENTO DE CAJAMARCA”",
-      "marcoLegal": "ACUERDO DE CONCEJO N°039-2026-MDCH",
-      "fechaInicio": "11/11/2026",
-      "fechaFin": "03/12/2026",
-      "diasAtraso": 3
+      "diasAtraso": 4
     },
     {
       "n": 20,
-      "idIntervencion": "10720",
-      "tipoAlerta": "EN_EJECUCION_ATRASADA",
-      "estado": "EN EJECUCIÓN",
-      "tipo": "PREVENCIÓN",
-      "departamento": "JUNIN",
-      "deptoLabel": "Junin",
-      "regionId": "junin",
-      "provincia": "Huancayo",
-      "distrito": "Chilca",
-      "sector": "Zona Urbana",
-      "ficha": "080-2026-LD-P-JUN",
-      "descripcion": "LIMPIEZA, DESCOLMATACION, ENCAUZAMIENTO Y CONFORMACIÓN DE DIQUE CON MATERIAL PROPIO DEL RIO MANTARO, DE LA PROG. 0+000 A LA PROG. 0+948.50 EN LA ZONA URBANA DEL DISTRITO DE CHILCA, PROVINCIA DE HUANCAYO, REGION JUNIN",
-      "marcoLegal": "CONVENIO Nº021-2022-ADENDA 04",
-      "fechaInicio": "19/11/2026",
-      "fechaFin": "03/12/2026",
-      "diasAtraso": 3
-    },
-    {
-      "n": 21,
       "idIntervencion": "10631",
       "tipoAlerta": "EN_EJECUCION_ATRASADA",
       "estado": "EN EJECUCIÓN",
@@ -403,7 +384,26 @@
       "marcoLegal": "ACUERDO DE CONCEJO",
       "fechaInicio": "27/10/2026",
       "fechaFin": "03/12/2026",
-      "diasAtraso": 3
+      "diasAtraso": 4
+    },
+    {
+      "n": 21,
+      "idIntervencion": "10702",
+      "tipoAlerta": "EN_EJECUCION_ATRASADA",
+      "estado": "EN EJECUCIÓN",
+      "tipo": "URGENTE ATENCIÓN",
+      "departamento": "CAJAMARCA",
+      "deptoLabel": "Cajamarca",
+      "regionId": "cajamarca",
+      "provincia": "San Ignacio",
+      "distrito": "Chirinos",
+      "sector": "Caserio La Palma Y Sectores",
+      "ficha": "N°082-2025-MTVU-AMZ",
+      "descripcion": "“MEJORAMIENTO Y RECUPERACION DE LA TRANSITABILIDAD DE LAS VIAS DE ACCESO QUE UNE EL DISTRITO DE CHIRINOS, TRAMO: CASERIO LA PALMA Y SECTORES, DEL DISTRITO DE CHIRINOS, PROVINCIA DE SAN IGNACIO, DEPARTAMENTO DE CAJAMARCA”",
+      "marcoLegal": "ACUERDO DE CONCEJO N°039-2026-MDCH",
+      "fechaInicio": "11/11/2026",
+      "fechaFin": "03/12/2026",
+      "diasAtraso": 4
     },
     {
       "n": 22,
@@ -422,26 +422,26 @@
       "marcoLegal": "CONVENIO Nº021-2026",
       "fechaInicio": "03/12/2026",
       "fechaFin": "12/12/2026",
-      "diasAtraso": 3
+      "diasAtraso": 4
     },
     {
       "n": 23,
-      "idIntervencion": "10668",
+      "idIntervencion": "10720",
       "tipoAlerta": "EN_EJECUCION_ATRASADA",
       "estado": "EN EJECUCIÓN",
-      "tipo": "URGENTE ATENCIÓN",
-      "departamento": "LORETO",
-      "deptoLabel": "Loreto",
-      "regionId": "loreto",
-      "provincia": "Maynas",
-      "distrito": "San Juan Bautista",
-      "sector": "Nueva Ciudad De Belen - Varillalito",
-      "ficha": "028-2026-AA-U-LOR",
-      "descripcion": "ABASTECIMIENTO DE AGUA PARA CONSUMO HUMANO EN LA NUEVA CIUDAD DE BELÉN - VARILLALITO, DISTRITO DE SAN JUAN BAUTISTA, PROVINCIA DE MAYNAS, DEPARTAMENTO DE LORETO.",
-      "marcoLegal": "INFORME TECNICO N° 33-2026-GGA-MDSJB",
-      "fechaInicio": "04/11/2026",
+      "tipo": "PREVENCIÓN",
+      "departamento": "JUNIN",
+      "deptoLabel": "Junin",
+      "regionId": "junin",
+      "provincia": "Huancayo",
+      "distrito": "Chilca",
+      "sector": "Zona Urbana",
+      "ficha": "080-2026-LD-P-JUN",
+      "descripcion": "LIMPIEZA, DESCOLMATACION, ENCAUZAMIENTO Y CONFORMACIÓN DE DIQUE CON MATERIAL PROPIO DEL RIO MANTARO, DE LA PROG. 0+000 A LA PROG. 0+948.50 EN LA ZONA URBANA DEL DISTRITO DE CHILCA, PROVINCIA DE HUANCAYO, REGION JUNIN",
+      "marcoLegal": "CONVENIO Nº021-2022-ADENDA 04",
+      "fechaInicio": "19/11/2026",
       "fechaFin": "03/12/2026",
-      "diasAtraso": 3
+      "diasAtraso": 4
     },
     {
       "n": 24,
@@ -460,29 +460,10 @@
       "marcoLegal": "CONVENIO Nº051-2023-ADENDA 03",
       "fechaInicio": "04/12/2026",
       "fechaFin": "08/12/2026",
-      "diasAtraso": 2
+      "diasAtraso": 3
     },
     {
       "n": 25,
-      "idIntervencion": "10763",
-      "tipoAlerta": "PROGRAMADA_ATRASADA",
-      "estado": "PROGRAMADA DICIEMBRE",
-      "tipo": "URGENTE ATENCIÓN",
-      "departamento": "CAJAMARCA",
-      "deptoLabel": "Cajamarca",
-      "regionId": "cajamarca",
-      "provincia": "San Ignacio",
-      "distrito": "Chirinos",
-      "sector": "C.p Las Pirias Y Sector Vista Hermosa.",
-      "ficha": "FTI N°085-2026-MTVU-AMZ",
-      "descripcion": "“MEJORAMIENTO Y RECUPERACION DE LA TRANSITABILIDAD DE LAS VIAS DE ACCESO QUE UNE EL DISTRITO DE CHIRINOS, TRAMO: CENTRO POBLADO LAS PIRIAS-SECTOR VISTA HERMOSA, DEL DISTRITO DE CHIRINOS, PROVINCIA DE SAN IGNACIO, DEPARTAMENTO DE CAJAMARCA”",
-      "marcoLegal": "ACUERDO DE CONCEJO N°039-2026-MDCH",
-      "fechaInicio": "04/12/2026",
-      "fechaFin": "15/12/2026",
-      "diasAtraso": 2
-    },
-    {
-      "n": 26,
       "idIntervencion": "10728",
       "tipoAlerta": "EN_EJECUCION_ATRASADA",
       "estado": "EN EJECUCIÓN",
@@ -498,7 +479,26 @@
       "marcoLegal": "CONVENIO Nº021-2022-ADENDA 04",
       "fechaInicio": "25/11/2026",
       "fechaFin": "04/12/2026",
-      "diasAtraso": 2
+      "diasAtraso": 3
+    },
+    {
+      "n": 26,
+      "idIntervencion": "10763",
+      "tipoAlerta": "PROGRAMADA_ATRASADA",
+      "estado": "PROGRAMADA DICIEMBRE",
+      "tipo": "URGENTE ATENCIÓN",
+      "departamento": "CAJAMARCA",
+      "deptoLabel": "Cajamarca",
+      "regionId": "cajamarca",
+      "provincia": "San Ignacio",
+      "distrito": "Chirinos",
+      "sector": "C.p Las Pirias Y Sector Vista Hermosa.",
+      "ficha": "FTI N°085-2026-MTVU-AMZ",
+      "descripcion": "“MEJORAMIENTO Y RECUPERACION DE LA TRANSITABILIDAD DE LAS VIAS DE ACCESO QUE UNE EL DISTRITO DE CHIRINOS, TRAMO: CENTRO POBLADO LAS PIRIAS-SECTOR VISTA HERMOSA, DEL DISTRITO DE CHIRINOS, PROVINCIA DE SAN IGNACIO, DEPARTAMENTO DE CAJAMARCA”",
+      "marcoLegal": "ACUERDO DE CONCEJO N°039-2026-MDCH",
+      "fechaInicio": "04/12/2026",
+      "fechaFin": "15/12/2026",
+      "diasAtraso": 3
     },
     {
       "n": 27,
@@ -517,7 +517,7 @@
       "marcoLegal": "ACUERDO DE CONCEJO N°039-2026-MDCH",
       "fechaInicio": "20/11/2026",
       "fechaFin": "04/12/2026",
-      "diasAtraso": 2
+      "diasAtraso": 3
     },
     {
       "n": 28,
@@ -536,7 +536,7 @@
       "marcoLegal": "CONVENIO Nº021-2022-ADENDA 04",
       "fechaInicio": "05/12/2026",
       "fechaFin": "19/12/2026",
-      "diasAtraso": 1
+      "diasAtraso": 2
     },
     {
       "n": 29,
@@ -555,7 +555,7 @@
       "marcoLegal": "CONVENIO Nº021-2022-ADENDA 04",
       "fechaInicio": "05/12/2026",
       "fechaFin": "19/12/2026",
-      "diasAtraso": 1
+      "diasAtraso": 2
     },
     {
       "n": 30,
@@ -574,7 +574,7 @@
       "marcoLegal": "DECRETO SUPREMO Nº 149-2026-PCM",
       "fechaInicio": "18/11/2026",
       "fechaFin": "05/12/2026",
-      "diasAtraso": 1
+      "diasAtraso": 2
     },
     {
       "n": 31,
@@ -593,7 +593,7 @@
       "marcoLegal": "DECRETO SUPREMO N°149-2026-PCM",
       "fechaInicio": "05/12/2026",
       "fechaFin": "06/01/2027",
-      "diasAtraso": 1
+      "diasAtraso": 2
     },
     {
       "n": 32,
@@ -612,7 +612,7 @@
       "marcoLegal": "DECRETO SUPREMO N°124-2026-PCM",
       "fechaInicio": "18/11/2026",
       "fechaFin": "05/12/2026",
-      "diasAtraso": 1
+      "diasAtraso": 2
     },
     {
       "n": 33,
@@ -631,7 +631,7 @@
       "marcoLegal": "D.S. N° 124-2026-PCM",
       "fechaInicio": "24/11/2026",
       "fechaFin": "05/12/2026",
-      "diasAtraso": 1
+      "diasAtraso": 2
     },
     {
       "n": 34,
@@ -650,6 +650,44 @@
       "marcoLegal": "NO TIENE CONVENIO/PLIA",
       "fechaInicio": "05/12/2026",
       "fechaFin": "18/12/2026",
+      "diasAtraso": 2
+    },
+    {
+      "n": 35,
+      "idIntervencion": "10649",
+      "tipoAlerta": "EN_EJECUCION_ATRASADA",
+      "estado": "EN EJECUCIÓN",
+      "tipo": "EMERGENCIA",
+      "departamento": "AREQUIPA",
+      "deptoLabel": "Arequipa",
+      "regionId": "arequipa",
+      "provincia": "Arequipa",
+      "distrito": "Cayma",
+      "sector": "Avenida 54",
+      "ficha": "152-2026-LD-E-ARE",
+      "descripcion": "“LIMPIEZA Y DESCOLMATACIÓN DEL CAUCE DE LA QUEBRADA AZUFRAL, EN EL SECTOR AVENIDA 54, DISTRITO DE CAYMA, PROVINCIA DE AREQUIPA, DEPARTAMENTO AREQUIPA\". DS180-R",
+      "marcoLegal": "D.S. N° 149-2026-PCM",
+      "fechaInicio": "05/11/2026",
+      "fechaFin": "06/12/2026",
+      "diasAtraso": 1
+    },
+    {
+      "n": 36,
+      "idIntervencion": "10571",
+      "tipoAlerta": "PROGRAMADA_ATRASADA",
+      "estado": "PROGRAMADA DICIEMBRE",
+      "tipo": "PREVENCIÓN",
+      "departamento": "AREQUIPA",
+      "deptoLabel": "Arequipa",
+      "regionId": "arequipa",
+      "provincia": "Arequipa",
+      "distrito": "Mariano Melgar",
+      "sector": "Asociación Manuel Manrique Y P.j Sr. De Huanca",
+      "ficha": "86-2026-LDP-ARE",
+      "descripcion": "“LIMPIEZA Y DESCOLMATACIÓN DE CAUCE DE QUEBRADA, EN EL SECTOR ASOCIACIÓN MANUEL MANRIQUE Y P.J SR. DE HUANCA, DISTRITO DE MARIANO MELGAR, PROVINCIA DE AREQUIPA, DEPARTAMENTO DE AREQUIPA”.",
+      "marcoLegal": "CONVENIO N° 09 -2026-VIVIENDA/VMVU/PNC",
+      "fechaInicio": "06/12/2026",
+      "fechaFin": "30/12/2026",
       "diasAtraso": 1
     }
   ]
