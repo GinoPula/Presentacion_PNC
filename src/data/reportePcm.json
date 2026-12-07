@@ -2,7 +2,7 @@
   "meta": {
     "fuente": "Consulta en vivo a MAIN (producción), periodo 2026",
     "fechaCorte": "07/12/2026",
-    "horaCorte": "12:07",
+    "horaCorte": "12:38",
     "filtros": {
       "tipo": "Emergencia y Prevención",
       "estado": "En ejecución",
@@ -272,8 +272,8 @@
       "tipo": "EMERGENCIA",
       "estado": "EN EJECUCIÓN",
       "descripcion": "“LIMPIEZA Y DESCOLMATACIÓN DEL CAUCE DE LA QUEBRADA PASTO RAÍZ, EN EL SECTOR ASOCIACIÓN 1° DE JUNIO, DISTRITO DE CAYMA, PROVINCIA DE AREQUIPA, DEPARTAMENTO AREQUIPA\". DS180-R",
-      "kmAcum": 0.59,
-      "volAcum": 4142.31,
+      "kmAcum": 0.655,
+      "volAcum": 4519.51,
       "pob": 0,
       "n": 19
     },
