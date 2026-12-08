@@ -15,18 +15,17 @@ export default {
 
   enEjecucion: [
     { provincia: 'Utcubamba', distrito: 'Bagua Grande', tipo: 'Urgente atención', descripcion: ' “ABASTECIMIENTO Y DISTRIBUCION DE AGUA POTABLE ETAPA I EN EL DISTRITO DE BAGUA GRANDE, PROVINCIA UTCUBAMBA, REGION AMAZONAS”  ', inicio: '03/11/2026', fin: '07/12/2026', volAcum: 495.0, kmAcum: 0.0, poblacion: 750, poblacionSinDuplicar: 750 },
+    { provincia: 'Rodriguez De Mendoza', distrito: 'Omia', tipo: 'Prevención', descripcion: ' “LIMPIEZA, DESCOLMATACION Y CONFORMACION DE DIQUE EN EL RIO GEBIL SECTOR PISHUAYA DESDE LA PROGRESIVA 0+000 K.M A LA PROGRESIVA 0+450 K.M, DEL DISTRITO DE OMIA, PROVINCIA DE RODRIGUEZ DE MENDOZA, REGION AMAZONAS” ', inicio: '07/12/2026', fin: '19/12/2026', volAcum: 0.0, kmAcum: 0.0, poblacion: 216, poblacionSinDuplicar: 216 },
   ],
 
   programadasCols: ['provincia', 'distrito'],
   programadas: [
     { provincia: 'Bongara', distrito: 'San Carlos', cantidad: 1, metaVol: 10944.0, metaKm: 1.52, poblacion: 489 },
-    { provincia: 'Rodriguez De Mendoza', distrito: 'Omia', cantidad: 1, metaVol: 9720.0, metaKm: 0.45, poblacion: 216 },
     { provincia: 'Utcubamba', distrito: 'Bagua Grande', cantidad: 1, metaVol: 19890.81, metaKm: 1.98, poblacion: 416 },
   ],
-  programadasTotal: { cantidad: 3, metaVol: 40554.81, metaKm: 3.95, poblacion: 1121 },
+  programadasTotal: { cantidad: 2, metaVol: 30834.81, metaKm: 3.5, poblacion: 905 },
 
   programadasDetalle: [
-    { provincia: 'Rodriguez De Mendoza', distrito: 'Omia', sector: 'Sector Pishuaya', ficha: 'N°086-2026-LD-PI-AMZ', descripcion: ' “LIMPIEZA, DESCOLMATACION Y CONFORMACION DE DIQUE EN EL RIO GEBIL SECTOR PISHUAYA DESDE LA PROGRESIVA 0+000 K.M A LA PROGRESIVA 0+450 K.M, DEL DISTRITO DE OMIA, PROVINCIA DE RODRIGUEZ DE MENDOZA, REGION AMAZONAS”', fechaInicio: '07/12/2026', fechaFin: '19/12/2026', metaVol: 9720.0, metaKm: 0.45, poblacion: 216, poblacionSinDuplicar: 216 },
     { provincia: 'Bongara', distrito: 'San Carlos', sector: 'Mancomunidad San Carlos', ficha: ' N° 004-2026-LDP-AMZ', descripcion: ' “LIMPIEZA, DESCOLMATACIÓN, ENCAUZAMIENTO Y ELIMINACION DEL TRAMO I DE LA QUEBRADA DON HUAYCO DESDE LA PROGRESIVA 0+000.00 A LA PROGRESIVA 1+520.00, EN EL MANCOMUNIDAD SAN CARLOS, DISTRITO DE SAN CARLOS, PROVINCIA BONGARA, REGIÓN AMAZONAS”-00                        ', fechaInicio: '12/12/2026', fechaFin: '05/01/2027', metaVol: 10944.0, metaKm: 1.52, poblacion: 489, poblacionSinDuplicar: 489 },
     { provincia: 'Utcubamba', distrito: 'Bagua Grande', sector: 'C.P. Goncha', ficha: '002-2026-LDP-AMZ', descripcion: ' “DESCOLMATACION Y ENCAUZAMIENTO CON MATERIAL PROPIO DE LA QUEBRADA GONCHA DESDE LA PROGRESIVA 0+000 HASTA LA PROGRESIVA\n1+891 – DEL CENTRO POBLADO DE GONCHA, DISTRITO DE BAGUA GRANDE, PROVINCIA DE UTCUBAMBA, REGIÓN AMAZONAS”-00                                       ', fechaInicio: '20/12/2026', fechaFin: '18/01/2027', metaVol: 19890.81, metaKm: 1.98, poblacion: 416, poblacionSinDuplicar: 416 },
   ],

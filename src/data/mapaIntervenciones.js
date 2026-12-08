@@ -12360,6 +12360,25 @@ const mapaIntervenciones = {
     "volumen": 495,
     "km": 0,
     "enlace": null
+  },
+  {
+    "id": 10771,
+    "lat": -6.458523,
+    "lng": -77.359596,
+    "estado": "En ejecución",
+    "tipo": "Prevención",
+    "provincia": "Rodriguez De Mendoza",
+    "distrito": "Omia",
+    "sector": "Sector Pishuaya",
+    "descripcion": " “LIMPIEZA, DESCOLMATACION Y CONFORMACION DE DIQUE EN EL RIO GEBIL SECTOR PISHUAYA DESDE LA PROGRESIVA 0+000 K.M A LA PROGRESIVA 0+450 K.M, DEL DISTRITO DE OMIA, PROVINCIA DE RODRIGUEZ DE MENDOZA, REGION AMAZONAS” ",
+    "ficha": "N°086-2026-LD-PI-AMZ",
+    "fechaInicio": "07/12/2026",
+    "fechaFin": "19/12/2026",
+    "poblacion": 216,
+    "poblacionSinDuplicar": 216,
+    "volumen": 9720,
+    "km": 0.45,
+    "enlace": null
   }
 ],
   apurimac: [
