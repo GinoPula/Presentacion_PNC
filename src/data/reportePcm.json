@@ -2,7 +2,7 @@
   "meta": {
     "fuente": "Consulta en vivo a MAIN (producción), periodo 2026",
     "fechaCorte": "08/12/2026",
-    "horaCorte": "06:56",
+    "horaCorte": "07:27",
     "filtros": {
       "tipo": "Emergencia y Prevención",
       "estado": "En ejecución",
@@ -166,20 +166,6 @@
       "n": 11
     },
     {
-      "depto": "LA LIBERTAD",
-      "deptoLabel": "La Libertad",
-      "provincia": "Trujillo",
-      "distrito": "Laredo",
-      "ficha": "010-2026-LD-P-LIB",
-      "tipo": "PREVENCIÓN",
-      "estado": "EN EJECUCIÓN",
-      "descripcion": "LIMPIEZA Y DESCOLMATACION DE LA QUEBRADA AVENDAñO SECTOR MENOCUCHO, DISTRITO LAREDO, PROVINCIA DE TRUJILLO, DEPARTAMENTO LA LIBERTAD-00",
-      "kmAcum": 0.0,
-      "volAcum": 0.0,
-      "pob": 500,
-      "n": 12
-    },
-    {
       "depto": "ANCASH",
       "deptoLabel": "Áncash",
       "provincia": "Huaraz",
@@ -191,7 +177,7 @@
       "kmAcum": 0.03,
       "volAcum": 600.0,
       "pob": 432,
-      "n": 13
+      "n": 12
     },
     {
       "depto": "ANCASH",
@@ -205,7 +191,7 @@
       "kmAcum": 2.787,
       "volAcum": 14658.4,
       "pob": 350,
-      "n": 14
+      "n": 13
     },
     {
       "depto": "ANCASH",
@@ -219,7 +205,7 @@
       "kmAcum": 0.0,
       "volAcum": 0.0,
       "pob": 2080,
-      "n": 15
+      "n": 14
     },
     {
       "depto": "AREQUIPA",
@@ -233,7 +219,7 @@
       "kmAcum": 0.52,
       "volAcum": 1019.27,
       "pob": 8000,
-      "n": 16
+      "n": 15
     },
     {
       "depto": "AREQUIPA",
@@ -247,7 +233,7 @@
       "kmAcum": 0.765,
       "volAcum": 4713.67,
       "pob": 0,
-      "n": 17
+      "n": 16
     },
     {
       "depto": "AREQUIPA",
@@ -261,7 +247,7 @@
       "kmAcum": 0.655,
       "volAcum": 4519.51,
       "pob": 0,
-      "n": 18
+      "n": 17
     },
     {
       "depto": "AREQUIPA",
@@ -275,7 +261,7 @@
       "kmAcum": 0.2,
       "volAcum": 8850.0,
       "pob": 700,
-      "n": 19
+      "n": 18
     },
     {
       "depto": "AREQUIPA",
@@ -289,7 +275,7 @@
       "kmAcum": 0.0,
       "volAcum": 0.0,
       "pob": 900,
-      "n": 20
+      "n": 19
     },
     {
       "depto": "AREQUIPA",
@@ -303,7 +289,7 @@
       "kmAcum": 0.405,
       "volAcum": 10040.0,
       "pob": 500,
-      "n": 21
+      "n": 20
     },
     {
       "depto": "LIMA",
@@ -317,7 +303,7 @@
       "kmAcum": 0.039,
       "volAcum": 1930.2,
       "pob": 380,
-      "n": 22
+      "n": 21
     },
     {
       "depto": "LIMA",
@@ -331,7 +317,7 @@
       "kmAcum": 0.0,
       "volAcum": 0.0,
       "pob": 940,
-      "n": 23
+      "n": 22
     },
     {
       "depto": "LIMA",
@@ -345,7 +331,7 @@
       "kmAcum": 0.31,
       "volAcum": 9300.0,
       "pob": 400,
-      "n": 24
+      "n": 23
     },
     {
       "depto": "LIMA",
@@ -359,7 +345,7 @@
       "kmAcum": 0.087,
       "volAcum": 3132.0,
       "pob": 400,
-      "n": 25
+      "n": 24
     },
     {
       "depto": "LIMA",
@@ -373,7 +359,7 @@
       "kmAcum": 0.118,
       "volAcum": 8088.0,
       "pob": 500,
-      "n": 26
+      "n": 25
     },
     {
       "depto": "LIMA",
@@ -387,7 +373,7 @@
       "kmAcum": 0.005,
       "volAcum": 105.0,
       "pob": 873,
-      "n": 27
+      "n": 26
     },
     {
       "depto": "LIMA",
@@ -401,7 +387,7 @@
       "kmAcum": 0.029,
       "volAcum": 2044.5,
       "pob": 0,
-      "n": 28
+      "n": 27
     }
   ]
 }
