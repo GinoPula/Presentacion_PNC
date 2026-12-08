@@ -26,12 +26,12 @@ export default {
 
   programadasCols: ['provincia', 'distrito'],
   programadas: [
-    { provincia: 'Cajabamba', distrito: 'Condebamba', cantidad: 1, metaVol: 15500.0, metaKm: 1.24, poblacion: 240 },
+    { provincia: 'San Marcos', distrito: 'Eduardo Villanueva', cantidad: 1, metaVol: 1200.0, metaKm: 0.38, poblacion: 250 },
   ],
-  programadasTotal: { cantidad: 1, metaVol: 15500.0, metaKm: 1.24, poblacion: 240 },
+  programadasTotal: { cantidad: 1, metaVol: 1200.0, metaKm: 0.38, poblacion: 250 },
 
   programadasDetalle: [
-    { provincia: 'Cajabamba', distrito: 'Condebamba', sector: 'La Merced Y El Porvenir', ficha: 'FTI N° 002-2026-LD-P-CAJ', descripcion: '“CONFORMACIÓN Y REFORZAMIENTO DE DIQUE EN EL MARGEN DERECHO DEL RÍO CONDEBAMBA, DESDE LA PROG. KM 00+000 HASTA LA PROG. KM 01+240, EN LOS SECTORES LA MERCED Y EL PORVENIR, C.P. DE MALCAS, DISTRITO DE CONDEBAMBA, PROVINCIA DE CAJABAMBA, DEPARTAMENTO DE CAJAMARCA”.-00 \n(INTERVENCIÓN EJECUTADA EN EL 2025/SUJETO A INSPECCIÓN CON MD. DE CONDEBAMBA).            ', fechaInicio: '01/12/2026', fechaFin: '15/12/2026', metaVol: 15500.0, metaKm: 1.24, poblacion: 240, poblacionSinDuplicar: 240 },
+    { provincia: 'San Marcos', distrito: 'Eduardo Villanueva', sector: 'Choropampa (P. Alta)', ficha: 'FTI N° 016-2026-LD-PI-CAJ', descripcion: '"LIMPIEZA, DESCOLMATACIÓN Y CONFORMACIÓN DE DIQUE EN LA QUEBRADA CEDROCUCHO, DESDE LA PROGRESIVA KM 00+000 HASTA LA PROGRESIVA KM 00+XXX, EN EL CASERÍO CHOROPAMPA (PARTE ALTA), DISTRITO DE EDUARDO VILLANUEVA, PROVINCIA DE SAN MARCOS, DEPARTAMENTO DE CAJAMARCA".-00     ', fechaInicio: '14/12/2026', fechaFin: '28/12/2026', metaVol: 1200.0, metaKm: 0.38, poblacion: 250, poblacionSinDuplicar: 250 },
   ],
 
   puntosCriticos: [
