@@ -2,11 +2,11 @@
 // Este archivo se sobreescribe completo en cada corrida del pipeline de datos.
 export default {
   ejecutadasPorTipo: [
-    { tipo: 'Emergencia', cantidad: 10, m3: 93313.53, km: 3.38, poblacion: 8176, provincias: ['Ascope', 'Gran Chimu', 'Sanchez Carrion', 'Trujillo'] },
+    { tipo: 'Emergencia', cantidad: 11, m3: 93962.53, km: 3.55, poblacion: 8256, provincias: ['Ascope', 'Gran Chimu', 'Sanchez Carrion', 'Santiago De Chuco', 'Trujillo'] },
     { tipo: 'Prevención', cantidad: 22, m3: 191403.0, km: 13.51, poblacion: 36760, provincias: ['Ascope', 'Chepen', 'Gran Chimu', 'Pacasmayo', 'Sanchez Carrion', 'Santiago De Chuco', 'Trujillo'] },
     { tipo: 'Urgente atención', cantidad: 12, m3: 30232.7, km: 57.21, poblacion: 3758, provincias: ['Sanchez Carrion', 'Santiago De Chuco'] },
   ],
-  ejecutadasTotal: { cantidad: 44, m3: 314949.23, m3AguaPotable: 0.0, km: 74.1, poblacion: 48694 },
+  ejecutadasTotal: { cantidad: 45, m3: 315598.23, m3AguaPotable: 0.0, km: 74.27, poblacion: 48774 },
 
   anioAnterior: '2025',
   ejecutadasPorTipoAnioAnterior: [
@@ -18,7 +18,6 @@ export default {
 
   enEjecucion: [
     { provincia: 'Trujillo', distrito: 'Huanchaco', tipo: 'Prevención', descripcion: 'CONFORMACIÓN DE DIQUE CON MATERIAL DE APORTE PARA LA ESTABILIZACIÓN DE TALUDES EN EL PROYECTO: QUEBRADA EL LEÓN, SECTOR CANAL NORTE, DISTRITO DE HUANCHACO, PROVINCIA DE TRUJILLO, DEPARTAMENTO DE LA LIBERTAD     ', inicio: '09/10/2026', fin: '24/12/2026', volAcum: 1640.0, kmAcum: 0.04, poblacion: 45024, poblacionSinDuplicar: 45024 },
-    { provincia: 'Santiago De Chuco', distrito: 'Sitabamba', tipo: 'Emergencia', descripcion: ' LIMPIEZA, DESCOLMATACIÓN Y ELIMINACION DE MATERIAL EXCEDENTE DE LA QUEBRADA CHAGAVARA CHICA, SECTOR CHAGAVARA, DISTRITO DE SITABAMBA, PROVINCIA DE SANTIAGO DE CHUCO, DEPARTAMENTO DE LA LIBERTAD. DS180-P                 ', inicio: '24/11/2026', fin: '02/12/2026', volAcum: 110.0, kmAcum: 0.03, poblacion: 80, poblacionSinDuplicar: 80 },
     { provincia: 'Trujillo', distrito: 'Laredo', tipo: 'Prevención', descripcion: ' LIMPIEZA Y DESCOLMATACION DE LA QUEBRADA AVENDAñO SECTOR MENOCUCHO, DISTRITO LAREDO, PROVINCIA DE TRUJILLO, DEPARTAMENTO LA LIBERTAD-00         ', inicio: '25/11/2026', fin: '02/12/2026', volAcum: 0.0, kmAcum: 0.0, poblacion: 500, poblacionSinDuplicar: 500 },
     { provincia: 'Sanchez Carrion', distrito: 'Cochorco', tipo: 'Emergencia', descripcion: ' LIMPIEZA, DESCOLMATACIÓN Y ELIMINACION DE MATERIAL EXCEDENTE DE LA QUEBRADA CAFE, SECTOR CORRALES, DISTRITO DE COCHORCO, PROVINCIA DE SANCHEZ CARRION, DEPARTAMENTO DE LA LIBERTAD.  DS180-P           ', inicio: '07/12/2026', fin: '23/12/2026', volAcum: 0.0, kmAcum: 0.0, poblacion: 120, poblacionSinDuplicar: 120 },
   ],
@@ -43,7 +42,7 @@ export default {
     { provincia: 'Ascope', distrito: 'Chicama', sector: 'Huabalito', fichaTecnica: '075-2026-LD-E-LIB', descripcion: 'LIMPIEZA, DESCOLMATACIÓN Y CONFORMACION DE DIQUE CON MATERIAL PROPIO EN EL MARGEN IZQUIERDO DEL RIO CHICAMA, SECTOR HUABALITO, DISTRITO DE CHICAMA, PROVINCIA DE ASCOPE, DEPARTAMENTO DE LA LIBERTAD DS180-P          ', estado: 'Ejecutada', mes: '', metaKm: 1.65, metaVol: 69259.0, poblacion: 144 },
     { provincia: 'Sanchez Carrion', distrito: 'Cochorco', sector: 'Corrales', fichaTecnica: '079-2026-LD-E-LIB', descripcion: ' LIMPIEZA, DESCOLMATACIÓN Y ELIMINACION DE MATERIAL EXCEDENTE DE LA QUEBRADA CAFE, SECTOR CORRALES, DISTRITO DE COCHORCO, PROVINCIA DE SANCHEZ CARRION, DEPARTAMENTO DE LA LIBERTAD.  DS180-P           ', estado: 'En ejecución', mes: '', metaKm: 0.23, metaVol: 897.0, poblacion: 120 },
     { provincia: 'Sanchez Carrion', distrito: 'Huamachuco', sector: 'Los Pajaritos', fichaTecnica: '080-2026-LD-E-LIB', descripcion: 'LIMPIEZA Y DESCOLMATACIÓN PARA EL MANTENIMIENTO DE CAUCE DE LA QUEBRADA DE LOS PAJARITOS, SECTOR N°06, DISTRITO DE HUAMACHUCO, PROVINCIA DE SANCHEZ CARRION, DEPARTAMENTO DE LA LIBERTAD. DS180-P           ', estado: 'Ejecutada', mes: '', metaKm: 0.12, metaVol: 324.0, poblacion: 320 },
-    { provincia: 'Santiago De Chuco', distrito: 'Sitabamba', sector: 'Chagabara', fichaTecnica: '081-2026-LD-E-LIB', descripcion: ' LIMPIEZA, DESCOLMATACIÓN Y ELIMINACION DE MATERIAL EXCEDENTE DE LA QUEBRADA CHAGAVARA CHICA, SECTOR CHAGAVARA, DISTRITO DE SITABAMBA, PROVINCIA DE SANTIAGO DE CHUCO, DEPARTAMENTO DE LA LIBERTAD. DS180-P                 ', estado: 'En ejecución', mes: '', metaKm: 0.17, metaVol: 649.0, poblacion: 80 },
+    { provincia: 'Santiago De Chuco', distrito: 'Sitabamba', sector: 'Chagabara', fichaTecnica: '081-2026-LD-E-LIB', descripcion: ' LIMPIEZA, DESCOLMATACIÓN Y ELIMINACION DE MATERIAL EXCEDENTE DE LA QUEBRADA CHAGAVARA CHICA, SECTOR CHAGAVARA, DISTRITO DE SITABAMBA, PROVINCIA DE SANTIAGO DE CHUCO, DEPARTAMENTO DE LA LIBERTAD. DS180-P                  ', estado: 'Ejecutada', mes: '', metaKm: 0.17, metaVol: 649.0, poblacion: 80 },
   ],
 
   conveniosCount: 3,
