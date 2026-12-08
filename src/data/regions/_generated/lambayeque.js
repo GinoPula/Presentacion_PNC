@@ -41,9 +41,8 @@ export default {
     { provincia: 'Chiclayo', distrito: 'Patapo', sector: 'La Cria', fichaTecnica: '061-2026-LD-E-LAM', descripcion: 'LIMPIEZA, DESCOLMATACION Y CONFORMACION DE DIQUE CON MATERIAL PROPIO EN LA MARGEN IZQUIERDA DE LA QUEBRADA “LA CRIA” EN EL CENTRO POBLADO “LA CRIA” EN EL DISTRITO DE PATAPO, PROVINCIA DE CHICLAYO, REGION LAMBAYEQUE  DS180-P         ', estado: 'Ejecutada', mes: '', metaKm: 0.29, metaVol: 10042.7, poblacion: 2886 },
   ],
 
-  conveniosCount: 2,
+  conveniosCount: 1,
   conveniosVigentes: [
-    { entidad: 'Gobierno Regional', detail: 'vence 07/12/2026 (a un mes de caducar)' },
     { entidad: 'Municipalidad Distrital Olmos', detail: 'vence 28/12/2026 (a un mes de caducar)' },
   ],
 
