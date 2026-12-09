@@ -2,7 +2,7 @@
   "meta": {
     "fuente": "Consulta en vivo a MAIN (producción), periodo 2026",
     "fechaCorte": "09/12/2026",
-    "horaCorte": "13:29",
+    "horaCorte": "13:59",
     "filtros": {
       "tipo": "Emergencia y Prevención",
       "estado": "En ejecución",
@@ -240,20 +240,6 @@
       "deptoLabel": "Arequipa",
       "provincia": "Arequipa",
       "distrito": "Cayma",
-      "ficha": "152-2026-LD-E-ARE",
-      "tipo": "EMERGENCIA",
-      "estado": "EN EJECUCIÓN",
-      "descripcion": "“LIMPIEZA Y DESCOLMATACIÓN DEL CAUCE DE LA QUEBRADA AZUFRAL, EN EL SECTOR AVENIDA 54, DISTRITO DE CAYMA, PROVINCIA DE AREQUIPA, DEPARTAMENTO AREQUIPA\". DS180-R",
-      "kmAcum": 0.785,
-      "volAcum": 5043.67,
-      "pob": 0,
-      "n": 17
-    },
-    {
-      "depto": "AREQUIPA",
-      "deptoLabel": "Arequipa",
-      "provincia": "Arequipa",
-      "distrito": "Cayma",
       "ficha": "173-2026-LD-E-ARE",
       "tipo": "EMERGENCIA",
       "estado": "EN EJECUCIÓN",
@@ -261,21 +247,21 @@
       "kmAcum": 0.735,
       "volAcum": 4967.77,
       "pob": 0,
-      "n": 18
+      "n": 17
     },
     {
       "depto": "AREQUIPA",
       "deptoLabel": "Arequipa",
       "provincia": "Arequipa",
       "distrito": "Characato",
-      "ficha": "83-2026-LDP-ARE",
+      "ficha": "82-2026-LDP-ARE",
       "tipo": "PREVENCIÓN",
       "estado": "EN EJECUCIÓN",
-      "descripcion": "LIMPIEZA, DESCOLMATACIÓN Y REFORZAMIENTO DE TALUDES CON MATERIAL PROPIO DE LA QUEBRADA LA HUAYLLA, EN LOS SECTORES DE CANCHA DE TOROS, TRES POSTES, COLEGIO INICIAL Y AVENIDA CHARACATO, DISTRITO DE CHARACATO, PROVINCIA DE AREQUIPA, DEPARTAMENTO AREQUIPA\".",
-      "kmAcum": 0.24,
-      "volAcum": 9738.4,
-      "pob": 700,
-      "n": 19
+      "descripcion": "LIMPIEZA, DESCOLMATACIÓN Y REFORZAMIENTO DE TALUDES CON MATERIAL PROPIO DE LA QUEBRADA LA HUAYLLA, EN LOS SECTORES DE YANAYACO Y BUENAVISTA, DISTRITO DE CHARACATO, PROVINCIA DE AREQUIPA, DEPARTAMENTO AREQUIPA\".",
+      "kmAcum": 0.0,
+      "volAcum": 0.0,
+      "pob": 380,
+      "n": 18
     },
     {
       "depto": "AREQUIPA",
@@ -289,7 +275,7 @@
       "kmAcum": 0.03,
       "volAcum": 300.0,
       "pob": 900,
-      "n": 20
+      "n": 19
     },
     {
       "depto": "AREQUIPA",
@@ -303,7 +289,7 @@
       "kmAcum": 0.43,
       "volAcum": 10750.0,
       "pob": 500,
-      "n": 21
+      "n": 20
     },
     {
       "depto": "LIMA",
@@ -317,7 +303,7 @@
       "kmAcum": 0.039,
       "volAcum": 1930.2,
       "pob": 380,
-      "n": 22
+      "n": 21
     },
     {
       "depto": "LIMA",
@@ -331,7 +317,7 @@
       "kmAcum": 0.0,
       "volAcum": 0.0,
       "pob": 940,
-      "n": 23
+      "n": 22
     },
     {
       "depto": "LIMA",
@@ -345,7 +331,7 @@
       "kmAcum": 0.31,
       "volAcum": 9300.0,
       "pob": 400,
-      "n": 24
+      "n": 23
     },
     {
       "depto": "LIMA",
@@ -359,7 +345,7 @@
       "kmAcum": 0.087,
       "volAcum": 3132.0,
       "pob": 400,
-      "n": 25
+      "n": 24
     },
     {
       "depto": "LIMA",
@@ -373,7 +359,7 @@
       "kmAcum": 0.118,
       "volAcum": 8088.0,
       "pob": 500,
-      "n": 26
+      "n": 25
     },
     {
       "depto": "LIMA",
@@ -387,7 +373,7 @@
       "kmAcum": 0.005,
       "volAcum": 105.0,
       "pob": 873,
-      "n": 27
+      "n": 26
     },
     {
       "depto": "LIMA",
@@ -401,7 +387,7 @@
       "kmAcum": 0.029,
       "volAcum": 2044.5,
       "pob": 0,
-      "n": 28
+      "n": 27
     }
   ]
 }
