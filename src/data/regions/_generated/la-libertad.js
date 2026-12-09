@@ -18,7 +18,7 @@ export default {
 
   enEjecucion: [
     { provincia: 'Trujillo', distrito: 'Huanchaco', tipo: 'Prevención', descripcion: 'CONFORMACIÓN DE DIQUE CON MATERIAL DE APORTE PARA LA ESTABILIZACIÓN DE TALUDES EN EL PROYECTO: QUEBRADA EL LEÓN, SECTOR CANAL NORTE, DISTRITO DE HUANCHACO, PROVINCIA DE TRUJILLO, DEPARTAMENTO DE LA LIBERTAD     ', inicio: '09/10/2026', fin: '24/12/2026', volAcum: 1640.0, kmAcum: 0.04, poblacion: 45024, poblacionSinDuplicar: 45024 },
-    { provincia: 'Sanchez Carrion', distrito: 'Cochorco', tipo: 'Emergencia', descripcion: ' LIMPIEZA, DESCOLMATACIÓN Y ELIMINACION DE MATERIAL EXCEDENTE DE LA QUEBRADA CAFE, SECTOR CORRALES, DISTRITO DE COCHORCO, PROVINCIA DE SANCHEZ CARRION, DEPARTAMENTO DE LA LIBERTAD.  DS180-P           ', inicio: '07/12/2026', fin: '23/12/2026', volAcum: 0.0, kmAcum: 0.0, poblacion: 120, poblacionSinDuplicar: 120 },
+    { provincia: 'Sanchez Carrion', distrito: 'Cochorco', tipo: 'Emergencia', descripcion: ' LIMPIEZA, DESCOLMATACIÓN Y ELIMINACION DE MATERIAL EXCEDENTE DE LA QUEBRADA CAFE, SECTOR CORRALES, DISTRITO DE COCHORCO, PROVINCIA DE SANCHEZ CARRION, DEPARTAMENTO DE LA LIBERTAD.  DS180-P           ', inicio: '07/12/2026', fin: '23/12/2026', volAcum: 170.0, kmAcum: 0.04, poblacion: 120, poblacionSinDuplicar: 120 },
     { provincia: 'Pacasmayo', distrito: 'San Pedro De Lloc', tipo: 'Prevención', descripcion: 'LIMPIEZA, DESCOLMATACIÓN Y CONFORMACION DE DIQUE CON MATERIAL PROPIO DE LA QUEBRADA CUPISNIQUE SECTOR PUENTE SAN JOSE AGUAS ABAJO TRAMO IV, DISTRITO DE SAN PEDRO DE LLOC, PROVINCIA DE PACASMAYO, DEPARTAMENTO DE LA LIBERTAD  ', inicio: '08/12/2026', fin: '22/12/2026', volAcum: 0.0, kmAcum: 0.0, poblacion: 5000, poblacionSinDuplicar: 5000 },
   ],
 
