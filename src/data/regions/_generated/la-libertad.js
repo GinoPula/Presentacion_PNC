@@ -19,19 +19,22 @@ export default {
   enEjecucion: [
     { provincia: 'Trujillo', distrito: 'Huanchaco', tipo: 'Prevención', descripcion: 'CONFORMACIÓN DE DIQUE CON MATERIAL DE APORTE PARA LA ESTABILIZACIÓN DE TALUDES EN EL PROYECTO: QUEBRADA EL LEÓN, SECTOR CANAL NORTE, DISTRITO DE HUANCHACO, PROVINCIA DE TRUJILLO, DEPARTAMENTO DE LA LIBERTAD     ', inicio: '09/10/2026', fin: '24/12/2026', volAcum: 1640.0, kmAcum: 0.04, poblacion: 45024, poblacionSinDuplicar: 45024 },
     { provincia: 'Sanchez Carrion', distrito: 'Cochorco', tipo: 'Emergencia', descripcion: ' LIMPIEZA, DESCOLMATACIÓN Y ELIMINACION DE MATERIAL EXCEDENTE DE LA QUEBRADA CAFE, SECTOR CORRALES, DISTRITO DE COCHORCO, PROVINCIA DE SANCHEZ CARRION, DEPARTAMENTO DE LA LIBERTAD.  DS180-P           ', inicio: '07/12/2026', fin: '23/12/2026', volAcum: 0.0, kmAcum: 0.0, poblacion: 120, poblacionSinDuplicar: 120 },
+    { provincia: 'Pacasmayo', distrito: 'San Pedro De Lloc', tipo: 'Prevención', descripcion: 'LIMPIEZA, DESCOLMATACIÓN Y CONFORMACION DE DIQUE CON MATERIAL PROPIO DE LA QUEBRADA CUPISNIQUE SECTOR PUENTE SAN JOSE AGUAS ABAJO TRAMO IV, DISTRITO DE SAN PEDRO DE LLOC, PROVINCIA DE PACASMAYO, DEPARTAMENTO DE LA LIBERTAD  ', inicio: '08/12/2026', fin: '22/12/2026', volAcum: 0.0, kmAcum: 0.0, poblacion: 5000, poblacionSinDuplicar: 5000 },
   ],
 
   programadasCols: ['provincia', 'distrito'],
   programadas: [
+    { provincia: 'Ascope', distrito: 'Chicama', cantidad: 1, metaVol: 3990.0, metaKm: 0.28, poblacion: 144 },
     { provincia: 'Ascope', distrito: 'Santiago De Cao', cantidad: 2, metaVol: 700.0, metaKm: 1.25, poblacion: 2388 },
     { provincia: 'Pacasmayo', distrito: 'San Pedro De Lloc', cantidad: 1, metaVol: 14269.0, metaKm: 0.75, poblacion: 5000 },
     { provincia: 'Viru', distrito: 'Chao', cantidad: 2, metaVol: 29700.0, metaKm: 1.8, poblacion: 296 },
   ],
-  programadasTotal: { cantidad: 5, metaVol: 44669.0, metaKm: 3.8, poblacion: 7684 },
+  programadasTotal: { cantidad: 6, metaVol: 48659.0, metaKm: 4.08, poblacion: 7828 },
 
   programadasDetalle: [
     { provincia: 'Pacasmayo', distrito: 'San Pedro De Lloc', sector: 'Puente San Jose', ficha: '085-2026-LD-P-LIB', descripcion: 'LIMPIEZA, DESCOLMATACIÓN Y CONFORMACION DE DIQUE CON MATERIAL PROPIO DE LA QUEBRADA CUPISNIQUE SECTOR PUENTE SAN JOSE AGUAS ABAJO TRAMO IV, DISTRITO DE SAN PEDRO DE LLOC, PROVINCIA DE PACASMAYO, DEPARTAMENTO DE LA LIBERTAD', fechaInicio: '27/11/2026', fechaFin: '11/12/2026', metaVol: 14269.0, metaKm: 0.75, poblacion: 5000, poblacionSinDuplicar: 5000 },
     { provincia: 'Viru', distrito: 'Chao', sector: 'Puente Tizal', ficha: '061-2026-LD-P-LIB', descripcion: 'LIMPIEZA, DESCOLMATACION Y CONFORMACION DE DIQUE CON MATERIAL PROPIO DEL RIO CHOROBAL, SECTOR PUENTE EL TIZAL, DISTRITO DE CHAO, PROVINCIA DE VIRU, DEPARTAMENTO DE LA LIBERTAD   ', fechaInicio: '09/12/2026', fechaFin: '23/12/2026', metaVol: 13200.0, metaKm: 0.9, poblacion: 148, poblacionSinDuplicar: 148 },
+    { provincia: 'Ascope', distrito: 'Chicama', sector: 'Toma Mala Muerte', ficha: '086-2026-LD-P-LIB', descripcion: 'REFORZAMIENTO DE DIQUE CON MATERIAL DE PRESTAMO, MARGEN IZQUIERDO DEL EL RIO CHICAMA, SECTOR TOMA MALA MUERTE, DISTRITO DE CHICAMA, PROVINCIA DE ASCOPE, DEPARTAMENTO DE LA LIBERTAD ', fechaInicio: '09/12/2026', fechaFin: '23/12/2026', metaVol: 3990.0, metaKm: 0.28, poblacion: 144, poblacionSinDuplicar: 144 },
     { provincia: 'Ascope', distrito: 'Santiago De Cao', sector: 'Sumanique', ficha: '023-2026-LD-P-LIB', descripcion: 'LIMPIEZA Y DESCOLMATACION DEL DREN SUMANIQUE, SECTOR CARTAVIO, DISTRITO DE SANTIAGO DE CAO, PROVINCIA DE ASCOPE, DEPARTAMENTO DE LA LIBERTAD   ', fechaInicio: '15/12/2026', fechaFin: '23/12/2026', metaVol: 250.0, metaKm: 0.35, poblacion: 1194, poblacionSinDuplicar: 1194 },
     { provincia: 'Ascope', distrito: 'Santiago De Cao', sector: 'San Jose - Sumanique', ficha: '025-2026-LD-P-LIB', descripcion: 'LIMPIEZA Y DESCOLMATACION DEL CANAL DREN PONGOCHONGO, SECTOR SUMANIQUE, DISTRITO SANTIAGO DE CAO, PROVINCIA DE ASCOPE, DEPARTAMENTO DE LA LIBERTAD    ', fechaInicio: '23/12/2026', fechaFin: '01/01/2027', metaVol: 450.0, metaKm: 0.9, poblacion: 1194, poblacionSinDuplicar: 1194 },
     { provincia: 'Viru', distrito: 'Chao', sector: 'Tizal', ficha: '060-2026-LD-P-LIB', descripcion: 'LIMPIEZA, DESCOLMATACION Y CONFORMACION DE DIQUE CON MATERIAL PROPIO DEL RIO CHOROBAL, SECTOR EL TIZAL, DISTRITO DE CHAO, PROVINCIA DE VIRU, DEPARTAMENTO DE LA LIBERTAD             ', fechaInicio: '28/12/2026', fechaFin: '11/01/2027', metaVol: 16500.0, metaKm: 0.9, poblacion: 148, poblacionSinDuplicar: 148 },

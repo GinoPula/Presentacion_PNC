@@ -2,7 +2,7 @@
   "meta": {
     "fuente": "Consulta en vivo a MAIN (producción), periodo 2026",
     "fechaCorte": "09/12/2026",
-    "horaCorte": "06:22",
+    "horaCorte": "06:52",
     "filtros": {
       "tipo": "Emergencia y Prevención",
       "estado": "En ejecución",
@@ -140,6 +140,20 @@
     {
       "depto": "LA LIBERTAD",
       "deptoLabel": "La Libertad",
+      "provincia": "Pacasmayo",
+      "distrito": "San Pedro De Lloc",
+      "ficha": "085-2026-LD-P-LIB",
+      "tipo": "PREVENCIÓN",
+      "estado": "EN EJECUCIÓN",
+      "descripcion": "LIMPIEZA, DESCOLMATACIÓN Y CONFORMACION DE DIQUE CON MATERIAL PROPIO DE LA QUEBRADA CUPISNIQUE SECTOR PUENTE SAN JOSE AGUAS ABAJO TRAMO IV, DISTRITO DE SAN PEDRO DE LLOC, PROVINCIA DE PACASMAYO, DEPARTAMENTO DE LA LIBERTAD",
+      "kmAcum": 0.0,
+      "volAcum": 0.0,
+      "pob": 5000,
+      "n": 10
+    },
+    {
+      "depto": "LA LIBERTAD",
+      "deptoLabel": "La Libertad",
       "provincia": "Sanchez Carrion",
       "distrito": "Cochorco",
       "ficha": "079-2026-LD-E-LIB",
@@ -149,7 +163,7 @@
       "kmAcum": 0.0,
       "volAcum": 0.0,
       "pob": 120,
-      "n": 10
+      "n": 11
     },
     {
       "depto": "LA LIBERTAD",
@@ -163,7 +177,7 @@
       "kmAcum": 0.038,
       "volAcum": 1640.0,
       "pob": 45024,
-      "n": 11
+      "n": 12
     },
     {
       "depto": "ANCASH",
@@ -177,7 +191,7 @@
       "kmAcum": 0.03,
       "volAcum": 600.0,
       "pob": 432,
-      "n": 12
+      "n": 13
     },
     {
       "depto": "ANCASH",
@@ -191,7 +205,7 @@
       "kmAcum": 2.922,
       "volAcum": 15468.4,
       "pob": 350,
-      "n": 13
+      "n": 14
     },
     {
       "depto": "ANCASH",
@@ -205,7 +219,7 @@
       "kmAcum": 0.0,
       "volAcum": 0.0,
       "pob": 2080,
-      "n": 14
+      "n": 15
     },
     {
       "depto": "AREQUIPA",
@@ -219,7 +233,7 @@
       "kmAcum": 0.52,
       "volAcum": 1019.27,
       "pob": 8000,
-      "n": 15
+      "n": 16
     },
     {
       "depto": "AREQUIPA",
@@ -233,7 +247,7 @@
       "kmAcum": 0.785,
       "volAcum": 5043.67,
       "pob": 0,
-      "n": 16
+      "n": 17
     },
     {
       "depto": "AREQUIPA",
@@ -247,7 +261,7 @@
       "kmAcum": 0.655,
       "volAcum": 4519.51,
       "pob": 0,
-      "n": 17
+      "n": 18
     },
     {
       "depto": "AREQUIPA",
@@ -261,7 +275,7 @@
       "kmAcum": 0.24,
       "volAcum": 9738.4,
       "pob": 700,
-      "n": 18
+      "n": 19
     },
     {
       "depto": "AREQUIPA",
@@ -275,7 +289,7 @@
       "kmAcum": 0.03,
       "volAcum": 300.0,
       "pob": 900,
-      "n": 19
+      "n": 20
     },
     {
       "depto": "AREQUIPA",
@@ -289,7 +303,7 @@
       "kmAcum": 0.43,
       "volAcum": 10750.0,
       "pob": 500,
-      "n": 20
+      "n": 21
     },
     {
       "depto": "LIMA",
@@ -303,7 +317,7 @@
       "kmAcum": 0.039,
       "volAcum": 1930.2,
       "pob": 380,
-      "n": 21
+      "n": 22
     },
     {
       "depto": "LIMA",
@@ -317,7 +331,7 @@
       "kmAcum": 0.0,
       "volAcum": 0.0,
       "pob": 940,
-      "n": 22
+      "n": 23
     },
     {
       "depto": "LIMA",
@@ -331,7 +345,7 @@
       "kmAcum": 0.31,
       "volAcum": 9300.0,
       "pob": 400,
-      "n": 23
+      "n": 24
     },
     {
       "depto": "LIMA",
@@ -345,7 +359,7 @@
       "kmAcum": 0.087,
       "volAcum": 3132.0,
       "pob": 400,
-      "n": 24
+      "n": 25
     },
     {
       "depto": "LIMA",
@@ -359,7 +373,7 @@
       "kmAcum": 0.118,
       "volAcum": 8088.0,
       "pob": 500,
-      "n": 25
+      "n": 26
     },
     {
       "depto": "LIMA",
@@ -373,7 +387,7 @@
       "kmAcum": 0.005,
       "volAcum": 105.0,
       "pob": 873,
-      "n": 26
+      "n": 27
     },
     {
       "depto": "LIMA",
@@ -387,7 +401,7 @@
       "kmAcum": 0.029,
       "volAcum": 2044.5,
       "pob": 0,
-      "n": 27
+      "n": 28
     }
   ]
 }
