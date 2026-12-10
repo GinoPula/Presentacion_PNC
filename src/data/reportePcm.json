@@ -2,7 +2,7 @@
   "meta": {
     "fuente": "Consulta en vivo a MAIN (producción), periodo 2026",
     "fechaCorte": "10/12/2026",
-    "horaCorte": "16:23",
+    "horaCorte": "16:54",
     "filtros": {
       "tipo": "Emergencia y Prevención",
       "estado": "En ejecución",
@@ -188,8 +188,8 @@
       "tipo": "PREVENCIÓN",
       "estado": "EN EJECUCIÓN",
       "descripcion": "LIMPIEZA, DESCOLMATACIÓN Y REFORZAMIENTO DE DIQUE EN EL RÍO LACRAMARCA EN LA LOCALIDAD DE 3 DE OCTUBRE, DISTRITO DE NUEVO CHIMBOTE, PROVINCIA DE SANTA, DEPARTAMENTO DE ÁNCASH",
-      "kmAcum": 0.252,
-      "volAcum": 1065.0,
+      "kmAcum": 0.218,
+      "volAcum": 1290.0,
       "pob": 2080,
       "n": 13
     },
