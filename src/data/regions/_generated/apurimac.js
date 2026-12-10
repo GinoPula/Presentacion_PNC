@@ -16,7 +16,7 @@ export default {
   ejecutadasTotalAnioAnterior: { cantidad: 26, m3: 240071.42, m3AguaPotable: 0.0, km: 18.12, poblacion: 17398 },
 
   enEjecucion: [
-    { provincia: 'Andahuaylas', distrito: 'San Jeronimo', tipo: 'Prevención', descripcion: 'LIMPIEZA Y DESCOLMATACIÓN DEL CAUCE DEL RIO CHUMBAO DEL KILOMETRO 0+000 AL KM 2+650 (PUENTE CCOYAHUACHO – PUENTE CATATAY) DISTRITO SAN JERÓNIMO, PROVINCIA DE ANDAHUAYLAS, DEPARTAMENTO APURÍMAC-00              ', inicio: '20/11/2026', fin: '10/12/2026', volAcum: 6300.0, kmAcum: 2.05, poblacion: 650, poblacionSinDuplicar: 650 },
+    { provincia: 'Andahuaylas', distrito: 'San Jeronimo', tipo: 'Prevención', descripcion: 'LIMPIEZA Y DESCOLMATACIÓN DEL CAUCE DEL RIO CHUMBAO DEL KILOMETRO 0+000 AL KM 2+650 (PUENTE CCOYAHUACHO – PUENTE CATATAY) DISTRITO SAN JERÓNIMO, PROVINCIA DE ANDAHUAYLAS, DEPARTAMENTO APURÍMAC-00              ', inicio: '20/11/2026', fin: '10/12/2026', volAcum: 8000.0, kmAcum: 2.5, poblacion: 650, poblacionSinDuplicar: 650 },
     { provincia: 'Aymaraes', distrito: 'Capaya', tipo: 'Prevención', descripcion: '" ENCAUZAMIENTO Y REFORZAMIENTO DE DIQUES DEL CAUCE EN MARGEN IZQUIERDO Y DERECHO DEL RIO CHALHUANCA PROGRESIVA KM 0+000 A KM 0+350 EN EL SECTOR CHACAPUENTE, DISTRITO DE CAPAYA, PROVINCIA DE AYMARAES, REGIÓN APURIMAC"               ', inicio: '28/11/2026', fin: '20/12/2026', volAcum: 2900.0, kmAcum: 0.14, poblacion: 300, poblacionSinDuplicar: 300 },
   ],
 
