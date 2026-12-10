@@ -2,11 +2,11 @@
 // Este archivo se sobreescribe completo en cada corrida del pipeline de datos.
 export default {
   ejecutadasPorTipo: [
-    { tipo: 'Emergencia', cantidad: 14, m3: 52319.45, km: 20.55, poblacion: 14275, provincias: ['Contralmirante Villar', 'Tumbes', 'Zarumilla'] },
+    { tipo: 'Emergencia', cantidad: 15, m3: 56119.45, km: 24.35, poblacion: 15791, provincias: ['Contralmirante Villar', 'Tumbes', 'Zarumilla'] },
     { tipo: 'Prevención', cantidad: 33, m3: 122516.95, km: 16.49, poblacion: 36982, provincias: ['Contralmirante Villar', 'Tumbes'] },
     { tipo: 'Urgente atención', cantidad: 17, m3: 10710.0, km: null, poblacion: 23197, provincias: ['Tumbes'] },
   ],
-  ejecutadasTotal: { cantidad: 64, m3: 185546.4, m3AguaPotable: 10710.0, km: 37.04, poblacion: 74454 },
+  ejecutadasTotal: { cantidad: 65, m3: 189346.4, m3AguaPotable: 10710.0, km: 40.84, poblacion: 75970 },
 
   anioAnterior: '2025',
   ejecutadasPorTipoAnioAnterior: [
@@ -21,7 +21,6 @@ export default {
     { provincia: 'Tumbes', distrito: 'Corrales', tipo: 'Urgente atención', descripcion: 'ABASTECIMIENTO DE AGUA PARA CONSUMO HUMANO EN EL SECTOR DE SAN ISIDRO DEL DISTRITO DE CORRALES, PROVINCIA DE TUMBES, DEPARTAMENTO DE TUMBES', inicio: '28/11/2026', fin: '27/12/2026', volAcum: 150.0, kmAcum: 0.0, poblacion: 1350, poblacionSinDuplicar: 1350 },
     { provincia: 'Zarumilla', distrito: 'Aguas Verdes', tipo: 'Emergencia', descripcion: ' ENCAUZAMIENTO Y REFORZAMIENTO DE DIQUES DE LA QUEBRADA PIEDRITAS, EN EL SECTOR AGUAS ABAJO MARGEN DERECHA DEL DISTRITO DE AGUAS VERDES, PROVINCIA DE ZARUMILLA, DEPARTAMENTO DE TUMBES  ', inicio: '30/11/2026', fin: '14/12/2026', volAcum: 1785.0, kmAcum: 0.12, poblacion: 204, poblacionSinDuplicar: 204 },
     { provincia: 'Zarumilla', distrito: 'Aguas Verdes', tipo: 'Emergencia', descripcion: 'ATENCIÓN DE LA TRANSITABILIDAD DE LAS VÍAS EN LOS SECTORES EL CANARIO - SAN MARTIN DEL DISTRITO DE AGUAS VERDES, PROVINCIA DE ZARUMILLA, DEPARTAMENTO DE TUMBES', inicio: '30/11/2026', fin: '14/12/2026', volAcum: 1200.0, kmAcum: 0.56, poblacion: 816, poblacionSinDuplicar: 816 },
-    { provincia: 'Contralmirante Villar', distrito: 'Casitas', tipo: 'Emergencia', descripcion: 'ATENCIÓN DE LA TRANSITABILIDAD DE LA VÍA EN EL SECTOR TACNA LIBRE DEL DISTRITO DE CASITAS, PROVINCIA DE CONTRALMIRANTE VILLAR, DEPARTAMENTO DE TUMBES', inicio: '04/12/2026', fin: '10/12/2026', volAcum: 3800.0, kmAcum: 3.8, poblacion: 1516, poblacionSinDuplicar: 1516 },
   ],
 
   programadasCols: ['provincia', 'distrito'],

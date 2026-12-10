@@ -2,7 +2,7 @@
   "meta": {
     "fuente": "Consulta en vivo a MAIN (producción), periodo 2026",
     "fechaCorte": "10/12/2026",
-    "horaCorte": "17:54",
+    "horaCorte": "18:24",
     "filtros": {
       "tipo": "Emergencia y Prevención",
       "estado": "En ejecución",
@@ -42,20 +42,6 @@
     {
       "depto": "TUMBES",
       "deptoLabel": "Tumbes",
-      "provincia": "Contralmirante Villar",
-      "distrito": "Casitas",
-      "ficha": "090-2026-LETV-E-TUM",
-      "tipo": "EMERGENCIA",
-      "estado": "EN EJECUCIÓN",
-      "descripcion": "ATENCIÓN DE LA TRANSITABILIDAD DE LA VÍA EN EL SECTOR TACNA LIBRE DEL DISTRITO DE CASITAS, PROVINCIA DE CONTRALMIRANTE VILLAR, DEPARTAMENTO DE TUMBES",
-      "kmAcum": 3.8,
-      "volAcum": 3800.0,
-      "pob": 1516,
-      "n": 3
-    },
-    {
-      "depto": "TUMBES",
-      "deptoLabel": "Tumbes",
       "provincia": "Zarumilla",
       "distrito": "Aguas Verdes",
       "ficha": "080-2026-LD-E-TUM",
@@ -65,7 +51,7 @@
       "kmAcum": 0.12,
       "volAcum": 1785.0,
       "pob": 204,
-      "n": 4
+      "n": 3
     },
     {
       "depto": "TUMBES",
@@ -79,7 +65,7 @@
       "kmAcum": 0.56,
       "volAcum": 1200.0,
       "pob": 816,
-      "n": 5
+      "n": 4
     },
     {
       "depto": "LAMBAYEQUE",
@@ -90,10 +76,10 @@
       "tipo": "PREVENCIÓN",
       "estado": "EN EJECUCIÓN",
       "descripcion": "“LIMPIEZA Y DESCOLMATACIÓN DE 1.60 KM DEL CANAL “COIS” ENTRE LOS SECTORES PP. JJ. SANTO TORIBIO DE MOGROVEJO, URB. MIRAFLORES, ALOJAMIENTO DERRAMA MAGISTERIAL, URB. CIUDAD DE CHOFER Y PRADERAS DEL SOL, EN EL DISTRITO Y PROVINCIA DE CHICLAYO, REGIÓN LAMBAYEQUE”",
-      "kmAcum": 0.0,
-      "volAcum": 0.0,
+      "kmAcum": 0.45,
+      "volAcum": 2850.0,
       "pob": 13250,
-      "n": 6
+      "n": 5
     },
     {
       "depto": "LAMBAYEQUE",
@@ -107,7 +93,7 @@
       "kmAcum": 1.53,
       "volAcum": 1750.0,
       "pob": 7500,
-      "n": 7
+      "n": 6
     },
     {
       "depto": "LAMBAYEQUE",
@@ -121,7 +107,7 @@
       "kmAcum": 0.0,
       "volAcum": 0.0,
       "pob": 800,
-      "n": 8
+      "n": 7
     },
     {
       "depto": "LA LIBERTAD",
@@ -135,7 +121,7 @@
       "kmAcum": 0.0,
       "volAcum": 0.0,
       "pob": 5000,
-      "n": 9
+      "n": 8
     },
     {
       "depto": "LA LIBERTAD",
@@ -149,7 +135,7 @@
       "kmAcum": 0.04,
       "volAcum": 170.0,
       "pob": 120,
-      "n": 10
+      "n": 9
     },
     {
       "depto": "LA LIBERTAD",
@@ -163,7 +149,7 @@
       "kmAcum": 0.038,
       "volAcum": 1640.0,
       "pob": 45024,
-      "n": 11
+      "n": 10
     },
     {
       "depto": "ANCASH",
@@ -177,7 +163,7 @@
       "kmAcum": 3.089,
       "volAcum": 16470.4,
       "pob": 350,
-      "n": 12
+      "n": 11
     },
     {
       "depto": "ANCASH",
@@ -191,7 +177,7 @@
       "kmAcum": 0.218,
       "volAcum": 1290.0,
       "pob": 2080,
-      "n": 13
+      "n": 12
     },
     {
       "depto": "AREQUIPA",
@@ -205,7 +191,7 @@
       "kmAcum": 1.08,
       "volAcum": 2271.78,
       "pob": 8000,
-      "n": 14
+      "n": 13
     },
     {
       "depto": "AREQUIPA",
@@ -219,7 +205,7 @@
       "kmAcum": 0.735,
       "volAcum": 4967.77,
       "pob": 0,
-      "n": 15
+      "n": 14
     },
     {
       "depto": "AREQUIPA",
@@ -233,7 +219,7 @@
       "kmAcum": 0.0,
       "volAcum": 0.0,
       "pob": 380,
-      "n": 16
+      "n": 15
     },
     {
       "depto": "AREQUIPA",
@@ -247,7 +233,7 @@
       "kmAcum": 0.03,
       "volAcum": 300.0,
       "pob": 900,
-      "n": 17
+      "n": 16
     },
     {
       "depto": "AREQUIPA",
@@ -261,7 +247,7 @@
       "kmAcum": 0.43,
       "volAcum": 10750.0,
       "pob": 500,
-      "n": 18
+      "n": 17
     },
     {
       "depto": "LIMA",
@@ -275,7 +261,7 @@
       "kmAcum": 0.087,
       "volAcum": 4306.2,
       "pob": 380,
-      "n": 19
+      "n": 18
     },
     {
       "depto": "LIMA",
@@ -289,7 +275,7 @@
       "kmAcum": 0.059,
       "volAcum": 796.5,
       "pob": 940,
-      "n": 20
+      "n": 19
     },
     {
       "depto": "LIMA",
@@ -303,7 +289,7 @@
       "kmAcum": 0.336,
       "volAcum": 10080.0,
       "pob": 400,
-      "n": 21
+      "n": 20
     },
     {
       "depto": "LIMA",
@@ -317,7 +303,7 @@
       "kmAcum": 0.087,
       "volAcum": 3132.0,
       "pob": 400,
-      "n": 22
+      "n": 21
     },
     {
       "depto": "LIMA",
@@ -331,7 +317,7 @@
       "kmAcum": 0.118,
       "volAcum": 8088.0,
       "pob": 500,
-      "n": 23
+      "n": 22
     },
     {
       "depto": "LIMA",
@@ -345,7 +331,7 @@
       "kmAcum": 0.073,
       "volAcum": 513.0,
       "pob": 873,
-      "n": 24
+      "n": 23
     },
     {
       "depto": "LIMA",
@@ -359,7 +345,7 @@
       "kmAcum": 0.076,
       "volAcum": 5358.0,
       "pob": 0,
-      "n": 25
+      "n": 24
     }
   ]
 }
