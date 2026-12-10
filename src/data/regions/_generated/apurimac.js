@@ -59,7 +59,8 @@ export default {
     { tipo: 'Retroexcavadora', cantidad: 1, marca: 'John Deere', codigos: ['286608'], estado: 'operativo' },
     { tipo: 'Tractor sobre oruga', cantidad: 2, marca: 'Komatsu', codigos: ['81442', '82538'], estado: 'operativo' },
     { tipo: 'Volquete', cantidad: 3, marca: 'Mercedes Benz', codigos: ['EGV-792', 'EGV-803', 'EGV-778'], estado: 'operativo' },
-    { tipo: 'Volquete', cantidad: 5, marca: 'Scania', codigos: ['EGM-828', 'EGM-780', 'EGM-781', 'EGM-872', 'EGM-777'], estado: 'operativo' },
+    { tipo: 'Volquete', cantidad: 4, marca: 'Scania', codigos: ['EGM-828', 'EGM-780', 'EGM-872', 'EGM-777'], estado: 'operativo' },
+    { tipo: 'Volquete', cantidad: 1, marca: 'Scania', codigos: ['EGM-781'], estado: 'inoperativo' },
   ],
   flotaTotal: 19,
 }
