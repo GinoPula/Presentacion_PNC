@@ -2,7 +2,7 @@
   "meta": {
     "fuente": "Consulta en vivo a bd_geovivienda (pnc.tb_em_intervencion), periodo 2026",
     "fechaCorte": "10/12/2026",
-    "horaCorte": "15:22",
+    "horaCorte": "15:52",
     "generadoDesc": "ESTADO = \"EN EJECUCIÓN\" sobre el reporte nacional de intervenciones del MAIN, las 23 UBO/departamentos."
   },
   "items": [
@@ -44,22 +44,6 @@
     },
     {
       "n": 3,
-      "idIntervencion": "10694",
-      "departamento": "ANCASH",
-      "deptoLabel": "Ancash",
-      "regionId": "ancash",
-      "provincia": "Huaraz",
-      "distrito": "Huaraz",
-      "sector": "Quechcap",
-      "tipo": "PREVENCIÓN",
-      "marcoLegal": "CONVENIO Nº051-2023-ADENDA 03",
-      "descripcion": "LIMPIEZA, DESCOLMATACIÓN Y CONFORMACIÓN DE TALUD EN LA MARGEN DERECHA DEL RÍO SANTA, SECTOR PREDIO DOS – QUECHCAP TRAMO III, DISTRITO DE HUARAZ, PROVINCIA HUARAZ, REGIÓN ANCASH",
-      "fechaInicio": "04/12/2026",
-      "fechaFin": "08/12/2026",
-      "maquinaria": []
-    },
-    {
-      "n": 4,
       "idIntervencion": "10557",
       "departamento": "ANCASH",
       "deptoLabel": "Ancash",
@@ -80,7 +64,7 @@
       ]
     },
     {
-      "n": 5,
+      "n": 4,
       "idIntervencion": "10463",
       "departamento": "ANCASH",
       "deptoLabel": "Ancash",
@@ -105,7 +89,7 @@
       ]
     },
     {
-      "n": 6,
+      "n": 5,
       "idIntervencion": "9618",
       "departamento": "APURIMAC",
       "deptoLabel": "Apurimac",
@@ -127,7 +111,7 @@
       ]
     },
     {
-      "n": 7,
+      "n": 6,
       "idIntervencion": "9762",
       "departamento": "APURIMAC",
       "deptoLabel": "Apurimac",
@@ -149,7 +133,7 @@
       ]
     },
     {
-      "n": 8,
+      "n": 7,
       "idIntervencion": "10654",
       "departamento": "AREQUIPA",
       "deptoLabel": "Arequipa",
@@ -165,7 +149,7 @@
       "maquinaria": []
     },
     {
-      "n": 9,
+      "n": 8,
       "idIntervencion": "10653",
       "departamento": "AREQUIPA",
       "deptoLabel": "Arequipa",
@@ -181,7 +165,7 @@
       "maquinaria": []
     },
     {
-      "n": 10,
+      "n": 9,
       "idIntervencion": "10567",
       "departamento": "AREQUIPA",
       "deptoLabel": "Arequipa",
@@ -204,7 +188,7 @@
       ]
     },
     {
-      "n": 11,
+      "n": 10,
       "idIntervencion": "10571",
       "departamento": "AREQUIPA",
       "deptoLabel": "Arequipa",
@@ -227,7 +211,7 @@
       ]
     },
     {
-      "n": 12,
+      "n": 11,
       "idIntervencion": "10701",
       "departamento": "AREQUIPA",
       "deptoLabel": "Arequipa",
@@ -246,7 +230,7 @@
       ]
     },
     {
-      "n": 13,
+      "n": 12,
       "idIntervencion": "10726",
       "departamento": "AREQUIPA",
       "deptoLabel": "Arequipa",
@@ -262,6 +246,28 @@
       "maquinaria": [
         "CAMION CISTERNA DE AGUA ( EGN-005)",
         "CAMIONETA ( EGM-015)"
+      ]
+    },
+    {
+      "n": 13,
+      "idIntervencion": "10505",
+      "departamento": "AREQUIPA",
+      "deptoLabel": "Arequipa",
+      "regionId": "arequipa",
+      "provincia": "Caraveli",
+      "distrito": "Caraveli",
+      "sector": "Tiñeria",
+      "tipo": "PREVENCIÓN",
+      "marcoLegal": "CONVENIO N° 79-2025-VIVIENDA/VMVU/PNC",
+      "descripcion": "“LIMPIEZA, DESCOLMATACIÓN Y REFORZAMIENTO DE DIQUE CON MATERIAL PROPIO DEL RÍO CARAVELÍ, SECTOR TIÑERIA, DISTRITO DE CARAVELÍ, PROVINCIA DE CARAVELÍ, DEPARTAMENTO AREQUIPA\".",
+      "fechaInicio": "21/09/2026",
+      "fechaFin": "11/12/2026",
+      "maquinaria": [
+        "CAMIONETA ( EGM-015)",
+        "PLATAFORMA (CAMA BAJA) ( EGO-464)",
+        "EXCAVADORA HIDRAULICA ( A10856)",
+        "VOLQUETE ( EGM-774)",
+        "REMOLCADOR ( EGM-982)"
       ]
     },
     {
@@ -285,28 +291,6 @@
     },
     {
       "n": 15,
-      "idIntervencion": "10505",
-      "departamento": "AREQUIPA",
-      "deptoLabel": "Arequipa",
-      "regionId": "arequipa",
-      "provincia": "Caraveli",
-      "distrito": "Caraveli",
-      "sector": "Tiñeria",
-      "tipo": "PREVENCIÓN",
-      "marcoLegal": "CONVENIO N° 79-2025-VIVIENDA/VMVU/PNC",
-      "descripcion": "“LIMPIEZA, DESCOLMATACIÓN Y REFORZAMIENTO DE DIQUE CON MATERIAL PROPIO DEL RÍO CARAVELÍ, SECTOR TIÑERIA, DISTRITO DE CARAVELÍ, PROVINCIA DE CARAVELÍ, DEPARTAMENTO AREQUIPA\".",
-      "fechaInicio": "21/09/2026",
-      "fechaFin": "11/12/2026",
-      "maquinaria": [
-        "CAMIONETA ( EGM-015)",
-        "PLATAFORMA (CAMA BAJA) ( EGO-464)",
-        "EXCAVADORA HIDRAULICA ( A10856)",
-        "VOLQUETE ( EGM-774)",
-        "REMOLCADOR ( EGM-982)"
-      ]
-    },
-    {
-      "n": 16,
       "idIntervencion": "9510",
       "departamento": "AYACUCHO",
       "deptoLabel": "Ayacucho",
@@ -327,7 +311,7 @@
       ]
     },
     {
-      "n": 17,
+      "n": 16,
       "idIntervencion": "9508",
       "departamento": "AYACUCHO",
       "deptoLabel": "Ayacucho",
@@ -349,7 +333,7 @@
       ]
     },
     {
-      "n": 18,
+      "n": 17,
       "idIntervencion": "9784",
       "departamento": "CAJAMARCA",
       "deptoLabel": "Cajamarca",
@@ -373,7 +357,7 @@
       ]
     },
     {
-      "n": 19,
+      "n": 18,
       "idIntervencion": "10737",
       "departamento": "CAJAMARCA",
       "deptoLabel": "Cajamarca",
@@ -390,6 +374,24 @@
         "VOLQUETE ( EGV-819)",
         "MOTONIVELADORA ( SZL03379)",
         "CARGADOR FRONTAL ( M5K00334)"
+      ]
+    },
+    {
+      "n": 19,
+      "idIntervencion": "10727",
+      "departamento": "CAJAMARCA",
+      "deptoLabel": "Cajamarca",
+      "regionId": "cajamarca",
+      "provincia": "San Ignacio",
+      "distrito": "Chirinos",
+      "sector": "Caserio Yucarica Y Sector El Choloque.",
+      "tipo": "URGENTE ATENCIÓN",
+      "marcoLegal": "ACUERDO DE CONCEJO N°039-2026-MDCH",
+      "descripcion": "“REMOCION, LIMPIEZA DE ESCOMBROS Y RECUPERACION DE LA TRANSITABILIDAD DE LA VIA DE ACCESO QUE UNE EL CASERIO YUCARICA – SECTOR EL CHOLOQUE, DEL DISTRITO DE CHIRINOS, PROVINCIA DE SAN IGNACIO, REGIÓN CAJAMARCA”",
+      "fechaInicio": "20/11/2026",
+      "fechaFin": "04/12/2026",
+      "maquinaria": [
+        "TRACTOR SOBRE ORUGA ( 81492)"
       ]
     },
     {
@@ -416,24 +418,6 @@
     },
     {
       "n": 21,
-      "idIntervencion": "10727",
-      "departamento": "CAJAMARCA",
-      "deptoLabel": "Cajamarca",
-      "regionId": "cajamarca",
-      "provincia": "San Ignacio",
-      "distrito": "Chirinos",
-      "sector": "Caserio Yucarica Y Sector El Choloque.",
-      "tipo": "URGENTE ATENCIÓN",
-      "marcoLegal": "ACUERDO DE CONCEJO N°039-2026-MDCH",
-      "descripcion": "“REMOCION, LIMPIEZA DE ESCOMBROS Y RECUPERACION DE LA TRANSITABILIDAD DE LA VIA DE ACCESO QUE UNE EL CASERIO YUCARICA – SECTOR EL CHOLOQUE, DEL DISTRITO DE CHIRINOS, PROVINCIA DE SAN IGNACIO, REGIÓN CAJAMARCA”",
-      "fechaInicio": "20/11/2026",
-      "fechaFin": "04/12/2026",
-      "maquinaria": [
-        "TRACTOR SOBRE ORUGA ( 81492)"
-      ]
-    },
-    {
-      "n": 22,
       "idIntervencion": "10702",
       "departamento": "CAJAMARCA",
       "deptoLabel": "Cajamarca",
@@ -455,7 +439,7 @@
       ]
     },
     {
-      "n": 23,
+      "n": 22,
       "idIntervencion": "10768",
       "departamento": "CUSCO",
       "deptoLabel": "Cusco",
@@ -476,7 +460,7 @@
       ]
     },
     {
-      "n": 24,
+      "n": 23,
       "idIntervencion": "10627",
       "departamento": "CUSCO",
       "deptoLabel": "Cusco",
@@ -496,7 +480,7 @@
       ]
     },
     {
-      "n": 25,
+      "n": 24,
       "idIntervencion": "10626",
       "departamento": "CUSCO",
       "deptoLabel": "Cusco",
@@ -518,7 +502,7 @@
       ]
     },
     {
-      "n": 26,
+      "n": 25,
       "idIntervencion": "10769",
       "departamento": "CUSCO",
       "deptoLabel": "Cusco",
@@ -539,7 +523,7 @@
       ]
     },
     {
-      "n": 27,
+      "n": 26,
       "idIntervencion": "10697",
       "departamento": "HUANUCO",
       "deptoLabel": "Huanuco",
@@ -555,7 +539,7 @@
       "maquinaria": []
     },
     {
-      "n": 28,
+      "n": 27,
       "idIntervencion": "9663",
       "departamento": "JUNIN",
       "deptoLabel": "Junin",
@@ -576,7 +560,7 @@
       ]
     },
     {
-      "n": 29,
+      "n": 28,
       "idIntervencion": "10765",
       "departamento": "JUNIN",
       "deptoLabel": "Junin",
@@ -594,7 +578,7 @@
       ]
     },
     {
-      "n": 30,
+      "n": 29,
       "idIntervencion": "10773",
       "departamento": "LA LIBERTAD",
       "deptoLabel": "La Libertad",
@@ -613,7 +597,7 @@
       ]
     },
     {
-      "n": 31,
+      "n": 30,
       "idIntervencion": "10541",
       "departamento": "LA LIBERTAD",
       "deptoLabel": "La Libertad",
@@ -633,7 +617,7 @@
       ]
     },
     {
-      "n": 32,
+      "n": 31,
       "idIntervencion": "10575",
       "departamento": "LA LIBERTAD",
       "deptoLabel": "La Libertad",
@@ -655,7 +639,7 @@
       ]
     },
     {
-      "n": 33,
+      "n": 32,
       "idIntervencion": "9144",
       "departamento": "LAMBAYEQUE",
       "deptoLabel": "Lambayeque",
@@ -678,7 +662,7 @@
       ]
     },
     {
-      "n": 34,
+      "n": 33,
       "idIntervencion": "10685",
       "departamento": "LAMBAYEQUE",
       "deptoLabel": "Lambayeque",
@@ -696,7 +680,7 @@
       ]
     },
     {
-      "n": 35,
+      "n": 34,
       "idIntervencion": "9174",
       "departamento": "LAMBAYEQUE",
       "deptoLabel": "Lambayeque",
@@ -719,23 +703,7 @@
       ]
     },
     {
-      "n": 36,
-      "idIntervencion": "9154",
-      "departamento": "LAMBAYEQUE",
-      "deptoLabel": "Lambayeque",
-      "regionId": "lambayeque",
-      "provincia": "Lambayeque",
-      "distrito": "Olmos",
-      "sector": "Caserio “nichipo”",
-      "tipo": "EMERGENCIA",
-      "marcoLegal": "DECRETO SUPREMO N° 149-2026 - PCM",
-      "descripcion": "“LIMPIEZA Y DESCOLMATACIÓN DE 0.50 KM DE LA QUEBRADA “GRANDE” EN EL CASERIO “NICHIPO” DEL DISTRITO DE OLMOS, PROVINCIA DE LAMBAYEQUE, REGIÓN LAMBAYEQUE”",
-      "fechaInicio": "04/12/2026",
-      "fechaFin": "19/12/2026",
-      "maquinaria": []
-    },
-    {
-      "n": 37,
+      "n": 35,
       "idIntervencion": "10618",
       "departamento": "LAMBAYEQUE",
       "deptoLabel": "Lambayeque",
@@ -753,7 +721,23 @@
       ]
     },
     {
-      "n": 38,
+      "n": 36,
+      "idIntervencion": "9154",
+      "departamento": "LAMBAYEQUE",
+      "deptoLabel": "Lambayeque",
+      "regionId": "lambayeque",
+      "provincia": "Lambayeque",
+      "distrito": "Olmos",
+      "sector": "Caserio “nichipo”",
+      "tipo": "EMERGENCIA",
+      "marcoLegal": "DECRETO SUPREMO N° 149-2026 - PCM",
+      "descripcion": "“LIMPIEZA Y DESCOLMATACIÓN DE 0.50 KM DE LA QUEBRADA “GRANDE” EN EL CASERIO “NICHIPO” DEL DISTRITO DE OLMOS, PROVINCIA DE LAMBAYEQUE, REGIÓN LAMBAYEQUE”",
+      "fechaInicio": "04/12/2026",
+      "fechaFin": "19/12/2026",
+      "maquinaria": []
+    },
+    {
+      "n": 37,
       "idIntervencion": "10738",
       "departamento": "LIMA",
       "deptoLabel": "Lima",
@@ -773,7 +757,7 @@
       ]
     },
     {
-      "n": 39,
+      "n": 38,
       "idIntervencion": "10764",
       "departamento": "LIMA",
       "deptoLabel": "Lima",
@@ -788,6 +772,24 @@
       "fechaFin": "19/12/2026",
       "maquinaria": [
         "EXCAVADORA HIDRAULICA ( TJT10120)"
+      ]
+    },
+    {
+      "n": 39,
+      "idIntervencion": "10715",
+      "departamento": "LIMA",
+      "deptoLabel": "Lima",
+      "regionId": "lima",
+      "provincia": "Lima",
+      "distrito": "Cieneguilla",
+      "sector": "Puente Molle (ranchito) Tramo 2",
+      "tipo": "PREVENCIÓN",
+      "marcoLegal": "ADENDA N°3 AL CONVENIO N°041-2023-VIVIENDA/VMVU/PNC.",
+      "descripcion": "“LIMPIEZA, DESCOLMATACIÓN Y CONFORMACION DE DIQUE CON MATERIAL PROPIO EN AMBAS MÁRGENES DEL RÍO LURÍN DE LA PROGRESIVA 0+404 HASTA 0+808, SECTOR PUENTE MOLLE (RANCHITO) TRAMO 2, DISTRITO DE CIENEGUILLA, PROVINCIA LIMA – DEPARTAMENTO LIMA”.",
+      "fechaInicio": "27/11/2026",
+      "fechaFin": "11/12/2026",
+      "maquinaria": [
+        "TRACTOR SOBRE ORUGA ( 82541)"
       ]
     },
     {
@@ -813,24 +815,6 @@
     },
     {
       "n": 41,
-      "idIntervencion": "10715",
-      "departamento": "LIMA",
-      "deptoLabel": "Lima",
-      "regionId": "lima",
-      "provincia": "Lima",
-      "distrito": "Cieneguilla",
-      "sector": "Puente Molle (ranchito) Tramo 2",
-      "tipo": "PREVENCIÓN",
-      "marcoLegal": "ADENDA N°3 AL CONVENIO N°041-2023-VIVIENDA/VMVU/PNC.",
-      "descripcion": "“LIMPIEZA, DESCOLMATACIÓN Y CONFORMACION DE DIQUE CON MATERIAL PROPIO EN AMBAS MÁRGENES DEL RÍO LURÍN DE LA PROGRESIVA 0+404 HASTA 0+808, SECTOR PUENTE MOLLE (RANCHITO) TRAMO 2, DISTRITO DE CIENEGUILLA, PROVINCIA LIMA – DEPARTAMENTO LIMA”.",
-      "fechaInicio": "27/11/2026",
-      "fechaFin": "11/12/2026",
-      "maquinaria": [
-        "TRACTOR SOBRE ORUGA ( 82541)"
-      ]
-    },
-    {
-      "n": 42,
       "idIntervencion": "10662",
       "departamento": "LIMA",
       "deptoLabel": "Lima",
@@ -852,7 +836,7 @@
       ]
     },
     {
-      "n": 43,
+      "n": 42,
       "idIntervencion": "10761",
       "departamento": "LIMA",
       "deptoLabel": "Lima",
@@ -871,7 +855,7 @@
       ]
     },
     {
-      "n": 44,
+      "n": 43,
       "idIntervencion": "10756",
       "departamento": "LIMA",
       "deptoLabel": "Lima",
@@ -890,7 +874,7 @@
       ]
     },
     {
-      "n": 45,
+      "n": 44,
       "idIntervencion": "10497",
       "departamento": "LIMA",
       "deptoLabel": "Lima",
@@ -908,7 +892,7 @@
       ]
     },
     {
-      "n": 46,
+      "n": 45,
       "idIntervencion": "10687",
       "departamento": "LORETO",
       "deptoLabel": "Loreto",
@@ -926,7 +910,7 @@
       ]
     },
     {
-      "n": 47,
+      "n": 46,
       "idIntervencion": "10688",
       "departamento": "LORETO",
       "deptoLabel": "Loreto",
@@ -946,7 +930,7 @@
       ]
     },
     {
-      "n": 48,
+      "n": 47,
       "idIntervencion": "10762",
       "departamento": "PASCO",
       "deptoLabel": "Pasco",
@@ -965,7 +949,7 @@
       ]
     },
     {
-      "n": 49,
+      "n": 48,
       "idIntervencion": "10550",
       "departamento": "PIURA",
       "deptoLabel": "Piura",
@@ -985,7 +969,7 @@
       ]
     },
     {
-      "n": 50,
+      "n": 49,
       "idIntervencion": "10760",
       "departamento": "PIURA",
       "deptoLabel": "Piura",
@@ -1006,7 +990,7 @@
       ]
     },
     {
-      "n": 51,
+      "n": 50,
       "idIntervencion": "10192",
       "departamento": "PUNO",
       "deptoLabel": "Puno",
@@ -1022,7 +1006,7 @@
       "maquinaria": []
     },
     {
-      "n": 52,
+      "n": 51,
       "idIntervencion": "10708",
       "departamento": "PUNO",
       "deptoLabel": "Puno",
@@ -1038,7 +1022,7 @@
       "maquinaria": []
     },
     {
-      "n": 53,
+      "n": 52,
       "idIntervencion": "10717",
       "departamento": "TACNA",
       "deptoLabel": "Tacna",
@@ -1056,7 +1040,7 @@
       ]
     },
     {
-      "n": 54,
+      "n": 53,
       "idIntervencion": "10186",
       "departamento": "TACNA",
       "deptoLabel": "Tacna",
@@ -1077,7 +1061,7 @@
       ]
     },
     {
-      "n": 55,
+      "n": 54,
       "idIntervencion": "10718",
       "departamento": "TACNA",
       "deptoLabel": "Tacna",
@@ -1095,7 +1079,7 @@
       ]
     },
     {
-      "n": 56,
+      "n": 55,
       "idIntervencion": "10767",
       "departamento": "TUMBES",
       "deptoLabel": "Tumbes",
@@ -1113,6 +1097,25 @@
         "REMOLCADOR ( EAJ-355)",
         "CARGADOR FRONTAL ( D001613)",
         "RETROEXCAVADORA ( 285283)"
+      ]
+    },
+    {
+      "n": 56,
+      "idIntervencion": "10733",
+      "departamento": "TUMBES",
+      "deptoLabel": "Tumbes",
+      "regionId": "tumbes",
+      "provincia": "Tumbes",
+      "distrito": "Corrales",
+      "sector": "",
+      "tipo": "URGENTE ATENCIÓN",
+      "marcoLegal": "ACUERDO DE CONCEJO MUNICIPAL N°064-2026-MDC.CM",
+      "descripcion": "ABASTECIMIENTO DE AGUA PARA CONSUMO HUMANO EN EL DISTRITO DE CORRALES, PROVINCIA DE TUMBES, DEPARTAMENTO DE TUMBES",
+      "fechaInicio": "27/11/2026",
+      "fechaFin": "26/12/2026",
+      "maquinaria": [
+        "CAMIONETA ( EGM-052)",
+        "CAMION CISTERNA DE AGUA ( EGN-007)"
       ]
     },
     {
@@ -1136,21 +1139,25 @@
     },
     {
       "n": 58,
-      "idIntervencion": "10733",
+      "idIntervencion": "10709",
       "departamento": "TUMBES",
       "deptoLabel": "Tumbes",
       "regionId": "tumbes",
-      "provincia": "Tumbes",
-      "distrito": "Corrales",
-      "sector": "",
-      "tipo": "URGENTE ATENCIÓN",
-      "marcoLegal": "ACUERDO DE CONCEJO MUNICIPAL N°064-2026-MDC.CM",
-      "descripcion": "ABASTECIMIENTO DE AGUA PARA CONSUMO HUMANO EN EL DISTRITO DE CORRALES, PROVINCIA DE TUMBES, DEPARTAMENTO DE TUMBES",
-      "fechaInicio": "27/11/2026",
-      "fechaFin": "26/12/2026",
+      "provincia": "Zarumilla",
+      "distrito": "Aguas Verdes",
+      "sector": "El Canario - San Martin",
+      "tipo": "EMERGENCIA",
+      "marcoLegal": "D.S. N° 149-2026-PCM",
+      "descripcion": "ATENCIÓN DE LA TRANSITABILIDAD DE LAS VÍAS EN LOS SECTORES EL CANARIO - SAN MARTIN DEL DISTRITO DE AGUAS VERDES, PROVINCIA DE ZARUMILLA, DEPARTAMENTO DE TUMBES",
+      "fechaInicio": "30/11/2026",
+      "fechaFin": "14/12/2026",
       "maquinaria": [
+        "VOLQUETE ( EGV-838)",
+        "VOLQUETE ( EGV-839)",
+        "MINI CARGADOR ( G282145)",
         "CAMIONETA ( EGM-052)",
-        "CAMION CISTERNA DE AGUA ( EGN-007)"
+        "REMOLCADOR ( EAJ-355)",
+        "CARGADOR FRONTAL ( D001608)"
       ]
     },
     {
@@ -1178,29 +1185,6 @@
         "VOLQUETE ( EAJ-392)",
         "VOLQUETE ( EAJ-394)",
         "VOLQUETE ( EAJ-395)"
-      ]
-    },
-    {
-      "n": 60,
-      "idIntervencion": "10709",
-      "departamento": "TUMBES",
-      "deptoLabel": "Tumbes",
-      "regionId": "tumbes",
-      "provincia": "Zarumilla",
-      "distrito": "Aguas Verdes",
-      "sector": "El Canario - San Martin",
-      "tipo": "EMERGENCIA",
-      "marcoLegal": "D.S. N° 149-2026-PCM",
-      "descripcion": "ATENCIÓN DE LA TRANSITABILIDAD DE LAS VÍAS EN LOS SECTORES EL CANARIO - SAN MARTIN DEL DISTRITO DE AGUAS VERDES, PROVINCIA DE ZARUMILLA, DEPARTAMENTO DE TUMBES",
-      "fechaInicio": "30/11/2026",
-      "fechaFin": "14/12/2026",
-      "maquinaria": [
-        "VOLQUETE ( EGV-838)",
-        "VOLQUETE ( EGV-839)",
-        "MINI CARGADOR ( G282145)",
-        "CAMIONETA ( EGM-052)",
-        "REMOLCADOR ( EAJ-355)",
-        "CARGADOR FRONTAL ( D001608)"
       ]
     }
   ]

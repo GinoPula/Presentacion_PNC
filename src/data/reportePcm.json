@@ -2,7 +2,7 @@
   "meta": {
     "fuente": "Consulta en vivo a MAIN (producción), periodo 2026",
     "fechaCorte": "10/12/2026",
-    "horaCorte": "15:22",
+    "horaCorte": "15:52",
     "filtros": {
       "tipo": "Emergencia y Prevención",
       "estado": "En ejecución",
@@ -168,20 +168,6 @@
     {
       "depto": "ANCASH",
       "deptoLabel": "Áncash",
-      "provincia": "Huaraz",
-      "distrito": "Huaraz",
-      "ficha": "141-2026-LDP-ANC",
-      "tipo": "PREVENCIÓN",
-      "estado": "EN EJECUCIÓN",
-      "descripcion": "LIMPIEZA, DESCOLMATACIÓN Y CONFORMACIÓN DE TALUD EN LA MARGEN DERECHA DEL RÍO SANTA, SECTOR PREDIO DOS – QUECHCAP TRAMO III, DISTRITO DE HUARAZ, PROVINCIA HUARAZ, REGIÓN ANCASH",
-      "kmAcum": 0.03,
-      "volAcum": 600.0,
-      "pob": 432,
-      "n": 12
-    },
-    {
-      "depto": "ANCASH",
-      "deptoLabel": "Áncash",
       "provincia": "Santa",
       "distrito": "Chimbote",
       "ficha": "118-2026-LDE-ANC",
@@ -191,7 +177,7 @@
       "kmAcum": 3.089,
       "volAcum": 16470.4,
       "pob": 350,
-      "n": 13
+      "n": 12
     },
     {
       "depto": "ANCASH",
@@ -205,7 +191,7 @@
       "kmAcum": 0.0,
       "volAcum": 0.0,
       "pob": 2080,
-      "n": 14
+      "n": 13
     },
     {
       "depto": "AREQUIPA",
@@ -219,7 +205,7 @@
       "kmAcum": 1.08,
       "volAcum": 2271.78,
       "pob": 8000,
-      "n": 15
+      "n": 14
     },
     {
       "depto": "AREQUIPA",
@@ -233,7 +219,7 @@
       "kmAcum": 0.735,
       "volAcum": 4967.77,
       "pob": 0,
-      "n": 16
+      "n": 15
     },
     {
       "depto": "AREQUIPA",
@@ -247,7 +233,7 @@
       "kmAcum": 0.0,
       "volAcum": 0.0,
       "pob": 380,
-      "n": 17
+      "n": 16
     },
     {
       "depto": "AREQUIPA",
@@ -261,7 +247,7 @@
       "kmAcum": 0.03,
       "volAcum": 300.0,
       "pob": 900,
-      "n": 18
+      "n": 17
     },
     {
       "depto": "AREQUIPA",
@@ -275,7 +261,7 @@
       "kmAcum": 0.43,
       "volAcum": 10750.0,
       "pob": 500,
-      "n": 19
+      "n": 18
     },
     {
       "depto": "LIMA",
@@ -289,7 +275,7 @@
       "kmAcum": 0.087,
       "volAcum": 4306.2,
       "pob": 380,
-      "n": 20
+      "n": 19
     },
     {
       "depto": "LIMA",
@@ -303,7 +289,7 @@
       "kmAcum": 0.059,
       "volAcum": 796.5,
       "pob": 940,
-      "n": 21
+      "n": 20
     },
     {
       "depto": "LIMA",
@@ -317,7 +303,7 @@
       "kmAcum": 0.336,
       "volAcum": 10080.0,
       "pob": 400,
-      "n": 22
+      "n": 21
     },
     {
       "depto": "LIMA",
@@ -331,7 +317,7 @@
       "kmAcum": 0.087,
       "volAcum": 3132.0,
       "pob": 400,
-      "n": 23
+      "n": 22
     },
     {
       "depto": "LIMA",
@@ -345,7 +331,7 @@
       "kmAcum": 0.118,
       "volAcum": 8088.0,
       "pob": 500,
-      "n": 24
+      "n": 23
     },
     {
       "depto": "LIMA",
@@ -359,7 +345,7 @@
       "kmAcum": 0.073,
       "volAcum": 513.0,
       "pob": 873,
-      "n": 25
+      "n": 24
     },
     {
       "depto": "LIMA",
@@ -373,7 +359,7 @@
       "kmAcum": 0.076,
       "volAcum": 5358.0,
       "pob": 0,
-      "n": 26
+      "n": 25
     }
   ]
 }
