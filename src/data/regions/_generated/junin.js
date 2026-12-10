@@ -3,10 +3,10 @@
 export default {
   ejecutadasPorTipo: [
     { tipo: 'Emergencia', cantidad: 24, m3: 232019.0, km: 42.67, poblacion: 271453, provincias: ['Chanchamayo', 'Chupaca', 'Huancayo', 'Satipo', 'Tarma'] },
-    { tipo: 'Prevención', cantidad: 22, m3: 153185.0, km: 24.05, poblacion: 287490, provincias: ['Chanchamayo', 'Concepcion', 'Huancayo', 'Jauja', 'Satipo'] },
+    { tipo: 'Prevención', cantidad: 22, m3: 155475.0, km: 24.37, poblacion: 287490, provincias: ['Chanchamayo', 'Concepcion', 'Huancayo', 'Jauja', 'Satipo'] },
     { tipo: 'Urgente atención', cantidad: 1, m3: 120.0, km: 0.33, poblacion: 1580, provincias: ['Chupaca'] },
   ],
-  ejecutadasTotal: { cantidad: 47, m3: 385324.0, m3AguaPotable: 120.0, km: 67.05, poblacion: 560523 },
+  ejecutadasTotal: { cantidad: 47, m3: 387614.0, m3AguaPotable: 120.0, km: 67.37, poblacion: 560523 },
 
   anioAnterior: '2025',
   ejecutadasPorTipoAnioAnterior: [

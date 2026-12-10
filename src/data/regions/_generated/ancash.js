@@ -18,7 +18,7 @@ export default {
 
   enEjecucion: [
     { provincia: 'Santa', distrito: 'Chimbote', tipo: 'Emergencia', descripcion: ' LIMPIEZA Y DESCOLMATACION DE LA QUEBRADA CASCAJAL SECTOR TAMBO REAL, DISTRITO DE CHIMBOTE, PROVINCIA DE SANTA, DEPARTAMENTO ANCASH  DS180-P     ', inicio: '18/11/2026', fin: '15/12/2026', volAcum: 16470.4, kmAcum: 3.09, poblacion: 350, poblacionSinDuplicar: 350 },
-    { provincia: 'Santa', distrito: 'Nuevo Chimbote', tipo: 'Prevención', descripcion: 'LIMPIEZA, DESCOLMATACIÓN Y REFORZAMIENTO DE DIQUE EN EL RÍO LACRAMARCA EN LA LOCALIDAD DE 3 DE OCTUBRE, DISTRITO DE NUEVO CHIMBOTE, PROVINCIA DE SANTA, DEPARTAMENTO DE ÁNCASH', inicio: '01/12/2026', fin: '03/01/2027', volAcum: 0.0, kmAcum: 0.0, poblacion: 2080, poblacionSinDuplicar: 2080 },
+    { provincia: 'Santa', distrito: 'Nuevo Chimbote', tipo: 'Prevención', descripcion: 'LIMPIEZA, DESCOLMATACIÓN Y REFORZAMIENTO DE DIQUE EN EL RÍO LACRAMARCA EN LA LOCALIDAD DE 3 DE OCTUBRE, DISTRITO DE NUEVO CHIMBOTE, PROVINCIA DE SANTA, DEPARTAMENTO DE ÁNCASH', inicio: '01/12/2026', fin: '03/01/2027', volAcum: 1290.0, kmAcum: 0.29, poblacion: 2080, poblacionSinDuplicar: 2080 },
   ],
 
   programadasCols: ['provincia', 'distrito'],
