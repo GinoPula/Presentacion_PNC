@@ -6899,6 +6899,25 @@ const mapaIntervenciones = {
     "enlace": null
   },
   {
+    "id": 9144,
+    "lat": -6.758276,
+    "lng": -79.862868,
+    "estado": "En ejecución",
+    "tipo": "Prevención",
+    "provincia": "Chiclayo",
+    "distrito": "Chiclayo",
+    "sector": "Sectores Pp. Jj. Santo Toribio De Mogrovejo, Urb. Miraflores, Alojamiento Derrama Magisterial, Urb. Ciudad De Chofer Y Praderas Del Sol",
+    "descripcion": " “LIMPIEZA Y DESCOLMATACIÓN DE 1.60 KM DEL CANAL “COIS” ENTRE LOS SECTORES PP. JJ. SANTO TORIBIO DE MOGROVEJO, URB. MIRAFLORES, ALOJAMIENTO DERRAMA MAGISTERIAL, URB. CIUDAD DE CHOFER Y PRADERAS DEL SOL, EN EL DISTRITO Y PROVINCIA DE CHICLAYO, REGIÓN LAMBAYEQUE”    ",
+    "ficha": "030-2026 -LD-P-LAM",
+    "fechaInicio": "03/12/2026",
+    "fechaFin": "14/12/2026",
+    "poblacion": 13250,
+    "poblacionSinDuplicar": 13250,
+    "volumen": 8200,
+    "km": 1.6,
+    "enlace": null
+  },
+  {
     "id": 9154,
     "lat": -5.942083,
     "lng": -79.79709,
@@ -6915,25 +6934,6 @@ const mapaIntervenciones = {
     "poblacionSinDuplicar": 800,
     "volumen": 0,
     "km": 0,
-    "enlace": null
-  },
-  {
-    "id": 9144,
-    "lat": -6.758276,
-    "lng": -79.862868,
-    "estado": "En ejecución",
-    "tipo": "Prevención",
-    "provincia": "Chiclayo",
-    "distrito": "Chiclayo",
-    "sector": "Sectores Pp. Jj. Santo Toribio De Mogrovejo, Urb. Miraflores, Alojamiento Derrama Magisterial, Urb. Ciudad De Chofer Y Praderas Del Sol",
-    "descripcion": " “LIMPIEZA Y DESCOLMATACIÓN DE 1.60 KM DEL CANAL “COIS” ENTRE LOS SECTORES PP. JJ. SANTO TORIBIO DE MOGROVEJO, URB. MIRAFLORES, ALOJAMIENTO DERRAMA MAGISTERIAL, URB. CIUDAD DE CHOFER Y PRADERAS DEL SOL, EN EL DISTRITO Y PROVINCIA DE CHICLAYO, REGIÓN LAMBAYEQUE”   ",
-    "ficha": "030-2026 -LD-P-LAM",
-    "fechaInicio": "15/12/2026",
-    "fechaFin": "22/12/2026",
-    "poblacion": 13250,
-    "poblacionSinDuplicar": 13250,
-    "volumen": 8200,
-    "km": 1.6,
     "enlace": null
   }
 ],
