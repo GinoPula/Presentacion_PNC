@@ -10643,8 +10643,8 @@ const mapaIntervenciones = {
     "fechaFin": "14/12/2026",
     "poblacion": 9500,
     "poblacionSinDuplicar": 9500,
-    "volumen": 0,
-    "km": 0,
+    "volumen": 240,
+    "km": 0.015,
     "enlace": null
   },
   {
@@ -16068,7 +16068,7 @@ const mapaIntervenciones = {
     "provincia": "Angaraes",
     "distrito": "San Antonio De Antaparco",
     "sector": "Antaparco",
-    "descripcion": " LIMPIEZA, DESCOLMATACIÓN  DE MATERIAL EXCEDENTE DEL CAUCE DE LA QUEBRADA CHAQUI HUAYCCO, EN EL SECTOR ANTAPARCO DEL DISTRITO DE  SAN ANTONIO DE ANTAPARCO, PROVINCIA DE ANGARAES, REGIÓN HUANCAVELICA          ",
+    "descripcion": " LIMPIEZA, DESCOLMATACIÓN  DE MATERIAL EXCEDENTE DEL CAUCE DE LA QUEBRADA CHAQUI HUAYCCO, EN EL SECTOR ANTAPARCO DEL DISTRITO DE  SAN ANTONIO DE ANTAPARCO, PROVINCIA DE ANGARAES, REGIÓN HUANCAVELICA           ",
     "ficha": "46-2026-LD-PI-AYAC                                                                                                                                                                                                                       ",
     "fechaInicio": "12/11/2026",
     "fechaFin": "18/11/2026",
@@ -16076,7 +16076,7 @@ const mapaIntervenciones = {
     "poblacionSinDuplicar": 500,
     "volumen": 1240,
     "km": 0.31,
-    "enlace": null
+    "enlace": "https://drive.google.com/drive/folders/1D_Iw4oYmE5Nxsy6AvCoDZzeY0E_6HBMF"
   }
 ],
   huanuco: [
