@@ -2,7 +2,7 @@
   "meta": {
     "fuente": "Consulta en vivo a MAIN (producción), periodo 2026",
     "fechaCorte": "11/12/2026",
-    "horaCorte": "15:44",
+    "horaCorte": "16:14",
     "filtros": {
       "tipo": "Emergencia y Prevención",
       "estado": "En ejecución",
@@ -224,6 +224,20 @@
     {
       "depto": "AREQUIPA",
       "deptoLabel": "Arequipa",
+      "provincia": "Camana",
+      "distrito": "Ocoña",
+      "ficha": "95-2026-AA-U-ARE",
+      "tipo": "PREVENCIÓN",
+      "estado": "EN EJECUCIÓN",
+      "descripcion": "ABASTECIMIENTO DE AGUA PARA CONSUMO HUMANO PARA LA POBLACIÓN DE LOS ANEXOS DE HUANTAY, PANARCANA, CHIGUAY, HUARANGAL, ALTO MOLLEBAMBA, HUALLA, CHULE, ALTO OCOÑA, CHIRA Y LA PLANCHADA, DEL DISTRITO DE OCOÑA, PROVINCIA DE CAMANÁ, DEPARTAMENTO AREQUIPA",
+      "kmAcum": 0.0,
+      "volAcum": 0.0,
+      "pob": 525,
+      "n": 16
+    },
+    {
+      "depto": "AREQUIPA",
+      "deptoLabel": "Arequipa",
       "provincia": "Caraveli",
       "distrito": "Caraveli",
       "ficha": "78-2026-LDP-ARE",
@@ -233,7 +247,7 @@
       "kmAcum": 0.455,
       "volAcum": 11460.0,
       "pob": 500,
-      "n": 16
+      "n": 17
     },
     {
       "depto": "LIMA",
@@ -247,7 +261,7 @@
       "kmAcum": 0.087,
       "volAcum": 4306.2,
       "pob": 380,
-      "n": 17
+      "n": 18
     },
     {
       "depto": "LIMA",
@@ -261,7 +275,7 @@
       "kmAcum": 0.059,
       "volAcum": 796.5,
       "pob": 940,
-      "n": 18
+      "n": 19
     },
     {
       "depto": "LIMA",
@@ -275,7 +289,7 @@
       "kmAcum": 0.336,
       "volAcum": 10080.0,
       "pob": 400,
-      "n": 19
+      "n": 20
     },
     {
       "depto": "LIMA",
@@ -289,7 +303,7 @@
       "kmAcum": 0.087,
       "volAcum": 3132.0,
       "pob": 400,
-      "n": 20
+      "n": 21
     },
     {
       "depto": "LIMA",
@@ -303,7 +317,7 @@
       "kmAcum": 0.118,
       "volAcum": 8088.0,
       "pob": 500,
-      "n": 21
+      "n": 22
     },
     {
       "depto": "LIMA",
@@ -317,7 +331,7 @@
       "kmAcum": 0.073,
       "volAcum": 513.0,
       "pob": 873,
-      "n": 22
+      "n": 23
     },
     {
       "depto": "LIMA",
@@ -331,7 +345,7 @@
       "kmAcum": 0.076,
       "volAcum": 5358.0,
       "pob": 0,
-      "n": 23
+      "n": 24
     }
   ]
 }

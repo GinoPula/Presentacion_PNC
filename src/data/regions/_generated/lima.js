@@ -30,10 +30,12 @@ export default {
   programadasCols: ['provincia', 'distrito'],
   programadas: [
     { provincia: 'Lima', distrito: 'Chaclacayo', cantidad: 1, metaVol: 2475.0, metaKm: 0.17, poblacion: 720 },
+    { provincia: 'Lima', distrito: 'Lurigancho', cantidad: 1, metaVol: 1080.0, metaKm: 0.15, poblacion: 0 },
   ],
-  programadasTotal: { cantidad: 1, metaVol: 2475.0, metaKm: 0.17, poblacion: 720 },
+  programadasTotal: { cantidad: 2, metaVol: 3555.0, metaKm: 0.32, poblacion: 720 },
 
   programadasDetalle: [
+    { provincia: 'Lima', distrito: 'Lurigancho', sector: 'Distrito : Lurigancho', ficha: '170-2026-LDP-LIM', descripcion: ' “LIMPIEZA, DESCOLMATACIÓN Y CONFORMACIÓN DE DIQUE EN LOS AFLUENTES DE LA QUEBRADA VIZCACHERA, AFLUENTE 8, SECTOR RIVERA TRAMO II, DISTRITO DE LURIGANCHO, PROVINCIA DE LIMA, DEPARTAMENTO DE LIMA”', fechaInicio: '14/12/2026', fechaFin: '20/12/2026', metaVol: 1080.0, metaKm: 0.15, poblacion: 873, poblacionSinDuplicar: 0 },
     { provincia: 'Lima', distrito: 'Chaclacayo', sector: 'Los Cóndores - Tributario N.° 03', ficha: '162-2026-LDP-LIM', descripcion: ' “LIMPIEZA, DESCOLMATACIÓN Y CONFORMACIÓN DE DIQUES CON MATERIAL PROPIO EN EL CAUCE TRIBUTARIO N.° 03 (TRAMO 1) DE LA QUEBRADA LOS CÓNDORES, DISTRITO DE CHACLACAYO, PROVINCIA Y DEPARTAMENTO DE LIMA”.  ', fechaInicio: '15/12/2026', fechaFin: '27/12/2026', metaVol: 2475.0, metaKm: 0.17, poblacion: 720, poblacionSinDuplicar: 720 },
   ],
 
