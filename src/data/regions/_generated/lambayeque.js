@@ -32,7 +32,7 @@ export default {
   programadasTotal: { cantidad: 2, metaVol: 9578.45, metaKm: 7.95, poblacion: 2000 },
 
   programadasDetalle: [
-    { provincia: 'Lambayeque', distrito: 'Olmos', sector: 'Caserio Nichipo', ficha: '023-2026 -LD-E-LAM', descripcion: '“LIMPIEZA Y DESCOLMATACIÓN DE 0.75 KM DE LA QUEBRADA “PALO BLANCO” EN EL CASERIO “NICHIPO” DEL DISTRITO DE OLMOS, PROVINCIA DE LAMBAYEQUE, REGIÓN LAMBAYEQUE”         ', fechaInicio: '10/12/2026', fechaFin: '21/12/2026', metaVol: 7500.0, metaKm: 0.75, poblacion: 2000, poblacionSinDuplicar: 2000 },
+    { provincia: 'Lambayeque', distrito: 'Olmos', sector: 'Caserio Nichipo', ficha: '023-2026 -LD-E-LAM', descripcion: '“LIMPIEZA Y DESCOLMATACIÓN DE 0.75 KM DE LA QUEBRADA “PALO BLANCO” EN EL CASERIO “NICHIPO” DEL DISTRITO DE OLMOS, PROVINCIA DE LAMBAYEQUE, REGIÓN LAMBAYEQUE”           ', fechaInicio: '10/12/2026', fechaFin: '21/12/2026', metaVol: 7500.0, metaKm: 0.75, poblacion: 2000, poblacionSinDuplicar: 2000 },
     { provincia: 'Chiclayo', distrito: 'Pimentel', sector: '', ficha: '063-2026 -LD-P-LAM', descripcion: ' “LIMPIEZA Y DESCOLMATACIÓN DEL CANAL  "ESCUTE” ENTRE LOS SECTORES PP. JJ. AMPLIACIÓN VICTOR RAÚL HAYA DE LA TORRE, URB. SANTA MARGARITA, CONDOMINIO VILLA CLUB PALMERAS, CONDOMINO NUESTRA SEÑORA DE LA PAZ, CONDOMINIO VILLA LOS SAUCES, URBANIZACIÓN EL SANTUARIO, URB. LOS TREBOLES, URB. LAS LOMAS DE PIMENTEL, LA GARITA I Y II, CONDOMINO LA JOYITA, LA JOYITA I Y II, CONDOMINIO ALAMEDA, CONDOMINO REAL, RESIDENCIAL LOMAS DE SAN AGUSTIN, URB. SOL DE PIMENTEL, EN EL DISTRITO DE PIMENTEL, PROVINCIA DE CHICLAYO, REGIÓN LAMBAYEQUE”     ', fechaInicio: '16/12/2026', fechaFin: '14/01/2027', metaVol: 2078.45, metaKm: 7.2, poblacion: null, poblacionSinDuplicar: null },
   ],
 
