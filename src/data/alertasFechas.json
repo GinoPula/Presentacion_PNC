@@ -1,8 +1,8 @@
 {
   "meta": {
     "fuente": "Consulta en vivo a bd_geovivienda (pnc.tb_em_intervencion), periodo 2026",
-    "fechaCorte": "10/12/2026",
-    "horaCorte": "23:30",
+    "fechaCorte": "11/12/2026",
+    "horaCorte": "00:00",
     "generadoDesc": "PROGRAMADA con fecha_inicio vencida, o EN EJECUCIÓN con fecha_fin vencida, sin margen de días."
   },
   "items": [
@@ -23,7 +23,7 @@
       "marcoLegal": "ACUERDO DE CONCEJO N° 025-2026-MDC/A",
       "fechaInicio": "13/11/2026",
       "fechaFin": "19/11/2026",
-      "diasAtraso": 21
+      "diasAtraso": 22
     },
     {
       "n": 2,
@@ -42,7 +42,7 @@
       "marcoLegal": "CONVENIO Nº037-2025-ADENDA 01",
       "fechaInicio": "17/11/2026",
       "fechaFin": "25/11/2026",
-      "diasAtraso": 15
+      "diasAtraso": 16
     },
     {
       "n": 3,
@@ -61,7 +61,7 @@
       "marcoLegal": "CONVENIO Nº069-2025",
       "fechaInicio": "26/11/2026",
       "fechaFin": "06/12/2026",
-      "diasAtraso": 14
+      "diasAtraso": 15
     },
     {
       "n": 4,
@@ -80,7 +80,7 @@
       "marcoLegal": "CONVENIO Nº027-2026",
       "fechaInicio": "27/11/2026",
       "fechaFin": "11/12/2026",
-      "diasAtraso": 13
+      "diasAtraso": 14
     },
     {
       "n": 5,
@@ -99,7 +99,7 @@
       "marcoLegal": "CONVENIO Nº021-2022-ADENDA 04",
       "fechaInicio": "29/11/2026",
       "fechaFin": "13/12/2026",
-      "diasAtraso": 11
+      "diasAtraso": 12
     },
     {
       "n": 6,
@@ -118,7 +118,7 @@
       "marcoLegal": "CONVENIO Nº017-2025 / PLIA",
       "fechaInicio": "30/11/2026",
       "fechaFin": "06/12/2026",
-      "diasAtraso": 10
+      "diasAtraso": 11
     },
     {
       "n": 7,
@@ -137,7 +137,7 @@
       "marcoLegal": "D.S. N° 149-2026-PCM",
       "fechaInicio": "01/12/2026",
       "fechaFin": "10/12/2026",
-      "diasAtraso": 9
+      "diasAtraso": 10
     },
     {
       "n": 8,
@@ -156,7 +156,7 @@
       "marcoLegal": "CONVENIO Nº015-2024-ADENDA 02",
       "fechaInicio": "01/12/2026",
       "fechaFin": "25/12/2026",
-      "diasAtraso": 9
+      "diasAtraso": 10
     },
     {
       "n": 9,
@@ -175,7 +175,7 @@
       "marcoLegal": "CONVENIO Nº021-2022-ADENDA 04",
       "fechaInicio": "02/12/2026",
       "fechaFin": "16/12/2026",
-      "diasAtraso": 8
+      "diasAtraso": 9
     },
     {
       "n": 10,
@@ -194,7 +194,7 @@
       "marcoLegal": "D.S. N° 149-2026-PCM",
       "fechaInicio": "02/12/2026",
       "fechaFin": "06/12/2026",
-      "diasAtraso": 8
+      "diasAtraso": 9
     },
     {
       "n": 11,
@@ -213,29 +213,10 @@
       "marcoLegal": "CONVENIO Nº021-2022-ADENDA 04",
       "fechaInicio": "02/12/2026",
       "fechaFin": "16/12/2026",
-      "diasAtraso": 8
+      "diasAtraso": 9
     },
     {
       "n": 12,
-      "idIntervencion": "10702",
-      "tipoAlerta": "EN_EJECUCION_ATRASADA",
-      "estado": "EN EJECUCIÓN",
-      "tipo": "URGENTE ATENCIÓN",
-      "departamento": "CAJAMARCA",
-      "deptoLabel": "Cajamarca",
-      "regionId": "cajamarca",
-      "provincia": "San Ignacio",
-      "distrito": "Chirinos",
-      "sector": "Caserio La Palma Y Sectores",
-      "ficha": "N°082-2025-MTVU-AMZ",
-      "descripcion": "“MEJORAMIENTO Y RECUPERACION DE LA TRANSITABILIDAD DE LAS VIAS DE ACCESO QUE UNE EL DISTRITO DE CHIRINOS, TRAMO: CASERIO LA PALMA Y SECTORES, DEL DISTRITO DE CHIRINOS, PROVINCIA DE SAN IGNACIO, DEPARTAMENTO DE CAJAMARCA”",
-      "marcoLegal": "ACUERDO DE CONCEJO N°039-2026-MDCH",
-      "fechaInicio": "11/11/2026",
-      "fechaFin": "03/12/2026",
-      "diasAtraso": 7
-    },
-    {
-      "n": 13,
       "idIntervencion": "7634",
       "tipoAlerta": "PROGRAMADA_ATRASADA",
       "estado": "PROGRAMADA DICIEMBRE",
@@ -251,7 +232,26 @@
       "marcoLegal": "CONVENIO Nº021-2026",
       "fechaInicio": "03/12/2026",
       "fechaFin": "12/12/2026",
-      "diasAtraso": 7
+      "diasAtraso": 8
+    },
+    {
+      "n": 13,
+      "idIntervencion": "10702",
+      "tipoAlerta": "EN_EJECUCION_ATRASADA",
+      "estado": "EN EJECUCIÓN",
+      "tipo": "URGENTE ATENCIÓN",
+      "departamento": "CAJAMARCA",
+      "deptoLabel": "Cajamarca",
+      "regionId": "cajamarca",
+      "provincia": "San Ignacio",
+      "distrito": "Chirinos",
+      "sector": "Caserio La Palma Y Sectores",
+      "ficha": "N°082-2025-MTVU-AMZ",
+      "descripcion": "“MEJORAMIENTO Y RECUPERACION DE LA TRANSITABILIDAD DE LAS VIAS DE ACCESO QUE UNE EL DISTRITO DE CHIRINOS, TRAMO: CASERIO LA PALMA Y SECTORES, DEL DISTRITO DE CHIRINOS, PROVINCIA DE SAN IGNACIO, DEPARTAMENTO DE CAJAMARCA”",
+      "marcoLegal": "ACUERDO DE CONCEJO N°039-2026-MDCH",
+      "fechaInicio": "11/11/2026",
+      "fechaFin": "03/12/2026",
+      "diasAtraso": 8
     },
     {
       "n": 14,
@@ -270,7 +270,7 @@
       "marcoLegal": "CONVENIO 109-2025-VIVIENDA_VMVU_PNC",
       "fechaInicio": "03/12/2026",
       "fechaFin": "17/12/2026",
-      "diasAtraso": 7
+      "diasAtraso": 8
     },
     {
       "n": 15,
@@ -289,48 +289,10 @@
       "marcoLegal": "ACUERDO DE CONCEJO N°039-2026-MDCH",
       "fechaInicio": "20/11/2026",
       "fechaFin": "04/12/2026",
-      "diasAtraso": 6
+      "diasAtraso": 7
     },
     {
       "n": 16,
-      "idIntervencion": "9451",
-      "tipoAlerta": "PROGRAMADA_ATRASADA",
-      "estado": "PROGRAMADA DICIEMBRE",
-      "tipo": "PREVENCIÓN",
-      "departamento": "PASCO",
-      "deptoLabel": "Pasco",
-      "regionId": "pasco",
-      "provincia": "Pasco",
-      "distrito": "Paucartambo",
-      "sector": "Zona Urbana",
-      "ficha": "017-2026-LD-P-JUN",
-      "descripcion": "LIMPIEZA, DESCOLMATACION, ENCAUZAMIENTO Y CONFORMACION DE DIQUES CON MATERIAL PROPIO EN EL RIO PAUCARTAMBO, DE LA PROG 0+000 A LA PROG. 0+700, AMBAS MARGENES, DISTRITO DE PAUCARTAMBO, PROVINCIA DE PASCO, DEPARTAMENTO PASCO-00",
-      "marcoLegal": "NO TIENE CONVENIO/PLIA",
-      "fechaInicio": "05/12/2026",
-      "fechaFin": "18/12/2026",
-      "diasAtraso": 5
-    },
-    {
-      "n": 17,
-      "idIntervencion": "10766",
-      "tipoAlerta": "PROGRAMADA_ATRASADA",
-      "estado": "PROGRAMADA DICIEMBRE",
-      "tipo": "PREVENCIÓN",
-      "departamento": "JUNIN",
-      "deptoLabel": "Junin",
-      "regionId": "junin",
-      "provincia": "Tarma",
-      "distrito": "Tarma",
-      "sector": "Zona Urbana",
-      "ficha": "068-2026-LD-P-JUN",
-      "descripcion": "LIMPIEZA, DESCOLMATACION Y ENCAUZAMIENTO DEL RIO TARMA COMPRENDIDO DEL KILOMETRO 0+000 AL KILOMETRO 0+523.77 (523.77 ML), EN LA ZONA URBANA DEL DISTRITO DE TARMA, PROVINCIA TARMA, REGION JUNIN",
-      "marcoLegal": "CONVENIO Nº021-2022-ADENDA 04",
-      "fechaInicio": "05/12/2026",
-      "fechaFin": "19/12/2026",
-      "diasAtraso": 5
-    },
-    {
-      "n": 18,
       "idIntervencion": "10724",
       "tipoAlerta": "PROGRAMADA_ATRASADA",
       "estado": "PROGRAMADA DICIEMBRE",
@@ -346,7 +308,45 @@
       "marcoLegal": "CONVENIO Nº021-2022-ADENDA 04",
       "fechaInicio": "05/12/2026",
       "fechaFin": "19/12/2026",
-      "diasAtraso": 5
+      "diasAtraso": 6
+    },
+    {
+      "n": 17,
+      "idIntervencion": "9451",
+      "tipoAlerta": "PROGRAMADA_ATRASADA",
+      "estado": "PROGRAMADA DICIEMBRE",
+      "tipo": "PREVENCIÓN",
+      "departamento": "PASCO",
+      "deptoLabel": "Pasco",
+      "regionId": "pasco",
+      "provincia": "Pasco",
+      "distrito": "Paucartambo",
+      "sector": "Zona Urbana",
+      "ficha": "017-2026-LD-P-JUN",
+      "descripcion": "LIMPIEZA, DESCOLMATACION, ENCAUZAMIENTO Y CONFORMACION DE DIQUES CON MATERIAL PROPIO EN EL RIO PAUCARTAMBO, DE LA PROG 0+000 A LA PROG. 0+700, AMBAS MARGENES, DISTRITO DE PAUCARTAMBO, PROVINCIA DE PASCO, DEPARTAMENTO PASCO-00",
+      "marcoLegal": "NO TIENE CONVENIO/PLIA",
+      "fechaInicio": "05/12/2026",
+      "fechaFin": "18/12/2026",
+      "diasAtraso": 6
+    },
+    {
+      "n": 18,
+      "idIntervencion": "10766",
+      "tipoAlerta": "PROGRAMADA_ATRASADA",
+      "estado": "PROGRAMADA DICIEMBRE",
+      "tipo": "PREVENCIÓN",
+      "departamento": "JUNIN",
+      "deptoLabel": "Junin",
+      "regionId": "junin",
+      "provincia": "Tarma",
+      "distrito": "Tarma",
+      "sector": "Zona Urbana",
+      "ficha": "068-2026-LD-P-JUN",
+      "descripcion": "LIMPIEZA, DESCOLMATACION Y ENCAUZAMIENTO DEL RIO TARMA COMPRENDIDO DEL KILOMETRO 0+000 AL KILOMETRO 0+523.77 (523.77 ML), EN LA ZONA URBANA DEL DISTRITO DE TARMA, PROVINCIA TARMA, REGION JUNIN",
+      "marcoLegal": "CONVENIO Nº021-2022-ADENDA 04",
+      "fechaInicio": "05/12/2026",
+      "fechaFin": "19/12/2026",
+      "diasAtraso": 6
     },
     {
       "n": 19,
@@ -365,7 +365,7 @@
       "marcoLegal": "ACUERDO DE CONCEJO N°078-2026-CM/MPU",
       "fechaInicio": "03/11/2026",
       "fechaFin": "07/12/2026",
-      "diasAtraso": 3
+      "diasAtraso": 4
     },
     {
       "n": 20,
@@ -384,7 +384,7 @@
       "marcoLegal": "ADENDA N° 03 - CONVENIO N° 012-2022-VIVIENDA/VMVU/PNC",
       "fechaInicio": "07/12/2026",
       "fechaFin": "10/12/2026",
-      "diasAtraso": 3
+      "diasAtraso": 4
     },
     {
       "n": 21,
@@ -403,7 +403,7 @@
       "marcoLegal": "DECRETO SUPREMO N°149-2026-PCM",
       "fechaInicio": "08/12/2026",
       "fechaFin": "30/12/2026",
-      "diasAtraso": 2
+      "diasAtraso": 3
     },
     {
       "n": 22,
@@ -422,7 +422,7 @@
       "marcoLegal": "CONVENIO N°04-2026-VIVIENDA/VMVU/PNC",
       "fechaInicio": "01/12/2026",
       "fechaFin": "09/12/2026",
-      "diasAtraso": 1
+      "diasAtraso": 2
     },
     {
       "n": 23,
@@ -441,7 +441,7 @@
       "marcoLegal": "CONVENIO Nº012-2022-ADENDA 03 / PLIA",
       "fechaInicio": "09/12/2026",
       "fechaFin": "16/12/2026",
-      "diasAtraso": 1
+      "diasAtraso": 2
     },
     {
       "n": 24,
@@ -460,7 +460,7 @@
       "marcoLegal": "CONVENIO N° 093-2023 - ADENDA 02",
       "fechaInicio": "09/12/2026",
       "fechaFin": "23/12/2026",
-      "diasAtraso": 1
+      "diasAtraso": 2
     },
     {
       "n": 25,
@@ -479,7 +479,7 @@
       "marcoLegal": "CONVENIO N° 077 - 2025 VIVIENDA/VMVU/PNC-PLIA",
       "fechaInicio": "09/12/2026",
       "fechaFin": "16/12/2026",
-      "diasAtraso": 1
+      "diasAtraso": 2
     },
     {
       "n": 26,
@@ -498,7 +498,7 @@
       "marcoLegal": "CONVENIO Nº083-2023-ADENDA 02",
       "fechaInicio": "09/12/2026",
       "fechaFin": "23/12/2026",
-      "diasAtraso": 1
+      "diasAtraso": 2
     },
     {
       "n": 27,
@@ -517,7 +517,7 @@
       "marcoLegal": "DECRETO SUPREMO N°149-2026-PCM",
       "fechaInicio": "09/12/2026",
       "fechaFin": "13/01/2027",
-      "diasAtraso": 1
+      "diasAtraso": 2
     },
     {
       "n": 28,
@@ -536,7 +536,7 @@
       "marcoLegal": "CONVENIO Nº 002-2021 - ADENDA 05",
       "fechaInicio": "09/12/2026",
       "fechaFin": "23/12/2026",
-      "diasAtraso": 1
+      "diasAtraso": 2
     },
     {
       "n": 29,
@@ -555,7 +555,7 @@
       "marcoLegal": "CONVENIO Nº002-2021-ADENDA 05",
       "fechaInicio": "09/12/2026",
       "fechaFin": "23/12/2026",
-      "diasAtraso": 1
+      "diasAtraso": 2
     },
     {
       "n": 30,
@@ -574,7 +574,7 @@
       "marcoLegal": "CONVENIO Nº083-2023-ADENDA 03",
       "fechaInicio": "09/12/2026",
       "fechaFin": "23/12/2026",
-      "diasAtraso": 1
+      "diasAtraso": 2
     },
     {
       "n": 31,
@@ -593,7 +593,7 @@
       "marcoLegal": "D.S. N° 149-2026-PCM",
       "fechaInicio": "26/11/2026",
       "fechaFin": "09/12/2026",
-      "diasAtraso": 1
+      "diasAtraso": 2
     },
     {
       "n": 32,
@@ -612,7 +612,7 @@
       "marcoLegal": "D.S. N° 149-2026-PCM",
       "fechaInicio": "30/11/2026",
       "fechaFin": "09/12/2026",
-      "diasAtraso": 1
+      "diasAtraso": 2
     },
     {
       "n": 33,
@@ -631,7 +631,7 @@
       "marcoLegal": "CONVENIO N° 70-2025-VIVIENDA/VMVU/PNC – ADENDA N° 01",
       "fechaInicio": "25/11/2026",
       "fechaFin": "09/12/2026",
-      "diasAtraso": 1
+      "diasAtraso": 2
     },
     {
       "n": 34,
@@ -650,6 +650,158 @@
       "marcoLegal": "ACUERDO DE CONCEJO N° 01-2026-MDO",
       "fechaInicio": "10/11/2026",
       "fechaFin": "09/12/2026",
+      "diasAtraso": 2
+    },
+    {
+      "n": 35,
+      "idIntervencion": "10722",
+      "tipoAlerta": "PROGRAMADA_ATRASADA",
+      "estado": "PROGRAMADA DICIEMBRE",
+      "tipo": "PREVENCIÓN",
+      "departamento": "ANCASH",
+      "deptoLabel": "Ancash",
+      "regionId": "ancash",
+      "provincia": "Recuay",
+      "distrito": "Pararin",
+      "sector": "Rinconada",
+      "ficha": "130-2026-LDP-ANC",
+      "descripcion": "LIMPIEZA, DESCOLMATACION Y REFORZAMIENTO DE DIQUE DE LA QUEBRADA CORRALILLO - TRAMO I DEL CENTRO POBLADO DE RINCONADA, DISTRITO DE PARARIN, PROVINCIA DE RECUAY, DEPARTAMENTO DE ANCASH",
+      "marcoLegal": "CONVENIO Nº003-2022-ADENDA 04",
+      "fechaInicio": "10/12/2026",
+      "fechaFin": "16/12/2026",
+      "diasAtraso": 1
+    },
+    {
+      "n": 36,
+      "idIntervencion": "9618",
+      "tipoAlerta": "EN_EJECUCION_ATRASADA",
+      "estado": "EN EJECUCIÓN",
+      "tipo": "PREVENCIÓN",
+      "departamento": "APURIMAC",
+      "deptoLabel": "Apurimac",
+      "regionId": "apurimac",
+      "provincia": "Andahuaylas",
+      "distrito": "San Jeronimo",
+      "sector": "Puente Ccoyahuacho – Puente Catatay (kilometro 0+000 Al Km 2+650 )/rio Chumbao",
+      "ficha": "FTI 005-2026-LD-P-APU",
+      "descripcion": "LIMPIEZA Y DESCOLMATACIÓN DEL CAUCE DEL RIO CHUMBAO DEL KILOMETRO 0+000 AL KM 2+650 (PUENTE CCOYAHUACHO – PUENTE CATATAY) DISTRITO SAN JERÓNIMO, PROVINCIA DE ANDAHUAYLAS, DEPARTAMENTO APURÍMAC-00",
+      "marcoLegal": "CONVENIO Nº064-2024-ADENDA 01",
+      "fechaInicio": "20/11/2026",
+      "fechaFin": "10/12/2026",
+      "diasAtraso": 1
+    },
+    {
+      "n": 37,
+      "idIntervencion": "9177",
+      "tipoAlerta": "PROGRAMADA_ATRASADA",
+      "estado": "PROGRAMADA DICIEMBRE",
+      "tipo": "PREVENCIÓN",
+      "departamento": "LAMBAYEQUE",
+      "deptoLabel": "Lambayeque",
+      "regionId": "lambayeque",
+      "provincia": "Lambayeque",
+      "distrito": "Olmos",
+      "sector": "Caserio Nichipo",
+      "ficha": "023-2026 -LD-E-LAM",
+      "descripcion": "“LIMPIEZA Y DESCOLMATACIÓN DE 0.75 KM DE LA QUEBRADA “PALO BLANCO” EN EL CASERIO “NICHIPO” DEL DISTRITO DE OLMOS, PROVINCIA DE LAMBAYEQUE, REGIÓN LAMBAYEQUE”",
+      "marcoLegal": "DECRETO SUPREMO 149-226 PCM",
+      "fechaInicio": "10/12/2026",
+      "fechaFin": "21/12/2026",
+      "diasAtraso": 1
+    },
+    {
+      "n": 38,
+      "idIntervencion": "10686",
+      "tipoAlerta": "EN_EJECUCION_ATRASADA",
+      "estado": "EN EJECUCIÓN",
+      "tipo": "PREVENCIÓN",
+      "departamento": "LIMA",
+      "deptoLabel": "Lima",
+      "regionId": "lima",
+      "provincia": "Lima",
+      "distrito": "Cieneguilla",
+      "sector": "Puente Molle (ranchito)",
+      "ficha": "159-2026-LDP-LIM",
+      "descripcion": "“LIMPIEZA, DESCOLMATACIÓN Y CONFORMACION DE DIQUE CON MATERIAL PROPIO EN AMBAS MÁRGENES DEL RÍO LURÍN DE LA PROGRESIVA 0+000 HASTA 0+404, SECTOR PUENTE MOLLE (RANCHITO), DISTRITO DE CIENEGUILLA, PROVINCIA LIMA – DEPARTAMENTO LIMA”",
+      "marcoLegal": "ADENDA N°3 AL CONVENIO N°041-2023-VIVIENDA/VMVU/PNC",
+      "fechaInicio": "11/11/2026",
+      "fechaFin": "10/12/2026",
+      "diasAtraso": 1
+    },
+    {
+      "n": 39,
+      "idIntervencion": "9663",
+      "tipoAlerta": "EN_EJECUCION_ATRASADA",
+      "estado": "EN EJECUCIÓN",
+      "tipo": "PREVENCIÓN",
+      "departamento": "JUNIN",
+      "deptoLabel": "Junin",
+      "regionId": "junin",
+      "provincia": "Chanchamayo",
+      "distrito": "Chanchamayo",
+      "sector": "Zona Urbana",
+      "ficha": "002-2026-LD-P-JUN",
+      "descripcion": "LIMPIEZA, DESCOLMATACION Y ENCAUZAMIENTO DEL RIO GAROU, PROG. 0+000 A LA PROG. 0+625.13 KM EN AMBAS MARGENES DE LA ZONA URBANA DE LA MERCED, DISTRITO Y PROVINCIA DE CHANCHAMAYO-REGION JUNIN",
+      "marcoLegal": "CONVENIO Nº021-2022-ADENDA 04",
+      "fechaInicio": "26/11/2026",
+      "fechaFin": "10/12/2026",
+      "diasAtraso": 1
+    },
+    {
+      "n": 40,
+      "idIntervencion": "10497",
+      "tipoAlerta": "EN_EJECUCION_ATRASADA",
+      "estado": "EN EJECUCIÓN",
+      "tipo": "PREVENCIÓN",
+      "departamento": "LIMA",
+      "deptoLabel": "Lima",
+      "regionId": "lima",
+      "provincia": "Yauyos",
+      "distrito": "Yauyos",
+      "sector": "Sector Critico N° 03-puente Auco",
+      "ficha": "128-2026-LDP-LIM",
+      "descripcion": "LIMPIEZA, DESCOLMATACIÓN, ENCAUZAMIENTO Y CONFORMACIÓN DE DIQUES CON MATERIAL PROPIO EN AMBAS MÁRGENES DEL CAUCE DEL RÍO CAÑETE DESDE LA (PROGRESIVA 0+640 HASTA LA PROGRESIVA 0+750) KM, EN EL SECTOR CRÍTICO N°05: PUENTE AUCO, DISTRITO DE YAUYOS, PROVINCIA DE YAUYOS Y DEPARTAMENTO DE LIMA",
+      "marcoLegal": "ADENDA 1 AL CONVENIO N° 027-2025-VIVIENDA/VMVU/PNC",
+      "fechaInicio": "30/11/2026",
+      "fechaFin": "10/12/2026",
+      "diasAtraso": 1
+    },
+    {
+      "n": 41,
+      "idIntervencion": "10775",
+      "tipoAlerta": "PROGRAMADA_ATRASADA",
+      "estado": "PROGRAMADA DICIEMBRE",
+      "tipo": "PREVENCIÓN",
+      "departamento": "CAJAMARCA",
+      "deptoLabel": "Cajamarca",
+      "regionId": "cajamarca",
+      "provincia": "Cajamarca",
+      "distrito": "Cajamarca",
+      "sector": "Ba. Villa Huacariz",
+      "ficha": "FTI N° 064-2026-LD-PI-CAJ",
+      "descripcion": "“LIMPIEZA Y DESCOLMATACIÓN DEL CANAL DE DRENAJE, DESDE LA PROG. KM 00+000 HASTA LA PROG. KM 00+210, EN EL SECTOR VILLA HUACARIZ (COSTADO DEL CENTRO PENITENCIARIO DE CAJAMARCA), DISTRITO DE CAJAMARCA, PROVINCIA DE CAJAMARCA, DEPARTAMENTO DE CAJAMARCA”.",
+      "marcoLegal": "CONVENIO N° 210-2019-VIVIENDA (ADENDA N° 7)",
+      "fechaInicio": "10/12/2026",
+      "fechaFin": "14/12/2026",
+      "diasAtraso": 1
+    },
+    {
+      "n": 42,
+      "idIntervencion": "10770",
+      "tipoAlerta": "PROGRAMADA_ATRASADA",
+      "estado": "PROGRAMADA DICIEMBRE",
+      "tipo": "EMERGENCIA",
+      "departamento": "CUSCO",
+      "deptoLabel": "Cusco",
+      "regionId": "cusco",
+      "provincia": "Quispicanchi",
+      "distrito": "Urcos",
+      "sector": "Pampaccamara",
+      "ficha": "039-2026-LD-E-CUS",
+      "descripcion": "LIMPIEZA, DESCOLMATACIÓN DE CAUCE DEL RIO CCATCCAMAYO, EN EL SECTOR DE PAMPACCAMARA, DE LA PROGRESIVA 0+000 KM A LA PROGRESIVA 0+600 KM, DISTRITO DE URCOS, PROVINCIA DE QUISPICANCHI, REGION CUSCO",
+      "marcoLegal": "D.S. N° 149-2026-PCM",
+      "fechaInicio": "10/12/2026",
+      "fechaFin": "23/12/2026",
       "diasAtraso": 1
     }
   ]

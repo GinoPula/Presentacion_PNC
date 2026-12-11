@@ -29,9 +29,8 @@ export default {
   puntosCriticos: [
   ],
 
-  conveniosCount: 1,
+  conveniosCount: 0,
   conveniosVigentes: [
-    { entidad: 'Municipalidad Distrital Punchana', detail: 'vence 10/12/2026 (a un mes de caducar)' },
   ],
 
   flota: [
