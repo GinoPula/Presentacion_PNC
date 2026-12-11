@@ -2,7 +2,7 @@
   "meta": {
     "fuente": "Consulta en vivo a MAIN (producción), periodo 2026",
     "fechaCorte": "11/12/2026",
-    "horaCorte": "09:09",
+    "horaCorte": "09:39",
     "filtros": {
       "tipo": "Emergencia y Prevención",
       "estado": "En ejecución",
@@ -183,34 +183,6 @@
       "depto": "AREQUIPA",
       "deptoLabel": "Arequipa",
       "provincia": "Arequipa",
-      "distrito": "Arequipa",
-      "ficha": "174-2026-LD-E-ARE",
-      "tipo": "EMERGENCIA",
-      "estado": "EN EJECUCIÓN",
-      "descripcion": "“LIMPIEZA Y DESCOLMATACIÓN DEL CAUCE DE LA QUEBRADA PASTO RAÍZ, EN EL SECTOR URB. ALTO CAYMA - URB. LAS MALVINAS, DISTRITO DE CAYMA, PROVINCIA DE AREQUIPA, DEPARTAMENTO AREQUIPA\". DS180-R",
-      "kmAcum": 1.54,
-      "volAcum": 3313.19,
-      "pob": 8000,
-      "n": 13
-    },
-    {
-      "depto": "AREQUIPA",
-      "deptoLabel": "Arequipa",
-      "provincia": "Arequipa",
-      "distrito": "Cayma",
-      "ficha": "173-2026-LD-E-ARE",
-      "tipo": "EMERGENCIA",
-      "estado": "EN EJECUCIÓN",
-      "descripcion": "“LIMPIEZA Y DESCOLMATACIÓN DEL CAUCE DE LA QUEBRADA PASTO RAÍZ, EN EL SECTOR ASOCIACIÓN 1° DE JUNIO, DISTRITO DE CAYMA, PROVINCIA DE AREQUIPA, DEPARTAMENTO AREQUIPA\". DS180-R",
-      "kmAcum": 0.92,
-      "volAcum": 5864.29,
-      "pob": 0,
-      "n": 14
-    },
-    {
-      "depto": "AREQUIPA",
-      "deptoLabel": "Arequipa",
-      "provincia": "Arequipa",
       "distrito": "Characato",
       "ficha": "82-2026-LDP-ARE",
       "tipo": "PREVENCIÓN",
@@ -219,7 +191,7 @@
       "kmAcum": 0.005,
       "volAcum": 210.0,
       "pob": 380,
-      "n": 15
+      "n": 13
     },
     {
       "depto": "AREQUIPA",
@@ -233,7 +205,21 @@
       "kmAcum": 0.07,
       "volAcum": 840.0,
       "pob": 900,
-      "n": 16
+      "n": 14
+    },
+    {
+      "depto": "AREQUIPA",
+      "deptoLabel": "Arequipa",
+      "provincia": "Arequipa",
+      "distrito": "Yanahuara",
+      "ficha": "115-2026-LDE-ARE",
+      "tipo": "EMERGENCIA",
+      "estado": "EN EJECUCIÓN",
+      "descripcion": "LIMPIEZA Y DESCOLMATACIÓN DEL CAUCE DE LA QUEBRADA CHULLO, EN EL SECTOR URB. SAN RAFAEL - PUENTE CONCORDIA AGUAS ABAJO, DISTRITO DE YANAHUARA, PROVINCIA DE AREQUIPA, DEPARTAMENTO AREQUIPA DS180-P",
+      "kmAcum": 0.0,
+      "volAcum": 0.0,
+      "pob": 680,
+      "n": 15
     },
     {
       "depto": "AREQUIPA",
@@ -247,7 +233,7 @@
       "kmAcum": 0.455,
       "volAcum": 11460.0,
       "pob": 500,
-      "n": 17
+      "n": 16
     },
     {
       "depto": "LIMA",
@@ -261,7 +247,7 @@
       "kmAcum": 0.087,
       "volAcum": 4306.2,
       "pob": 380,
-      "n": 18
+      "n": 17
     },
     {
       "depto": "LIMA",
@@ -275,7 +261,7 @@
       "kmAcum": 0.059,
       "volAcum": 796.5,
       "pob": 940,
-      "n": 19
+      "n": 18
     },
     {
       "depto": "LIMA",
@@ -289,7 +275,7 @@
       "kmAcum": 0.336,
       "volAcum": 10080.0,
       "pob": 400,
-      "n": 20
+      "n": 19
     },
     {
       "depto": "LIMA",
@@ -303,7 +289,7 @@
       "kmAcum": 0.087,
       "volAcum": 3132.0,
       "pob": 400,
-      "n": 21
+      "n": 20
     },
     {
       "depto": "LIMA",
@@ -317,7 +303,7 @@
       "kmAcum": 0.118,
       "volAcum": 8088.0,
       "pob": 500,
-      "n": 22
+      "n": 21
     },
     {
       "depto": "LIMA",
@@ -331,7 +317,7 @@
       "kmAcum": 0.073,
       "volAcum": 513.0,
       "pob": 873,
-      "n": 23
+      "n": 22
     },
     {
       "depto": "LIMA",
@@ -345,7 +331,7 @@
       "kmAcum": 0.076,
       "volAcum": 5358.0,
       "pob": 0,
-      "n": 24
+      "n": 23
     }
   ]
 }

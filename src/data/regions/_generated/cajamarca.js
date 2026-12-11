@@ -22,18 +22,17 @@ export default {
     { provincia: 'Cutervo', distrito: 'La Ramada', tipo: 'Urgente atención', descripcion: ' “MEJORAMIENTO DE LA TRANSITABILIDAD DE LA VIA: LOS PUENTES SINSHAHUAL, DISTRITO DE LA RAMADA, PROVINCIA DE CUTERVO, DEPARTAMENTO CAJAMARCA”  ', inicio: '30/11/2026', fin: '19/12/2026', volAcum: 0.0, kmAcum: 0.0, poblacion: 233, poblacionSinDuplicar: 233 },
     { provincia: 'San Ignacio', distrito: 'Chirinos', tipo: 'Urgente atención', descripcion: ' “MEJORAMIENTO Y RECUPERACION DE LA TRANSITABILIDAD DE LAS VIAS DE ACCESO QUE UNE EL DISTRITO DE CHIRINOS, TRAMO: CENTRO POBLADO LAS PIRIAS-SECTOR VISTA HERMOSA, DEL DISTRITO DE CHIRINOS, PROVINCIA DE SAN IGNACIO, DEPARTAMENTO DE CAJAMARCA” ', inicio: '04/12/2026', fin: '15/12/2026', volAcum: 0.0, kmAcum: 0.0, poblacion: 677, poblacionSinDuplicar: 677 },
     { provincia: 'Cajamarca', distrito: 'Los Baños Del Inca', tipo: 'Prevención', descripcion: '“LIMPIEZA, DESCOLMATACIÓN Y CONFORMACIÓN DE DIQUE EN EL RIO CHONTA, DESDE LA PROG. KM 00+000 HASTA LA PROG. KM 01+140, EN EL SECTOR LAS CASITAS, DISTRITO DE LOS BAÑOS DEL INCA, PROVINCIA DE CAJAMARCA, DEPARTAMENTO DE CAJAMARCA”. ', inicio: '07/12/2026', fin: '21/12/2026', volAcum: 0.0, kmAcum: 0.0, poblacion: 2800, poblacionSinDuplicar: 2800 },
+    { provincia: 'Cajamarca', distrito: 'Cajamarca', tipo: 'Prevención', descripcion: '“LIMPIEZA Y DESCOLMATACIÓN DEL CANAL DE DRENAJE, DESDE LA PROG. KM 00+000 HASTA LA PROG. KM 00+210, EN EL SECTOR VILLA HUACARIZ (COSTADO DEL CENTRO PENITENCIARIO DE CAJAMARCA), DISTRITO DE CAJAMARCA, PROVINCIA DE CAJAMARCA, DEPARTAMENTO DE CAJAMARCA”. ', inicio: '10/12/2026', fin: '14/12/2026', volAcum: 80.0, kmAcum: 0.04, poblacion: null, poblacionSinDuplicar: null },
   ],
 
   programadasCols: ['provincia', 'distrito'],
   programadas: [
-    { provincia: 'Cajamarca', distrito: 'Cajamarca', cantidad: 1, metaVol: 364.98, metaKm: 0.23, poblacion: 0 },
     { provincia: 'San Marcos', distrito: 'Eduardo Villanueva', cantidad: 1, metaVol: 1200.0, metaKm: 0.38, poblacion: 250 },
   ],
-  programadasTotal: { cantidad: 2, metaVol: 1564.98, metaKm: 0.61, poblacion: 250 },
+  programadasTotal: { cantidad: 1, metaVol: 1200.0, metaKm: 0.38, poblacion: 250 },
 
   programadasDetalle: [
-    { provincia: 'Cajamarca', distrito: 'Cajamarca', sector: 'Ba. Villa Huacariz', ficha: 'FTI N° 064-2026-LD-PI-CAJ', descripcion: '“LIMPIEZA Y DESCOLMATACIÓN DEL CANAL DE DRENAJE, DESDE LA PROG. KM 00+000 HASTA LA PROG. KM 00+210, EN EL SECTOR VILLA HUACARIZ (COSTADO DEL CENTRO PENITENCIARIO DE CAJAMARCA), DISTRITO DE CAJAMARCA, PROVINCIA DE CAJAMARCA, DEPARTAMENTO DE CAJAMARCA”.', fechaInicio: '10/12/2026', fechaFin: '14/12/2026', metaVol: 364.98, metaKm: 0.23, poblacion: null, poblacionSinDuplicar: null },
-    { provincia: 'San Marcos', distrito: 'Eduardo Villanueva', sector: 'Choropampa (P. Alta)', ficha: 'FTI N° 016-2026-LD-PI-CAJ', descripcion: '"LIMPIEZA, DESCOLMATACIÓN Y CONFORMACIÓN DE DIQUE EN LA QUEBRADA CEDROCUCHO, DESDE LA PROGRESIVA KM 00+000 HASTA LA PROGRESIVA KM 00+XXX, EN EL CASERÍO CHOROPAMPA (PARTE ALTA), DISTRITO DE EDUARDO VILLANUEVA, PROVINCIA DE SAN MARCOS, DEPARTAMENTO DE CAJAMARCA".-00      ', fechaInicio: '12/12/2026', fechaFin: '26/12/2026', metaVol: 1200.0, metaKm: 0.38, poblacion: 250, poblacionSinDuplicar: 250 },
+    { provincia: 'San Marcos', distrito: 'Eduardo Villanueva', sector: 'Choropampa (P. Alta)', ficha: 'FTI N° 016-2026-LD-PI-CAJ', descripcion: '"LIMPIEZA, DESCOLMATACIÓN Y CONFORMACIÓN DE DIQUE EN LA QUEBRADA CEDROCUCHO, DESDE LA PROGRESIVA KM 00+000 HASTA LA PROGRESIVA KM 00+XXX, EN EL CASERÍO CHOROPAMPA (PARTE ALTA), DISTRITO DE EDUARDO VILLANUEVA, PROVINCIA DE SAN MARCOS, DEPARTAMENTO DE CAJAMARCA".-00       ', fechaInicio: '14/12/2026', fechaFin: '23/12/2026', metaVol: 1200.0, metaKm: 0.38, poblacion: 250, poblacionSinDuplicar: 250 },
   ],
 
   puntosCriticos: [
