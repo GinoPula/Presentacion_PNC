@@ -29,7 +29,7 @@ export default {
   programadasTotal: { cantidad: 1, metaVol: 6500.0, metaKm: 0.7, poblacion: 250 },
 
   programadasDetalle: [
-    { provincia: 'Tacna', distrito: 'Sama', sector: 'La Banda', ficha: '057-2026-LD-P-TAC', descripcion: ' LIMPIEZA Y DESCOLMATACION EN EL CAUCE DEL RIO SAMA, SECTOR LA BANDA, DISTRITO DE SAMA, PROVINCIA DE TACNA, REGION DE TACNA  ', fechaInicio: '14/12/2026', fechaFin: '24/12/2026', metaVol: 6500.0, metaKm: 0.7, poblacion: 250, poblacionSinDuplicar: 250 },
+    { provincia: 'Tacna', distrito: 'Sama', sector: 'La Banda', ficha: '057-2026-LD-P-TAC', descripcion: ' LIMPIEZA Y DESCOLMATACION EN EL CAUCE DEL RIO SAMA, SECTOR LA BANDA, DISTRITO DE SAMA, PROVINCIA DE TACNA, REGION DE TACNA   ', fechaInicio: '15/12/2026', fechaFin: '25/12/2026', metaVol: 6500.0, metaKm: 0.7, poblacion: 250, poblacionSinDuplicar: 250 },
   ],
 
   puntosCriticos: [
