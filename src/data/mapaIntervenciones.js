@@ -10556,19 +10556,19 @@ const mapaIntervenciones = {
     "id": 10497,
     "lat": -12.58718,
     "lng": -75.950946,
-    "estado": "En ejecución",
+    "estado": "Ejecutada",
     "tipo": "Prevención",
     "provincia": "Yauyos",
     "distrito": "Yauyos",
     "sector": "Sector Critico N° 03-Puente Auco",
-    "descripcion": "LIMPIEZA, DESCOLMATACIÓN, ENCAUZAMIENTO Y CONFORMACIÓN DE DIQUES CON MATERIAL PROPIO EN AMBAS MÁRGENES DEL CAUCE DEL RÍO CAÑETE DESDE LA (PROGRESIVA 0+640 HASTA LA PROGRESIVA 0+750) KM, EN EL SECTOR CRÍTICO N°05: PUENTE AUCO, DISTRITO DE YAUYOS, PROVINCIA DE YAUYOS Y DEPARTAMENTO DE LIMA      ",
+    "descripcion": "LIMPIEZA, DESCOLMATACIÓN, ENCAUZAMIENTO Y CONFORMACIÓN DE DIQUES CON MATERIAL PROPIO EN AMBAS MÁRGENES DEL CAUCE DEL RÍO CAÑETE DESDE LA (PROGRESIVA 0+640 HASTA LA PROGRESIVA 0+750) KM, EN EL SECTOR CRÍTICO N°05: PUENTE AUCO, DISTRITO DE YAUYOS, PROVINCIA DE YAUYOS Y DEPARTAMENTO DE LIMA       ",
     "ficha": "128-2026-LDP-LIM",
     "fechaInicio": "30/11/2026",
-    "fechaFin": "10/12/2026",
+    "fechaFin": "11/12/2026",
     "poblacion": null,
     "poblacionSinDuplicar": null,
-    "volumen": 6133.5,
-    "km": 0.087,
+    "volumen": 7002.9,
+    "km": 0.11,
     "enlace": null
   },
   {
@@ -10624,8 +10624,8 @@ const mapaIntervenciones = {
     "fechaFin": "14/12/2026",
     "poblacion": 9500,
     "poblacionSinDuplicar": 9500,
-    "volumen": 240,
-    "km": 0.015,
+    "volumen": 710,
+    "km": 0.062,
     "enlace": null
   },
   {
@@ -18094,7 +18094,7 @@ const mapaIntervenciones = {
     "fechaFin": "31/12/2026",
     "poblacion": 1000,
     "poblacionSinDuplicar": 1000,
-    "volumen": 140,
+    "volumen": 160,
     "km": 0,
     "enlace": null
   }

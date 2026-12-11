@@ -2,7 +2,7 @@
   "meta": {
     "fuente": "Consulta en vivo a MAIN (producción), periodo 2026",
     "fechaCorte": "11/12/2026",
-    "horaCorte": "18:16",
+    "horaCorte": "18:46",
     "filtros": {
       "tipo": "Emergencia y Prevención",
       "estado": "En ejecución",
@@ -332,20 +332,6 @@
       "volAcum": 513.0,
       "pob": 873,
       "n": 23
-    },
-    {
-      "depto": "LIMA",
-      "deptoLabel": "Lima",
-      "provincia": "Yauyos",
-      "distrito": "Yauyos",
-      "ficha": "128-2026-LDP-LIM",
-      "tipo": "PREVENCIÓN",
-      "estado": "EN EJECUCIÓN",
-      "descripcion": "LIMPIEZA, DESCOLMATACIÓN, ENCAUZAMIENTO Y CONFORMACIÓN DE DIQUES CON MATERIAL PROPIO EN AMBAS MÁRGENES DEL CAUCE DEL RÍO CAÑETE DESDE LA (PROGRESIVA 0+640 HASTA LA PROGRESIVA 0+750) KM, EN EL SECTOR CRÍTICO N°05: PUENTE AUCO, DISTRITO DE YAUYOS, PROVINCIA DE YAUYOS Y DEPARTAMENTO DE LIMA",
-      "kmAcum": 0.087,
-      "volAcum": 6133.5,
-      "pob": 0,
-      "n": 24
     }
   ]
 }

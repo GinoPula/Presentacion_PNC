@@ -2,7 +2,7 @@
   "meta": {
     "fuente": "Consulta en vivo a bd_geovivienda (pnc.tb_em_intervencion), periodo 2026",
     "fechaCorte": "11/12/2026",
-    "horaCorte": "18:16",
+    "horaCorte": "18:46",
     "generadoDesc": "PROGRAMADA con fecha_inicio vencida, o EN EJECUCIÓN con fecha_fin vencida, sin margen de días."
   },
   "items": [
@@ -122,25 +122,6 @@
     },
     {
       "n": 7,
-      "idIntervencion": "10619",
-      "tipoAlerta": "PROGRAMADA_ATRASADA",
-      "estado": "PROGRAMADA DICIEMBRE",
-      "tipo": "PREVENCIÓN",
-      "departamento": "APURIMAC",
-      "deptoLabel": "Apurimac",
-      "regionId": "apurimac",
-      "provincia": "Aymaraes",
-      "distrito": "Chalhuanca",
-      "sector": "Unchiña",
-      "ficha": "FTI N° 050-2026-LDP-APU",
-      "descripcion": "ENCAUZAMIENTO Y REFORZAMIENTO DE DIQUES DEL CAUCE EN MARGEN IZQUIERDO Y DERECHO DE LA QUEBRADA PUENTE BALLON PROGRESIVA KM 0+000 A KM 0+900, DISTRITO DE CHALHUANCA, PROVINCIA DE AYMARAES, REGIÓN APURIMAC\".",
-      "marcoLegal": "CONVENIO Nº015-2024-ADENDA 02",
-      "fechaInicio": "01/12/2026",
-      "fechaFin": "25/12/2026",
-      "diasAtraso": 10
-    },
-    {
-      "n": 8,
       "idIntervencion": "7636",
       "tipoAlerta": "PROGRAMADA_ATRASADA",
       "estado": "PROGRAMADA DICIEMBRE",
@@ -159,26 +140,26 @@
       "diasAtraso": 10
     },
     {
-      "n": 9,
-      "idIntervencion": "10523",
+      "n": 8,
+      "idIntervencion": "10619",
       "tipoAlerta": "PROGRAMADA_ATRASADA",
       "estado": "PROGRAMADA DICIEMBRE",
       "tipo": "PREVENCIÓN",
-      "departamento": "JUNIN",
-      "deptoLabel": "Junin",
-      "regionId": "junin",
-      "provincia": "Chanchamayo",
-      "distrito": "Chanchamayo",
-      "sector": "Zona Urbana",
-      "ficha": "068-2026-LD-P-JUN",
-      "descripcion": "LIMPIEZA, DESCOLMATACION Y ENCAUZAMIENTO DEL RIO GAROU, PROG. 0+000 A LA PROG. 1+897.11 KM TRAMO III DE LAZONA URBANA DE LA MERCED, DISTRITO Y PROVINCIA DE CHANCHAMAYO-REGION JUNIN",
-      "marcoLegal": "CONVENIO Nº021-2022-ADENDA 04",
-      "fechaInicio": "02/12/2026",
-      "fechaFin": "16/12/2026",
-      "diasAtraso": 9
+      "departamento": "APURIMAC",
+      "deptoLabel": "Apurimac",
+      "regionId": "apurimac",
+      "provincia": "Aymaraes",
+      "distrito": "Chalhuanca",
+      "sector": "Unchiña",
+      "ficha": "FTI N° 050-2026-LDP-APU",
+      "descripcion": "ENCAUZAMIENTO Y REFORZAMIENTO DE DIQUES DEL CAUCE EN MARGEN IZQUIERDO Y DERECHO DE LA QUEBRADA PUENTE BALLON PROGRESIVA KM 0+000 A KM 0+900, DISTRITO DE CHALHUANCA, PROVINCIA DE AYMARAES, REGIÓN APURIMAC\".",
+      "marcoLegal": "CONVENIO Nº015-2024-ADENDA 02",
+      "fechaInicio": "01/12/2026",
+      "fechaFin": "25/12/2026",
+      "diasAtraso": 10
     },
     {
-      "n": 10,
+      "n": 9,
       "idIntervencion": "9854",
       "tipoAlerta": "PROGRAMADA_ATRASADA",
       "estado": "PROGRAMADA DICIEMBRE",
@@ -194,6 +175,25 @@
       "marcoLegal": "D.S. N° 149-2026-PCM",
       "fechaInicio": "02/12/2026",
       "fechaFin": "06/12/2026",
+      "diasAtraso": 9
+    },
+    {
+      "n": 10,
+      "idIntervencion": "10523",
+      "tipoAlerta": "PROGRAMADA_ATRASADA",
+      "estado": "PROGRAMADA DICIEMBRE",
+      "tipo": "PREVENCIÓN",
+      "departamento": "JUNIN",
+      "deptoLabel": "Junin",
+      "regionId": "junin",
+      "provincia": "Chanchamayo",
+      "distrito": "Chanchamayo",
+      "sector": "Zona Urbana",
+      "ficha": "068-2026-LD-P-JUN",
+      "descripcion": "LIMPIEZA, DESCOLMATACION Y ENCAUZAMIENTO DEL RIO GAROU, PROG. 0+000 A LA PROG. 1+897.11 KM TRAMO III DE LAZONA URBANA DE LA MERCED, DISTRITO Y PROVINCIA DE CHANCHAMAYO-REGION JUNIN",
+      "marcoLegal": "CONVENIO Nº021-2022-ADENDA 04",
+      "fechaInicio": "02/12/2026",
+      "fechaFin": "16/12/2026",
       "diasAtraso": 9
     },
     {
@@ -559,25 +559,6 @@
     },
     {
       "n": 30,
-      "idIntervencion": "10497",
-      "tipoAlerta": "EN_EJECUCION_ATRASADA",
-      "estado": "EN EJECUCIÓN",
-      "tipo": "PREVENCIÓN",
-      "departamento": "LIMA",
-      "deptoLabel": "Lima",
-      "regionId": "lima",
-      "provincia": "Yauyos",
-      "distrito": "Yauyos",
-      "sector": "Sector Critico N° 03-puente Auco",
-      "ficha": "128-2026-LDP-LIM",
-      "descripcion": "LIMPIEZA, DESCOLMATACIÓN, ENCAUZAMIENTO Y CONFORMACIÓN DE DIQUES CON MATERIAL PROPIO EN AMBAS MÁRGENES DEL CAUCE DEL RÍO CAÑETE DESDE LA (PROGRESIVA 0+640 HASTA LA PROGRESIVA 0+750) KM, EN EL SECTOR CRÍTICO N°05: PUENTE AUCO, DISTRITO DE YAUYOS, PROVINCIA DE YAUYOS Y DEPARTAMENTO DE LIMA",
-      "marcoLegal": "ADENDA 1 AL CONVENIO N° 027-2025-VIVIENDA/VMVU/PNC",
-      "fechaInicio": "30/11/2026",
-      "fechaFin": "10/12/2026",
-      "diasAtraso": 1
-    },
-    {
-      "n": 31,
       "idIntervencion": "10686",
       "tipoAlerta": "EN_EJECUCION_ATRASADA",
       "estado": "EN EJECUCIÓN",
@@ -596,7 +577,7 @@
       "diasAtraso": 1
     },
     {
-      "n": 32,
+      "n": 31,
       "idIntervencion": "9618",
       "tipoAlerta": "EN_EJECUCION_ATRASADA",
       "estado": "EN EJECUCIÓN",
@@ -615,7 +596,7 @@
       "diasAtraso": 1
     },
     {
-      "n": 33,
+      "n": 32,
       "idIntervencion": "10770",
       "tipoAlerta": "PROGRAMADA_ATRASADA",
       "estado": "PROGRAMADA DICIEMBRE",
@@ -634,7 +615,7 @@
       "diasAtraso": 1
     },
     {
-      "n": 34,
+      "n": 33,
       "idIntervencion": "10722",
       "tipoAlerta": "PROGRAMADA_ATRASADA",
       "estado": "PROGRAMADA DICIEMBRE",
@@ -653,7 +634,7 @@
       "diasAtraso": 1
     },
     {
-      "n": 35,
+      "n": 34,
       "idIntervencion": "9177",
       "tipoAlerta": "PROGRAMADA_ATRASADA",
       "estado": "PROGRAMADA DICIEMBRE",

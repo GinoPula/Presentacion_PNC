@@ -34,7 +34,7 @@ export default {
   programadasDetalle: [
     { provincia: 'Tumbes', distrito: 'Corrales', sector: 'San Isidro', ficha: '063-2026-LD-PI-TUM', descripcion: 'LIMPIEZA Y DESCOLMATACIÓN DEL CAUCE DE LA QUEBRADA EL NIÑO, LOCALIDAD SAN ISIDRO, DISTRITO CORRALES, PROVINCIA TUMBES, DEPARTAMENTO TUMBES      ', fechaInicio: '07/12/2026', fechaFin: '10/12/2026', metaVol: 3111.0, metaKm: 0.61, poblacion: 878, poblacionSinDuplicar: 878 },
     { provincia: 'Zarumilla', distrito: 'Papayal', sector: '', ficha: '018-2026-LD-PI-TUM', descripcion: '“LIMPIEZA Y DESCOLMATACIÓN DEL CAUCE DE LA QUEBRADA LA ANTENA, EN EL DISTRITO DE PAPAYAL, PROVINCIA DE ZARUMILLA, DEPARTAMENTO DE TUMBES” -00     ', fechaInicio: '09/12/2026', fechaFin: '16/12/2026', metaVol: 900.0, metaKm: 0.36, poblacion: 500, poblacionSinDuplicar: 500 },
-    { provincia: 'Contralmirante Villar', distrito: 'Casitas', sector: '', ficha: '091-2026-LETV-E-TUM', descripcion: ' ATENCIÓN DE LA TRANSITABILIDAD DE LA VÍA EN LOS SECTORES CHERRELIQUE - LA CHOZA DEL DISTRITO DE CASITAS, PROVINCIA DE CONTRALMIRANTE VILLAR, DEPARTAMENTO DE TUMBES', fechaInicio: '12/12/2026', fechaFin: '23/12/2026', metaVol: 5000.0, metaKm: 5.0, poblacion: 1516, poblacionSinDuplicar: 1516 },
+    { provincia: 'Contralmirante Villar', distrito: 'Casitas', sector: '', ficha: '091-2026-LETV-E-TUM', descripcion: ' ATENCIÓN DE LA TRANSITABILIDAD DE LA VÍA EN LOS SECTORES CHERRELIQUE - LA CHOZA DEL DISTRITO DE CASITAS, PROVINCIA DE CONTRALMIRANTE VILLAR, DEPARTAMENTO DE TUMBES ', fechaInicio: '12/12/2026', fechaFin: '23/12/2026', metaVol: 5000.0, metaKm: 5.0, poblacion: 1516, poblacionSinDuplicar: 1516 },
   ],
 
   puntosCriticos: [
