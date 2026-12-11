@@ -15346,8 +15346,8 @@ const mapaIntervenciones = {
     "fechaFin": "21/12/2026",
     "poblacion": 2800,
     "poblacionSinDuplicar": 2800,
-    "volumen": 12523.5,
-    "km": 1.14,
+    "volumen": 3300,
+    "km": 0.105,
     "enlace": null
   },
   {
@@ -17497,14 +17497,14 @@ const mapaIntervenciones = {
     "provincia": "Huancayo",
     "distrito": "Quichuay",
     "sector": "Zona Urbana",
-    "descripcion": " LIMPIEZA, DESCOLMATACION Y ENCAUZAMIENTO CON MATERIAL PROPIO DEL RIO ACHAMAYO DE LA PROG. 0+000 A LA PROG. 0+636.92 KM, EN LA ZONA URBANA DEL DISTRITO DE QUICHUAY, PROVINCIA DE HUANCAYO, DEPARTAMENTO DE JUNIN",
+    "descripcion": " LIMPIEZA, DESCOLMATACION Y ENCAUZAMIENTO CON MATERIAL PROPIO DEL RIO ACHAMAYO DE LA PROG. 0+000 A LA PROG. 0+636.92 KM, EN LA ZONA URBANA DEL DISTRITO DE QUICHUAY, PROVINCIA DE HUANCAYO, DEPARTAMENTO DE JUNIN ",
     "ficha": "078-2026-LD-P-JUN",
     "fechaInicio": "04/12/2026",
     "fechaFin": "18/12/2026",
     "poblacion": 1848,
     "poblacionSinDuplicar": 1848,
     "volumen": 5383.47,
-    "km": 637,
+    "km": 0.637,
     "enlace": null
   }
 ],
@@ -18119,8 +18119,8 @@ const mapaIntervenciones = {
     "fechaFin": "17/12/2026",
     "poblacion": 1140,
     "poblacionSinDuplicar": 1140,
-    "volumen": 6582.68,
-    "km": 2.711,
+    "volumen": 3200,
+    "km": 1.27,
     "enlace": null
   }
 ],
