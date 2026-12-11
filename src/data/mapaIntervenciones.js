@@ -6837,7 +6837,7 @@ const mapaIntervenciones = {
     "fechaFin": "29/12/2026",
     "poblacion": 1100,
     "poblacionSinDuplicar": 1100,
-    "volumen": 720,
+    "volumen": 840,
     "km": 0,
     "enlace": null
   },
@@ -18324,7 +18324,7 @@ const mapaIntervenciones = {
     "provincia": "Rioja",
     "distrito": "Pardo Miguel",
     "sector": "Centro, Los Angeles Y Miraflores",
-    "descripcion": "ABASTECIMIENTO DE AGUA POTABLE PARA EL CONSUMO HUMANO EN EL SECTOR CENTRO, LOS ANGELES Y MIRAFLORES, DEL DISTRITO DE PARDO MIGUEL, PROVINCIA DE RIOJA, REGIÓN SAN MARTÍN          ",
+    "descripcion": "ABASTECIMIENTO DE AGUA POTABLE PARA EL CONSUMO HUMANO EN EL SECTOR CENTRO, LOS ANGELES Y MIRAFLORES, DEL DISTRITO DE PARDO MIGUEL, PROVINCIA DE RIOJA, REGIÓN SAN MARTÍN            ",
     "ficha": "005-2026-AA-U-SAM",
     "fechaInicio": "16/06/2026",
     "fechaFin": "31/07/2026",
@@ -18332,7 +18332,7 @@ const mapaIntervenciones = {
     "poblacionSinDuplicar": 1125,
     "volumen": 1170,
     "km": 0,
-    "enlace": null
+    "enlace": "https://drive.google.com/file/d/1QaVT-Kbiy-8Ed3QTzRw1-E67665WP8oE/view?usp=sharing"
   },
   {
     "id": 9445,
@@ -18362,7 +18362,7 @@ const mapaIntervenciones = {
     "provincia": "Rioja",
     "distrito": "Pardo Miguel",
     "sector": "Centro, Los Angeles Y Miraflores",
-    "descripcion": "ABASTECIMIENTO DE AGUA POTABLE PARA EL CONSUMO HUMANO EN EL SECTOR CENTRO, LOS ANGELES Y MIRAFLORES, DEL DISTRITO DE PARDO MIGUEL, PROVINCIA DE RIOJA, REGIÓN SAN MARTÍN          ",
+    "descripcion": "ABASTECIMIENTO DE AGUA POTABLE PARA EL CONSUMO HUMANO EN EL SECTOR CENTRO, LOS ANGELES Y MIRAFLORES, DEL DISTRITO DE PARDO MIGUEL, PROVINCIA DE RIOJA, REGIÓN SAN MARTÍN             ",
     "ficha": "006-2026-AA-U-SAM",
     "fechaInicio": "04/08/2026",
     "fechaFin": "10/09/2026",
@@ -18370,7 +18370,7 @@ const mapaIntervenciones = {
     "poblacionSinDuplicar": 1125,
     "volumen": 1170,
     "km": 0,
-    "enlace": null
+    "enlace": "https://drive.google.com/file/d/1R4pk9U_FurhVg4jCMejl4YXZkqbBS8Vx/view?usp=sharing"
   },
   {
     "id": 10412,
@@ -18457,7 +18457,7 @@ const mapaIntervenciones = {
     "provincia": "Rioja",
     "distrito": "Pardo Miguel",
     "sector": "Centro, Los Angeles Y Miraflores",
-    "descripcion": "ABASTECIMIENTO DE AGUA POTABLE PARA EL CONSUMO HUMANO EN EL SECTOR CENTRO, LOS ANGELES Y MIRAFLORES, DEL DISTRITO DE PARDO MIGUEL, PROVINCIA DE RIOJA, REGIÓN SAN MARTÍN        ",
+    "descripcion": "ABASTECIMIENTO DE AGUA POTABLE PARA EL CONSUMO HUMANO EN EL SECTOR CENTRO, LOS ANGELES Y MIRAFLORES, DEL DISTRITO DE PARDO MIGUEL, PROVINCIA DE RIOJA, REGIÓN SAN MARTÍN         ",
     "ficha": "007-2026-AA-U-SAM",
     "fechaInicio": "15/09/2026",
     "fechaFin": "06/10/2026",
@@ -18495,7 +18495,7 @@ const mapaIntervenciones = {
     "provincia": "Rioja",
     "distrito": "Pardo Miguel",
     "sector": "Centro, Los Angeles Y Miraflores",
-    "descripcion": "ABASTECIMIENTO DE AGUA POTABLE PARA EL CONSUMO HUMANO EN EL SECTOR CENTRO, LOS ANGELES Y MIRAFLORES, DEL DISTRITO DE PARDO MIGUEL, PROVINCIA DE RIOJA, REGIÓN SAN MARTÍN            ",
+    "descripcion": "ABASTECIMIENTO DE AGUA POTABLE PARA EL CONSUMO HUMANO EN EL SECTOR CENTRO, LOS ANGELES Y MIRAFLORES, DEL DISTRITO DE PARDO MIGUEL, PROVINCIA DE RIOJA, REGIÓN SAN MARTÍN             ",
     "ficha": "008-2026-AA-U-SAM",
     "fechaInicio": "12/10/2026",
     "fechaFin": "17/11/2026",
