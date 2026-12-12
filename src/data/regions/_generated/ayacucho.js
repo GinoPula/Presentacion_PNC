@@ -3,9 +3,9 @@
 export default {
   ejecutadasPorTipo: [
     { tipo: 'Emergencia', cantidad: 8, m3: 59152.0, km: 2.5, poblacion: 10076, provincias: ['Huamanga', 'Huanta', 'La Mar'] },
-    { tipo: 'Prevención', cantidad: 22, m3: 59664.44, km: 7.07, poblacion: 10724, provincias: ['Huamanga', 'Huanta', 'Vilcas Huaman'] },
+    { tipo: 'Prevención', cantidad: 23, m3: 62410.04, km: 7.33, poblacion: 10882, provincias: ['Huamanga', 'Huanta', 'Vilcas Huaman'] },
   ],
-  ejecutadasTotal: { cantidad: 30, m3: 118816.44, m3AguaPotable: 0.0, km: 9.57, poblacion: 20800 },
+  ejecutadasTotal: { cantidad: 31, m3: 121562.04, m3AguaPotable: 0.0, km: 9.83, poblacion: 20958 },
 
   anioAnterior: '2025',
   ejecutadasPorTipoAnioAnterior: [
@@ -16,7 +16,6 @@ export default {
   ejecutadasTotalAnioAnterior: { cantidad: 34, m3: 182997.75, m3AguaPotable: 0.0, km: 15.53, poblacion: 15797 },
 
   enEjecucion: [
-    { provincia: 'Huamanga', distrito: 'Quinua', tipo: 'Prevención', descripcion: 'LIMPIEZA,  DESCOLMATACIÓN  Y  ELIMINACIÓN  DE  MATERIAL  EXCEDENTE  DEL CAUCE  DEL  RIO  YUCAES  DEL  SECTOR  CHACCO  DEL  DISTRITO  DE  QUINUA, PROVINCIA DE HUAMANGA, DEPARTAMENTO DE AYACUCHO                ', inicio: '01/12/2026', fin: '15/12/2026', volAcum: 1080.0, kmAcum: 0.11, poblacion: 158, poblacionSinDuplicar: 158 },
     { provincia: 'Huamanga', distrito: 'Jesus Nazareno', tipo: 'Prevención', descripcion: 'LIMPIEZA, DESCOLMATACIÓN Y ELIMINACIÓN DE MATERIAL EXCEDENTE DEL CAUCE DE LA QUEBRADA SAN CARLOS TRAMO I, EN EL SECTOR HUICHCCANA DEL DISTRITO DE JESÚS NAZARENO, PROVINCIA DE HUAMANGA, REGIÓN AYACUCHO-00                    ', inicio: '02/12/2026', fin: '11/12/2026', volAcum: 2700.0, kmAcum: 0.18, poblacion: 200, poblacionSinDuplicar: 200 },
   ],
 
