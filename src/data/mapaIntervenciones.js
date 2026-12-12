@@ -12284,25 +12284,6 @@ const mapaIntervenciones = {
     "enlace": null
   },
   {
-    "id": 10777,
-    "lat": -16.3063,
-    "lng": -73.132641,
-    "estado": "En ejecución",
-    "tipo": "Prevención",
-    "provincia": "Camana",
-    "distrito": "Ocoña",
-    "sector": "Varios Anexos",
-    "descripcion": "\"ABASTECIMIENTO DE AGUA PARA CONSUMO HUMANO PARA LA POBLACIÓN DE LOS ANEXOS DE HUANTAY, PANARCANA, CHIGUAY, HUARANGAL, ALTO MOLLEBAMBA, HUALLA, CHULE, ALTO OCOÑA, CHIRA Y LA PLANCHADA, DEL DISTRITO DE OCOÑA, PROVINCIA DE CAMANÁ, DEPARTAMENTO AREQUIPA \" ",
-    "ficha": "95-2026-AA-U-ARE",
-    "fechaInicio": "11/12/2026",
-    "fechaFin": "25/12/2026",
-    "poblacion": 525,
-    "poblacionSinDuplicar": 525,
-    "volumen": 360,
-    "km": 0,
-    "enlace": null
-  },
-  {
     "id": 10758,
     "lat": -16.391177,
     "lng": -71.551352,
@@ -12319,6 +12300,25 @@ const mapaIntervenciones = {
     "poblacionSinDuplicar": 680,
     "volumen": 423.53,
     "km": 0.6,
+    "enlace": null
+  },
+  {
+    "id": 10777,
+    "lat": -16.3063,
+    "lng": -73.132641,
+    "estado": "En ejecución",
+    "tipo": "Urgente atención",
+    "provincia": "Camana",
+    "distrito": "Ocoña",
+    "sector": "Varios Anexos",
+    "descripcion": "\"ABASTECIMIENTO DE AGUA PARA CONSUMO HUMANO PARA LA POBLACIÓN DE LOS ANEXOS DE HUANTAY, PANARCANA, CHIGUAY, HUARANGAL, ALTO MOLLEBAMBA, HUALLA, CHULE, ALTO OCOÑA, CHIRA Y LA PLANCHADA, DEL DISTRITO DE OCOÑA, PROVINCIA DE CAMANÁ, DEPARTAMENTO AREQUIPA \"  ",
+    "ficha": "95-2026-AA-U-ARE",
+    "fechaInicio": "11/12/2026",
+    "fechaFin": "25/12/2026",
+    "poblacion": 525,
+    "poblacionSinDuplicar": 525,
+    "volumen": 360,
+    "km": 0,
     "enlace": null
   }
 ],
@@ -13501,8 +13501,8 @@ const mapaIntervenciones = {
     "fechaFin": "15/12/2026",
     "poblacion": 158,
     "poblacionSinDuplicar": 158,
-    "volumen": 85,
-    "km": 0.005,
+    "volumen": 1080,
+    "km": 0.11,
     "enlace": null
   },
   {

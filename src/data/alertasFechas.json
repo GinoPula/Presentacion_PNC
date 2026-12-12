@@ -2,7 +2,7 @@
   "meta": {
     "fuente": "Consulta en vivo a bd_geovivienda (pnc.tb_em_intervencion), periodo 2026",
     "fechaCorte": "11/12/2026",
-    "horaCorte": "18:46",
+    "horaCorte": "19:17",
     "generadoDesc": "PROGRAMADA con fecha_inicio vencida, o EN EJECUCIÓN con fecha_fin vencida, sin margen de días."
   },
   "items": [
@@ -46,25 +46,6 @@
     },
     {
       "n": 3,
-      "idIntervencion": "9851",
-      "tipoAlerta": "PROGRAMADA_ATRASADA",
-      "estado": "PROGRAMADA NOVIEMBRE",
-      "tipo": "PREVENCIÓN",
-      "departamento": "PUNO",
-      "deptoLabel": "Puno",
-      "regionId": "puno",
-      "provincia": "Azangaro",
-      "distrito": "Muñani",
-      "sector": "Muñani Chico",
-      "ficha": "FTI N° 037-2026-LDP-PUN",
-      "descripcion": "LIMPIEZA Y DESCOLMATACIÓN DEL RÍO HUARPO EN LA COMUNIDAD DE MUÑANI CHICO, SECTOR HUARPO- VILMOCCO, DISTRITO DE MUÑANI, PROVINCIA DE AZÁNGARO, DEPAR-TAMENTO PUNO",
-      "marcoLegal": "CONVENIO Nº069-2025",
-      "fechaInicio": "26/11/2026",
-      "fechaFin": "06/12/2026",
-      "diasAtraso": 15
-    },
-    {
-      "n": 4,
       "idIntervencion": "10732",
       "tipoAlerta": "PROGRAMADA_ATRASADA",
       "estado": "PROGRAMADA DICIEMBRE",
@@ -83,45 +64,7 @@
       "diasAtraso": 14
     },
     {
-      "n": 5,
-      "idIntervencion": "10723",
-      "tipoAlerta": "PROGRAMADA_ATRASADA",
-      "estado": "PROGRAMADA NOVIEMBRE",
-      "tipo": "PREVENCIÓN",
-      "departamento": "JUNIN",
-      "deptoLabel": "Junin",
-      "regionId": "junin",
-      "provincia": "Huancayo",
-      "distrito": "Quichuay",
-      "sector": "Zona Urbana",
-      "ficha": "078-2026-LD-P-JUN",
-      "descripcion": "LIMPIEZA, DESCOLMATACION Y ENCAUZAMIENTO CON MATERIAL PROPIO DEL RIO ACHAMAYO DE LA PROG. 0+000 A LA PROG. 0+636.92 KM, EN LA ZONA URBANA DEL DISTRITO DE QUICHUAY, PROVINCIA DE HUANCAYO, DEPARTAMENTO DE JUNIN",
-      "marcoLegal": "CONVENIO Nº021-2022-ADENDA 04",
-      "fechaInicio": "29/11/2026",
-      "fechaFin": "13/12/2026",
-      "diasAtraso": 12
-    },
-    {
-      "n": 6,
-      "idIntervencion": "7640",
-      "tipoAlerta": "PROGRAMADA_ATRASADA",
-      "estado": "PROGRAMADA NOVIEMBRE",
-      "tipo": "PREVENCIÓN",
-      "departamento": "PUNO",
-      "deptoLabel": "Puno",
-      "regionId": "puno",
-      "provincia": "San Roman",
-      "distrito": "Cabana",
-      "sector": "Fundicion",
-      "ficha": "FTI N° 017-2026-LDP-PUN",
-      "descripcion": "REFORZAMIENTO DE TALUD IZQUIERDO DEL CAUCE DEL RIO ILLPA, EN EL SECTOR FUNDICION, DISTRITO DE CABANA, PROVINCIA SAN ROMAN, REGION PUNO",
-      "marcoLegal": "CONVENIO Nº017-2025 / PLIA",
-      "fechaInicio": "30/11/2026",
-      "fechaFin": "06/12/2026",
-      "diasAtraso": 11
-    },
-    {
-      "n": 7,
+      "n": 4,
       "idIntervencion": "7636",
       "tipoAlerta": "PROGRAMADA_ATRASADA",
       "estado": "PROGRAMADA DICIEMBRE",
@@ -140,7 +83,7 @@
       "diasAtraso": 10
     },
     {
-      "n": 8,
+      "n": 5,
       "idIntervencion": "10619",
       "tipoAlerta": "PROGRAMADA_ATRASADA",
       "estado": "PROGRAMADA DICIEMBRE",
@@ -159,7 +102,7 @@
       "diasAtraso": 10
     },
     {
-      "n": 9,
+      "n": 6,
       "idIntervencion": "9854",
       "tipoAlerta": "PROGRAMADA_ATRASADA",
       "estado": "PROGRAMADA DICIEMBRE",
@@ -178,7 +121,7 @@
       "diasAtraso": 9
     },
     {
-      "n": 10,
+      "n": 7,
       "idIntervencion": "10523",
       "tipoAlerta": "PROGRAMADA_ATRASADA",
       "estado": "PROGRAMADA DICIEMBRE",
@@ -197,7 +140,7 @@
       "diasAtraso": 9
     },
     {
-      "n": 11,
+      "n": 8,
       "idIntervencion": "7634",
       "tipoAlerta": "PROGRAMADA_ATRASADA",
       "estado": "PROGRAMADA DICIEMBRE",
@@ -216,26 +159,7 @@
       "diasAtraso": 8
     },
     {
-      "n": 12,
-      "idIntervencion": "10702",
-      "tipoAlerta": "EN_EJECUCION_ATRASADA",
-      "estado": "EN EJECUCIÓN",
-      "tipo": "URGENTE ATENCIÓN",
-      "departamento": "CAJAMARCA",
-      "deptoLabel": "Cajamarca",
-      "regionId": "cajamarca",
-      "provincia": "San Ignacio",
-      "distrito": "Chirinos",
-      "sector": "Caserio La Palma Y Sectores",
-      "ficha": "N°082-2025-MTVU-AMZ",
-      "descripcion": "“MEJORAMIENTO Y RECUPERACION DE LA TRANSITABILIDAD DE LAS VIAS DE ACCESO QUE UNE EL DISTRITO DE CHIRINOS, TRAMO: CASERIO LA PALMA Y SECTORES, DEL DISTRITO DE CHIRINOS, PROVINCIA DE SAN IGNACIO, DEPARTAMENTO DE CAJAMARCA”",
-      "marcoLegal": "ACUERDO DE CONCEJO N°039-2026-MDCH",
-      "fechaInicio": "11/11/2026",
-      "fechaFin": "03/12/2026",
-      "diasAtraso": 8
-    },
-    {
-      "n": 13,
+      "n": 9,
       "idIntervencion": "9460",
       "tipoAlerta": "PROGRAMADA_ATRASADA",
       "estado": "PROGRAMADA DICIEMBRE",
@@ -254,7 +178,26 @@
       "diasAtraso": 8
     },
     {
-      "n": 14,
+      "n": 10,
+      "idIntervencion": "10702",
+      "tipoAlerta": "EN_EJECUCION_ATRASADA",
+      "estado": "EN EJECUCIÓN",
+      "tipo": "URGENTE ATENCIÓN",
+      "departamento": "CAJAMARCA",
+      "deptoLabel": "Cajamarca",
+      "regionId": "cajamarca",
+      "provincia": "San Ignacio",
+      "distrito": "Chirinos",
+      "sector": "Caserio La Palma Y Sectores",
+      "ficha": "N°082-2025-MTVU-AMZ",
+      "descripcion": "“MEJORAMIENTO Y RECUPERACION DE LA TRANSITABILIDAD DE LAS VIAS DE ACCESO QUE UNE EL DISTRITO DE CHIRINOS, TRAMO: CASERIO LA PALMA Y SECTORES, DEL DISTRITO DE CHIRINOS, PROVINCIA DE SAN IGNACIO, DEPARTAMENTO DE CAJAMARCA”",
+      "marcoLegal": "ACUERDO DE CONCEJO N°039-2026-MDCH",
+      "fechaInicio": "11/11/2026",
+      "fechaFin": "03/12/2026",
+      "diasAtraso": 8
+    },
+    {
+      "n": 11,
       "idIntervencion": "10727",
       "tipoAlerta": "EN_EJECUCION_ATRASADA",
       "estado": "EN EJECUCIÓN",
@@ -273,26 +216,7 @@
       "diasAtraso": 7
     },
     {
-      "n": 15,
-      "idIntervencion": "10724",
-      "tipoAlerta": "PROGRAMADA_ATRASADA",
-      "estado": "PROGRAMADA DICIEMBRE",
-      "tipo": "PREVENCIÓN",
-      "departamento": "JUNIN",
-      "deptoLabel": "Junin",
-      "regionId": "junin",
-      "provincia": "Huancayo",
-      "distrito": "Chilca",
-      "sector": "Río Ali",
-      "ficha": "082-2026-LD-P-JUN",
-      "descripcion": "LIMPIEZA, DESCOLMATACION Y ELIMINACIÓN DE MATERIAL DESCOLMATADO DEL CAUCE DEL RÍO ALI, DE LA PROG. 0+300 A LA PROG. 0+980, AMBAS MÁRGENES, EN LA ZONA URBANA DEL DISTRITO DE CHILCA, PROVINCIA DE HUANCAYO, REGION JUNIN",
-      "marcoLegal": "CONVENIO Nº021-2022-ADENDA 04",
-      "fechaInicio": "05/12/2026",
-      "fechaFin": "19/12/2026",
-      "diasAtraso": 6
-    },
-    {
-      "n": 16,
+      "n": 12,
       "idIntervencion": "9451",
       "tipoAlerta": "PROGRAMADA_ATRASADA",
       "estado": "PROGRAMADA DICIEMBRE",
@@ -311,7 +235,26 @@
       "diasAtraso": 6
     },
     {
-      "n": 17,
+      "n": 13,
+      "idIntervencion": "10724",
+      "tipoAlerta": "PROGRAMADA_ATRASADA",
+      "estado": "PROGRAMADA DICIEMBRE",
+      "tipo": "PREVENCIÓN",
+      "departamento": "JUNIN",
+      "deptoLabel": "Junin",
+      "regionId": "junin",
+      "provincia": "Huancayo",
+      "distrito": "Chilca",
+      "sector": "Río Ali",
+      "ficha": "082-2026-LD-P-JUN",
+      "descripcion": "LIMPIEZA, DESCOLMATACION Y ELIMINACIÓN DE MATERIAL DESCOLMATADO DEL CAUCE DEL RÍO ALI, DE LA PROG. 0+300 A LA PROG. 0+980, AMBAS MÁRGENES, EN LA ZONA URBANA DEL DISTRITO DE CHILCA, PROVINCIA DE HUANCAYO, REGION JUNIN",
+      "marcoLegal": "CONVENIO Nº021-2022-ADENDA 04",
+      "fechaInicio": "05/12/2026",
+      "fechaFin": "19/12/2026",
+      "diasAtraso": 6
+    },
+    {
+      "n": 14,
       "idIntervencion": "10342",
       "tipoAlerta": "PROGRAMADA_ATRASADA",
       "estado": "PROGRAMADA DICIEMBRE",
@@ -330,7 +273,7 @@
       "diasAtraso": 4
     },
     {
-      "n": 18,
+      "n": 15,
       "idIntervencion": "10667",
       "tipoAlerta": "EN_EJECUCION_ATRASADA",
       "estado": "EN EJECUCIÓN",
@@ -349,7 +292,7 @@
       "diasAtraso": 4
     },
     {
-      "n": 19,
+      "n": 16,
       "idIntervencion": "10551",
       "tipoAlerta": "PROGRAMADA_ATRASADA",
       "estado": "PROGRAMADA DICIEMBRE",
@@ -368,7 +311,7 @@
       "diasAtraso": 3
     },
     {
-      "n": 20,
+      "n": 17,
       "idIntervencion": "10738",
       "tipoAlerta": "EN_EJECUCION_ATRASADA",
       "estado": "EN EJECUCIÓN",
@@ -387,7 +330,7 @@
       "diasAtraso": 2
     },
     {
-      "n": 21,
+      "n": 18,
       "idIntervencion": "9522",
       "tipoAlerta": "PROGRAMADA_ATRASADA",
       "estado": "PROGRAMADA DICIEMBRE",
@@ -406,7 +349,7 @@
       "diasAtraso": 2
     },
     {
-      "n": 22,
+      "n": 19,
       "idIntervencion": "10208",
       "tipoAlerta": "PROGRAMADA_ATRASADA",
       "estado": "PROGRAMADA DICIEMBRE",
@@ -425,7 +368,7 @@
       "diasAtraso": 2
     },
     {
-      "n": 23,
+      "n": 20,
       "idIntervencion": "9654",
       "tipoAlerta": "PROGRAMADA_ATRASADA",
       "estado": "PROGRAMADA DICIEMBRE",
@@ -444,7 +387,7 @@
       "diasAtraso": 2
     },
     {
-      "n": 24,
+      "n": 21,
       "idIntervencion": "10336",
       "tipoAlerta": "PROGRAMADA_ATRASADA",
       "estado": "PROGRAMADA DICIEMBRE",
@@ -463,7 +406,7 @@
       "diasAtraso": 2
     },
     {
-      "n": 25,
+      "n": 22,
       "idIntervencion": "10552",
       "tipoAlerta": "PROGRAMADA_ATRASADA",
       "estado": "PROGRAMADA DICIEMBRE",
@@ -482,7 +425,7 @@
       "diasAtraso": 2
     },
     {
-      "n": 26,
+      "n": 23,
       "idIntervencion": "10699",
       "tipoAlerta": "PROGRAMADA_ATRASADA",
       "estado": "PROGRAMADA DICIEMBRE",
@@ -501,7 +444,7 @@
       "diasAtraso": 2
     },
     {
-      "n": 27,
+      "n": 24,
       "idIntervencion": "10703",
       "tipoAlerta": "PROGRAMADA_ATRASADA",
       "estado": "PROGRAMADA DICIEMBRE",
@@ -520,7 +463,7 @@
       "diasAtraso": 2
     },
     {
-      "n": 28,
+      "n": 25,
       "idIntervencion": "10774",
       "tipoAlerta": "PROGRAMADA_ATRASADA",
       "estado": "PROGRAMADA DICIEMBRE",
@@ -539,7 +482,7 @@
       "diasAtraso": 2
     },
     {
-      "n": 29,
+      "n": 26,
       "idIntervencion": "10662",
       "tipoAlerta": "EN_EJECUCION_ATRASADA",
       "estado": "EN EJECUCIÓN",
@@ -558,7 +501,7 @@
       "diasAtraso": 2
     },
     {
-      "n": 30,
+      "n": 27,
       "idIntervencion": "10686",
       "tipoAlerta": "EN_EJECUCION_ATRASADA",
       "estado": "EN EJECUCIÓN",
@@ -577,7 +520,7 @@
       "diasAtraso": 1
     },
     {
-      "n": 31,
+      "n": 28,
       "idIntervencion": "9618",
       "tipoAlerta": "EN_EJECUCION_ATRASADA",
       "estado": "EN EJECUCIÓN",
@@ -596,7 +539,7 @@
       "diasAtraso": 1
     },
     {
-      "n": 32,
+      "n": 29,
       "idIntervencion": "10770",
       "tipoAlerta": "PROGRAMADA_ATRASADA",
       "estado": "PROGRAMADA DICIEMBRE",
@@ -615,7 +558,7 @@
       "diasAtraso": 1
     },
     {
-      "n": 33,
+      "n": 30,
       "idIntervencion": "10722",
       "tipoAlerta": "PROGRAMADA_ATRASADA",
       "estado": "PROGRAMADA DICIEMBRE",
@@ -634,7 +577,7 @@
       "diasAtraso": 1
     },
     {
-      "n": 34,
+      "n": 31,
       "idIntervencion": "9177",
       "tipoAlerta": "PROGRAMADA_ATRASADA",
       "estado": "PROGRAMADA DICIEMBRE",

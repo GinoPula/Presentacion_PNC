@@ -30,9 +30,9 @@ export default {
   programadasTotal: { cantidad: 3, metaVol: 26571.49, metaKm: 3.21, poblacion: 4968 },
 
   programadasDetalle: [
-    { provincia: 'Huancayo', distrito: 'Quichuay', sector: 'Zona Urbana', ficha: '078-2026-LD-P-JUN', descripcion: ' LIMPIEZA, DESCOLMATACION Y ENCAUZAMIENTO CON MATERIAL PROPIO DEL RIO ACHAMAYO DE LA  PROG. 0+000 A LA PROG. 0+636.92 KM, EN LA ZONA URBANA DEL DISTRITO DE QUICHUAY, PROVINCIA DE HUANCAYO, DEPARTAMENTO DE JUNIN ', fechaInicio: '29/11/2026', fechaFin: '13/12/2026', metaVol: 5383.47, metaKm: 0.64, poblacion: 1848, poblacionSinDuplicar: 1848 },
     { provincia: 'Chanchamayo', distrito: 'Chanchamayo', sector: 'Zona Urbana', ficha: '068-2026-LD-P-JUN', descripcion: 'LIMPIEZA, DESCOLMATACION Y ENCAUZAMIENTO DEL RIO GAROU, PROG. 0+000 A LA PROG. 1+897.11 KM TRAMO III DE LAZONA URBANA DE LA MERCED, DISTRITO Y PROVINCIA DE CHANCHAMAYO-REGION JUNIN    ', fechaInicio: '02/12/2026', fechaFin: '16/12/2026', metaVol: 6938.02, metaKm: 1.9, poblacion: 1920, poblacionSinDuplicar: 1920 },
     { provincia: 'Huancayo', distrito: 'Chilca', sector: 'Río Ali', ficha: '082-2026-LD-P-JUN', descripcion: ' LIMPIEZA, DESCOLMATACION Y ELIMINACIÓN DE MATERIAL DESCOLMATADO DEL CAUCE DEL RÍO ALI, DE LA PROG. 0+300 A LA PROG. 0+980, AMBAS MÁRGENES, EN LA ZONA URBANA DEL DISTRITO DE CHILCA, PROVINCIA DE HUANCAYO, REGION JUNIN        \n ', fechaInicio: '05/12/2026', fechaFin: '19/12/2026', metaVol: 14250.0, metaKm: 0.68, poblacion: 1200, poblacionSinDuplicar: 1200 },
+    { provincia: 'Huancayo', distrito: 'Quichuay', sector: 'Zona Urbana', ficha: '078-2026-LD-P-JUN', descripcion: ' LIMPIEZA, DESCOLMATACION Y ENCAUZAMIENTO CON MATERIAL PROPIO DEL RIO ACHAMAYO DE LA  PROG. 0+000 A LA PROG. 0+636.92 KM, EN LA ZONA URBANA DEL DISTRITO DE QUICHUAY, PROVINCIA DE HUANCAYO, DEPARTAMENTO DE JUNIN  ', fechaInicio: '15/12/2026', fechaFin: '29/12/2026', metaVol: 5383.47, metaKm: 0.64, poblacion: 1848, poblacionSinDuplicar: 1848 },
   ],
 
   puntosCriticos: [
