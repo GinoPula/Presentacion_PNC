@@ -4,9 +4,9 @@ export default {
   ejecutadasPorTipo: [
     { tipo: 'Emergencia', cantidad: 4, m3: 29550.0, km: 1.85, poblacion: 1892, provincias: ['San Ignacio'] },
     { tipo: 'Prevención', cantidad: 31, m3: 198887.05, km: 14.75, poblacion: 17845, provincias: ['Cajabamba', 'Cajamarca', 'Contumaza', 'San Marcos', 'San Miguel'] },
-    { tipo: 'Urgente atención', cantidad: 57, m3: 245046.11, km: 195.22, poblacion: 64884, provincias: ['Cajamarca', 'Celendin', 'Contumaza', 'Cutervo', 'Jaen', 'San Ignacio'] },
+    { tipo: 'Urgente atención', cantidad: 57, m3: 245046.11, km: 195.44, poblacion: 64884, provincias: ['Cajamarca', 'Celendin', 'Contumaza', 'Cutervo', 'Jaen', 'San Ignacio'] },
   ],
-  ejecutadasTotal: { cantidad: 92, m3: 473483.16, m3AguaPotable: 3540.0, km: 211.81, poblacion: 84621 },
+  ejecutadasTotal: { cantidad: 92, m3: 473483.16, m3AguaPotable: 3540.0, km: 212.04, poblacion: 84621 },
 
   anioAnterior: '2025',
   ejecutadasPorTipoAnioAnterior: [

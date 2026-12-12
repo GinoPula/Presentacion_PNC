@@ -14656,14 +14656,14 @@ const mapaIntervenciones = {
     "provincia": "Cutervo",
     "distrito": "La Ramada",
     "sector": "C.P. Chacrerias,  C.P. Tambillo",
-    "descripcion": " “MEJORAMIENTO Y RECUPERACION DE LA TRANSITABILIDAD DE LA VIA: CHACRERIAS, TAMBILLO DISTRITO DE LA RAMADA, PROVINCIA DE CUTERVO, DEPARTAMENTO CAJAMARCA”    ",
+    "descripcion": " “MEJORAMIENTO Y RECUPERACION DE LA TRANSITABILIDAD DE LA VIA: CHACRERIAS, TAMBILLO DISTRITO DE LA RAMADA, PROVINCIA DE CUTERVO, DEPARTAMENTO CAJAMARCA”     ",
     "ficha": "N°061-2026-MTVU-AMZ",
     "fechaInicio": "26/06/2026",
     "fechaFin": "17/08/2026",
     "poblacion": 458,
     "poblacionSinDuplicar": 458,
     "volumen": 4330,
-    "km": 3.375,
+    "km": 3.598,
     "enlace": null
   },
   {
