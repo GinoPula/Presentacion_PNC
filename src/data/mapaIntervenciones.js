@@ -12298,8 +12298,8 @@ const mapaIntervenciones = {
     "fechaFin": "15/12/2026",
     "poblacion": 680,
     "poblacionSinDuplicar": 680,
-    "volumen": 85.4,
-    "km": 0.14,
+    "volumen": 155.25,
+    "km": 0.24,
     "enlace": null
   },
   {
