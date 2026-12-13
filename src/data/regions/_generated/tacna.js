@@ -3,10 +3,10 @@
 export default {
   ejecutadasPorTipo: [
     { tipo: 'Emergencia', cantidad: 8, m3: 37500.0, km: 2.08, poblacion: 5414, provincias: ['Tacna'] },
-    { tipo: 'Prevención', cantidad: 22, m3: 119560.0, km: 5.98, poblacion: 36753, provincias: ['Tacna'] },
+    { tipo: 'Prevención', cantidad: 23, m3: 126760.0, km: 6.13, poblacion: 39142, provincias: ['Tacna'] },
     { tipo: 'Urgente atención', cantidad: 12, m3: 14228.8, km: 14.56, poblacion: 6248, provincias: ['Tacna'] },
   ],
-  ejecutadasTotal: { cantidad: 42, m3: 171288.8, m3AguaPotable: 5461.8, km: 22.62, poblacion: 48415 },
+  ejecutadasTotal: { cantidad: 43, m3: 178488.8, m3AguaPotable: 5461.8, km: 22.77, poblacion: 50804 },
 
   anioAnterior: '2025',
   ejecutadasPorTipoAnioAnterior: [
@@ -17,8 +17,7 @@ export default {
   ejecutadasTotalAnioAnterior: { cantidad: 54, m3: 250757.8, m3AguaPotable: 12987.8, km: 60.8, poblacion: 46847 },
 
   enEjecucion: [
-    { provincia: 'Tacna', distrito: 'Pachia', tipo: 'Prevención', descripcion: ' LIMPIEZA Y DESCOLMATACION EN EL CAUCE DEL RIO CAPLINA, SECTOR BOCATOMA CHALLATA II ETAPA, DISTRITO DE PACHIA, PROVINCIA DE TACNA, REGION DE TACNA        ', inicio: '23/11/2026', fin: '12/12/2026', volAcum: 7200.0, kmAcum: 0.15, poblacion: 2389, poblacionSinDuplicar: 2389 },
-    { provincia: 'Tacna', distrito: 'Sama', tipo: 'Emergencia', descripcion: ' DISTRIBUCION TEMPORAL DE AGUA PARA LA POBLACION DE SAMA  Y ANEXOS VI ETAPA, DISTRITO DE SAMA, PROVINCIA DE TACNA, REGION DE TACNA   ', inicio: '01/12/2026', fin: '30/12/2026', volAcum: 120.0, kmAcum: 0.0, poblacion: 300, poblacionSinDuplicar: 300 },
+    { provincia: 'Tacna', distrito: 'Sama', tipo: 'Emergencia', descripcion: ' DISTRIBUCION TEMPORAL DE AGUA PARA LA POBLACION DE SAMA  Y ANEXOS VI ETAPA, DISTRITO DE SAMA, PROVINCIA DE TACNA, REGION DE TACNA   ', inicio: '01/12/2026', fin: '30/12/2026', volAcum: 135.0, kmAcum: 0.0, poblacion: 300, poblacionSinDuplicar: 300 },
     { provincia: 'Tacna', distrito: 'Inclan', tipo: 'Emergencia', descripcion: ' DISTRIBUCION TEMPORAL DE AGUA PARA LA POBLACION DE INCLAN Y ANEXOS V ETAPA, DISTRITO DE INCLAN, PROVINCIA DE TACNA, REGION DE TACNA    ', inicio: '01/12/2026', fin: '30/12/2026', volAcum: 105.0, kmAcum: 0.0, poblacion: 400, poblacionSinDuplicar: 400 },
   ],
 
@@ -29,7 +28,7 @@ export default {
   programadasTotal: { cantidad: 1, metaVol: 6500.0, metaKm: 0.7, poblacion: 250 },
 
   programadasDetalle: [
-    { provincia: 'Tacna', distrito: 'Sama', sector: 'La Banda', ficha: '057-2026-LD-P-TAC', descripcion: ' LIMPIEZA Y DESCOLMATACION EN EL CAUCE DEL RIO SAMA, SECTOR LA BANDA, DISTRITO DE SAMA, PROVINCIA DE TACNA, REGION DE TACNA   ', fechaInicio: '15/12/2026', fechaFin: '25/12/2026', metaVol: 6500.0, metaKm: 0.7, poblacion: 250, poblacionSinDuplicar: 250 },
+    { provincia: 'Tacna', distrito: 'Sama', sector: 'La Banda', ficha: '057-2026-LD-P-TAC', descripcion: ' LIMPIEZA Y DESCOLMATACION EN EL CAUCE DEL RIO SAMA, SECTOR LA BANDA, DISTRITO DE SAMA, PROVINCIA DE TACNA, REGION DE TACNA    ', fechaInicio: '16/12/2026', fechaFin: '26/12/2026', metaVol: 6500.0, metaKm: 0.7, poblacion: 250, poblacionSinDuplicar: 250 },
   ],
 
   puntosCriticos: [
