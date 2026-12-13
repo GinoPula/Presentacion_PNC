@@ -2,7 +2,7 @@
   "meta": {
     "fuente": "Consulta en vivo a bd_geovivienda (pnc.tb_em_intervencion), periodo 2026",
     "fechaCorte": "13/12/2026",
-    "horaCorte": "01:10",
+    "horaCorte": "01:41",
     "generadoDesc": "ESTADO = \"EN EJECUCIÓN\" sobre el reporte nacional de intervenciones del MAIN, las 23 UBO/departamentos."
   },
   "items": [
@@ -57,9 +57,9 @@
       "fechaInicio": "18/11/2026",
       "fechaFin": "15/12/2026",
       "maquinaria": [
-        "EXCAVADORA HIDRAULICA ( D523228)",
         "REMOLCADOR ( EAJ-560)",
         "PLATAFORMA (CAMA BAJA) ( EAJ-572)",
+        "EXCAVADORA HIDRAULICA ( D523228)",
         "CAMIONETA ( EAJ-733)"
       ]
     },
@@ -79,13 +79,13 @@
       "fechaFin": "03/01/2027",
       "maquinaria": [
         "TRACTOR SOBRE ORUGA ( 81373)",
-        "VOLQUETE ( EGM-824)",
-        "VOLQUETE ( EGM-924)",
+        "EXCAVADORA HIDRAULICA ( TJT10129)",
+        "CAMIONETA ( EAJ-733)",
         "REMOLCADOR ( EAJ-560)",
         "VOLQUETE ( EGV-808)",
         "PLATAFORMA (CAMA BAJA) ( EAJ-572)",
-        "CAMIONETA ( EAJ-733)",
-        "EXCAVADORA HIDRAULICA ( TJT10129)"
+        "VOLQUETE ( EGM-824)",
+        "VOLQUETE ( EGM-924)"
       ]
     },
     {
@@ -103,11 +103,11 @@
       "fechaInicio": "20/11/2026",
       "fechaFin": "10/12/2026",
       "maquinaria": [
-        "CARGADOR FRONTAL ( JLX00247)",
-        "REMOLCADOR ( EGV-851)",
-        "VOLQUETE ( EGM-872)",
         "TRACTOR SOBRE ORUGA ( 82538)",
-        "VOLQUETE ( EGM-781)"
+        "VOLQUETE ( EGM-872)",
+        "CARGADOR FRONTAL ( JLX00247)",
+        "VOLQUETE ( EGM-781)",
+        "REMOLCADOR ( EGV-851)"
       ]
     },
     {
@@ -125,11 +125,11 @@
       "fechaInicio": "28/11/2026",
       "fechaFin": "20/12/2026",
       "maquinaria": [
+        "VOLQUETE ( EGM-777)",
+        "VOLQUETE ( EGV-778)",
         "EXCAVADORA HIDRAULICA ( 810370)",
         "REMOLCADOR ( EGV-851)",
-        "CARGADOR FRONTAL ( JLX00277)",
-        "VOLQUETE ( EGM-777)",
-        "VOLQUETE ( EGV-778)"
+        "CARGADOR FRONTAL ( JLX00277)"
       ]
     },
     {
@@ -147,12 +147,12 @@
       "fechaInicio": "09/12/2026",
       "fechaFin": "30/12/2026",
       "maquinaria": [
-        "EXCAVADORA HIDRAULICA ( D523227)",
         "VOLQUETE ( EGM-805)",
         "CAMIONETA ( EGM-015)",
         "PLATAFORMA (CAMA BAJA) ( EGO-464)",
         "REMOLCADOR ( EGM-982)",
-        "VOLQUETE ( EGM-822)"
+        "VOLQUETE ( EGM-822)",
+        "EXCAVADORA HIDRAULICA ( D523227)"
       ]
     },
     {
@@ -170,12 +170,12 @@
       "fechaInicio": "06/12/2026",
       "fechaFin": "30/12/2026",
       "maquinaria": [
+        "EXCAVADORA HIDRAULICA ( D523227)",
         "VOLQUETE ( EGN-052)",
+        "VOLQUETE ( EGV-782)",
         "CAMIONETA ( EGM-015)",
         "PLATAFORMA (CAMA BAJA) ( EGO-464)",
-        "EXCAVADORA HIDRAULICA ( D523227)",
-        "REMOLCADOR ( EGM-982)",
-        "VOLQUETE ( EGV-782)"
+        "REMOLCADOR ( EGM-982)"
       ]
     },
     {
@@ -193,14 +193,14 @@
       "fechaInicio": "11/12/2026",
       "fechaFin": "15/12/2026",
       "maquinaria": [
+        "MINI CARGADOR ( 282249)",
+        "CARGADOR FRONTAL ( M5K00377)",
+        "MINI CARGADOR ( 273673)",
         "VOLQUETE ( EGV-786)",
-        "CAMIONETA ( EGM-015)",
         "VOLQUETE ( EGV-823)",
         "REMOLCADOR ( EGM-982)",
-        "CARGADOR FRONTAL ( M5K00377)",
-        "MINI CARGADOR ( 282249)",
         "PLATAFORMA (CAMA BAJA) ( EGO-464)",
-        "MINI CARGADOR ( 273673)"
+        "CAMIONETA ( EGM-015)"
       ]
     },
     {
@@ -218,8 +218,8 @@
       "fechaInicio": "20/11/2026",
       "fechaFin": "19/12/2026",
       "maquinaria": [
-        "CAMIONETA ( EGM-015)",
-        "CAMION CISTERNA DE AGUA ( EGN-005)"
+        "CAMION CISTERNA DE AGUA ( EGN-005)",
+        "CAMIONETA ( EGM-015)"
       ]
     },
     {
@@ -237,8 +237,8 @@
       "fechaInicio": "11/12/2026",
       "fechaFin": "25/12/2026",
       "maquinaria": [
-        "CAMION CISTERNA DE AGUA ( EGN-983)",
-        "CAMIONETA ( EGM-015)"
+        "CAMIONETA ( EGM-015)",
+        "CAMION CISTERNA DE AGUA ( EGN-983)"
       ]
     },
     {
@@ -297,9 +297,9 @@
       "fechaInicio": "10/12/2026",
       "fechaFin": "14/12/2026",
       "maquinaria": [
-        "CAMIONETA ( EGL-971)",
         "REMOLCADOR ( EGO-046)",
         "TRACTOR SOBRE ORUGA ( J8B05104)",
+        "CAMIONETA ( EGL-971)",
         "PLATAFORMA (CAMA BAJA) ( EGO-137)"
       ]
     },
@@ -318,13 +318,13 @@
       "fechaInicio": "07/12/2026",
       "fechaFin": "21/12/2026",
       "maquinaria": [
-        "VOLQUETE ( EGM-771)",
-        "EXCAVADORA HIDRAULICA ( D810408)",
-        "CARGADOR FRONTAL ( JLX00213)",
-        "REMOLCADOR ( EGO-046)",
-        "CAMIONETA ( EGL-971)",
         "VOLQUETE ( EGM-809)",
-        "PLATAFORMA (CAMA BAJA) ( EGO-137)"
+        "CAMIONETA ( EGL-971)",
+        "VOLQUETE ( EGM-771)",
+        "PLATAFORMA (CAMA BAJA) ( EGO-137)",
+        "REMOLCADOR ( EGO-046)",
+        "CARGADOR FRONTAL ( JLX00213)",
+        "EXCAVADORA HIDRAULICA ( D810408)"
       ]
     },
     {
@@ -342,9 +342,9 @@
       "fechaInicio": "30/11/2026",
       "fechaFin": "19/12/2026",
       "maquinaria": [
+        "CARGADOR FRONTAL ( M5K00334)",
         "MOTONIVELADORA ( SZL03379)",
-        "VOLQUETE ( EGV-819)",
-        "CARGADOR FRONTAL ( M5K00334)"
+        "VOLQUETE ( EGV-819)"
       ]
     },
     {
@@ -362,11 +362,11 @@
       "fechaInicio": "11/11/2026",
       "fechaFin": "03/12/2026",
       "maquinaria": [
-        "CARGADOR FRONTAL ( JLX00219)",
         "VOLQUETE ( EGV-848)",
-        "VOLQUETE ( EGV-835)",
+        "RODILLO COMPACTADOR ( H1762462)",
         "VOLQUETE ( EGV-774)",
-        "RODILLO COMPACTADOR ( H1762462)"
+        "CARGADOR FRONTAL ( JLX00219)",
+        "VOLQUETE ( EGV-835)"
       ]
     },
     {
@@ -384,11 +384,11 @@
       "fechaInicio": "04/12/2026",
       "fechaFin": "15/12/2026",
       "maquinaria": [
-        "CARGADOR FRONTAL ( JLX00219)",
-        "VOLQUETE ( EGV-835)",
         "RODILLO COMPACTADOR ( H1762462)",
+        "VOLQUETE ( EGV-774)",
+        "CARGADOR FRONTAL ( JLX00219)",
         "VOLQUETE ( EGV-848)",
-        "VOLQUETE ( EGV-774)"
+        "VOLQUETE ( EGV-835)"
       ]
     },
     {
@@ -424,10 +424,10 @@
       "fechaInicio": "02/12/2026",
       "fechaFin": "15/12/2026",
       "maquinaria": [
+        "CARGADOR FRONTAL ( JLX00268)",
         "VOLQUETE ( EGM-821)",
-        "CAMIONETA ( EGM-019)",
         "REMOLCADOR ( EGN-096)",
-        "CARGADOR FRONTAL ( JLX00268)"
+        "CAMIONETA ( EGM-019)"
       ]
     },
     {
@@ -445,8 +445,8 @@
       "fechaInicio": "30/11/2026",
       "fechaFin": "21/12/2026",
       "maquinaria": [
-        "REMOLCADOR ( EGN-096)",
         "CAMIONETA ( EGM-019)",
+        "REMOLCADOR ( EGN-096)",
         "TRACTOR SOBRE ORUGA ( 81384)"
       ]
     },
@@ -466,10 +466,10 @@
       "fechaFin": "15/12/2026",
       "maquinaria": [
         "REMOLCADOR ( EGN-096)",
+        "CARGADOR FRONTAL ( JLX00830)",
         "VOLQUETE ( EGM-819)",
         "CAMIONETA ( EGM-019)",
-        "EXCAVADORA HIDRAULICA ( TJT10097)",
-        "CARGADOR FRONTAL ( JLX00830)"
+        "EXCAVADORA HIDRAULICA ( TJT10097)"
       ]
     },
     {
@@ -488,9 +488,9 @@
       "fechaFin": "15/12/2026",
       "maquinaria": [
         "REMOLCADOR ( EGN-096)",
+        "CAMIONETA ( EGM-019)",
         "RETROEXCAVADORA ( 286605)",
-        "VOLQUETE ( EGM-818)",
-        "CAMIONETA ( EGM-019)"
+        "VOLQUETE ( EGM-818)"
       ]
     },
     {
@@ -613,11 +613,11 @@
       "fechaInicio": "09/10/2026",
       "fechaFin": "24/12/2026",
       "maquinaria": [
-        "VOLQUETE ( EAJ-398)",
-        "VOLQUETE ( EAJ-393)",
-        "REMOLCADOR ( EAJ-379)",
+        "EXCAVADORA HIDRAULICA ( TJT10075)",
         "CARGADOR FRONTAL ( D001607)",
-        "EXCAVADORA HIDRAULICA ( TJT10075)"
+        "VOLQUETE ( EAJ-393)",
+        "VOLQUETE ( EAJ-398)",
+        "REMOLCADOR ( EAJ-379)"
       ]
     },
     {
@@ -635,12 +635,12 @@
       "fechaInicio": "03/12/2026",
       "fechaFin": "14/12/2026",
       "maquinaria": [
-        "VOLQUETE ( EGV-824)",
-        "VOLQUETE ( EGV-788)",
-        "EXCAVADORA HIDRAULICA ( TJT10108)",
-        "CAMIONETA ( EGL-972)",
+        "REMOLCADOR ( EAJ-387)",
         "PLATAFORMA (CAMA BAJA) ( EAK-067)",
-        "REMOLCADOR ( EAJ-387)"
+        "CAMIONETA ( EGL-972)",
+        "EXCAVADORA HIDRAULICA ( TJT10111)",
+        "VOLQUETE ( EAJ-396)",
+        "VOLQUETE ( EAJ-423)"
       ]
     },
     {
@@ -676,12 +676,12 @@
       "fechaInicio": "21/11/2026",
       "fechaFin": "13/12/2026",
       "maquinaria": [
-        "CAMIONETA ( EGL-972)",
-        "VOLQUETE ( EGV-788)",
-        "CARGADOR FRONTAL ( D001614)",
         "VOLQUETE ( EGV-824)",
+        "RETROEXCAVADORA ( 286748)",
         "VOLQUETE ( EGV-821)",
-        "RETROEXCAVADORA ( 286748)"
+        "CARGADOR FRONTAL ( D001614)",
+        "CAMIONETA ( EGL-972)",
+        "VOLQUETE ( EGV-788)"
       ]
     },
     {
@@ -736,9 +736,9 @@
       "fechaInicio": "01/12/2026",
       "fechaFin": "09/12/2026",
       "maquinaria": [
-        "EXCAVADORA HIDRAULICA ( D810454)",
         "VOLQUETE ( EGV-840)",
-        "VOLQUETE ( EGV-784)"
+        "VOLQUETE ( EGV-784)",
+        "EXCAVADORA HIDRAULICA ( D810454)"
       ]
     },
     {
@@ -792,9 +792,9 @@
       "fechaInicio": "11/11/2026",
       "fechaFin": "10/12/2026",
       "maquinaria": [
-        "VOLQUETE ( EGM-834)",
-        "VOLQUETE ( EGV-768)",
         "CARGADOR FRONTAL ( JLX00293)",
+        "VOLQUETE ( EGV-768)",
+        "VOLQUETE ( EGM-834)",
         "EXCAVADORA HIDRAULICA ( A10891)"
       ]
     },
@@ -813,11 +813,11 @@
       "fechaInicio": "25/11/2026",
       "fechaFin": "09/12/2026",
       "maquinaria": [
-        "VOLQUETE ( EGV-832)",
-        "EXCAVADORA HIDRAULICA ( TJT10116)",
-        "CARGADOR FRONTAL ( D001610)",
         "VOLQUETE ( EGV-825)",
-        "TRACTOR SOBRE ORUGA ( J8B05106)"
+        "VOLQUETE ( EGV-832)",
+        "CARGADOR FRONTAL ( D001610)",
+        "TRACTOR SOBRE ORUGA ( J8B05106)",
+        "EXCAVADORA HIDRAULICA ( TJT10116)"
       ]
     },
     {
@@ -835,8 +835,8 @@
       "fechaInicio": "04/12/2026",
       "fechaFin": "11/12/2026",
       "maquinaria": [
-        "EXCAVADORA HIDRAULICA ( A10875)",
-        "VOLQUETE ( EGN-567)"
+        "VOLQUETE ( EGN-567)",
+        "EXCAVADORA HIDRAULICA ( A10875)"
       ]
     },
     {
@@ -892,8 +892,8 @@
       "fechaFin": "15/12/2026",
       "maquinaria": [
         "VOLQUETE ( EGV-806)",
-        "CARGADOR FRONTAL ( JLX00249)",
-        "VOLQUETE ( EGP-009)"
+        "VOLQUETE ( EGP-009)",
+        "CARGADOR FRONTAL ( JLX00249)"
       ]
     },
     {
@@ -911,8 +911,8 @@
       "fechaInicio": "03/12/2026",
       "fechaFin": "17/12/2026",
       "maquinaria": [
-        "TRACTOR SOBRE ORUGA ( 81469)",
-        "CARGADOR FRONTAL ( M5K00335)"
+        "CARGADOR FRONTAL ( M5K00335)",
+        "TRACTOR SOBRE ORUGA ( 81469)"
       ]
     },
     {
@@ -930,9 +930,9 @@
       "fechaInicio": "11/11/2026",
       "fechaFin": "12/12/2026",
       "maquinaria": [
-        "EXCAVADORA HIDRAULICA ( TJT10107)",
         "TRACTOR SOBRE ORUGA ( J8B05113)",
-        "EXCAVADORA HIDRAULICA ( TJT10095)"
+        "EXCAVADORA HIDRAULICA ( TJT10095)",
+        "EXCAVADORA HIDRAULICA ( TJT10107)"
       ]
     },
     {
@@ -950,10 +950,10 @@
       "fechaInicio": "02/12/2026",
       "fechaFin": "18/12/2026",
       "maquinaria": [
-        "VOLQUETE ( EAJ-390)",
+        "EXCAVADORA HIDRAULICA ( 810139)",
         "VOLQUETE ( EAJ-455)",
         "CARGADOR FRONTAL ( D001580)",
-        "EXCAVADORA HIDRAULICA ( 810139)"
+        "VOLQUETE ( EAJ-390)"
       ]
     },
     {
@@ -1058,8 +1058,8 @@
       "fechaInicio": "27/11/2026",
       "fechaFin": "26/12/2026",
       "maquinaria": [
-        "CAMION CISTERNA DE AGUA ( EGN-007)",
-        "CAMIONETA ( EGM-052)"
+        "CAMIONETA ( EGM-052)",
+        "CAMION CISTERNA DE AGUA ( EGN-007)"
       ]
     },
     {
@@ -1077,15 +1077,15 @@
       "fechaInicio": "30/11/2026",
       "fechaFin": "14/12/2026",
       "maquinaria": [
-        "EXCAVADORA HIDRAULICA ( TJT10094)",
-        "EXCAVADORA HIDRAULICA ( TJT10112)",
         "CAMIONETA ( EGM-052)",
-        "REMOLCADOR ( EAJ-355)",
-        "VOLQUETE ( EGV-799)",
         "VOLQUETE ( EGV-779)",
         "VOLQUETE ( EAJ-392)",
         "VOLQUETE ( EAJ-394)",
+        "EXCAVADORA HIDRAULICA ( TJT10094)",
+        "EXCAVADORA HIDRAULICA ( TJT10112)",
         "VOLQUETE ( EAJ-395)",
+        "REMOLCADOR ( EAJ-355)",
+        "VOLQUETE ( EGV-799)",
         "CARGADOR FRONTAL ( D001608)"
       ]
     },
@@ -1104,12 +1104,12 @@
       "fechaInicio": "30/11/2026",
       "fechaFin": "14/12/2026",
       "maquinaria": [
-        "MINI CARGADOR ( G282145)",
-        "CARGADOR FRONTAL ( D001608)",
-        "CAMIONETA ( EGM-052)",
         "REMOLCADOR ( EAJ-355)",
+        "CAMIONETA ( EGM-052)",
         "VOLQUETE ( EGV-838)",
-        "VOLQUETE ( EGV-839)"
+        "VOLQUETE ( EGV-839)",
+        "CARGADOR FRONTAL ( D001608)",
+        "MINI CARGADOR ( G282145)"
       ]
     }
   ]
