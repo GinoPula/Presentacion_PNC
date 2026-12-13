@@ -2,7 +2,7 @@
   "meta": {
     "fuente": "Consulta en vivo a MAIN (producción), periodo 2026",
     "fechaCorte": "13/12/2026",
-    "horaCorte": "16:25",
+    "horaCorte": "16:55",
     "filtros": {
       "tipo": "Emergencia y Prevención",
       "estado": "En ejecución",
@@ -77,7 +77,7 @@
       "estado": "EN EJECUCIÓN",
       "descripcion": "“LIMPIEZA Y DESCOLMATACIÓN DE 1.60 KM DEL CANAL “COIS” ENTRE LOS SECTORES PP. JJ. SANTO TORIBIO DE MOGROVEJO, URB. MIRAFLORES, ALOJAMIENTO DERRAMA MAGISTERIAL, URB. CIUDAD DE CHOFER Y PRADERAS DEL SOL, EN EL DISTRITO Y PROVINCIA DE CHICLAYO, REGIÓN LAMBAYEQUE”",
       "kmAcum": 0.6,
-      "volAcum": 2850.0,
+      "volAcum": 3750.0,
       "pob": 13250,
       "n": 5
     },
