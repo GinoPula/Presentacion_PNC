@@ -38,11 +38,10 @@ export default {
   puntosCriticos: [
   ],
 
-  conveniosCount: 5,
+  conveniosCount: 4,
   conveniosVigentes: [
     { entidad: 'Gobierno Regional', detail: 'hasta 10/10/2027' },
     { entidad: 'Municipalidad Provincial Jaen', detail: 'hasta 18/09/2027' },
-    { entidad: 'Municipalidad Distrital Calquis', detail: 'vence 12/12/2026 (a un mes de caducar)' },
     { entidad: 'Municipalidad Distrital Chirinos', detail: 'vence 31/12/2026 (a un mes de caducar)' },
     { entidad: 'Municipalidad Distrital Querocotillo', detail: 'hasta 13/10/2027' },
   ],
