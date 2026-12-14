@@ -27,12 +27,14 @@ export default {
 
   programadasCols: ['provincia', 'distrito'],
   programadas: [
+    { provincia: 'San Ignacio', distrito: 'Chirinos', cantidad: 1, metaVol: 2767.0, metaKm: 1778.0, poblacion: 98 },
     { provincia: 'San Marcos', distrito: 'Eduardo Villanueva', cantidad: 1, metaVol: 1200.0, metaKm: 0.38, poblacion: 250 },
   ],
-  programadasTotal: { cantidad: 1, metaVol: 1200.0, metaKm: 0.38, poblacion: 250 },
+  programadasTotal: { cantidad: 2, metaVol: 3967.0, metaKm: 1778.38, poblacion: 348 },
 
   programadasDetalle: [
     { provincia: 'San Marcos', distrito: 'Eduardo Villanueva', sector: 'Choropampa (P. Alta)', ficha: 'FTI N° 016-2026-LD-PI-CAJ', descripcion: '"LIMPIEZA, DESCOLMATACIÓN Y CONFORMACIÓN DE DIQUE EN LA QUEBRADA CEDROCUCHO, DESDE LA PROGRESIVA KM 00+000 HASTA LA PROGRESIVA KM 00+XXX, EN EL CASERÍO CHOROPAMPA (PARTE ALTA), DISTRITO DE EDUARDO VILLANUEVA, PROVINCIA DE SAN MARCOS, DEPARTAMENTO DE CAJAMARCA".-00       ', fechaInicio: '14/12/2026', fechaFin: '23/12/2026', metaVol: 1200.0, metaKm: 0.38, poblacion: 250, poblacionSinDuplicar: 250 },
+    { provincia: 'San Ignacio', distrito: 'Chirinos', sector: 'Caserio Cunia Y Sector Tembla.', ficha: 'N°087-2026-RLEU-AMZ', descripcion: ' “REMOCION, LIMPIEZA DE ESCOMBROS Y RECUPERACION DE LA TRANSITABILIDAD DE LA VIA DE ACCESO QUE UNE EL CASERIO CUNIA – SECTOR TEMBLA, DEL DISTRITO DE CHIRINOS, PROVINCIA DE SAN IGNACIO, REGIÓN CAJAMARCA”', fechaInicio: '14/12/2026', fechaFin: '22/12/2026', metaVol: 2767.0, metaKm: 1778.0, poblacion: 98, poblacionSinDuplicar: 98 },
   ],
 
   puntosCriticos: [
