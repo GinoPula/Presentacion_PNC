@@ -4,9 +4,9 @@ export default {
   ejecutadasPorTipo: [
     { tipo: 'Emergencia', cantidad: 4, m3: 29550.0, km: 1.85, poblacion: 1892, provincias: ['San Ignacio'] },
     { tipo: 'Prevención', cantidad: 31, m3: 198887.05, km: 14.75, poblacion: 17845, provincias: ['Cajabamba', 'Cajamarca', 'Contumaza', 'San Marcos', 'San Miguel'] },
-    { tipo: 'Urgente atención', cantidad: 57, m3: 245046.11, km: 195.44, poblacion: 64884, provincias: ['Cajamarca', 'Celendin', 'Contumaza', 'Cutervo', 'Jaen', 'San Ignacio'] },
+    { tipo: 'Urgente atención', cantidad: 58, m3: 249046.11, km: 197.69, poblacion: 64956, provincias: ['Cajamarca', 'Celendin', 'Contumaza', 'Cutervo', 'Jaen', 'San Ignacio'] },
   ],
-  ejecutadasTotal: { cantidad: 92, m3: 473483.16, m3AguaPotable: 3540.0, km: 212.04, poblacion: 84621 },
+  ejecutadasTotal: { cantidad: 93, m3: 477483.16, m3AguaPotable: 3540.0, km: 214.29, poblacion: 84693 },
 
   anioAnterior: '2025',
   ejecutadasPorTipoAnioAnterior: [
@@ -18,7 +18,6 @@ export default {
 
   enEjecucion: [
     { provincia: 'San Ignacio', distrito: 'Chirinos', tipo: 'Urgente atención', descripcion: ' “MEJORAMIENTO Y RECUPERACION DE LA TRANSITABILIDAD DE LAS VIAS DE ACCESO QUE UNE EL DISTRITO DE CHIRINOS, TRAMO: CASERIO LA PALMA Y SECTORES, DEL DISTRITO DE CHIRINOS, PROVINCIA DE SAN IGNACIO, DEPARTAMENTO DE CAJAMARCA”  ', inicio: '11/11/2026', fin: '03/12/2026', volAcum: 2175.0, kmAcum: 2.0, poblacion: 441, poblacionSinDuplicar: 441 },
-    { provincia: 'San Ignacio', distrito: 'Chirinos', tipo: 'Urgente atención', descripcion: ' “REMOCION, LIMPIEZA DE ESCOMBROS Y RECUPERACION DE LA TRANSITABILIDAD DE LA VIA DE ACCESO QUE UNE EL CASERIO YUCARICA – SECTOR EL CHOLOQUE, DEL DISTRITO DE CHIRINOS, PROVINCIA DE SAN IGNACIO, REGIÓN CAJAMARCA” ', inicio: '20/11/2026', fin: '04/12/2026', volAcum: 4000.0, kmAcum: 2.25, poblacion: 72, poblacionSinDuplicar: 72 },
     { provincia: 'Cutervo', distrito: 'La Ramada', tipo: 'Urgente atención', descripcion: ' “MEJORAMIENTO DE LA TRANSITABILIDAD DE LA VIA: LOS PUENTES SINSHAHUAL, DISTRITO DE LA RAMADA, PROVINCIA DE CUTERVO, DEPARTAMENTO CAJAMARCA”  ', inicio: '30/11/2026', fin: '19/12/2026', volAcum: 0.0, kmAcum: 0.0, poblacion: 233, poblacionSinDuplicar: 233 },
     { provincia: 'San Ignacio', distrito: 'Chirinos', tipo: 'Urgente atención', descripcion: ' “MEJORAMIENTO Y RECUPERACION DE LA TRANSITABILIDAD DE LAS VIAS DE ACCESO QUE UNE EL DISTRITO DE CHIRINOS, TRAMO: CENTRO POBLADO LAS PIRIAS-SECTOR VISTA HERMOSA, DEL DISTRITO DE CHIRINOS, PROVINCIA DE SAN IGNACIO, DEPARTAMENTO DE CAJAMARCA” ', inicio: '04/12/2026', fin: '15/12/2026', volAcum: 0.0, kmAcum: 0.0, poblacion: 677, poblacionSinDuplicar: 677 },
     { provincia: 'Cajamarca', distrito: 'Los Baños Del Inca', tipo: 'Prevención', descripcion: '“LIMPIEZA, DESCOLMATACIÓN Y CONFORMACIÓN DE DIQUE EN EL RIO CHONTA, DESDE LA PROG. KM 00+000 HASTA LA PROG. KM 01+140, EN EL SECTOR LAS CASITAS, DISTRITO DE LOS BAÑOS DEL INCA, PROVINCIA DE CAJAMARCA, DEPARTAMENTO DE CAJAMARCA”. ', inicio: '07/12/2026', fin: '21/12/2026', volAcum: 3300.0, kmAcum: 0.1, poblacion: 2800, poblacionSinDuplicar: 2800 },
