@@ -2,7 +2,7 @@
   "meta": {
     "fuente": "Consulta en vivo a bd_geovivienda (pnc.tb_em_intervencion), periodo 2026",
     "fechaCorte": "14/12/2026",
-    "horaCorte": "15:13",
+    "horaCorte": "15:44",
     "generadoDesc": "ESTADO = \"EN EJECUCIÓN\" sobre el reporte nacional de intervenciones del MAIN, las 23 UBO/departamentos."
   },
   "items": [
@@ -78,14 +78,14 @@
       "fechaInicio": "01/12/2026",
       "fechaFin": "03/01/2027",
       "maquinaria": [
-        "PLATAFORMA (CAMA BAJA) ( EAJ-572)",
         "VOLQUETE ( EGV-808)",
+        "REMOLCADOR ( EAJ-560)",
         "VOLQUETE ( EGM-824)",
         "VOLQUETE ( EGM-924)",
         "TRACTOR SOBRE ORUGA ( 81373)",
         "EXCAVADORA HIDRAULICA ( TJT10129)",
         "CAMIONETA ( EAJ-733)",
-        "REMOLCADOR ( EAJ-560)"
+        "PLATAFORMA (CAMA BAJA) ( EAJ-572)"
       ]
     },
     {
@@ -103,37 +103,15 @@
       "fechaInicio": "11/12/2026",
       "fechaFin": "30/12/2026",
       "maquinaria": [
-        "CARGADOR FRONTAL ( JLX00832)",
+        "VOLQUETE ( EGM-828)",
         "REMOLCADOR ( EGV-851)",
-        "VOLQUETE ( EGM-781)",
         "TRACTOR SOBRE ORUGA ( 82538)",
-        "VOLQUETE ( EGM-828)"
+        "VOLQUETE ( EGM-781)",
+        "CARGADOR FRONTAL ( JLX00832)"
       ]
     },
     {
       "n": 6,
-      "idIntervencion": "9618",
-      "departamento": "APURIMAC",
-      "deptoLabel": "Apurimac",
-      "regionId": "apurimac",
-      "provincia": "Andahuaylas",
-      "distrito": "San Jeronimo",
-      "sector": "Puente Ccoyahuacho – Puente Catatay (kilometro 0+000 Al Km 2+650 )/rio Chumbao",
-      "tipo": "PREVENCIÓN",
-      "marcoLegal": "CONVENIO Nº064-2024-ADENDA 01",
-      "descripcion": "LIMPIEZA Y DESCOLMATACIÓN DEL CAUCE DEL RIO CHUMBAO DEL KILOMETRO 0+000 AL KM 2+650 (PUENTE CCOYAHUACHO – PUENTE CATATAY) DISTRITO SAN JERÓNIMO, PROVINCIA DE ANDAHUAYLAS, DEPARTAMENTO APURÍMAC-00",
-      "fechaInicio": "20/11/2026",
-      "fechaFin": "10/12/2026",
-      "maquinaria": [
-        "TRACTOR SOBRE ORUGA ( 82538)",
-        "VOLQUETE ( EGM-872)",
-        "CARGADOR FRONTAL ( JLX00247)",
-        "REMOLCADOR ( EGV-851)",
-        "VOLQUETE ( EGM-781)"
-      ]
-    },
-    {
-      "n": 7,
       "idIntervencion": "9762",
       "departamento": "APURIMAC",
       "deptoLabel": "Apurimac",
@@ -147,15 +125,15 @@
       "fechaInicio": "28/11/2026",
       "fechaFin": "20/12/2026",
       "maquinaria": [
-        "REMOLCADOR ( EGV-851)",
-        "CARGADOR FRONTAL ( JLX00277)",
-        "EXCAVADORA HIDRAULICA ( 810370)",
+        "VOLQUETE ( EGM-777)",
         "VOLQUETE ( EGV-778)",
-        "VOLQUETE ( EGM-777)"
+        "EXCAVADORA HIDRAULICA ( 810370)",
+        "CARGADOR FRONTAL ( JLX00277)",
+        "REMOLCADOR ( EGV-851)"
       ]
     },
     {
-      "n": 8,
+      "n": 7,
       "idIntervencion": "10567",
       "departamento": "AREQUIPA",
       "deptoLabel": "Arequipa",
@@ -169,16 +147,16 @@
       "fechaInicio": "09/12/2026",
       "fechaFin": "30/12/2026",
       "maquinaria": [
-        "EXCAVADORA HIDRAULICA ( D523227)",
-        "REMOLCADOR ( EGM-982)",
         "VOLQUETE ( EGM-805)",
-        "VOLQUETE ( EGM-822)",
         "PLATAFORMA (CAMA BAJA) ( EGO-464)",
-        "CAMIONETA ( EGM-015)"
+        "REMOLCADOR ( EGM-982)",
+        "CAMIONETA ( EGM-015)",
+        "VOLQUETE ( EGM-822)",
+        "EXCAVADORA HIDRAULICA ( D523227)"
       ]
     },
     {
-      "n": 9,
+      "n": 8,
       "idIntervencion": "10571",
       "departamento": "AREQUIPA",
       "deptoLabel": "Arequipa",
@@ -192,16 +170,16 @@
       "fechaInicio": "06/12/2026",
       "fechaFin": "30/12/2026",
       "maquinaria": [
-        "PLATAFORMA (CAMA BAJA) ( EGO-464)",
-        "CAMIONETA ( EGM-015)",
-        "REMOLCADOR ( EGM-982)",
         "VOLQUETE ( EGV-782)",
-        "VOLQUETE ( EGN-052)",
-        "EXCAVADORA HIDRAULICA ( D523227)"
+        "CAMIONETA ( EGM-015)",
+        "EXCAVADORA HIDRAULICA ( D523227)",
+        "PLATAFORMA (CAMA BAJA) ( EGO-464)",
+        "REMOLCADOR ( EGM-982)",
+        "VOLQUETE ( EGN-052)"
       ]
     },
     {
-      "n": 10,
+      "n": 9,
       "idIntervencion": "10758",
       "departamento": "AREQUIPA",
       "deptoLabel": "Arequipa",
@@ -215,18 +193,18 @@
       "fechaInicio": "11/12/2026",
       "fechaFin": "15/12/2026",
       "maquinaria": [
-        "REMOLCADOR ( EGM-982)",
         "VOLQUETE ( EGV-786)",
-        "CAMIONETA ( EGM-015)",
-        "PLATAFORMA (CAMA BAJA) ( EGO-464)",
         "MINI CARGADOR ( 273673)",
         "MINI CARGADOR ( 282249)",
         "CARGADOR FRONTAL ( M5K00377)",
+        "CAMIONETA ( EGM-015)",
+        "PLATAFORMA (CAMA BAJA) ( EGO-464)",
+        "REMOLCADOR ( EGM-982)",
         "VOLQUETE ( EGV-823)"
       ]
     },
     {
-      "n": 11,
+      "n": 10,
       "idIntervencion": "10726",
       "departamento": "AREQUIPA",
       "deptoLabel": "Arequipa",
@@ -240,12 +218,12 @@
       "fechaInicio": "20/11/2026",
       "fechaFin": "19/12/2026",
       "maquinaria": [
-        "CAMION CISTERNA DE AGUA ( EGN-005)",
-        "CAMIONETA ( EGM-015)"
+        "CAMIONETA ( EGM-015)",
+        "CAMION CISTERNA DE AGUA ( EGN-005)"
       ]
     },
     {
-      "n": 12,
+      "n": 11,
       "idIntervencion": "10777",
       "departamento": "AREQUIPA",
       "deptoLabel": "Arequipa",
@@ -259,12 +237,12 @@
       "fechaInicio": "11/12/2026",
       "fechaFin": "25/12/2026",
       "maquinaria": [
-        "CAMION CISTERNA DE AGUA ( EGN-983)",
-        "CAMIONETA ( EGM-015)"
+        "CAMIONETA ( EGM-015)",
+        "CAMION CISTERNA DE AGUA ( EGN-983)"
       ]
     },
     {
-      "n": 13,
+      "n": 12,
       "idIntervencion": "10711",
       "departamento": "AREQUIPA",
       "deptoLabel": "Arequipa",
@@ -283,7 +261,7 @@
       ]
     },
     {
-      "n": 14,
+      "n": 13,
       "idIntervencion": "10505",
       "departamento": "AREQUIPA",
       "deptoLabel": "Arequipa",
@@ -297,15 +275,15 @@
       "fechaInicio": "21/09/2026",
       "fechaFin": "23/12/2026",
       "maquinaria": [
-        "VOLQUETE ( EGM-774)",
-        "PLATAFORMA (CAMA BAJA) ( EGO-464)",
         "REMOLCADOR ( EGM-982)",
+        "EXCAVADORA HIDRAULICA ( A10856)",
         "CAMIONETA ( EGM-015)",
-        "EXCAVADORA HIDRAULICA ( A10856)"
+        "PLATAFORMA (CAMA BAJA) ( EGO-464)",
+        "VOLQUETE ( EGM-774)"
       ]
     },
     {
-      "n": 15,
+      "n": 14,
       "idIntervencion": "10565",
       "departamento": "AYACUCHO",
       "deptoLabel": "Ayacucho",
@@ -319,13 +297,13 @@
       "fechaInicio": "14/12/2026",
       "fechaFin": "20/12/2026",
       "maquinaria": [
-        "EXCAVADORA HIDRAULICA ( TJT10119)",
         "VOLQUETE ( EGM-836)",
-        "VOLQUETE ( EGM-790)"
+        "VOLQUETE ( EGM-790)",
+        "EXCAVADORA HIDRAULICA ( TJT10119)"
       ]
     },
     {
-      "n": 16,
+      "n": 15,
       "idIntervencion": "10775",
       "departamento": "CAJAMARCA",
       "deptoLabel": "Cajamarca",
@@ -339,14 +317,14 @@
       "fechaInicio": "10/12/2026",
       "fechaFin": "14/12/2026",
       "maquinaria": [
-        "CAMIONETA ( EGL-971)",
-        "PLATAFORMA (CAMA BAJA) ( EGO-137)",
         "REMOLCADOR ( EGO-046)",
-        "TRACTOR SOBRE ORUGA ( J8B05104)"
+        "PLATAFORMA (CAMA BAJA) ( EGO-137)",
+        "TRACTOR SOBRE ORUGA ( J8B05104)",
+        "CAMIONETA ( EGL-971)"
       ]
     },
     {
-      "n": 17,
+      "n": 16,
       "idIntervencion": "9784",
       "departamento": "CAJAMARCA",
       "deptoLabel": "Cajamarca",
@@ -360,17 +338,17 @@
       "fechaInicio": "07/12/2026",
       "fechaFin": "21/12/2026",
       "maquinaria": [
-        "VOLQUETE ( EGM-771)",
-        "REMOLCADOR ( EGO-046)",
+        "CAMIONETA ( EGL-971)",
         "CARGADOR FRONTAL ( JLX00213)",
         "EXCAVADORA HIDRAULICA ( D810408)",
+        "PLATAFORMA (CAMA BAJA) ( EGO-137)",
+        "VOLQUETE ( EGM-771)",
         "VOLQUETE ( EGM-809)",
-        "CAMIONETA ( EGL-971)",
-        "PLATAFORMA (CAMA BAJA) ( EGO-137)"
+        "REMOLCADOR ( EGO-046)"
       ]
     },
     {
-      "n": 18,
+      "n": 17,
       "idIntervencion": "10737",
       "departamento": "CAJAMARCA",
       "deptoLabel": "Cajamarca",
@@ -390,7 +368,7 @@
       ]
     },
     {
-      "n": 19,
+      "n": 18,
       "idIntervencion": "10702",
       "departamento": "CAJAMARCA",
       "deptoLabel": "Cajamarca",
@@ -405,10 +383,32 @@
       "fechaFin": "03/12/2026",
       "maquinaria": [
         "CARGADOR FRONTAL ( JLX00219)",
-        "VOLQUETE ( EGV-774)",
         "RODILLO COMPACTADOR ( H1762462)",
-        "VOLQUETE ( EGV-848)",
-        "VOLQUETE ( EGV-835)"
+        "VOLQUETE ( EGV-774)",
+        "VOLQUETE ( EGV-835)",
+        "VOLQUETE ( EGV-848)"
+      ]
+    },
+    {
+      "n": 19,
+      "idIntervencion": "10763",
+      "departamento": "CAJAMARCA",
+      "deptoLabel": "Cajamarca",
+      "regionId": "cajamarca",
+      "provincia": "San Ignacio",
+      "distrito": "Chirinos",
+      "sector": "C.p Las Pirias Y Sector Vista Hermosa.",
+      "tipo": "URGENTE ATENCIÓN",
+      "marcoLegal": "ACUERDO DE CONCEJO N°039-2026-MDCH",
+      "descripcion": "“MEJORAMIENTO Y RECUPERACION DE LA TRANSITABILIDAD DE LAS VIAS DE ACCESO QUE UNE EL DISTRITO DE CHIRINOS, TRAMO: CENTRO POBLADO LAS PIRIAS-SECTOR VISTA HERMOSA, DEL DISTRITO DE CHIRINOS, PROVINCIA DE SAN IGNACIO, DEPARTAMENTO DE CAJAMARCA”",
+      "fechaInicio": "04/12/2026",
+      "fechaFin": "15/12/2026",
+      "maquinaria": [
+        "CARGADOR FRONTAL ( JLX00219)",
+        "RODILLO COMPACTADOR ( H1762462)",
+        "VOLQUETE ( EGV-774)",
+        "VOLQUETE ( EGV-835)",
+        "VOLQUETE ( EGV-848)"
       ]
     },
     {
@@ -431,24 +431,22 @@
     },
     {
       "n": 21,
-      "idIntervencion": "10763",
+      "idIntervencion": "9549",
       "departamento": "CAJAMARCA",
       "deptoLabel": "Cajamarca",
       "regionId": "cajamarca",
-      "provincia": "San Ignacio",
-      "distrito": "Chirinos",
-      "sector": "C.p Las Pirias Y Sector Vista Hermosa.",
-      "tipo": "URGENTE ATENCIÓN",
-      "marcoLegal": "ACUERDO DE CONCEJO N°039-2026-MDCH",
-      "descripcion": "“MEJORAMIENTO Y RECUPERACION DE LA TRANSITABILIDAD DE LAS VIAS DE ACCESO QUE UNE EL DISTRITO DE CHIRINOS, TRAMO: CENTRO POBLADO LAS PIRIAS-SECTOR VISTA HERMOSA, DEL DISTRITO DE CHIRINOS, PROVINCIA DE SAN IGNACIO, DEPARTAMENTO DE CAJAMARCA”",
-      "fechaInicio": "04/12/2026",
-      "fechaFin": "15/12/2026",
+      "provincia": "San Marcos",
+      "distrito": "Eduardo Villanueva",
+      "sector": "Choropampa (p. Alta)",
+      "tipo": "PREVENCIÓN",
+      "marcoLegal": "CONVENIO N° 210-2019-VIVIENDA (ADENDA N° 6)",
+      "descripcion": "LIMPIEZA, DESCOLMATACIÓN Y CONFORMACIÓN DE DIQUE EN LA QUEBRADA CEDROCUCHO, DESDE LA PROGRESIVA KM 00+000 HASTA LA PROGRESIVA KM 00+XXX, EN EL CASERÍO CHOROPAMPA (PARTE ALTA), DISTRITO DE EDUARDO VILLANUEVA, PROVINCIA DE SAN MARCOS, DEPARTAMENTO DE CAJAMARCA\".-00",
+      "fechaInicio": "14/12/2026",
+      "fechaFin": "23/12/2026",
       "maquinaria": [
-        "RODILLO COMPACTADOR ( H1762462)",
-        "CARGADOR FRONTAL ( JLX00219)",
-        "VOLQUETE ( EGV-848)",
-        "VOLQUETE ( EGV-835)",
-        "VOLQUETE ( EGV-774)"
+        "RETROEXCAVADORA ( 284442)",
+        "VOLQUETE ( EGM-793)",
+        "CAMIONETA ( EGL-971)"
       ]
     },
     {
@@ -466,10 +464,10 @@
       "fechaInicio": "02/12/2026",
       "fechaFin": "15/12/2026",
       "maquinaria": [
-        "VOLQUETE ( EGM-821)",
-        "CAMIONETA ( EGM-019)",
+        "REMOLCADOR ( EGN-096)",
         "CARGADOR FRONTAL ( JLX00268)",
-        "REMOLCADOR ( EGN-096)"
+        "VOLQUETE ( EGM-821)",
+        "CAMIONETA ( EGM-019)"
       ]
     },
     {
@@ -487,9 +485,9 @@
       "fechaInicio": "12/12/2026",
       "fechaFin": "25/12/2026",
       "maquinaria": [
-        "CAMIONETA ( EGM-019)",
+        "REMOLCADOR ( EGN-096)",
         "EXCAVADORA HIDRAULICA ( A10877)",
-        "REMOLCADOR ( EGN-096)"
+        "CAMIONETA ( EGM-019)"
       ]
     },
     {
@@ -508,8 +506,8 @@
       "fechaFin": "21/12/2026",
       "maquinaria": [
         "REMOLCADOR ( EGN-096)",
-        "CAMIONETA ( EGM-019)",
-        "TRACTOR SOBRE ORUGA ( 81384)"
+        "TRACTOR SOBRE ORUGA ( 81384)",
+        "CAMIONETA ( EGM-019)"
       ]
     },
     {
@@ -528,9 +526,9 @@
       "fechaFin": "15/12/2026",
       "maquinaria": [
         "VOLQUETE ( EGM-818)",
-        "CAMIONETA ( EGM-019)",
+        "RETROEXCAVADORA ( 286605)",
         "REMOLCADOR ( EGN-096)",
-        "RETROEXCAVADORA ( 286605)"
+        "CAMIONETA ( EGM-019)"
       ]
     },
     {
@@ -548,12 +546,12 @@
       "fechaInicio": "12/12/2026",
       "fechaFin": "25/12/2026",
       "maquinaria": [
-        "CAMIONETA ( EGM-019)",
-        "EXCAVADORA HIDRAULICA ( A10878)",
-        "VOLQUETE ( EGM-819)",
         "VOLQUETE ( EGM-818)",
-        "REMOLCADOR ( EGN-096)",
-        "CARGADOR FRONTAL ( JLX00830)"
+        "VOLQUETE ( EGM-819)",
+        "CARGADOR FRONTAL ( JLX00830)",
+        "EXCAVADORA HIDRAULICA ( A10878)",
+        "CAMIONETA ( EGM-019)",
+        "REMOLCADOR ( EGN-096)"
       ]
     },
     {
@@ -571,8 +569,8 @@
       "fechaInicio": "04/12/2026",
       "fechaFin": "18/12/2026",
       "maquinaria": [
-        "CAMIONETA ( EGL-984)",
-        "EXCAVADORA HIDRAULICA ( 810397)"
+        "EXCAVADORA HIDRAULICA ( 810397)",
+        "CAMIONETA ( EGL-984)"
       ]
     },
     {
@@ -640,8 +638,8 @@
       "fechaInicio": "08/12/2026",
       "fechaFin": "22/12/2026",
       "maquinaria": [
-        "TRACTOR SOBRE ORUGA ( AE800573)",
-        "REMOLCADOR ( EAJ-379)"
+        "REMOLCADOR ( EAJ-379)",
+        "TRACTOR SOBRE ORUGA ( AE800573)"
       ]
     },
     {
@@ -679,11 +677,11 @@
       "fechaInicio": "09/10/2026",
       "fechaFin": "24/12/2026",
       "maquinaria": [
-        "CARGADOR FRONTAL ( D001607)",
-        "VOLQUETE ( EAJ-398)",
-        "REMOLCADOR ( EAJ-379)",
         "EXCAVADORA HIDRAULICA ( TJT10075)",
-        "VOLQUETE ( EAJ-393)"
+        "CARGADOR FRONTAL ( D001607)",
+        "VOLQUETE ( EAJ-393)",
+        "VOLQUETE ( EAJ-398)",
+        "REMOLCADOR ( EAJ-379)"
       ]
     },
     {
@@ -701,11 +699,11 @@
       "fechaInicio": "03/12/2026",
       "fechaFin": "14/12/2026",
       "maquinaria": [
-        "EXCAVADORA HIDRAULICA ( TJT10111)",
-        "CAMIONETA ( EGL-972)",
         "VOLQUETE ( EAJ-396)",
-        "REMOLCADOR ( EAJ-387)",
         "PLATAFORMA (CAMA BAJA) ( EAK-067)",
+        "REMOLCADOR ( EAJ-387)",
+        "CAMIONETA ( EGL-972)",
+        "EXCAVADORA HIDRAULICA ( TJT10111)",
         "VOLQUETE ( EAJ-423)"
       ]
     },
@@ -742,12 +740,12 @@
       "fechaInicio": "21/11/2026",
       "fechaFin": "15/12/2026",
       "maquinaria": [
-        "VOLQUETE ( EGV-824)",
-        "RETROEXCAVADORA ( 286748)",
-        "CARGADOR FRONTAL ( D001614)",
-        "VOLQUETE ( EGV-788)",
+        "CAMIONETA ( EGL-972)",
         "VOLQUETE ( EGV-821)",
-        "CAMIONETA ( EGL-972)"
+        "RETROEXCAVADORA ( 286748)",
+        "VOLQUETE ( EGV-824)",
+        "VOLQUETE ( EGV-788)",
+        "CARGADOR FRONTAL ( D001614)"
       ]
     },
     {
@@ -802,10 +800,10 @@
       "fechaInicio": "14/12/2026",
       "fechaFin": "25/12/2026",
       "maquinaria": [
-        "PLATAFORMA (CAMA BAJA) ( EAK-067)",
+        "CAMIONETA ( EGL-972)",
         "EXCAVADORA HIDRAULICA ( TJT10108)",
         "REMOLCADOR ( EAJ-387)",
-        "CAMIONETA ( EGL-972)"
+        "PLATAFORMA (CAMA BAJA) ( EAK-067)"
       ]
     },
     {
@@ -823,9 +821,9 @@
       "fechaInicio": "01/12/2026",
       "fechaFin": "25/12/2026",
       "maquinaria": [
-        "VOLQUETE ( EGV-784)",
+        "EXCAVADORA HIDRAULICA ( D810454)",
         "VOLQUETE ( EGV-840)",
-        "EXCAVADORA HIDRAULICA ( D810454)"
+        "VOLQUETE ( EGV-784)"
       ]
     },
     {
@@ -897,11 +895,11 @@
       "fechaInicio": "25/11/2026",
       "fechaFin": "19/12/2026",
       "maquinaria": [
-        "VOLQUETE ( EGV-825)",
         "VOLQUETE ( EGV-832)",
+        "VOLQUETE ( EGV-825)",
         "TRACTOR SOBRE ORUGA ( J8B05106)",
-        "CARGADOR FRONTAL ( D001610)",
-        "EXCAVADORA HIDRAULICA ( TJT10116)"
+        "EXCAVADORA HIDRAULICA ( TJT10116)",
+        "CARGADOR FRONTAL ( D001610)"
       ]
     },
     {
@@ -919,8 +917,8 @@
       "fechaInicio": "04/12/2026",
       "fechaFin": "14/12/2026",
       "maquinaria": [
-        "EXCAVADORA HIDRAULICA ( A10875)",
-        "VOLQUETE ( EGN-567)"
+        "VOLQUETE ( EGN-567)",
+        "EXCAVADORA HIDRAULICA ( A10875)"
       ]
     },
     {
@@ -975,9 +973,9 @@
       "fechaInicio": "01/12/2026",
       "fechaFin": "15/12/2026",
       "maquinaria": [
+        "CARGADOR FRONTAL ( JLX00249)",
         "VOLQUETE ( EGP-009)",
-        "VOLQUETE ( EGV-806)",
-        "CARGADOR FRONTAL ( JLX00249)"
+        "VOLQUETE ( EGV-806)"
       ]
     },
     {
@@ -995,8 +993,8 @@
       "fechaInicio": "03/12/2026",
       "fechaFin": "17/12/2026",
       "maquinaria": [
-        "TRACTOR SOBRE ORUGA ( 81469)",
-        "CARGADOR FRONTAL ( M5K00335)"
+        "CARGADOR FRONTAL ( M5K00335)",
+        "TRACTOR SOBRE ORUGA ( 81469)"
       ]
     },
     {
@@ -1035,9 +1033,9 @@
       "fechaFin": "18/12/2026",
       "maquinaria": [
         "EXCAVADORA HIDRAULICA ( 810139)",
-        "CARGADOR FRONTAL ( D001580)",
         "VOLQUETE ( EAJ-455)",
-        "VOLQUETE ( EAJ-390)"
+        "VOLQUETE ( EAJ-390)",
+        "CARGADOR FRONTAL ( D001580)"
       ]
     },
     {
@@ -1123,8 +1121,8 @@
       "fechaInicio": "12/12/2026",
       "fechaFin": "23/12/2026",
       "maquinaria": [
-        "CARGADOR FRONTAL ( D001613)",
         "RETROEXCAVADORA ( 285283)",
+        "CARGADOR FRONTAL ( D001613)",
         "CAMIONETA ( EGM-052)"
       ]
     },
@@ -1143,8 +1141,8 @@
       "fechaInicio": "28/11/2026",
       "fechaFin": "27/12/2026",
       "maquinaria": [
-        "CAMIONETA ( EGM-052)",
-        "CAMION CISTERNA DE AGUA ( EGM-976)"
+        "CAMION CISTERNA DE AGUA ( EGM-976)",
+        "CAMIONETA ( EGM-052)"
       ]
     },
     {
@@ -1162,8 +1160,8 @@
       "fechaInicio": "27/11/2026",
       "fechaFin": "26/12/2026",
       "maquinaria": [
-        "CAMIONETA ( EGM-052)",
-        "CAMION CISTERNA DE AGUA ( EGN-007)"
+        "CAMION CISTERNA DE AGUA ( EGN-007)",
+        "CAMIONETA ( EGM-052)"
       ]
     },
     {
@@ -1181,12 +1179,12 @@
       "fechaInicio": "30/11/2026",
       "fechaFin": "14/12/2026",
       "maquinaria": [
-        "MINI CARGADOR ( G282145)",
+        "VOLQUETE ( EGV-839)",
         "CARGADOR FRONTAL ( D001608)",
+        "MINI CARGADOR ( G282145)",
         "CAMIONETA ( EGM-052)",
         "REMOLCADOR ( EAJ-355)",
-        "VOLQUETE ( EGV-838)",
-        "VOLQUETE ( EGV-839)"
+        "VOLQUETE ( EGV-838)"
       ]
     },
     {
@@ -1204,16 +1202,16 @@
       "fechaInicio": "30/11/2026",
       "fechaFin": "14/12/2026",
       "maquinaria": [
-        "VOLQUETE ( EAJ-395)",
-        "EXCAVADORA HIDRAULICA ( TJT10094)",
-        "VOLQUETE ( EGV-799)",
-        "CAMIONETA ( EGM-052)",
-        "CARGADOR FRONTAL ( D001608)",
-        "VOLQUETE ( EAJ-392)",
-        "VOLQUETE ( EGV-779)",
-        "VOLQUETE ( EAJ-394)",
+        "EXCAVADORA HIDRAULICA ( TJT10112)",
         "REMOLCADOR ( EAJ-355)",
-        "EXCAVADORA HIDRAULICA ( TJT10112)"
+        "VOLQUETE ( EGV-799)",
+        "VOLQUETE ( EGV-779)",
+        "VOLQUETE ( EAJ-392)",
+        "VOLQUETE ( EAJ-394)",
+        "VOLQUETE ( EAJ-395)",
+        "CARGADOR FRONTAL ( D001608)",
+        "EXCAVADORA HIDRAULICA ( TJT10094)",
+        "CAMIONETA ( EGM-052)"
       ]
     }
   ]
