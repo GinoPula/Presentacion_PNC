@@ -3,9 +3,9 @@
 export default {
   ejecutadasPorTipo: [
     { tipo: 'Emergencia', cantidad: 6, m3: 23970.0, km: 1.93, poblacion: 2120, provincias: ['Abancay', 'Andahuaylas', 'Aymaraes'] },
-    { tipo: 'Prevención', cantidad: 17, m3: 124266.96, km: 21.27, poblacion: 9380, provincias: ['Abancay', 'Andahuaylas', 'Antabamba', 'Aymaraes'] },
+    { tipo: 'Prevención', cantidad: 18, m3: 132108.87, km: 23.77, poblacion: 10030, provincias: ['Abancay', 'Andahuaylas', 'Antabamba', 'Aymaraes'] },
   ],
-  ejecutadasTotal: { cantidad: 23, m3: 148236.96, m3AguaPotable: 0.0, km: 23.2, poblacion: 11500 },
+  ejecutadasTotal: { cantidad: 24, m3: 156078.87, m3AguaPotable: 0.0, km: 25.7, poblacion: 12150 },
 
   anioAnterior: '2025',
   ejecutadasPorTipoAnioAnterior: [
@@ -16,7 +16,6 @@ export default {
   ejecutadasTotalAnioAnterior: { cantidad: 26, m3: 240071.42, m3AguaPotable: 0.0, km: 18.12, poblacion: 17398 },
 
   enEjecucion: [
-    { provincia: 'Andahuaylas', distrito: 'San Jeronimo', tipo: 'Prevención', descripcion: 'LIMPIEZA Y DESCOLMATACIÓN DEL CAUCE DEL RIO CHUMBAO DEL KILOMETRO 0+000 AL KM 2+650 (PUENTE CCOYAHUACHO – PUENTE CATATAY) DISTRITO SAN JERÓNIMO, PROVINCIA DE ANDAHUAYLAS, DEPARTAMENTO APURÍMAC-00              ', inicio: '20/11/2026', fin: '10/12/2026', volAcum: 8000.0, kmAcum: 2.5, poblacion: 650, poblacionSinDuplicar: 650 },
     { provincia: 'Aymaraes', distrito: 'Capaya', tipo: 'Prevención', descripcion: '" ENCAUZAMIENTO Y REFORZAMIENTO DE DIQUES DEL CAUCE EN MARGEN IZQUIERDO Y DERECHO DEL RIO CHALHUANCA PROGRESIVA KM 0+000 A KM 0+350 EN EL SECTOR CHACAPUENTE, DISTRITO DE CAPAYA, PROVINCIA DE AYMARAES, REGIÓN APURIMAC"               ', inicio: '28/11/2026', fin: '20/12/2026', volAcum: 4300.0, kmAcum: 0.2, poblacion: 300, poblacionSinDuplicar: 300 },
     { provincia: 'Andahuaylas', distrito: 'San Jeronimo', tipo: 'Prevención', descripcion: '  LIMPIEZA Y DESCOLMATACIÓN DEL CAUCE DEL RIO CHUMBAO DEL KILOMETRO 2+650 AL KM 5+240 (PUENTE CATATAY – PUENTE MERCADO DE PAPAS) DISTRITO SAN JERÓNIMO, PROVINCIA DE ANDAHUAYLAS, DEPARTAMENTO APURÍMAC-00          ', inicio: '11/12/2026', fin: '30/12/2026', volAcum: 0.0, kmAcum: 0.0, poblacion: 1250, poblacionSinDuplicar: 1250 },
   ],
@@ -34,18 +33,11 @@ export default {
   puntosCriticos: [
   ],
 
-  conveniosCount: 10,
+  conveniosCount: 11,
   conveniosVigentes: [
-    { entidad: 'Gobierno Regional', detail: 'hasta 02/05/2027' },
-    { entidad: 'Municipalidad Provincial Aymaraes', detail: 'hasta 05/04/2027' },
-    { entidad: 'Municipalidad Distrital Juan Espinoza Medrano', detail: 'hasta 13/02/2027' },
-    { entidad: 'Municipalidad Distrital Tintay', detail: 'hasta 25/02/2027' },
-    { entidad: 'Municipalidad Distrital Tapairihua', detail: 'hasta 05/03/2027' },
-    { entidad: 'Municipalidad Distrital Talavera', detail: 'hasta 26/03/2027' },
-    { entidad: 'Municipalidad Distrital Curahuasi', detail: 'hasta 27/03/2027' },
-    { entidad: 'Municipalidad Distrital Toraya', detail: 'hasta 28/03/2027' },
-    { entidad: 'Municipalidad Distrital Andarapa', detail: 'hasta 02/10/2027' },
-    { entidad: 'Municipalidad Distrital San Jeronimo', detail: 'hasta 30/10/2027' },
+    { entidad: 'Gobierno Regional', detail: '1 convenio vigente' },
+    { entidad: 'Municipalidad Provincial', detail: '1 convenio vigente' },
+    { entidad: 'Municipalidad Distrital', detail: '9 convenios vigentes' },
   ],
 
   flota: [
