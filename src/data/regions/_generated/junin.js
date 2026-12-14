@@ -23,12 +23,12 @@ export default {
 
   programadasCols: ['provincia', 'distrito'],
   programadas: [
-    { provincia: 'Huancayo', distrito: 'Chilca', cantidad: 1, metaVol: 14250.0, metaKm: 0.68, poblacion: 1200 },
+    { provincia: 'Huancayo', distrito: 'Chilca', cantidad: 1, metaVol: 1560.14, metaKm: 1.17, poblacion: 5000 },
   ],
-  programadasTotal: { cantidad: 1, metaVol: 14250.0, metaKm: 0.68, poblacion: 1200 },
+  programadasTotal: { cantidad: 1, metaVol: 1560.14, metaKm: 1.17, poblacion: 5000 },
 
   programadasDetalle: [
-    { provincia: 'Huancayo', distrito: 'Chilca', sector: 'Río Ali', ficha: '082-2026-LD-P-JUN', descripcion: ' LIMPIEZA, DESCOLMATACION Y ELIMINACIÓN DE MATERIAL DESCOLMATADO DEL CAUCE DEL RÍO ALI, DE LA PROG. 0+300 A LA PROG. 0+980, AMBAS MÁRGENES, EN LA ZONA URBANA DEL DISTRITO DE CHILCA, PROVINCIA DE HUANCAYO, REGION JUNIN        \n ', fechaInicio: '05/12/2026', fechaFin: '19/12/2026', metaVol: 14250.0, metaKm: 0.68, poblacion: 1200, poblacionSinDuplicar: 1200 },
+    { provincia: 'Huancayo', distrito: 'Chilca', sector: 'Zona Urbana', ficha: '082-2026-LD-P-JUN', descripcion: 'LIMPIEZA Y DESCOLMATACION DE DRENES VECINALES DE LA  PROG. 0+000 A LA PROG. 1+164.90 KM EN LA ZONA URBANA DEL DISTRITO DE CHILCA, PROVINCIA DE HUANCAYO, REGION JUNIN”', fechaInicio: '15/12/2026', fechaFin: '29/12/2026', metaVol: 1560.14, metaKm: 1.17, poblacion: 5000, poblacionSinDuplicar: 5000 },
   ],
 
   puntosCriticos: [

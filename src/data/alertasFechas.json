@@ -2,7 +2,7 @@
   "meta": {
     "fuente": "Consulta en vivo a bd_geovivienda (pnc.tb_em_intervencion), periodo 2026",
     "fechaCorte": "14/12/2026",
-    "horaCorte": "17:46",
+    "horaCorte": "18:16",
     "generadoDesc": "PROGRAMADA con fecha_inicio vencida, o EN EJECUCIÓN con fecha_fin vencida, sin margen de días."
   },
   "items": [
@@ -160,25 +160,6 @@
     },
     {
       "n": 9,
-      "idIntervencion": "10724",
-      "tipoAlerta": "PROGRAMADA_ATRASADA",
-      "estado": "PROGRAMADA DICIEMBRE",
-      "tipo": "PREVENCIÓN",
-      "departamento": "JUNIN",
-      "deptoLabel": "Junin",
-      "regionId": "junin",
-      "provincia": "Huancayo",
-      "distrito": "Chilca",
-      "sector": "Río Ali",
-      "ficha": "082-2026-LD-P-JUN",
-      "descripcion": "LIMPIEZA, DESCOLMATACION Y ELIMINACIÓN DE MATERIAL DESCOLMATADO DEL CAUCE DEL RÍO ALI, DE LA PROG. 0+300 A LA PROG. 0+980, AMBAS MÁRGENES, EN LA ZONA URBANA DEL DISTRITO DE CHILCA, PROVINCIA DE HUANCAYO, REGION JUNIN",
-      "marcoLegal": "CONVENIO Nº021-2022-ADENDA 04",
-      "fechaInicio": "05/12/2026",
-      "fechaFin": "19/12/2026",
-      "diasAtraso": 9
-    },
-    {
-      "n": 10,
       "idIntervencion": "10342",
       "tipoAlerta": "PROGRAMADA_ATRASADA",
       "estado": "PROGRAMADA DICIEMBRE",
@@ -197,7 +178,7 @@
       "diasAtraso": 7
     },
     {
-      "n": 11,
+      "n": 10,
       "idIntervencion": "10667",
       "tipoAlerta": "EN_EJECUCION_ATRASADA",
       "estado": "EN EJECUCIÓN",
@@ -216,7 +197,7 @@
       "diasAtraso": 7
     },
     {
-      "n": 12,
+      "n": 11,
       "idIntervencion": "10551",
       "tipoAlerta": "PROGRAMADA_ATRASADA",
       "estado": "PROGRAMADA DICIEMBRE",
@@ -233,6 +214,25 @@
       "fechaInicio": "08/12/2026",
       "fechaFin": "30/12/2026",
       "diasAtraso": 6
+    },
+    {
+      "n": 12,
+      "idIntervencion": "10774",
+      "tipoAlerta": "PROGRAMADA_ATRASADA",
+      "estado": "PROGRAMADA DICIEMBRE",
+      "tipo": "PREVENCIÓN",
+      "departamento": "LA LIBERTAD",
+      "deptoLabel": "La Libertad",
+      "regionId": "la-libertad",
+      "provincia": "Ascope",
+      "distrito": "Chicama",
+      "sector": "Toma Mala Muerte",
+      "ficha": "086-2026-LD-P-LIB",
+      "descripcion": "REFORZAMIENTO DE DIQUE CON MATERIAL DE PRESTAMO, MARGEN IZQUIERDO DEL EL RIO CHICAMA, SECTOR TOMA MALA MUERTE, DISTRITO DE CHICAMA, PROVINCIA DE ASCOPE, DEPARTAMENTO DE LA LIBERTAD",
+      "marcoLegal": "CONVENIO Nº083-2023-ADENDA 03",
+      "fechaInicio": "09/12/2026",
+      "fechaFin": "23/12/2026",
+      "diasAtraso": 5
     },
     {
       "n": 13,
@@ -369,25 +369,6 @@
     },
     {
       "n": 20,
-      "idIntervencion": "10774",
-      "tipoAlerta": "PROGRAMADA_ATRASADA",
-      "estado": "PROGRAMADA DICIEMBRE",
-      "tipo": "PREVENCIÓN",
-      "departamento": "LA LIBERTAD",
-      "deptoLabel": "La Libertad",
-      "regionId": "la-libertad",
-      "provincia": "Ascope",
-      "distrito": "Chicama",
-      "sector": "Toma Mala Muerte",
-      "ficha": "086-2026-LD-P-LIB",
-      "descripcion": "REFORZAMIENTO DE DIQUE CON MATERIAL DE PRESTAMO, MARGEN IZQUIERDO DEL EL RIO CHICAMA, SECTOR TOMA MALA MUERTE, DISTRITO DE CHICAMA, PROVINCIA DE ASCOPE, DEPARTAMENTO DE LA LIBERTAD",
-      "marcoLegal": "CONVENIO Nº083-2023-ADENDA 03",
-      "fechaInicio": "09/12/2026",
-      "fechaFin": "23/12/2026",
-      "diasAtraso": 5
-    },
-    {
-      "n": 21,
       "idIntervencion": "10722",
       "tipoAlerta": "PROGRAMADA_ATRASADA",
       "estado": "PROGRAMADA DICIEMBRE",
@@ -406,7 +387,7 @@
       "diasAtraso": 4
     },
     {
-      "n": 22,
+      "n": 21,
       "idIntervencion": "10550",
       "tipoAlerta": "EN_EJECUCION_ATRASADA",
       "estado": "EN EJECUCIÓN",
@@ -425,7 +406,7 @@
       "diasAtraso": 2
     },
     {
-      "n": 23,
+      "n": 22,
       "idIntervencion": "8077",
       "tipoAlerta": "PROGRAMADA_ATRASADA",
       "estado": "PROGRAMADA DICIEMBRE",

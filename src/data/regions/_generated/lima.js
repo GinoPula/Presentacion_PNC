@@ -3,10 +3,10 @@
 export default {
   ejecutadasPorTipo: [
     { tipo: 'Emergencia', cantidad: 10, m3: 62775.27, km: 2.96, poblacion: 21664, provincias: ['Cañete', 'Canta', 'Huarochiri', 'Lima'] },
-    { tipo: 'Prevención', cantidad: 91, m3: 722706.57, km: 25.96, poblacion: 2610026, provincias: ['Cañete', 'Canta', 'Huarochiri', 'Lima', 'Yauyos'] },
+    { tipo: 'Prevención', cantidad: 92, m3: 723906.57, km: 26.16, poblacion: 2610899, provincias: ['Cañete', 'Canta', 'Huarochiri', 'Lima', 'Yauyos'] },
     { tipo: 'Urgente atención', cantidad: 9, m3: 19947.1, km: 16.37, poblacion: 18834, provincias: ['Canta', 'Lima', 'Yauyos'] },
   ],
-  ejecutadasTotal: { cantidad: 110, m3: 805428.94, m3AguaPotable: 0.0, km: 45.28, poblacion: 2650524 },
+  ejecutadasTotal: { cantidad: 111, m3: 806628.94, m3AguaPotable: 0.0, km: 45.48, poblacion: 2651397 },
 
   anioAnterior: '2025',
   ejecutadasPorTipoAnioAnterior: [
@@ -22,7 +22,6 @@ export default {
     { provincia: 'Lima', distrito: 'Cieneguilla', tipo: 'Prevención', descripcion: ' “LIMPIEZA, DESCOLMATACIÓN Y CONFORMACION DE DIQUE CON MATERIAL PROPIO EN AMBAS MÁRGENES DEL RÍO LURÍN DE LA PROGRESIVA 0+404 HASTA 0+808, SECTOR PUENTE MOLLE (RANCHITO) TRAMO 2, DISTRITO DE CIENEGUILLA, PROVINCIA LIMA – DEPARTAMENTO LIMA”.  ', inicio: '27/11/2026', fin: '26/12/2026', volAcum: 3132.0, kmAcum: 0.09, poblacion: 400, poblacionSinDuplicar: 400 },
     { provincia: 'Canta', distrito: 'Santa Rosa De Quives', tipo: 'Prevención', descripcion: ' “LIMPIEZA, DESCOLMATACIÓN Y CONFORMACION DE DIQUE CON MATERIAL PROPIO DEL CAUCE DE LA RÍO CHILLÓN, SECTOR PUENTE TRAPICHE, DISTRITO DE SANTA ROSA DE QUIVES, PROVINCIA DE CANTA, DEPARTAMENTO DE LIMA”.  ', inicio: '01/12/2026', fin: '25/12/2026', volAcum: 4306.2, kmAcum: 0.09, poblacion: 380, poblacionSinDuplicar: 380 },
     { provincia: 'Lima', distrito: 'San Bartolo', tipo: 'Urgente atención', descripcion: 'MEJORAMIENTO DE LA TRANSITABILIDAD EN EL MALECON RIBERA SUR DISTRITO DE SAN BARTOLO, PROVINCIA LIMA, DEPARTAMENTO LIMA   ', inicio: '04/12/2026', fin: '14/12/2026', volAcum: 710.0, kmAcum: 0.06, poblacion: 9500, poblacionSinDuplicar: 9500 },
-    { provincia: 'Lima', distrito: 'Lurigancho', tipo: 'Prevención', descripcion: ' “LIMPIEZA, DESCOLMATACIÓN E INSTALACIÓN DE DIQUE TRANSVERSAL EN LOS AFLUENTES DE LA QUEBRADA VIZCACHERA, AFLUENTE 8, SECTOR RIVERA, DISTRITO DE LURIGANCHO, PROVINCIA DE LIMA, DEPARTAMENTO DE LIMA”  ', inicio: '04/12/2026', fin: '14/12/2026', volAcum: 513.0, kmAcum: 0.07, poblacion: 873, poblacionSinDuplicar: 873 },
     { provincia: 'Lima', distrito: 'Ate', tipo: 'Prevención', descripcion: ' “LIMPIEZA, DESCOLMATACIÓN Y ELIMINACIÓN DE MATERIAL EXCEDENTE EN EL CAUCE DE LA QUEBRADA – ZONA R: TRAMO 1, SECTOR UCV 205 F ATE-PROVINCIA DE LIMA – DEPARTAMENTO DE LIMA” ', inicio: '05/12/2026', fin: '19/12/2026', volAcum: 796.5, kmAcum: 0.06, poblacion: 940, poblacionSinDuplicar: 940 },
   ],
 
