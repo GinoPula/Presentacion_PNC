@@ -12913,6 +12913,25 @@ const mapaIntervenciones = {
     "volumen": 4300,
     "km": 0.2,
     "enlace": null
+  },
+  {
+    "id": 9619,
+    "lat": -13.664415,
+    "lng": -73.351334,
+    "estado": "En ejecución",
+    "tipo": "Prevención",
+    "provincia": "Andahuaylas",
+    "distrito": "San Jeronimo",
+    "sector": "Puente Catatay – Puente Mercado De Papas (2+650 Al Km 5+240 )/Rio Chumbao",
+    "descripcion": "  LIMPIEZA Y DESCOLMATACIÓN DEL CAUCE DEL RIO CHUMBAO DEL KILOMETRO 2+650 AL KM 5+240 (PUENTE CATATAY – PUENTE MERCADO DE PAPAS) DISTRITO SAN JERÓNIMO, PROVINCIA DE ANDAHUAYLAS, DEPARTAMENTO APURÍMAC-00          ",
+    "ficha": "FTI 006-2026-LD-P-APU",
+    "fechaInicio": "11/12/2026",
+    "fechaFin": "30/12/2026",
+    "poblacion": 1250,
+    "poblacionSinDuplicar": 1250,
+    "volumen": 7667.01,
+    "km": 2.59,
+    "enlace": null
   }
 ],
   ayacucho: [
@@ -13522,6 +13541,25 @@ const mapaIntervenciones = {
     "poblacionSinDuplicar": 200,
     "volumen": 2700,
     "km": 0.18,
+    "enlace": null
+  },
+  {
+    "id": 10565,
+    "lat": -13.180048,
+    "lng": -74.210821,
+    "estado": "En ejecución",
+    "tipo": "Prevención",
+    "provincia": "Huamanga",
+    "distrito": "San Juan Bautista",
+    "sector": "Chaquihuaycco",
+    "descripcion": "LIMPIEZA, DESCOLMATACIÓN Y ELIMINACIÓN DE MATERIAL EXCEDENTE DEL CAUCE DE LA QUEBRADA CHAQUIHUAYCCO (TRAMO V), EN EL DISTRITO DE SAN JUAN BAUTISTA, PROVINCIA DE HUAMANGA, REGIÓN AYACUCHO          ",
+    "ficha": "45-2026-LD-PI-AYAC",
+    "fechaInicio": "14/12/2026",
+    "fechaFin": "20/12/2026",
+    "poblacion": 500,
+    "poblacionSinDuplicar": 500,
+    "volumen": 540,
+    "km": 0.1,
     "enlace": null
   }
 ],
@@ -16074,6 +16112,25 @@ const mapaIntervenciones = {
     "poblacionSinDuplicar": 630,
     "volumen": 11214,
     "km": 0.6,
+    "enlace": null
+  },
+  {
+    "id": 10779,
+    "lat": -13.146242,
+    "lng": -72.601039,
+    "estado": "En ejecución",
+    "tipo": "Prevención",
+    "provincia": "La Convencion",
+    "distrito": "Santa Teresa",
+    "sector": "Saucepampa Alto",
+    "descripcion": "LIMPIEZA Y DESCOLMATACIÓN DE CAUCE DEL RIO SALKANTAY, EN EL SECTOR SAUCEPAMPA-ALTO, DE LA PROGRESIVA 0+000 KM A LA PROGRESIVA 0+260 KM, DISTRITO DE SANTA TERESA, PROVINCIA DE LA CONVENCION, REGION CUSCO.",
+    "ficha": "037-2026-LD-P-CUS",
+    "fechaInicio": "12/12/2026",
+    "fechaFin": "25/12/2026",
+    "poblacion": 105,
+    "poblacionSinDuplicar": 105,
+    "volumen": 8424,
+    "km": 0.26,
     "enlace": null
   }
 ],

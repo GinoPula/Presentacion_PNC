@@ -18,18 +18,17 @@ export default {
   enEjecucion: [
     { provincia: 'Andahuaylas', distrito: 'San Jeronimo', tipo: 'Prevención', descripcion: 'LIMPIEZA Y DESCOLMATACIÓN DEL CAUCE DEL RIO CHUMBAO DEL KILOMETRO 0+000 AL KM 2+650 (PUENTE CCOYAHUACHO – PUENTE CATATAY) DISTRITO SAN JERÓNIMO, PROVINCIA DE ANDAHUAYLAS, DEPARTAMENTO APURÍMAC-00              ', inicio: '20/11/2026', fin: '10/12/2026', volAcum: 8000.0, kmAcum: 2.5, poblacion: 650, poblacionSinDuplicar: 650 },
     { provincia: 'Aymaraes', distrito: 'Capaya', tipo: 'Prevención', descripcion: '" ENCAUZAMIENTO Y REFORZAMIENTO DE DIQUES DEL CAUCE EN MARGEN IZQUIERDO Y DERECHO DEL RIO CHALHUANCA PROGRESIVA KM 0+000 A KM 0+350 EN EL SECTOR CHACAPUENTE, DISTRITO DE CAPAYA, PROVINCIA DE AYMARAES, REGIÓN APURIMAC"               ', inicio: '28/11/2026', fin: '20/12/2026', volAcum: 4300.0, kmAcum: 0.2, poblacion: 300, poblacionSinDuplicar: 300 },
+    { provincia: 'Andahuaylas', distrito: 'San Jeronimo', tipo: 'Prevención', descripcion: '  LIMPIEZA Y DESCOLMATACIÓN DEL CAUCE DEL RIO CHUMBAO DEL KILOMETRO 2+650 AL KM 5+240 (PUENTE CATATAY – PUENTE MERCADO DE PAPAS) DISTRITO SAN JERÓNIMO, PROVINCIA DE ANDAHUAYLAS, DEPARTAMENTO APURÍMAC-00          ', inicio: '11/12/2026', fin: '30/12/2026', volAcum: 0.0, kmAcum: 0.0, poblacion: 1250, poblacionSinDuplicar: 1250 },
   ],
 
   programadasCols: ['provincia', 'distrito'],
   programadas: [
-    { provincia: 'Andahuaylas', distrito: 'San Jeronimo', cantidad: 1, metaVol: 7667.01, metaKm: 2.59, poblacion: 1250 },
     { provincia: 'Aymaraes', distrito: 'Chalhuanca', cantidad: 1, metaVol: 5906.5, metaKm: 0.6, poblacion: 0 },
   ],
-  programadasTotal: { cantidad: 2, metaVol: 13573.51, metaKm: 3.19, poblacion: 1250 },
+  programadasTotal: { cantidad: 1, metaVol: 5906.5, metaKm: 0.6, poblacion: 0 },
 
   programadasDetalle: [
     { provincia: 'Aymaraes', distrito: 'Chalhuanca', sector: 'Unchiña', ficha: 'FTI N° 050-2026-LDP-APU', descripcion: '" ENCAUZAMIENTO Y REFORZAMIENTO DE DIQUES DEL CAUCE EN MARGEN IZQUIERDO Y DERECHO DE LA QUEBRADA PUENTE BALLON  PROGRESIVA KM 0+000 A KM 0+900, DISTRITO DE CHALHUANCA, PROVINCIA DE AYMARAES, REGIÓN APURIMAC".     ', fechaInicio: '01/12/2026', fechaFin: '25/12/2026', metaVol: 5906.5, metaKm: 0.6, poblacion: null, poblacionSinDuplicar: null },
-    { provincia: 'Andahuaylas', distrito: 'San Jeronimo', sector: 'Puente Catatay – Puente Mercado De Papas (2+650 Al Km 5+240 )/Rio Chumbao', ficha: 'FTI 006-2026-LD-P-APU', descripcion: '  LIMPIEZA Y DESCOLMATACIÓN DEL CAUCE DEL RIO CHUMBAO DEL KILOMETRO 2+650 AL KM 5+240 (PUENTE CATATAY – PUENTE MERCADO DE PAPAS) DISTRITO SAN JERÓNIMO, PROVINCIA DE ANDAHUAYLAS, DEPARTAMENTO APURÍMAC-00         ', fechaInicio: '11/12/2026', fechaFin: '30/12/2026', metaVol: 7667.01, metaKm: 2.59, poblacion: 1250, poblacionSinDuplicar: 1250 },
   ],
 
   puntosCriticos: [
