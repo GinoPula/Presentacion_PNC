@@ -21,13 +21,14 @@ export default {
 
   programadasCols: ['provincia', 'distrito'],
   programadas: [
-    { provincia: 'Pisco', distrito: 'Pisco', cantidad: 2, metaVol: 4276.0, metaKm: 1.17, poblacion: 1140 },
+    { provincia: 'Ica', distrito: 'San Jose De Los Molinos', cantidad: 1, metaVol: 1170.0, metaKm: 0.03, poblacion: 18 },
+    { provincia: 'Pisco', distrito: 'Pisco', cantidad: 1, metaVol: 936.0, metaKm: 0.31, poblacion: 560 },
   ],
-  programadasTotal: { cantidad: 2, metaVol: 4276.0, metaKm: 1.17, poblacion: 1140 },
+  programadasTotal: { cantidad: 2, metaVol: 2106.0, metaKm: 0.34, poblacion: 578 },
 
   programadasDetalle: [
-    { provincia: 'Pisco', distrito: 'Pisco', sector: 'Pachinga', ficha: 'FT I N°012-2026-LDP- ICA', descripcion: ' LIMPIEZA Y DESCOLMATACION DEL CAUCE DEL DREN PACHINGA, SECTOR PACHINGA TRAMO I, DISTRITO PISCO, PROVINCIA PISCO, DPTO ICA.-00           ', fechaInicio: '18/12/2026', fechaFin: '20/12/2026', metaVol: 936.0, metaKm: 0.31, poblacion: 560, poblacionSinDuplicar: 560 },
-    { provincia: 'Pisco', distrito: 'Pisco', sector: 'Pachinga', ficha: 'FT I N°008-2026-LDP- ICA', descripcion: 'LIMPIEZA Y DESCOLMATACION DEL CAUCE DE DREN PACHINGA, SECTOR PACHINGA , DEL DISTRITO PISCO, PROVINCIA PISCO, DPTO ICA-00                  ', fechaInicio: '20/12/2026', fechaFin: '26/12/2026', metaVol: 3340.0, metaKm: 0.86, poblacion: 580, poblacionSinDuplicar: 580 },
+    { provincia: 'Ica', distrito: 'San Jose De Los Molinos', sector: 'Quebrada Rancheria Sector Tramo Ii', ficha: 'FT I N°051-2026-LDE- ICA', descripcion: 'LIMPIEZA, DESCOLMATACIÓN Y CONFORMACION DE BORDOS CON MATERIAL PROPIO EN EL CAUCE DE LA QUEBRADA RANCHERÍA ZONA ALTA, SECTOR TRAMO II, DISTRITO SAN JOSE DE LOS MOLINOS, PROVINCIA DE ICA, DEPARTAMENTO DE ICA.', fechaInicio: '15/12/2026', fechaFin: '18/12/2026', metaVol: 1170.0, metaKm: 0.03, poblacion: 18, poblacionSinDuplicar: 18 },
+    { provincia: 'Pisco', distrito: 'Pisco', sector: 'Pachinga', ficha: 'FT I N°012-2026-LDP- ICA', descripcion: ' LIMPIEZA Y DESCOLMATACION DEL CAUCE DEL DREN PACHINGA, SECTOR PACHINGA TRAMO I, DISTRITO PISCO, PROVINCIA PISCO, DPTO ICA.-00            ', fechaInicio: '19/12/2026', fechaFin: '21/12/2026', metaVol: 936.0, metaKm: 0.31, poblacion: 560, poblacionSinDuplicar: 560 },
   ],
 
   puntosCriticos: [
