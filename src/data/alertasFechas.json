@@ -2,7 +2,7 @@
   "meta": {
     "fuente": "Consulta en vivo a bd_geovivienda (pnc.tb_em_intervencion), periodo 2026",
     "fechaCorte": "14/12/2026",
-    "horaCorte": "12:40",
+    "horaCorte": "13:11",
     "generadoDesc": "PROGRAMADA con fecha_inicio vencida, o EN EJECUCIÓN con fecha_fin vencida, sin margen de días."
   },
   "items": [
@@ -122,25 +122,6 @@
     },
     {
       "n": 7,
-      "idIntervencion": "10523",
-      "tipoAlerta": "PROGRAMADA_ATRASADA",
-      "estado": "PROGRAMADA DICIEMBRE",
-      "tipo": "PREVENCIÓN",
-      "departamento": "JUNIN",
-      "deptoLabel": "Junin",
-      "regionId": "junin",
-      "provincia": "Chanchamayo",
-      "distrito": "Chanchamayo",
-      "sector": "Zona Urbana",
-      "ficha": "068-2026-LD-P-JUN",
-      "descripcion": "LIMPIEZA, DESCOLMATACION Y ENCAUZAMIENTO DEL RIO GAROU, PROG. 0+000 A LA PROG. 1+897.11 KM TRAMO III DE LAZONA URBANA DE LA MERCED, DISTRITO Y PROVINCIA DE CHANCHAMAYO-REGION JUNIN",
-      "marcoLegal": "CONVENIO Nº021-2022-ADENDA 04",
-      "fechaInicio": "02/12/2026",
-      "fechaFin": "16/12/2026",
-      "diasAtraso": 12
-    },
-    {
-      "n": 8,
       "idIntervencion": "10702",
       "tipoAlerta": "EN_EJECUCION_ATRASADA",
       "estado": "EN EJECUCIÓN",
@@ -159,7 +140,7 @@
       "diasAtraso": 11
     },
     {
-      "n": 9,
+      "n": 8,
       "idIntervencion": "9460",
       "tipoAlerta": "PROGRAMADA_ATRASADA",
       "estado": "PROGRAMADA DICIEMBRE",
@@ -178,7 +159,7 @@
       "diasAtraso": 11
     },
     {
-      "n": 10,
+      "n": 9,
       "idIntervencion": "7634",
       "tipoAlerta": "PROGRAMADA_ATRASADA",
       "estado": "PROGRAMADA DICIEMBRE",
@@ -197,7 +178,7 @@
       "diasAtraso": 11
     },
     {
-      "n": 11,
+      "n": 10,
       "idIntervencion": "10727",
       "tipoAlerta": "EN_EJECUCION_ATRASADA",
       "estado": "EN EJECUCIÓN",
@@ -216,7 +197,7 @@
       "diasAtraso": 10
     },
     {
-      "n": 12,
+      "n": 11,
       "idIntervencion": "10724",
       "tipoAlerta": "PROGRAMADA_ATRASADA",
       "estado": "PROGRAMADA DICIEMBRE",
@@ -235,7 +216,7 @@
       "diasAtraso": 9
     },
     {
-      "n": 13,
+      "n": 12,
       "idIntervencion": "9451",
       "tipoAlerta": "PROGRAMADA_ATRASADA",
       "estado": "PROGRAMADA DICIEMBRE",
@@ -252,6 +233,25 @@
       "fechaInicio": "05/12/2026",
       "fechaFin": "18/12/2026",
       "diasAtraso": 9
+    },
+    {
+      "n": 13,
+      "idIntervencion": "10342",
+      "tipoAlerta": "PROGRAMADA_ATRASADA",
+      "estado": "PROGRAMADA DICIEMBRE",
+      "tipo": "PREVENCIÓN",
+      "departamento": "TUMBES",
+      "deptoLabel": "Tumbes",
+      "regionId": "tumbes",
+      "provincia": "Tumbes",
+      "distrito": "Corrales",
+      "sector": "San Isidro",
+      "ficha": "063-2026-LD-PI-TUM",
+      "descripcion": "LIMPIEZA Y DESCOLMATACIÓN DEL CAUCE DE LA QUEBRADA EL NIÑO, LOCALIDAD SAN ISIDRO, DISTRITO CORRALES, PROVINCIA TUMBES, DEPARTAMENTO TUMBES",
+      "marcoLegal": "ADENDA N° 03 - CONVENIO N° 012-2022-VIVIENDA/VMVU/PNC",
+      "fechaInicio": "07/12/2026",
+      "fechaFin": "10/12/2026",
+      "diasAtraso": 7
     },
     {
       "n": 14,
@@ -274,25 +274,6 @@
     },
     {
       "n": 15,
-      "idIntervencion": "10342",
-      "tipoAlerta": "PROGRAMADA_ATRASADA",
-      "estado": "PROGRAMADA DICIEMBRE",
-      "tipo": "PREVENCIÓN",
-      "departamento": "TUMBES",
-      "deptoLabel": "Tumbes",
-      "regionId": "tumbes",
-      "provincia": "Tumbes",
-      "distrito": "Corrales",
-      "sector": "San Isidro",
-      "ficha": "063-2026-LD-PI-TUM",
-      "descripcion": "LIMPIEZA Y DESCOLMATACIÓN DEL CAUCE DE LA QUEBRADA EL NIÑO, LOCALIDAD SAN ISIDRO, DISTRITO CORRALES, PROVINCIA TUMBES, DEPARTAMENTO TUMBES",
-      "marcoLegal": "ADENDA N° 03 - CONVENIO N° 012-2022-VIVIENDA/VMVU/PNC",
-      "fechaInicio": "07/12/2026",
-      "fechaFin": "10/12/2026",
-      "diasAtraso": 7
-    },
-    {
-      "n": 16,
       "idIntervencion": "10551",
       "tipoAlerta": "PROGRAMADA_ATRASADA",
       "estado": "PROGRAMADA DICIEMBRE",
@@ -311,7 +292,7 @@
       "diasAtraso": 6
     },
     {
-      "n": 17,
+      "n": 16,
       "idIntervencion": "10208",
       "tipoAlerta": "PROGRAMADA_ATRASADA",
       "estado": "PROGRAMADA DICIEMBRE",
@@ -330,7 +311,7 @@
       "diasAtraso": 5
     },
     {
-      "n": 18,
+      "n": 17,
       "idIntervencion": "10774",
       "tipoAlerta": "PROGRAMADA_ATRASADA",
       "estado": "PROGRAMADA DICIEMBRE",
@@ -346,6 +327,25 @@
       "marcoLegal": "CONVENIO Nº083-2023-ADENDA 03",
       "fechaInicio": "09/12/2026",
       "fechaFin": "23/12/2026",
+      "diasAtraso": 5
+    },
+    {
+      "n": 18,
+      "idIntervencion": "9654",
+      "tipoAlerta": "PROGRAMADA_ATRASADA",
+      "estado": "PROGRAMADA DICIEMBRE",
+      "tipo": "PREVENCIÓN",
+      "departamento": "PIURA",
+      "deptoLabel": "Piura",
+      "regionId": "piura",
+      "provincia": "Piura",
+      "distrito": "Tambo Grande",
+      "sector": "Dren Jorge Chavez",
+      "ficha": "FTI Nº 004-2026-LD-PI-PIU",
+      "descripcion": "LIMPIEZA Y DESCOLMATACION DEL DREN JORGE CHAVEZ (0+000 - 0+590.25) DEL DISTRITO DE TAMBOGRANDE, PROVINCIA PIURA, REGION PIURA” -00",
+      "marcoLegal": "CONVENIO N° 077 - 2025 VIVIENDA/VMVU/PNC-PLIA",
+      "fechaInicio": "09/12/2026",
+      "fechaFin": "16/12/2026",
       "diasAtraso": 5
     },
     {
@@ -369,25 +369,6 @@
     },
     {
       "n": 20,
-      "idIntervencion": "9654",
-      "tipoAlerta": "PROGRAMADA_ATRASADA",
-      "estado": "PROGRAMADA DICIEMBRE",
-      "tipo": "PREVENCIÓN",
-      "departamento": "PIURA",
-      "deptoLabel": "Piura",
-      "regionId": "piura",
-      "provincia": "Piura",
-      "distrito": "Tambo Grande",
-      "sector": "Dren Jorge Chavez",
-      "ficha": "FTI Nº 004-2026-LD-PI-PIU",
-      "descripcion": "LIMPIEZA Y DESCOLMATACION DEL DREN JORGE CHAVEZ (0+000 - 0+590.25) DEL DISTRITO DE TAMBOGRANDE, PROVINCIA PIURA, REGION PIURA” -00",
-      "marcoLegal": "CONVENIO N° 077 - 2025 VIVIENDA/VMVU/PNC-PLIA",
-      "fechaInicio": "09/12/2026",
-      "fechaFin": "16/12/2026",
-      "diasAtraso": 5
-    },
-    {
-      "n": 21,
       "idIntervencion": "10552",
       "tipoAlerta": "PROGRAMADA_ATRASADA",
       "estado": "PROGRAMADA DICIEMBRE",
@@ -406,7 +387,7 @@
       "diasAtraso": 5
     },
     {
-      "n": 22,
+      "n": 21,
       "idIntervencion": "10699",
       "tipoAlerta": "PROGRAMADA_ATRASADA",
       "estado": "PROGRAMADA DICIEMBRE",
@@ -425,7 +406,7 @@
       "diasAtraso": 5
     },
     {
-      "n": 23,
+      "n": 22,
       "idIntervencion": "10703",
       "tipoAlerta": "PROGRAMADA_ATRASADA",
       "estado": "PROGRAMADA DICIEMBRE",
@@ -444,7 +425,7 @@
       "diasAtraso": 5
     },
     {
-      "n": 24,
+      "n": 23,
       "idIntervencion": "9522",
       "tipoAlerta": "PROGRAMADA_ATRASADA",
       "estado": "PROGRAMADA DICIEMBRE",
@@ -463,7 +444,7 @@
       "diasAtraso": 5
     },
     {
-      "n": 25,
+      "n": 24,
       "idIntervencion": "10722",
       "tipoAlerta": "PROGRAMADA_ATRASADA",
       "estado": "PROGRAMADA DICIEMBRE",
@@ -482,7 +463,7 @@
       "diasAtraso": 4
     },
     {
-      "n": 26,
+      "n": 25,
       "idIntervencion": "9618",
       "tipoAlerta": "EN_EJECUCION_ATRASADA",
       "estado": "EN EJECUCIÓN",
@@ -501,7 +482,7 @@
       "diasAtraso": 4
     },
     {
-      "n": 27,
+      "n": 26,
       "idIntervencion": "9487",
       "tipoAlerta": "PROGRAMADA_ATRASADA",
       "estado": "PROGRAMADA DICIEMBRE",
@@ -520,7 +501,7 @@
       "diasAtraso": 3
     },
     {
-      "n": 28,
+      "n": 27,
       "idIntervencion": "9485",
       "tipoAlerta": "PROGRAMADA_ATRASADA",
       "estado": "PROGRAMADA DICIEMBRE",
@@ -539,7 +520,7 @@
       "diasAtraso": 3
     },
     {
-      "n": 29,
+      "n": 28,
       "idIntervencion": "10550",
       "tipoAlerta": "EN_EJECUCION_ATRASADA",
       "estado": "EN EJECUCIÓN",
@@ -558,7 +539,7 @@
       "diasAtraso": 2
     },
     {
-      "n": 30,
+      "n": 29,
       "idIntervencion": "8077",
       "tipoAlerta": "PROGRAMADA_ATRASADA",
       "estado": "PROGRAMADA DICIEMBRE",
