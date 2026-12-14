@@ -19,20 +19,19 @@ export default {
   enEjecucion: [
     { provincia: 'Lambayeque', distrito: 'Olmos', tipo: 'Urgente atención', descripcion: 'ABASTECIMIENTO Y DISTRIBUCION DE AGUA POTABLE A DIFERENTES CASERIOS DEL DISTRITO DE OLMOS, PROVINCIA DE LAMBAYEQUE, REGION LAMBAYEQUE.     ', inicio: '16/10/2026', fin: '14/12/2026', volAcum: 393.0, kmAcum: 0.0, poblacion: 3350, poblacionSinDuplicar: 3350 },
     { provincia: 'Chiclayo', distrito: 'Lagunas', tipo: 'Urgente atención', descripcion: ' ABASTECIMIENTO DE AGUA POTABLE A DIFERENTES SECTORES DEL DISTRITO DE LAGUNAS, PROVINCIA DE CHICLAYO, REGION LAMBAYEQUE   ', inicio: '12/11/2026', fin: '29/12/2026', volAcum: 840.0, kmAcum: 0.0, poblacion: 1100, poblacionSinDuplicar: 1100 },
-    { provincia: 'Chiclayo', distrito: 'La Victoria', tipo: 'Prevención', descripcion: '  LIMPIEZA Y DESCOLMATACION DE 3.22 KM DEL CANAL TOCNOPE, ENTRE LOS SECTORES CHACUPE Y URB SANTA ROSA, EN EL DISTRITO DE LA VICTORIA, PROVINCIA DE CHICLAYO, REGION LAMBAYEQUE -00          ', inicio: '21/11/2026', fin: '13/12/2026', volAcum: 2570.0, kmAcum: 3.1, poblacion: 7500, poblacionSinDuplicar: 7500 },
+    { provincia: 'Chiclayo', distrito: 'La Victoria', tipo: 'Prevención', descripcion: '  LIMPIEZA Y DESCOLMATACION DE 3.22 KM DEL CANAL TOCNOPE, ENTRE LOS SECTORES CHACUPE Y URB SANTA ROSA, EN EL DISTRITO DE LA VICTORIA, PROVINCIA DE CHICLAYO, REGION LAMBAYEQUE -00           ', inicio: '21/11/2026', fin: '15/12/2026', volAcum: 2570.0, kmAcum: 3.1, poblacion: 7500, poblacionSinDuplicar: 7500 },
     { provincia: 'Chiclayo', distrito: 'Chiclayo', tipo: 'Prevención', descripcion: ' “LIMPIEZA Y DESCOLMATACIÓN DE 1.60 KM DEL CANAL “COIS” ENTRE LOS SECTORES PP. JJ. SANTO TORIBIO DE MOGROVEJO, URB. MIRAFLORES, ALOJAMIENTO DERRAMA MAGISTERIAL, URB. CIUDAD DE CHOFER Y PRADERAS DEL SOL, EN EL DISTRITO Y PROVINCIA DE CHICLAYO, REGIÓN LAMBAYEQUE”    ', inicio: '03/12/2026', fin: '14/12/2026', volAcum: 8200.0, kmAcum: 1.6, poblacion: 13250, poblacionSinDuplicar: 13250 },
     { provincia: 'Lambayeque', distrito: 'Olmos', tipo: 'Emergencia', descripcion: '“LIMPIEZA Y DESCOLMATACIÓN DE 0.50 KM DE LA QUEBRADA “GRANDE” EN EL CASERIO “NICHIPO” DEL DISTRITO DE OLMOS, PROVINCIA DE LAMBAYEQUE, REGIÓN LAMBAYEQUE”                  ', inicio: '04/12/2026', fin: '19/12/2026', volAcum: 5100.0, kmAcum: 0.33, poblacion: 800, poblacionSinDuplicar: 800 },
+    { provincia: 'Lambayeque', distrito: 'Olmos', tipo: 'Emergencia', descripcion: '“LIMPIEZA Y DESCOLMATACIÓN DE 0.75 KM DE LA QUEBRADA “PALO BLANCO” EN EL CASERIO “NICHIPO” DEL DISTRITO DE OLMOS, PROVINCIA DE LAMBAYEQUE, REGIÓN LAMBAYEQUE”             ', inicio: '14/12/2026', fin: '25/12/2026', volAcum: 0.0, kmAcum: 0.0, poblacion: 2000, poblacionSinDuplicar: 2000 },
   ],
 
   programadasCols: ['provincia', 'distrito'],
   programadas: [
     { provincia: 'Chiclayo', distrito: 'Pimentel', cantidad: 1, metaVol: 2078.45, metaKm: 7.2, poblacion: 0 },
-    { provincia: 'Lambayeque', distrito: 'Olmos', cantidad: 1, metaVol: 7500.0, metaKm: 0.75, poblacion: 2000 },
   ],
-  programadasTotal: { cantidad: 2, metaVol: 9578.45, metaKm: 7.95, poblacion: 2000 },
+  programadasTotal: { cantidad: 1, metaVol: 2078.45, metaKm: 7.2, poblacion: 0 },
 
   programadasDetalle: [
-    { provincia: 'Lambayeque', distrito: 'Olmos', sector: 'Caserio Nichipo', ficha: '023-2026 -LD-E-LAM', descripcion: '“LIMPIEZA Y DESCOLMATACIÓN DE 0.75 KM DE LA QUEBRADA “PALO BLANCO” EN EL CASERIO “NICHIPO” DEL DISTRITO DE OLMOS, PROVINCIA DE LAMBAYEQUE, REGIÓN LAMBAYEQUE”            ', fechaInicio: '14/12/2026', fechaFin: '25/12/2026', metaVol: 7500.0, metaKm: 0.75, poblacion: 2000, poblacionSinDuplicar: 2000 },
     { provincia: 'Chiclayo', distrito: 'Pimentel', sector: '', ficha: '063-2026 -LD-P-LAM', descripcion: ' “LIMPIEZA Y DESCOLMATACIÓN DEL CANAL  "ESCUTE” ENTRE LOS SECTORES PP. JJ. AMPLIACIÓN VICTOR RAÚL HAYA DE LA TORRE, URB. SANTA MARGARITA, CONDOMINIO VILLA CLUB PALMERAS, CONDOMINO NUESTRA SEÑORA DE LA PAZ, CONDOMINIO VILLA LOS SAUCES, URBANIZACIÓN EL SANTUARIO, URB. LOS TREBOLES, URB. LAS LOMAS DE PIMENTEL, LA GARITA I Y II, CONDOMINO LA JOYITA, LA JOYITA I Y II, CONDOMINIO ALAMEDA, CONDOMINO REAL, RESIDENCIAL LOMAS DE SAN AGUSTIN, URB. SOL DE PIMENTEL, EN EL DISTRITO DE PIMENTEL, PROVINCIA DE CHICLAYO, REGIÓN LAMBAYEQUE”      ', fechaInicio: '15/12/2026', fechaFin: '13/01/2027', metaVol: 2078.45, metaKm: 7.2, poblacion: null, poblacionSinDuplicar: null },
   ],
 
