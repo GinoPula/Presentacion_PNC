@@ -2,7 +2,7 @@
   "meta": {
     "fuente": "Consulta en vivo a MAIN (producción), periodo 2026",
     "fechaCorte": "14/12/2026",
-    "horaCorte": "10:09",
+    "horaCorte": "10:40",
     "filtros": {
       "tipo": "Emergencia y Prevención",
       "estado": "En ejecución",
@@ -267,14 +267,14 @@
       "depto": "LIMA",
       "deptoLabel": "Lima",
       "provincia": "Lima",
-      "distrito": "Cieneguilla",
-      "ficha": "159-2026-LDP-LIM",
+      "distrito": "Chaclacayo",
+      "ficha": "161-2026-LDP-LIM",
       "tipo": "PREVENCIÓN",
       "estado": "EN EJECUCIÓN",
-      "descripcion": "“LIMPIEZA, DESCOLMATACIÓN Y CONFORMACION DE DIQUE CON MATERIAL PROPIO EN AMBAS MÁRGENES DEL RÍO LURÍN DE LA PROGRESIVA 0+000 HASTA 0+404, SECTOR PUENTE MOLLE (RANCHITO), DISTRITO DE CIENEGUILLA, PROVINCIA LIMA – DEPARTAMENTO LIMA”",
-      "kmAcum": 0.336,
-      "volAcum": 10080.0,
-      "pob": 400,
+      "descripcion": "“LIMPIEZA, DESCOLMATACIÓN Y CONFORMACIÓN DE DIQUES CON MATERIAL PROPIO EN EL CAUCE TRIBUTARIO N.° 04 (TRAMO 1) DE LA QUEBRADA LOS CÓNDORES, DISTRITO DE CHACLACAYO, PROVINCIA Y DEPARTAMENTO DE LIMA”.",
+      "kmAcum": 0.024,
+      "volAcum": 480.0,
+      "pob": 720,
       "n": 19
     },
     {
