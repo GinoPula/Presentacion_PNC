@@ -2,7 +2,7 @@
   "meta": {
     "fuente": "Consulta en vivo a bd_geovivienda (pnc.tb_em_intervencion), periodo 2026",
     "fechaCorte": "15/12/2026",
-    "horaCorte": "15:05",
+    "horaCorte": "15:35",
     "generadoDesc": "ESTADO = \"EN EJECUCIÓN\" sobre el reporte nacional de intervenciones del MAIN, las 23 UBO/departamentos."
   },
   "items": [
@@ -348,28 +348,6 @@
     },
     {
       "n": 17,
-      "idIntervencion": "10763",
-      "departamento": "CAJAMARCA",
-      "deptoLabel": "Cajamarca",
-      "regionId": "cajamarca",
-      "provincia": "San Ignacio",
-      "distrito": "Chirinos",
-      "sector": "C.p Las Pirias Y Sector Vista Hermosa.",
-      "tipo": "URGENTE ATENCIÓN",
-      "marcoLegal": "ACUERDO DE CONCEJO N°039-2026-MDCH",
-      "descripcion": "“MEJORAMIENTO Y RECUPERACION DE LA TRANSITABILIDAD DE LAS VIAS DE ACCESO QUE UNE EL DISTRITO DE CHIRINOS, TRAMO: CENTRO POBLADO LAS PIRIAS-SECTOR VISTA HERMOSA, DEL DISTRITO DE CHIRINOS, PROVINCIA DE SAN IGNACIO, DEPARTAMENTO DE CAJAMARCA”",
-      "fechaInicio": "04/12/2026",
-      "fechaFin": "15/12/2026",
-      "maquinaria": [
-        "VOLQUETE ( EGV-774)",
-        "RODILLO COMPACTADOR ( H1762462)",
-        "CARGADOR FRONTAL ( JLX00219)",
-        "VOLQUETE ( EGV-835)",
-        "VOLQUETE ( EGV-848)"
-      ]
-    },
-    {
-      "n": 18,
       "idIntervencion": "10702",
       "departamento": "CAJAMARCA",
       "deptoLabel": "Cajamarca",
@@ -387,6 +365,28 @@
         "CARGADOR FRONTAL ( JLX00219)",
         "RODILLO COMPACTADOR ( H1762462)",
         "VOLQUETE ( EGV-774)",
+        "VOLQUETE ( EGV-848)"
+      ]
+    },
+    {
+      "n": 18,
+      "idIntervencion": "10763",
+      "departamento": "CAJAMARCA",
+      "deptoLabel": "Cajamarca",
+      "regionId": "cajamarca",
+      "provincia": "San Ignacio",
+      "distrito": "Chirinos",
+      "sector": "C.p Las Pirias Y Sector Vista Hermosa.",
+      "tipo": "URGENTE ATENCIÓN",
+      "marcoLegal": "ACUERDO DE CONCEJO N°039-2026-MDCH",
+      "descripcion": "“MEJORAMIENTO Y RECUPERACION DE LA TRANSITABILIDAD DE LAS VIAS DE ACCESO QUE UNE EL DISTRITO DE CHIRINOS, TRAMO: CENTRO POBLADO LAS PIRIAS-SECTOR VISTA HERMOSA, DEL DISTRITO DE CHIRINOS, PROVINCIA DE SAN IGNACIO, DEPARTAMENTO DE CAJAMARCA”",
+      "fechaInicio": "04/12/2026",
+      "fechaFin": "15/12/2026",
+      "maquinaria": [
+        "VOLQUETE ( EGV-774)",
+        "RODILLO COMPACTADOR ( H1762462)",
+        "CARGADOR FRONTAL ( JLX00219)",
+        "VOLQUETE ( EGV-835)",
         "VOLQUETE ( EGV-848)"
       ]
     },
@@ -473,6 +473,27 @@
     },
     {
       "n": 23,
+      "idIntervencion": "10769",
+      "departamento": "CUSCO",
+      "deptoLabel": "Cusco",
+      "regionId": "cusco",
+      "provincia": "Quispicanchi",
+      "distrito": "Urcos",
+      "sector": "Barrio Centenario",
+      "tipo": "PREVENCIÓN",
+      "marcoLegal": "CONVENIO Nº019-2026",
+      "descripcion": "LIMPIEZA, DESCOLMATACIÓN DE CAUCE DE LA QUEBRADA CANCHAURAN, EN EL BARRIO CENTENARIO, DE LA PROGRESIVA 0+000 KM A LA PROGRESIVA 0+670 KM, DISTRITO DE URCOS, PROVINCIA DE QUISPICANCHI, REGION CUSCO",
+      "fechaInicio": "02/12/2026",
+      "fechaFin": "15/12/2026",
+      "maquinaria": [
+        "VOLQUETE ( EGM-818)",
+        "RETROEXCAVADORA ( 286605)",
+        "CAMIONETA ( EGM-019)",
+        "REMOLCADOR ( EGN-096)"
+      ]
+    },
+    {
+      "n": 24,
       "idIntervencion": "10770",
       "departamento": "CUSCO",
       "deptoLabel": "Cusco",
@@ -492,27 +513,6 @@
         "REMOLCADOR ( EGN-096)",
         "CARGADOR FRONTAL ( JLX00830)",
         "VOLQUETE ( EGM-819)"
-      ]
-    },
-    {
-      "n": 24,
-      "idIntervencion": "10769",
-      "departamento": "CUSCO",
-      "deptoLabel": "Cusco",
-      "regionId": "cusco",
-      "provincia": "Quispicanchi",
-      "distrito": "Urcos",
-      "sector": "Barrio Centenario",
-      "tipo": "PREVENCIÓN",
-      "marcoLegal": "CONVENIO Nº019-2026",
-      "descripcion": "LIMPIEZA, DESCOLMATACIÓN DE CAUCE DE LA QUEBRADA CANCHAURAN, EN EL BARRIO CENTENARIO, DE LA PROGRESIVA 0+000 KM A LA PROGRESIVA 0+670 KM, DISTRITO DE URCOS, PROVINCIA DE QUISPICANCHI, REGION CUSCO",
-      "fechaInicio": "02/12/2026",
-      "fechaFin": "15/12/2026",
-      "maquinaria": [
-        "VOLQUETE ( EGM-818)",
-        "RETROEXCAVADORA ( 286605)",
-        "CAMIONETA ( EGM-019)",
-        "REMOLCADOR ( EGN-096)"
       ]
     },
     {
@@ -704,6 +704,24 @@
     },
     {
       "n": 35,
+      "idIntervencion": "10618",
+      "departamento": "LAMBAYEQUE",
+      "deptoLabel": "Lambayeque",
+      "regionId": "lambayeque",
+      "provincia": "Lambayeque",
+      "distrito": "Olmos",
+      "sector": "",
+      "tipo": "URGENTE ATENCIÓN",
+      "marcoLegal": "ACUERDO DE CONCEJO N° 060-2026-MDO/CM",
+      "descripcion": "ABASTECIMIENTO Y DISTRIBUCION DE AGUA POTABLE A DIFERENTES CASERIOS DEL DISTRITO DE OLMOS, PROVINCIA DE LAMBAYEQUE, REGION LAMBAYEQUE.",
+      "fechaInicio": "16/10/2026",
+      "fechaFin": "14/12/2026",
+      "maquinaria": [
+        "CAMION CISTERNA DE AGUA ( EAA-171)"
+      ]
+    },
+    {
+      "n": 36,
       "idIntervencion": "9154",
       "departamento": "LAMBAYEQUE",
       "deptoLabel": "Lambayeque",
@@ -719,24 +737,6 @@
       "maquinaria": [
         "TRACTOR SOBRE ORUGA ( AE800570)",
         "REMOLCADOR ( EGV-721)"
-      ]
-    },
-    {
-      "n": 36,
-      "idIntervencion": "10618",
-      "departamento": "LAMBAYEQUE",
-      "deptoLabel": "Lambayeque",
-      "regionId": "lambayeque",
-      "provincia": "Lambayeque",
-      "distrito": "Olmos",
-      "sector": "",
-      "tipo": "URGENTE ATENCIÓN",
-      "marcoLegal": "ACUERDO DE CONCEJO N° 060-2026-MDO/CM",
-      "descripcion": "ABASTECIMIENTO Y DISTRIBUCION DE AGUA POTABLE A DIFERENTES CASERIOS DEL DISTRITO DE OLMOS, PROVINCIA DE LAMBAYEQUE, REGION LAMBAYEQUE.",
-      "fechaInicio": "16/10/2026",
-      "fechaFin": "14/12/2026",
-      "maquinaria": [
-        "CAMION CISTERNA DE AGUA ( EAA-171)"
       ]
     },
     {
@@ -858,6 +858,22 @@
     },
     {
       "n": 43,
+      "idIntervencion": "10778",
+      "departamento": "LIMA",
+      "deptoLabel": "Lima",
+      "regionId": "lima",
+      "provincia": "Lima",
+      "distrito": "Lurigancho",
+      "sector": "Distrito : Lurigancho",
+      "tipo": "PREVENCIÓN",
+      "marcoLegal": "ADENDA N° 03 AL CONVENIO N° 081-2023/VMVU/PNC",
+      "descripcion": "“LIMPIEZA, DESCOLMATACIÓN Y CONFORMACIÓN DE DIQUE EN LOS AFLUENTES DE LA QUEBRADA VIZCACHERA, AFLUENTE 8, SECTOR RIVERA TRAMO II, DISTRITO DE LURIGANCHO, PROVINCIA DE LIMA, DEPARTAMENTO DE LIMA”",
+      "fechaInicio": "15/12/2026",
+      "fechaFin": "21/12/2026",
+      "maquinaria": []
+    },
+    {
+      "n": 44,
       "idIntervencion": "10756",
       "departamento": "LIMA",
       "deptoLabel": "Lima",
@@ -876,7 +892,7 @@
       ]
     },
     {
-      "n": 44,
+      "n": 45,
       "idIntervencion": "10687",
       "departamento": "LORETO",
       "deptoLabel": "Loreto",
@@ -894,7 +910,7 @@
       ]
     },
     {
-      "n": 45,
+      "n": 46,
       "idIntervencion": "10688",
       "departamento": "LORETO",
       "deptoLabel": "Loreto",
@@ -914,7 +930,7 @@
       ]
     },
     {
-      "n": 46,
+      "n": 47,
       "idIntervencion": "10762",
       "departamento": "PASCO",
       "deptoLabel": "Pasco",
@@ -933,7 +949,7 @@
       ]
     },
     {
-      "n": 47,
+      "n": 48,
       "idIntervencion": "10550",
       "departamento": "PIURA",
       "deptoLabel": "Piura",
@@ -953,7 +969,7 @@
       ]
     },
     {
-      "n": 48,
+      "n": 49,
       "idIntervencion": "10760",
       "departamento": "PIURA",
       "deptoLabel": "Piura",
@@ -974,7 +990,7 @@
       ]
     },
     {
-      "n": 49,
+      "n": 50,
       "idIntervencion": "10192",
       "departamento": "PUNO",
       "deptoLabel": "Puno",
@@ -990,7 +1006,7 @@
       "maquinaria": []
     },
     {
-      "n": 50,
+      "n": 51,
       "idIntervencion": "10708",
       "departamento": "PUNO",
       "deptoLabel": "Puno",
@@ -1006,7 +1022,7 @@
       "maquinaria": []
     },
     {
-      "n": 51,
+      "n": 52,
       "idIntervencion": "10717",
       "departamento": "TACNA",
       "deptoLabel": "Tacna",
@@ -1024,7 +1040,7 @@
       ]
     },
     {
-      "n": 52,
+      "n": 53,
       "idIntervencion": "10718",
       "departamento": "TACNA",
       "deptoLabel": "Tacna",
@@ -1042,7 +1058,7 @@
       ]
     },
     {
-      "n": 53,
+      "n": 54,
       "idIntervencion": "10776",
       "departamento": "TUMBES",
       "deptoLabel": "Tumbes",
@@ -1062,7 +1078,7 @@
       ]
     },
     {
-      "n": 54,
+      "n": 55,
       "idIntervencion": "10734",
       "departamento": "TUMBES",
       "deptoLabel": "Tumbes",
@@ -1081,7 +1097,7 @@
       ]
     },
     {
-      "n": 55,
+      "n": 56,
       "idIntervencion": "10733",
       "departamento": "TUMBES",
       "deptoLabel": "Tumbes",
