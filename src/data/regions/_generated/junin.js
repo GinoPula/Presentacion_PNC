@@ -19,16 +19,15 @@ export default {
     { provincia: 'Huancayo', distrito: 'Quichuay', tipo: 'Prevención', descripcion: ' LIMPIEZA, DESCOLMATACION Y ENCAUZAMIENTO CON MATERIAL PROPIO DEL RIO ACHAMAYO DE LA PROG. 0+000 A LA PROG. 0+636.92 KM, EN LA ZONA URBANA DEL DISTRITO DE QUICHUAY, PROVINCIA DE HUANCAYO, DEPARTAMENTO DE JUNIN ', inicio: '04/12/2026', fin: '18/12/2026', volAcum: 300.0, kmAcum: 0.04, poblacion: 1848, poblacionSinDuplicar: 1848 },
     { provincia: 'Tarma', distrito: 'Tarma', tipo: 'Prevención', descripcion: ' LIMPIEZA, DESCOLMATACION Y ENCAUZAMIENTO DEL RIO TARMA COMPRENDIDO DEL  KILOMETRO 0+000 AL KILOMETRO 0+523.77 (523.77 ML), EN LA ZONA URBANA DEL DISTRITO DE TARMA, PROVINCIA TARMA, REGION JUNIN ', inicio: '05/12/2026', fin: '19/12/2026', volAcum: 0.0, kmAcum: 0.0, poblacion: 6000, poblacionSinDuplicar: 6000 },
     { provincia: 'Chanchamayo', distrito: 'Chanchamayo', tipo: 'Prevención', descripcion: 'LIMPIEZA, DESCOLMATACION ENCAUZAMIENTO Y CONFORMACION DE DIQUES CON MATERIAL PROPIO, DEL RIO TORO DESDE LA PROGRESIVA 0+000 AL 0+681.98 EN LA ZONA URBANA DE LA MERCED, DISTRITO Y PROVINCIA DE\nCHANCHAMAYO, REGION JUNIN    ', inicio: '11/12/2026', fin: '25/12/2026', volAcum: 0.0, kmAcum: 0.0, poblacion: 3500, poblacionSinDuplicar: 3500 },
+    { provincia: 'Huancayo', distrito: 'Chilca', tipo: 'Prevención', descripcion: 'LIMPIEZA Y DESCOLMATACION DE DRENES VECINALES DE LA  PROG. 0+000 A LA PROG. 1+164.90 KM EN LA ZONA URBANA DEL DISTRITO DE CHILCA, PROVINCIA DE HUANCAYO, REGION JUNIN” ', inicio: '15/12/2026', fin: '29/12/2026', volAcum: 0.0, kmAcum: 0.0, poblacion: 5000, poblacionSinDuplicar: 5000 },
   ],
 
   programadasCols: ['provincia', 'distrito'],
   programadas: [
-    { provincia: 'Huancayo', distrito: 'Chilca', cantidad: 1, metaVol: 1560.14, metaKm: 1.17, poblacion: 5000 },
   ],
-  programadasTotal: { cantidad: 1, metaVol: 1560.14, metaKm: 1.17, poblacion: 5000 },
+  programadasTotal: { cantidad: 0, metaVol: 0, metaKm: 0, poblacion: 0 },
 
   programadasDetalle: [
-    { provincia: 'Huancayo', distrito: 'Chilca', sector: 'Zona Urbana', ficha: '082-2026-LD-P-JUN', descripcion: 'LIMPIEZA Y DESCOLMATACION DE DRENES VECINALES DE LA  PROG. 0+000 A LA PROG. 1+164.90 KM EN LA ZONA URBANA DEL DISTRITO DE CHILCA, PROVINCIA DE HUANCAYO, REGION JUNIN”', fechaInicio: '15/12/2026', fechaFin: '29/12/2026', metaVol: 1560.14, metaKm: 1.17, poblacion: 5000, poblacionSinDuplicar: 5000 },
   ],
 
   puntosCriticos: [
@@ -42,8 +41,7 @@ export default {
 
   flota: [
     { tipo: 'Camioneta', cantidad: 1, marca: 'Mitsubishi', codigos: ['EGO-049'], estado: 'operativo' },
-    { tipo: 'Cargador frontal', cantidad: 1, marca: 'Caterpillar', codigos: ['M5K00335'], estado: 'inoperativo' },
-    { tipo: 'Cargador frontal', cantidad: 2, marca: 'Caterpillar', codigos: ['JLX00220', 'JLX00221'], estado: 'operativo' },
+    { tipo: 'Cargador frontal', cantidad: 3, marca: 'Caterpillar', codigos: ['M5K00335', 'JLX00220', 'JLX00221'], estado: 'operativo' },
     { tipo: 'Cargador frontal', cantidad: 2, marca: 'John Deere', codigos: ['D001609', 'D001612'], estado: 'operativo' },
     { tipo: 'Excavadora hidráulica', cantidad: 2, marca: 'Komatsu', codigos: ['A10887', 'A10857'], estado: 'inoperativo' },
     { tipo: 'Excavadora hidráulica', cantidad: 2, marca: 'Komatsu', codigos: ['A10876', '85515'], estado: 'operativo' },
