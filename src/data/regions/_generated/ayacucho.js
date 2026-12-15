@@ -21,10 +21,12 @@ export default {
 
   programadasCols: ['provincia', 'distrito'],
   programadas: [
+    { provincia: 'Cangallo', distrito: 'Cangallo', cantidad: 1, metaVol: 8000.0, metaKm: 555.0, poblacion: 100 },
   ],
-  programadasTotal: { cantidad: 0, metaVol: 0, metaKm: 0, poblacion: 0 },
+  programadasTotal: { cantidad: 1, metaVol: 8000.0, metaKm: 555.0, poblacion: 100 },
 
   programadasDetalle: [
+    { provincia: 'Cangallo', distrito: 'Cangallo', sector: '', ficha: '01-2027-LD-PI-AYAC  ', descripcion: ' LIMPIEZA ', fechaInicio: '01/10/2027', fechaFin: '10/10/2027', metaVol: 8000.0, metaKm: 555.0, poblacion: 100, poblacionSinDuplicar: 100 },
   ],
 
   puntosCriticos: [
