@@ -3,10 +3,10 @@
 export default {
   ejecutadasPorTipo: [
     { tipo: 'Emergencia', cantidad: 11, m3: 116023.75, km: 10.7, poblacion: 19139, provincias: ['Chiclayo', 'Lambayeque'] },
-    { tipo: 'Prevención', cantidad: 26, m3: 153226.35, km: 57.48, poblacion: 64810, provincias: ['Chiclayo', 'Ferreñafe', 'Lambayeque'] },
+    { tipo: 'Prevención', cantidad: 27, m3: 161426.35, km: 59.08, poblacion: 73760, provincias: ['Chiclayo', 'Ferreñafe', 'Lambayeque'] },
     { tipo: 'Urgente atención', cantidad: 7, m3: 6332.0, km: null, poblacion: 14931, provincias: ['Chiclayo', 'Lambayeque'] },
   ],
-  ejecutadasTotal: { cantidad: 44, m3: 275582.1, m3AguaPotable: 6332.0, km: 68.18, poblacion: 98880 },
+  ejecutadasTotal: { cantidad: 45, m3: 283782.1, m3AguaPotable: 6332.0, km: 69.78, poblacion: 107830 },
 
   anioAnterior: '2025',
   ejecutadasPorTipoAnioAnterior: [
@@ -20,7 +20,6 @@ export default {
     { provincia: 'Lambayeque', distrito: 'Olmos', tipo: 'Urgente atención', descripcion: 'ABASTECIMIENTO Y DISTRIBUCION DE AGUA POTABLE A DIFERENTES CASERIOS DEL DISTRITO DE OLMOS, PROVINCIA DE LAMBAYEQUE, REGION LAMBAYEQUE.     ', inicio: '16/10/2026', fin: '14/12/2026', volAcum: 393.0, kmAcum: 0.0, poblacion: 3350, poblacionSinDuplicar: 3350 },
     { provincia: 'Chiclayo', distrito: 'Lagunas', tipo: 'Urgente atención', descripcion: ' ABASTECIMIENTO DE AGUA POTABLE A DIFERENTES SECTORES DEL DISTRITO DE LAGUNAS, PROVINCIA DE CHICLAYO, REGION LAMBAYEQUE   ', inicio: '12/11/2026', fin: '29/12/2026', volAcum: 840.0, kmAcum: 0.0, poblacion: 1100, poblacionSinDuplicar: 1100 },
     { provincia: 'Chiclayo', distrito: 'La Victoria', tipo: 'Prevención', descripcion: '  LIMPIEZA Y DESCOLMATACION DE 3.22 KM DEL CANAL TOCNOPE, ENTRE LOS SECTORES CHACUPE Y URB SANTA ROSA, EN EL DISTRITO DE LA VICTORIA, PROVINCIA DE CHICLAYO, REGION LAMBAYEQUE -00           ', inicio: '21/11/2026', fin: '15/12/2026', volAcum: 2570.0, kmAcum: 3.1, poblacion: 7500, poblacionSinDuplicar: 7500 },
-    { provincia: 'Chiclayo', distrito: 'Chiclayo', tipo: 'Prevención', descripcion: ' “LIMPIEZA Y DESCOLMATACIÓN DE 1.60 KM DEL CANAL “COIS” ENTRE LOS SECTORES PP. JJ. SANTO TORIBIO DE MOGROVEJO, URB. MIRAFLORES, ALOJAMIENTO DERRAMA MAGISTERIAL, URB. CIUDAD DE CHOFER Y PRADERAS DEL SOL, EN EL DISTRITO Y PROVINCIA DE CHICLAYO, REGIÓN LAMBAYEQUE”    ', inicio: '03/12/2026', fin: '14/12/2026', volAcum: 8200.0, kmAcum: 1.6, poblacion: 13250, poblacionSinDuplicar: 13250 },
     { provincia: 'Lambayeque', distrito: 'Olmos', tipo: 'Emergencia', descripcion: '“LIMPIEZA Y DESCOLMATACIÓN DE 0.50 KM DE LA QUEBRADA “GRANDE” EN EL CASERIO “NICHIPO” DEL DISTRITO DE OLMOS, PROVINCIA DE LAMBAYEQUE, REGIÓN LAMBAYEQUE”                  ', inicio: '04/12/2026', fin: '19/12/2026', volAcum: 5100.0, kmAcum: 0.33, poblacion: 800, poblacionSinDuplicar: 800 },
     { provincia: 'Lambayeque', distrito: 'Olmos', tipo: 'Emergencia', descripcion: '“LIMPIEZA Y DESCOLMATACIÓN DE 0.75 KM DE LA QUEBRADA “PALO BLANCO” EN EL CASERIO “NICHIPO” DEL DISTRITO DE OLMOS, PROVINCIA DE LAMBAYEQUE, REGIÓN LAMBAYEQUE”             ', inicio: '14/12/2026', fin: '25/12/2026', volAcum: 0.0, kmAcum: 0.0, poblacion: 2000, poblacionSinDuplicar: 2000 },
   ],

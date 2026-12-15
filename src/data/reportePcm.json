@@ -2,7 +2,7 @@
   "meta": {
     "fuente": "Consulta en vivo a MAIN (producción), periodo 2026",
     "fechaCorte": "15/12/2026",
-    "horaCorte": "08:28",
+    "horaCorte": "08:59",
     "filtros": {
       "tipo": "Emergencia y Prevención",
       "estado": "En ejecución",
@@ -85,20 +85,6 @@
       "depto": "LAMBAYEQUE",
       "deptoLabel": "Lambayeque",
       "provincia": "Chiclayo",
-      "distrito": "Chiclayo",
-      "ficha": "030-2026-LD-P-LAM",
-      "tipo": "PREVENCIÓN",
-      "estado": "EN EJECUCIÓN",
-      "descripcion": "“LIMPIEZA Y DESCOLMATACIÓN DE 1.60 KM DEL CANAL “COIS” ENTRE LOS SECTORES PP. JJ. SANTO TORIBIO DE MOGROVEJO, URB. MIRAFLORES, ALOJAMIENTO DERRAMA MAGISTERIAL, URB. CIUDAD DE CHOFER Y PRADERAS DEL SOL, EN EL DISTRITO Y PROVINCIA DE CHICLAYO, REGIÓN LAMBAYEQUE”",
-      "kmAcum": 1.6,
-      "volAcum": 8200.0,
-      "pob": 13250,
-      "n": 6
-    },
-    {
-      "depto": "LAMBAYEQUE",
-      "deptoLabel": "Lambayeque",
-      "provincia": "Chiclayo",
       "distrito": "La Victoria",
       "ficha": "033-2026-LD-P-LAM",
       "tipo": "PREVENCIÓN",
@@ -107,7 +93,7 @@
       "kmAcum": 3.1,
       "volAcum": 2570.0,
       "pob": 7500,
-      "n": 7
+      "n": 6
     },
     {
       "depto": "LAMBAYEQUE",
@@ -121,7 +107,7 @@
       "kmAcum": 0.0,
       "volAcum": 0.0,
       "pob": 2000,
-      "n": 8
+      "n": 7
     },
     {
       "depto": "LAMBAYEQUE",
@@ -135,7 +121,7 @@
       "kmAcum": 0.33,
       "volAcum": 5100.0,
       "pob": 800,
-      "n": 9
+      "n": 8
     },
     {
       "depto": "LA LIBERTAD",
@@ -149,7 +135,7 @@
       "kmAcum": 0.0,
       "volAcum": 0.0,
       "pob": 5000,
-      "n": 10
+      "n": 9
     },
     {
       "depto": "LA LIBERTAD",
@@ -163,7 +149,7 @@
       "kmAcum": 0.04,
       "volAcum": 170.0,
       "pob": 120,
-      "n": 11
+      "n": 10
     },
     {
       "depto": "LA LIBERTAD",
@@ -177,7 +163,7 @@
       "kmAcum": 0.038,
       "volAcum": 1640.0,
       "pob": 45024,
-      "n": 12
+      "n": 11
     },
     {
       "depto": "ANCASH",
@@ -191,7 +177,7 @@
       "kmAcum": 0.218,
       "volAcum": 1290.0,
       "pob": 2080,
-      "n": 13
+      "n": 12
     },
     {
       "depto": "AREQUIPA",
@@ -205,7 +191,7 @@
       "kmAcum": 0.04,
       "volAcum": 1590.0,
       "pob": 380,
-      "n": 14
+      "n": 13
     },
     {
       "depto": "AREQUIPA",
@@ -219,7 +205,7 @@
       "kmAcum": 0.21,
       "volAcum": 2280.0,
       "pob": 900,
-      "n": 15
+      "n": 14
     },
     {
       "depto": "AREQUIPA",
@@ -233,7 +219,7 @@
       "kmAcum": 0.4,
       "volAcum": 275.15,
       "pob": 680,
-      "n": 16
+      "n": 15
     },
     {
       "depto": "AREQUIPA",
@@ -247,7 +233,7 @@
       "kmAcum": 0.475,
       "volAcum": 12060.0,
       "pob": 500,
-      "n": 17
+      "n": 16
     },
     {
       "depto": "LIMA",
@@ -261,7 +247,7 @@
       "kmAcum": 0.087,
       "volAcum": 4306.2,
       "pob": 380,
-      "n": 18
+      "n": 17
     },
     {
       "depto": "LIMA",
@@ -275,7 +261,7 @@
       "kmAcum": 0.059,
       "volAcum": 796.5,
       "pob": 940,
-      "n": 19
+      "n": 18
     },
     {
       "depto": "LIMA",
@@ -289,7 +275,7 @@
       "kmAcum": 0.024,
       "volAcum": 480.0,
       "pob": 720,
-      "n": 20
+      "n": 19
     },
     {
       "depto": "LIMA",
@@ -303,7 +289,7 @@
       "kmAcum": 0.087,
       "volAcum": 3132.0,
       "pob": 400,
-      "n": 21
+      "n": 20
     },
     {
       "depto": "LIMA",
@@ -317,7 +303,7 @@
       "kmAcum": 0.118,
       "volAcum": 8088.0,
       "pob": 500,
-      "n": 22
+      "n": 21
     }
   ]
 }
