@@ -1,8 +1,8 @@
 {
   "meta": {
     "fuente": "Consulta en vivo a bd_geovivienda (pnc.tb_em_intervencion), periodo 2026",
-    "fechaCorte": "14/12/2026",
-    "horaCorte": "23:50",
+    "fechaCorte": "15/12/2026",
+    "horaCorte": "00:21",
     "generadoDesc": "PROGRAMADA con fecha_inicio vencida, o EN EJECUCIÓN con fecha_fin vencida, sin margen de días."
   },
   "items": [
@@ -23,7 +23,7 @@
       "marcoLegal": "ACUERDO DE CONCEJO N° 025-2026-MDC/A",
       "fechaInicio": "13/11/2026",
       "fechaFin": "19/11/2026",
-      "diasAtraso": 25
+      "diasAtraso": 26
     },
     {
       "n": 2,
@@ -42,7 +42,7 @@
       "marcoLegal": "CONVENIO Nº037-2025-ADENDA 01",
       "fechaInicio": "17/11/2026",
       "fechaFin": "25/11/2026",
-      "diasAtraso": 19
+      "diasAtraso": 20
     },
     {
       "n": 3,
@@ -61,7 +61,7 @@
       "marcoLegal": "CONVENIO Nº027-2026",
       "fechaInicio": "27/11/2026",
       "fechaFin": "11/12/2026",
-      "diasAtraso": 17
+      "diasAtraso": 18
     },
     {
       "n": 4,
@@ -80,7 +80,7 @@
       "marcoLegal": "D.S. N° 149-2026-PCM",
       "fechaInicio": "01/12/2026",
       "fechaFin": "10/12/2026",
-      "diasAtraso": 13
+      "diasAtraso": 14
     },
     {
       "n": 5,
@@ -99,7 +99,7 @@
       "marcoLegal": "CONVENIO Nº015-2024-ADENDA 02",
       "fechaInicio": "01/12/2026",
       "fechaFin": "25/12/2026",
-      "diasAtraso": 13
+      "diasAtraso": 14
     },
     {
       "n": 6,
@@ -118,29 +118,10 @@
       "marcoLegal": "D.S. N° 149-2026-PCM",
       "fechaInicio": "02/12/2026",
       "fechaFin": "06/12/2026",
-      "diasAtraso": 12
+      "diasAtraso": 13
     },
     {
       "n": 7,
-      "idIntervencion": "7634",
-      "tipoAlerta": "PROGRAMADA_ATRASADA",
-      "estado": "PROGRAMADA DICIEMBRE",
-      "tipo": "PREVENCIÓN",
-      "departamento": "PUNO",
-      "deptoLabel": "Puno",
-      "regionId": "puno",
-      "provincia": "San Roman",
-      "distrito": "San Miguel",
-      "sector": "Paucarcolla",
-      "ficha": "FTI N°019-2026-LDP-PUN",
-      "descripcion": "LIMPIEZA Y DESCOLMATACION DEL RIO COATA DEL DISTRITO DE SAN MIGUEL - PROVINCIA DE SAN ROMAN - DEPARTAMENTO DE PUNO",
-      "marcoLegal": "CONVENIO Nº021-2026",
-      "fechaInicio": "03/12/2026",
-      "fechaFin": "12/12/2026",
-      "diasAtraso": 11
-    },
-    {
-      "n": 8,
       "idIntervencion": "10702",
       "tipoAlerta": "EN_EJECUCION_ATRASADA",
       "estado": "EN EJECUCIÓN",
@@ -156,7 +137,26 @@
       "marcoLegal": "ACUERDO DE CONCEJO N°039-2026-MDCH",
       "fechaInicio": "11/11/2026",
       "fechaFin": "03/12/2026",
-      "diasAtraso": 11
+      "diasAtraso": 12
+    },
+    {
+      "n": 8,
+      "idIntervencion": "7634",
+      "tipoAlerta": "PROGRAMADA_ATRASADA",
+      "estado": "PROGRAMADA DICIEMBRE",
+      "tipo": "PREVENCIÓN",
+      "departamento": "PUNO",
+      "deptoLabel": "Puno",
+      "regionId": "puno",
+      "provincia": "San Roman",
+      "distrito": "San Miguel",
+      "sector": "Paucarcolla",
+      "ficha": "FTI N°019-2026-LDP-PUN",
+      "descripcion": "LIMPIEZA Y DESCOLMATACION DEL RIO COATA DEL DISTRITO DE SAN MIGUEL - PROVINCIA DE SAN ROMAN - DEPARTAMENTO DE PUNO",
+      "marcoLegal": "CONVENIO Nº021-2026",
+      "fechaInicio": "03/12/2026",
+      "fechaFin": "12/12/2026",
+      "diasAtraso": 12
     },
     {
       "n": 9,
@@ -175,7 +175,7 @@
       "marcoLegal": "ADENDA N° 03 - CONVENIO N° 012-2022-VIVIENDA/VMVU/PNC",
       "fechaInicio": "07/12/2026",
       "fechaFin": "10/12/2026",
-      "diasAtraso": 7
+      "diasAtraso": 8
     },
     {
       "n": 10,
@@ -194,7 +194,7 @@
       "marcoLegal": "ACUERDO DE CONCEJO N°078-2026-CM/MPU",
       "fechaInicio": "03/11/2026",
       "fechaFin": "07/12/2026",
-      "diasAtraso": 7
+      "diasAtraso": 8
     },
     {
       "n": 11,
@@ -213,26 +213,26 @@
       "marcoLegal": "DECRETO SUPREMO N°149-2026-PCM",
       "fechaInicio": "08/12/2026",
       "fechaFin": "30/12/2026",
-      "diasAtraso": 6
+      "diasAtraso": 7
     },
     {
       "n": 12,
-      "idIntervencion": "10774",
+      "idIntervencion": "10699",
       "tipoAlerta": "PROGRAMADA_ATRASADA",
       "estado": "PROGRAMADA DICIEMBRE",
       "tipo": "PREVENCIÓN",
-      "departamento": "LA LIBERTAD",
-      "deptoLabel": "La Libertad",
-      "regionId": "la-libertad",
-      "provincia": "Ascope",
-      "distrito": "Chicama",
-      "sector": "Toma Mala Muerte",
-      "ficha": "086-2026-LD-P-LIB",
-      "descripcion": "REFORZAMIENTO DE DIQUE CON MATERIAL DE PRESTAMO, MARGEN IZQUIERDO DEL EL RIO CHICAMA, SECTOR TOMA MALA MUERTE, DISTRITO DE CHICAMA, PROVINCIA DE ASCOPE, DEPARTAMENTO DE LA LIBERTAD",
-      "marcoLegal": "CONVENIO Nº083-2023-ADENDA 03",
+      "departamento": "HUANUCO",
+      "deptoLabel": "Huanuco",
+      "regionId": "huanuco",
+      "provincia": "Huanuco",
+      "distrito": "Huanuco",
+      "sector": "Rio Higuieras",
+      "ficha": "053-2026-LD-P-HCO",
+      "descripcion": "LIMPIEZA, DESCOLMATACIóN Y ELIMINACION DE MATERIAL DESCOLMATADO, DEL RíO HIGUERAS, DE LA PROG. 0+000 A LA PROG. 1+140, DEL SECTOR PUENTE TINGO, EN LA ZONA URBANA DE LA PROVINCIA DE HUáNUCO, REGION HUáNUCO",
+      "marcoLegal": "CONVENIO Nº 002-2021 - ADENDA 05",
       "fechaInicio": "09/12/2026",
       "fechaFin": "23/12/2026",
-      "diasAtraso": 5
+      "diasAtraso": 6
     },
     {
       "n": 13,
@@ -251,7 +251,7 @@
       "marcoLegal": "CONVENIO Nº012-2022-ADENDA 03 / PLIA",
       "fechaInicio": "09/12/2026",
       "fechaFin": "16/12/2026",
-      "diasAtraso": 5
+      "diasAtraso": 6
     },
     {
       "n": 14,
@@ -270,7 +270,7 @@
       "marcoLegal": "CONVENIO N° 093-2023 - ADENDA 02",
       "fechaInicio": "09/12/2026",
       "fechaFin": "23/12/2026",
-      "diasAtraso": 5
+      "diasAtraso": 6
     },
     {
       "n": 15,
@@ -289,7 +289,7 @@
       "marcoLegal": "CONVENIO N° 077 - 2025 VIVIENDA/VMVU/PNC-PLIA",
       "fechaInicio": "09/12/2026",
       "fechaFin": "16/12/2026",
-      "diasAtraso": 5
+      "diasAtraso": 6
     },
     {
       "n": 16,
@@ -308,7 +308,7 @@
       "marcoLegal": "CONVENIO Nº083-2023-ADENDA 02",
       "fechaInicio": "09/12/2026",
       "fechaFin": "23/12/2026",
-      "diasAtraso": 5
+      "diasAtraso": 6
     },
     {
       "n": 17,
@@ -327,29 +327,10 @@
       "marcoLegal": "DECRETO SUPREMO N°149-2026-PCM",
       "fechaInicio": "09/12/2026",
       "fechaFin": "13/01/2027",
-      "diasAtraso": 5
+      "diasAtraso": 6
     },
     {
       "n": 18,
-      "idIntervencion": "10699",
-      "tipoAlerta": "PROGRAMADA_ATRASADA",
-      "estado": "PROGRAMADA DICIEMBRE",
-      "tipo": "PREVENCIÓN",
-      "departamento": "HUANUCO",
-      "deptoLabel": "Huanuco",
-      "regionId": "huanuco",
-      "provincia": "Huanuco",
-      "distrito": "Huanuco",
-      "sector": "Rio Higuieras",
-      "ficha": "053-2026-LD-P-HCO",
-      "descripcion": "LIMPIEZA, DESCOLMATACIóN Y ELIMINACION DE MATERIAL DESCOLMATADO, DEL RíO HIGUERAS, DE LA PROG. 0+000 A LA PROG. 1+140, DEL SECTOR PUENTE TINGO, EN LA ZONA URBANA DE LA PROVINCIA DE HUáNUCO, REGION HUáNUCO",
-      "marcoLegal": "CONVENIO Nº 002-2021 - ADENDA 05",
-      "fechaInicio": "09/12/2026",
-      "fechaFin": "23/12/2026",
-      "diasAtraso": 5
-    },
-    {
-      "n": 19,
       "idIntervencion": "10703",
       "tipoAlerta": "PROGRAMADA_ATRASADA",
       "estado": "PROGRAMADA DICIEMBRE",
@@ -365,7 +346,26 @@
       "marcoLegal": "CONVENIO Nº002-2021-ADENDA 05",
       "fechaInicio": "09/12/2026",
       "fechaFin": "23/12/2026",
-      "diasAtraso": 5
+      "diasAtraso": 6
+    },
+    {
+      "n": 19,
+      "idIntervencion": "10774",
+      "tipoAlerta": "PROGRAMADA_ATRASADA",
+      "estado": "PROGRAMADA DICIEMBRE",
+      "tipo": "PREVENCIÓN",
+      "departamento": "LA LIBERTAD",
+      "deptoLabel": "La Libertad",
+      "regionId": "la-libertad",
+      "provincia": "Ascope",
+      "distrito": "Chicama",
+      "sector": "Toma Mala Muerte",
+      "ficha": "086-2026-LD-P-LIB",
+      "descripcion": "REFORZAMIENTO DE DIQUE CON MATERIAL DE PRESTAMO, MARGEN IZQUIERDO DEL EL RIO CHICAMA, SECTOR TOMA MALA MUERTE, DISTRITO DE CHICAMA, PROVINCIA DE ASCOPE, DEPARTAMENTO DE LA LIBERTAD",
+      "marcoLegal": "CONVENIO Nº083-2023-ADENDA 03",
+      "fechaInicio": "09/12/2026",
+      "fechaFin": "23/12/2026",
+      "diasAtraso": 6
     },
     {
       "n": 20,
@@ -384,7 +384,7 @@
       "marcoLegal": "CONVENIO Nº003-2022-ADENDA 04",
       "fechaInicio": "10/12/2026",
       "fechaFin": "16/12/2026",
-      "diasAtraso": 4
+      "diasAtraso": 5
     },
     {
       "n": 21,
@@ -403,7 +403,7 @@
       "marcoLegal": "DECRETO SUPREMO N°124-2026-PCM",
       "fechaInicio": "11/11/2026",
       "fechaFin": "12/12/2026",
-      "diasAtraso": 2
+      "diasAtraso": 3
     },
     {
       "n": 22,
@@ -422,7 +422,273 @@
       "marcoLegal": "ADENDA N°02 AL CONVENIO N° 12-2024-VIVIENDAVMVU/PNC",
       "fechaInicio": "12/12/2026",
       "fechaFin": "05/01/2027",
-      "diasAtraso": 2
+      "diasAtraso": 3
+    },
+    {
+      "n": 23,
+      "idIntervencion": "10778",
+      "tipoAlerta": "PROGRAMADA_ATRASADA",
+      "estado": "PROGRAMADA DICIEMBRE",
+      "tipo": "PREVENCIÓN",
+      "departamento": "LIMA",
+      "deptoLabel": "Lima",
+      "regionId": "lima",
+      "provincia": "Lima",
+      "distrito": "Lurigancho",
+      "sector": "Distrito : Lurigancho",
+      "ficha": "170-2026-LDP-LIM",
+      "descripcion": "“LIMPIEZA, DESCOLMATACIÓN Y CONFORMACIÓN DE DIQUE EN LOS AFLUENTES DE LA QUEBRADA VIZCACHERA, AFLUENTE 8, SECTOR RIVERA TRAMO II, DISTRITO DE LURIGANCHO, PROVINCIA DE LIMA, DEPARTAMENTO DE LIMA”",
+      "marcoLegal": "ADENDA N° 03 AL CONVENIO N° 081-2023/VMVU/PNC",
+      "fechaInicio": "14/12/2026",
+      "fechaFin": "20/12/2026",
+      "diasAtraso": 1
+    },
+    {
+      "n": 24,
+      "idIntervencion": "10780",
+      "tipoAlerta": "PROGRAMADA_ATRASADA",
+      "estado": "PROGRAMADA DICIEMBRE",
+      "tipo": "URGENTE ATENCIÓN",
+      "departamento": "CAJAMARCA",
+      "deptoLabel": "Cajamarca",
+      "regionId": "cajamarca",
+      "provincia": "San Ignacio",
+      "distrito": "Chirinos",
+      "sector": "Caserio Cunia Y Sector Tembla.",
+      "ficha": "N°087-2026-RLEU-AMZ",
+      "descripcion": "“REMOCION, LIMPIEZA DE ESCOMBROS Y RECUPERACION DE LA TRANSITABILIDAD DE LA VIA DE ACCESO QUE UNE EL CASERIO CUNIA – SECTOR TEMBLA, DEL DISTRITO DE CHIRINOS, PROVINCIA DE SAN IGNACIO, REGIÓN CAJAMARCA”",
+      "marcoLegal": "ACUERDO DE CONCEJO N°039-2026-MDCH",
+      "fechaInicio": "14/12/2026",
+      "fechaFin": "22/12/2026",
+      "diasAtraso": 1
+    },
+    {
+      "n": 25,
+      "idIntervencion": "9144",
+      "tipoAlerta": "EN_EJECUCION_ATRASADA",
+      "estado": "EN EJECUCIÓN",
+      "tipo": "PREVENCIÓN",
+      "departamento": "LAMBAYEQUE",
+      "deptoLabel": "Lambayeque",
+      "regionId": "lambayeque",
+      "provincia": "Chiclayo",
+      "distrito": "Chiclayo",
+      "sector": "Sectores Pp. Jj. Santo Toribio De Mogrovejo, Urb. Miraflores, Alojamiento Derrama Magisterial, Urb. Ciudad De Chofer Y Praderas Del Sol",
+      "ficha": "030-2026 -LD-P-LAM",
+      "descripcion": "“LIMPIEZA Y DESCOLMATACIÓN DE 1.60 KM DEL CANAL “COIS” ENTRE LOS SECTORES PP. JJ. SANTO TORIBIO DE MOGROVEJO, URB. MIRAFLORES, ALOJAMIENTO DERRAMA MAGISTERIAL, URB. CIUDAD DE CHOFER Y PRADERAS DEL SOL, EN EL DISTRITO Y PROVINCIA DE CHICLAYO, REGIÓN LAMBAYEQUE”",
+      "marcoLegal": "CONVENIO Nº036-2022-ADENDA 03",
+      "fechaInicio": "03/12/2026",
+      "fechaFin": "14/12/2026",
+      "diasAtraso": 1
+    },
+    {
+      "n": 26,
+      "idIntervencion": "10579",
+      "tipoAlerta": "PROGRAMADA_ATRASADA",
+      "estado": "PROGRAMADA DICIEMBRE",
+      "tipo": "EMERGENCIA",
+      "departamento": "PIURA",
+      "deptoLabel": "Piura",
+      "regionId": "piura",
+      "provincia": "Huancabamba",
+      "distrito": "Canchaque",
+      "sector": "Coyona",
+      "ficha": "FTI N° 157-2026-LD-E-PIU",
+      "descripcion": "LIMPIEZA, DESCOLMATACIÓN Y CONFORMACION DE DIQUE CON MATERIAL PROPIO A AMBOS DEL CAUCES DE LA QUEBRADA SINGUCATE, DEL SECTOR COYONA, DISTRITO DE CANCHAQUE, PROVINCIA HUANCABAMBA, DEPARTAMENTO PIURA DS180-R",
+      "marcoLegal": "DECRETO SUPREMO N°149-2026-PCM",
+      "fechaInicio": "14/12/2026",
+      "fechaFin": "12/01/2027",
+      "diasAtraso": 1
+    },
+    {
+      "n": 27,
+      "idIntervencion": "10618",
+      "tipoAlerta": "EN_EJECUCION_ATRASADA",
+      "estado": "EN EJECUCIÓN",
+      "tipo": "URGENTE ATENCIÓN",
+      "departamento": "LAMBAYEQUE",
+      "deptoLabel": "Lambayeque",
+      "regionId": "lambayeque",
+      "provincia": "Lambayeque",
+      "distrito": "Olmos",
+      "sector": "",
+      "ficha": "066-2026–AA –U-LAM",
+      "descripcion": "ABASTECIMIENTO Y DISTRIBUCION DE AGUA POTABLE A DIFERENTES CASERIOS DEL DISTRITO DE OLMOS, PROVINCIA DE LAMBAYEQUE, REGION LAMBAYEQUE.",
+      "marcoLegal": "ACUERDO DE CONCEJO N° 060-2026-MDO/CM",
+      "fechaInicio": "16/10/2026",
+      "fechaFin": "14/12/2026",
+      "diasAtraso": 1
+    },
+    {
+      "n": 28,
+      "idIntervencion": "9679",
+      "tipoAlerta": "PROGRAMADA_ATRASADA",
+      "estado": "PROGRAMADA DICIEMBRE",
+      "tipo": "PREVENCIÓN",
+      "departamento": "PIURA",
+      "deptoLabel": "Piura",
+      "regionId": "piura",
+      "provincia": "Piura",
+      "distrito": "Cura Mori",
+      "sector": "Cucungara Tramo Ii",
+      "ficha": "FTI Nº 039-2026-LD-PI-PIU",
+      "descripcion": "LIMPIEZA, DESCOLMATACION DEL DREN 34.5 TRAMO II EN EL SECTOR CUCUNGARÁ – DISTRITO DE CURA MORI- PROVINCIA PIURA – REGION PIURA-00",
+      "marcoLegal": "CONVENIO Nº030-2025 - PLIA",
+      "fechaInicio": "14/12/2026",
+      "fechaFin": "27/12/2026",
+      "diasAtraso": 1
+    },
+    {
+      "n": 29,
+      "idIntervencion": "10691",
+      "tipoAlerta": "EN_EJECUCION_ATRASADA",
+      "estado": "EN EJECUCIÓN",
+      "tipo": "EMERGENCIA",
+      "departamento": "TUMBES",
+      "deptoLabel": "Tumbes",
+      "regionId": "tumbes",
+      "provincia": "Zarumilla",
+      "distrito": "Aguas Verdes",
+      "sector": "",
+      "ficha": "080-2026-LD-E-TUM",
+      "descripcion": "ENCAUZAMIENTO Y REFORZAMIENTO DE DIQUES DE LA QUEBRADA PIEDRITAS, EN EL SECTOR AGUAS ABAJO MARGEN DERECHA DEL DISTRITO DE AGUAS VERDES, PROVINCIA DE ZARUMILLA, DEPARTAMENTO DE TUMBES",
+      "marcoLegal": "D.S. N° 149-2026-PCM",
+      "fechaInicio": "30/11/2026",
+      "fechaFin": "14/12/2026",
+      "diasAtraso": 1
+    },
+    {
+      "n": 30,
+      "idIntervencion": "9593",
+      "tipoAlerta": "PROGRAMADA_ATRASADA",
+      "estado": "PROGRAMADA DICIEMBRE",
+      "tipo": "PREVENCIÓN",
+      "departamento": "PIURA",
+      "deptoLabel": "Piura",
+      "regionId": "piura",
+      "provincia": "Morropon",
+      "distrito": "San Juan De Bigote",
+      "sector": "Centro Poblado San Juan De Bigote",
+      "ficha": "FTI N°059-2026-LD-PI-PIU",
+      "descripcion": "LIMPIEZA Y DESCOLMATACION DEL CAUCE EN LA QUEBRADA BAZAN, DISTRITO DE SAN JUAN DE BIGOTE, PROVINCIA DE MORROPÓN, DEPARTAMENTO PIURA -00",
+      "marcoLegal": "CONVENIO N° 061 - 2025 VIVIENDA/VMVU/PNC",
+      "fechaInicio": "14/12/2026",
+      "fechaFin": "28/12/2026",
+      "diasAtraso": 1
+    },
+    {
+      "n": 31,
+      "idIntervencion": "10709",
+      "tipoAlerta": "EN_EJECUCION_ATRASADA",
+      "estado": "EN EJECUCIÓN",
+      "tipo": "EMERGENCIA",
+      "departamento": "TUMBES",
+      "deptoLabel": "Tumbes",
+      "regionId": "tumbes",
+      "provincia": "Zarumilla",
+      "distrito": "Aguas Verdes",
+      "sector": "El Canario - San Martin",
+      "ficha": "082-2026-LETV-E-TUM",
+      "descripcion": "ATENCIÓN DE LA TRANSITABILIDAD DE LAS VÍAS EN LOS SECTORES EL CANARIO - SAN MARTIN DEL DISTRITO DE AGUAS VERDES, PROVINCIA DE ZARUMILLA, DEPARTAMENTO DE TUMBES",
+      "marcoLegal": "D.S. N° 149-2026-PCM",
+      "fechaInicio": "30/11/2026",
+      "fechaFin": "14/12/2026",
+      "diasAtraso": 1
+    },
+    {
+      "n": 32,
+      "idIntervencion": "10700",
+      "tipoAlerta": "PROGRAMADA_ATRASADA",
+      "estado": "PROGRAMADA DICIEMBRE",
+      "tipo": "PREVENCIÓN",
+      "departamento": "HUANUCO",
+      "deptoLabel": "Huanuco",
+      "regionId": "huanuco",
+      "provincia": "Puerto Inca",
+      "distrito": "Codo Del Pozuzo",
+      "sector": "Rio Huitoyacu",
+      "ficha": "054-2026-LD-P-HCO",
+      "descripcion": "LIMPIEZA, DESCOLMATACIÓN Y ENCAUZAMIENTO EN EL RIO HUITO, TRAMO II - ENTRE EL KM 00+000 Y EL KM 00+650, SECTOR HUITOYACU, DISTRITO DE CODO DEL POZUZO, PROVINCIA DE PUERTO INCA, DEPARTAMENTO DE HUANUCO",
+      "marcoLegal": "CONVENIO Nº 093-2023 - ADENDA 02",
+      "fechaInicio": "14/12/2026",
+      "fechaFin": "28/12/2026",
+      "diasAtraso": 1
+    },
+    {
+      "n": 33,
+      "idIntervencion": "10756",
+      "tipoAlerta": "EN_EJECUCION_ATRASADA",
+      "estado": "EN EJECUCIÓN",
+      "tipo": "URGENTE ATENCIÓN",
+      "departamento": "LIMA",
+      "deptoLabel": "Lima",
+      "regionId": "lima",
+      "provincia": "Lima",
+      "distrito": "San Bartolo",
+      "sector": "Ribera Sur",
+      "ficha": "167-2026-MTV-U-LIM",
+      "descripcion": "MEJORAMIENTO DE LA TRANSITABILIDAD EN EL MALECON RIBERA SUR DISTRITO DE SAN BARTOLO, PROVINCIA LIMA, DEPARTAMENTO LIMA",
+      "marcoLegal": "ACUERDO DE CONCEJO 088-2026-MDSB",
+      "fechaInicio": "04/12/2026",
+      "fechaFin": "14/12/2026",
+      "diasAtraso": 1
+    },
+    {
+      "n": 34,
+      "idIntervencion": "10578",
+      "tipoAlerta": "PROGRAMADA_ATRASADA",
+      "estado": "PROGRAMADA DICIEMBRE",
+      "tipo": "EMERGENCIA",
+      "departamento": "PIURA",
+      "deptoLabel": "Piura",
+      "regionId": "piura",
+      "provincia": "Huancabamba",
+      "distrito": "Canchaque",
+      "sector": "Potreros",
+      "ficha": "FTI N° 156-2026-LD-E-PIU",
+      "descripcion": "LIMPIEZA, DESCOLMATACIÓN Y CONFORMACION DE DIQUE CON MATERIAL PROPIO DEL CAUCE DE LA QUEBRADA LOS POTREROS, SECTOR POTREROS, DISTRITO CANCHAQUE, PROVINCIA HUANCABAMBA, DEPARTAMENTO PIURA DS180-R",
+      "marcoLegal": "DECRETO SUPREMO N°149-2026-PCM",
+      "fechaInicio": "14/12/2026",
+      "fechaFin": "15/01/2027",
+      "diasAtraso": 1
+    },
+    {
+      "n": 35,
+      "idIntervencion": "10604",
+      "tipoAlerta": "PROGRAMADA_ATRASADA",
+      "estado": "PROGRAMADA DICIEMBRE",
+      "tipo": "EMERGENCIA",
+      "departamento": "PIURA",
+      "deptoLabel": "Piura",
+      "regionId": "piura",
+      "provincia": "Huancabamba",
+      "distrito": "Canchaque",
+      "sector": "Shuturumbe",
+      "ficha": "FTI N° 158-2026-LD-E-PIU.",
+      "descripcion": "LIMPIEZA, DESCOLMATACIÓN Y CONFORMACION DE DIQUE CON MATERIAL PROPIO A AMBOS MARGENES DEL CAUCE DE LA QUEBRADA SHUTURUMBE, DEL SECTOR SHUTURUMBE, DISTRITO DE CANCHAQUE, PROVINCIA HUANCABAMBA, DEPARTAMENTO PIURA DS180-R",
+      "marcoLegal": "D.S N°149-2026-PCM",
+      "fechaInicio": "14/12/2026",
+      "fechaFin": "12/01/2027",
+      "diasAtraso": 1
+    },
+    {
+      "n": 36,
+      "idIntervencion": "10775",
+      "tipoAlerta": "EN_EJECUCION_ATRASADA",
+      "estado": "EN EJECUCIÓN",
+      "tipo": "PREVENCIÓN",
+      "departamento": "CAJAMARCA",
+      "deptoLabel": "Cajamarca",
+      "regionId": "cajamarca",
+      "provincia": "Cajamarca",
+      "distrito": "Cajamarca",
+      "sector": "Ba. Villa Huacariz",
+      "ficha": "FTI N° 064-2026-LD-PI-CAJ",
+      "descripcion": "“LIMPIEZA Y DESCOLMATACIÓN DEL CANAL DE DRENAJE, DESDE LA PROG. KM 00+000 HASTA LA PROG. KM 00+210, EN EL SECTOR VILLA HUACARIZ (COSTADO DEL CENTRO PENITENCIARIO DE CAJAMARCA), DISTRITO DE CAJAMARCA, PROVINCIA DE CAJAMARCA, DEPARTAMENTO DE CAJAMARCA”.",
+      "marcoLegal": "CONVENIO N° 210-2019-VIVIENDA (ADENDA N° 7)",
+      "fechaInicio": "10/12/2026",
+      "fechaFin": "14/12/2026",
+      "diasAtraso": 1
     }
   ]
 }
