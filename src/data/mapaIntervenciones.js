@@ -7583,6 +7583,25 @@ const mapaIntervenciones = {
     "volumen": 1008,
     "km": 0.56,
     "enlace": null
+  },
+  {
+    "id": 10782,
+    "lat": -13.837426,
+    "lng": -75.5745,
+    "estado": "En ejecución",
+    "tipo": "Emergencia",
+    "provincia": "Ica",
+    "distrito": "San Jose De Los Molinos",
+    "sector": "Quebrada Rancheria Sector Tramo Ii",
+    "descripcion": "LIMPIEZA, DESCOLMATACIÓN Y CONFORMACION DE BORDOS CON MATERIAL PROPIO EN EL CAUCE DE LA QUEBRADA RANCHERÍA ZONA ALTA, SECTOR TRAMO II, DISTRITO SAN JOSE DE LOS MOLINOS, PROVINCIA DE ICA, DEPARTAMENTO DE ICA. ",
+    "ficha": "FT I N°051-2026-LDE- ICA",
+    "fechaInicio": "15/12/2026",
+    "fechaFin": "18/12/2026",
+    "poblacion": 18,
+    "poblacionSinDuplicar": 18,
+    "volumen": 1170,
+    "km": 0.03,
+    "enlace": null
   }
 ],
   "la-libertad": [

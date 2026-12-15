@@ -17,17 +17,16 @@ export default {
   ejecutadasTotalAnioAnterior: { cantidad: 40, m3: 240560.5, m3AguaPotable: 3585.0, km: 9.94, poblacion: 25247 },
 
   enEjecucion: [
+    { provincia: 'Ica', distrito: 'San Jose De Los Molinos', tipo: 'Emergencia', descripcion: 'LIMPIEZA, DESCOLMATACIÓN Y CONFORMACION DE BORDOS CON MATERIAL PROPIO EN EL CAUCE DE LA QUEBRADA RANCHERÍA ZONA ALTA, SECTOR TRAMO II, DISTRITO SAN JOSE DE LOS MOLINOS, PROVINCIA DE ICA, DEPARTAMENTO DE ICA. ', inicio: '15/12/2026', fin: '18/12/2026', volAcum: 0.0, kmAcum: 0.0, poblacion: 18, poblacionSinDuplicar: 18 },
   ],
 
   programadasCols: ['provincia', 'distrito'],
   programadas: [
-    { provincia: 'Ica', distrito: 'San Jose De Los Molinos', cantidad: 1, metaVol: 1170.0, metaKm: 0.03, poblacion: 18 },
     { provincia: 'Pisco', distrito: 'Pisco', cantidad: 1, metaVol: 936.0, metaKm: 0.31, poblacion: 560 },
   ],
-  programadasTotal: { cantidad: 2, metaVol: 2106.0, metaKm: 0.34, poblacion: 578 },
+  programadasTotal: { cantidad: 1, metaVol: 936.0, metaKm: 0.31, poblacion: 560 },
 
   programadasDetalle: [
-    { provincia: 'Ica', distrito: 'San Jose De Los Molinos', sector: 'Quebrada Rancheria Sector Tramo Ii', ficha: 'FT I N°051-2026-LDE- ICA', descripcion: 'LIMPIEZA, DESCOLMATACIÓN Y CONFORMACION DE BORDOS CON MATERIAL PROPIO EN EL CAUCE DE LA QUEBRADA RANCHERÍA ZONA ALTA, SECTOR TRAMO II, DISTRITO SAN JOSE DE LOS MOLINOS, PROVINCIA DE ICA, DEPARTAMENTO DE ICA.', fechaInicio: '15/12/2026', fechaFin: '18/12/2026', metaVol: 1170.0, metaKm: 0.03, poblacion: 18, poblacionSinDuplicar: 18 },
     { provincia: 'Pisco', distrito: 'Pisco', sector: 'Pachinga', ficha: 'FT I N°012-2026-LDP- ICA', descripcion: ' LIMPIEZA Y DESCOLMATACION DEL CAUCE DEL DREN PACHINGA, SECTOR PACHINGA TRAMO I, DISTRITO PISCO, PROVINCIA PISCO, DPTO ICA.-00            ', fechaInicio: '19/12/2026', fechaFin: '21/12/2026', metaVol: 936.0, metaKm: 0.31, poblacion: 560, poblacionSinDuplicar: 560 },
   ],
 

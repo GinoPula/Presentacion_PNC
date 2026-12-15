@@ -2,7 +2,7 @@
   "meta": {
     "fuente": "Consulta en vivo a MAIN (producción), periodo 2026",
     "fechaCorte": "15/12/2026",
-    "horaCorte": "17:37",
+    "horaCorte": "18:08",
     "filtros": {
       "tipo": "Emergencia y Prevención",
       "estado": "En ejecución",
@@ -138,6 +138,20 @@
       "n": 9
     },
     {
+      "depto": "ICA",
+      "deptoLabel": "Ica",
+      "provincia": "Ica",
+      "distrito": "San Jose De Los Molinos",
+      "ficha": "051-2026-LDE-ICA",
+      "tipo": "EMERGENCIA",
+      "estado": "EN EJECUCIÓN",
+      "descripcion": "LIMPIEZA, DESCOLMATACIÓN Y CONFORMACION DE BORDOS CON MATERIAL PROPIO EN EL CAUCE DE LA QUEBRADA RANCHERÍA ZONA ALTA, SECTOR TRAMO II, DISTRITO SAN JOSE DE LOS MOLINOS, PROVINCIA DE ICA, DEPARTAMENTO DE ICA.",
+      "kmAcum": 0.0,
+      "volAcum": 0.0,
+      "pob": 18,
+      "n": 10
+    },
+    {
       "depto": "ANCASH",
       "deptoLabel": "Áncash",
       "provincia": "Santa",
@@ -149,7 +163,7 @@
       "kmAcum": 0.218,
       "volAcum": 1290.0,
       "pob": 2080,
-      "n": 10
+      "n": 11
     },
     {
       "depto": "AREQUIPA",
@@ -163,7 +177,7 @@
       "kmAcum": 0.04,
       "volAcum": 1590.0,
       "pob": 380,
-      "n": 11
+      "n": 12
     },
     {
       "depto": "AREQUIPA",
@@ -177,7 +191,7 @@
       "kmAcum": 0.21,
       "volAcum": 2280.0,
       "pob": 900,
-      "n": 12
+      "n": 13
     },
     {
       "depto": "AREQUIPA",
@@ -191,7 +205,7 @@
       "kmAcum": 0.4,
       "volAcum": 275.15,
       "pob": 680,
-      "n": 13
+      "n": 14
     },
     {
       "depto": "AREQUIPA",
@@ -205,7 +219,7 @@
       "kmAcum": 0.475,
       "volAcum": 12060.0,
       "pob": 500,
-      "n": 14
+      "n": 15
     },
     {
       "depto": "LIMA",
@@ -219,7 +233,7 @@
       "kmAcum": 0.087,
       "volAcum": 4306.2,
       "pob": 380,
-      "n": 15
+      "n": 16
     },
     {
       "depto": "LIMA",
@@ -233,7 +247,7 @@
       "kmAcum": 0.059,
       "volAcum": 796.5,
       "pob": 940,
-      "n": 16
+      "n": 17
     },
     {
       "depto": "LIMA",
@@ -247,7 +261,7 @@
       "kmAcum": 0.024,
       "volAcum": 480.0,
       "pob": 720,
-      "n": 17
+      "n": 18
     },
     {
       "depto": "LIMA",
@@ -261,7 +275,7 @@
       "kmAcum": 0.087,
       "volAcum": 3132.0,
       "pob": 400,
-      "n": 18
+      "n": 19
     },
     {
       "depto": "LIMA",
@@ -275,7 +289,7 @@
       "kmAcum": 0.118,
       "volAcum": 8088.0,
       "pob": 500,
-      "n": 19
+      "n": 20
     },
     {
       "depto": "LIMA",
@@ -289,7 +303,7 @@
       "kmAcum": 0.0,
       "volAcum": 0.0,
       "pob": 0,
-      "n": 20
+      "n": 21
     }
   ]
 }
