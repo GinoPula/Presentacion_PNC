@@ -3,10 +3,10 @@
 export default {
   ejecutadasPorTipo: [
     { tipo: 'Emergencia', cantidad: 8, m3: 69541.25, km: 12.06, poblacion: 19280, provincias: ['Carlos Fermin Fitzcarrald', 'Huarmey', 'Santa'] },
-    { tipo: 'Prevención', cantidad: 64, m3: 251494.0, km: 26.85, poblacion: 66659, provincias: ['Bolognesi', 'Huaraz', 'Huarmey', 'Ocros', 'Recuay', 'Santa', 'Yungay'] },
+    { tipo: 'Prevención', cantidad: 65, m3: 252094.0, km: 26.88, poblacion: 67091, provincias: ['Bolognesi', 'Huaraz', 'Huarmey', 'Ocros', 'Recuay', 'Santa', 'Yungay'] },
     { tipo: 'Urgente atención', cantidad: 9, m3: 9448.0, km: 6.3, poblacion: 6071, provincias: ['Huaraz', 'Recuay'] },
   ],
-  ejecutadasTotal: { cantidad: 81, m3: 330483.25, m3AguaPotable: 570.0, km: 45.2, poblacion: 92010 },
+  ejecutadasTotal: { cantidad: 82, m3: 331083.25, m3AguaPotable: 570.0, km: 45.23, poblacion: 92442 },
 
   anioAnterior: '2025',
   ejecutadasPorTipoAnioAnterior: [
@@ -27,7 +27,7 @@ export default {
   programadasTotal: { cantidad: 1, metaVol: 4815.0, metaKm: 0.45, poblacion: 882 },
 
   programadasDetalle: [
-    { provincia: 'Recuay', distrito: 'Pararin', sector: 'Rinconada', ficha: '130-2026-LDP-ANC', descripcion: ' LIMPIEZA, DESCOLMATACION Y REFORZAMIENTO DE DIQUE DE LA QUEBRADA CORRALILLO - TRAMO I DEL CENTRO POBLADO DE RINCONADA, DISTRITO DE PARARIN, PROVINCIA DE RECUAY, DEPARTAMENTO DE ANCASH ', fechaInicio: '10/12/2026', fechaFin: '16/12/2026', metaVol: 4815.0, metaKm: 0.45, poblacion: 882, poblacionSinDuplicar: 882 },
+    { provincia: 'Recuay', distrito: 'Pararin', sector: 'Rinconada', ficha: '130-2026-LDP-ANC', descripcion: ' LIMPIEZA, DESCOLMATACION Y REFORZAMIENTO DE DIQUE DE LA QUEBRADA CORRALILLO - TRAMO I DEL CENTRO POBLADO DE RINCONADA, DISTRITO DE PARARIN, PROVINCIA DE RECUAY, DEPARTAMENTO DE ANCASH  ', fechaInicio: '16/12/2026', fechaFin: '22/12/2026', metaVol: 4815.0, metaKm: 0.45, poblacion: 882, poblacionSinDuplicar: 882 },
   ],
 
   puntosCriticos: [
