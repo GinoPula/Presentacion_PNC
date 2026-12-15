@@ -2,11 +2,11 @@
 // Este archivo se sobreescribe completo en cada corrida del pipeline de datos.
 export default {
   ejecutadasPorTipo: [
-    { tipo: 'Emergencia', cantidad: 7, m3: 51780.85, km: 8.75, poblacion: 18930, provincias: ['Carlos Fermin Fitzcarrald', 'Huarmey', 'Santa'] },
+    { tipo: 'Emergencia', cantidad: 8, m3: 69541.25, km: 12.06, poblacion: 19280, provincias: ['Carlos Fermin Fitzcarrald', 'Huarmey', 'Santa'] },
     { tipo: 'Prevención', cantidad: 64, m3: 251494.0, km: 26.85, poblacion: 66659, provincias: ['Bolognesi', 'Huaraz', 'Huarmey', 'Ocros', 'Recuay', 'Santa', 'Yungay'] },
     { tipo: 'Urgente atención', cantidad: 9, m3: 9448.0, km: 6.3, poblacion: 6071, provincias: ['Huaraz', 'Recuay'] },
   ],
-  ejecutadasTotal: { cantidad: 80, m3: 312722.85, m3AguaPotable: 570.0, km: 41.9, poblacion: 91660 },
+  ejecutadasTotal: { cantidad: 81, m3: 330483.25, m3AguaPotable: 570.0, km: 45.2, poblacion: 92010 },
 
   anioAnterior: '2025',
   ejecutadasPorTipoAnioAnterior: [
@@ -17,7 +17,6 @@ export default {
   ejecutadasTotalAnioAnterior: { cantidad: 70, m3: 200193.52, m3AguaPotable: 1135.73, km: 31.78, poblacion: 192641 },
 
   enEjecucion: [
-    { provincia: 'Santa', distrito: 'Chimbote', tipo: 'Emergencia', descripcion: ' LIMPIEZA Y DESCOLMATACION DE LA QUEBRADA CASCAJAL SECTOR TAMBO REAL, DISTRITO DE CHIMBOTE, PROVINCIA DE SANTA, DEPARTAMENTO ANCASH  DS180-P     ', inicio: '18/11/2026', fin: '15/12/2026', volAcum: 17760.4, kmAcum: 3.3, poblacion: 350, poblacionSinDuplicar: 350 },
     { provincia: 'Santa', distrito: 'Nuevo Chimbote', tipo: 'Prevención', descripcion: 'LIMPIEZA, DESCOLMATACIÓN Y REFORZAMIENTO DE DIQUE EN EL RÍO LACRAMARCA EN LA LOCALIDAD DE 3 DE OCTUBRE, DISTRITO DE NUEVO CHIMBOTE, PROVINCIA DE SANTA, DEPARTAMENTO DE ÁNCASH', inicio: '01/12/2026', fin: '03/01/2027', volAcum: 1290.0, kmAcum: 0.22, poblacion: 2080, poblacionSinDuplicar: 2080 },
   ],
 
@@ -33,7 +32,7 @@ export default {
 
   puntosCriticos: [
     { provincia: 'Carlos Fermin Fitzcarrald', distrito: 'San Luis', sector: 'Chacapata', fichaTecnica: '115-2026-LDE-ANC', descripcion: ' LIMPIEZA Y DESCOLMATACIÓN EN AMBAS MARGENES DEL RIO TAMBILLOS, SECTOR CHACAPATA, DISTRITO DE SAN LUIS, PROVINCIA DE CARLOS FERMIN FITZCARRALD, DEPARTAMENTO DE ANCASH   DS180-R     ', estado: 'Ejecutada', mes: '', metaKm: 0.83, metaVol: 6640.0, poblacion: 500 },
-    { provincia: 'Santa', distrito: 'Chimbote', sector: 'Tambo Real', fichaTecnica: '118-2026-LDE-ANC', descripcion: ' LIMPIEZA Y DESCOLMATACION DE LA QUEBRADA CASCAJAL SECTOR TAMBO REAL, DISTRITO DE CHIMBOTE, PROVINCIA DE SANTA, DEPARTAMENTO ANCASH  DS180-P     ', estado: 'En ejecución', mes: '', metaKm: 3.4, metaVol: 11475.0, poblacion: 350 },
+    { provincia: 'Santa', distrito: 'Chimbote', sector: 'Tambo Real', fichaTecnica: '118-2026-LDE-ANC', descripcion: ' LIMPIEZA Y DESCOLMATACION DE LA QUEBRADA CASCAJAL SECTOR TAMBO REAL, DISTRITO DE CHIMBOTE, PROVINCIA DE SANTA, DEPARTAMENTO ANCASH  DS180-P      ', estado: 'Ejecutada', mes: '', metaKm: 3.4, metaVol: 11475.0, poblacion: 350 },
     { provincia: 'Santa', distrito: 'Chimbote', sector: 'Cascajal', fichaTecnica: '117-2026-LDE-ANC', descripcion: ' LIMPIEZA Y DESCOLMATACION DE LA QUEBRADA CASCAJAL SECTOR CASCAJAL, DISTRITO DE CHIMBOTE, PROVINCIA DE SANTA, DEPARTAMENTO ANCASH  DS180-P     ', estado: 'Ejecutada', mes: '', metaKm: 3.1, metaVol: 10462.5, poblacion: 120 },
     { provincia: 'Santa', distrito: 'Chimbote', sector: 'Cascajal Bajo – La Cuadra', fichaTecnica: '116-2026-LDE-ANC', descripcion: ' LIMPIEZA Y DESCOLMATACION DE LA QUEBRADA CASCAJAL SECTOR CASCAJAL BAJO - LA CUADRA, DISTRITO DE CHIMBOTE, PROVINCIA DE SANTA, DEPARTAMENTO ANCASH DS180-P    ', estado: 'Ejecutada', mes: '', metaKm: 3.8, metaVol: 12825.0, poblacion: 250 },
   ],

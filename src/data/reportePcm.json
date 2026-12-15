@@ -2,7 +2,7 @@
   "meta": {
     "fuente": "Consulta en vivo a MAIN (producción), periodo 2026",
     "fechaCorte": "15/12/2026",
-    "horaCorte": "07:58",
+    "horaCorte": "08:28",
     "filtros": {
       "tipo": "Emergencia y Prevención",
       "estado": "En ejecución",
@@ -183,20 +183,6 @@
       "depto": "ANCASH",
       "deptoLabel": "Áncash",
       "provincia": "Santa",
-      "distrito": "Chimbote",
-      "ficha": "118-2026-LDE-ANC",
-      "tipo": "EMERGENCIA",
-      "estado": "EN EJECUCIÓN",
-      "descripcion": "LIMPIEZA Y DESCOLMATACION DE LA QUEBRADA CASCAJAL SECTOR TAMBO REAL, DISTRITO DE CHIMBOTE, PROVINCIA DE SANTA, DEPARTAMENTO ANCASH DS180-P",
-      "kmAcum": 3.304,
-      "volAcum": 17760.4,
-      "pob": 350,
-      "n": 13
-    },
-    {
-      "depto": "ANCASH",
-      "deptoLabel": "Áncash",
-      "provincia": "Santa",
       "distrito": "Nuevo Chimbote",
       "ficha": "110-2026-LDP-ANC-ANIN",
       "tipo": "PREVENCIÓN",
@@ -205,7 +191,7 @@
       "kmAcum": 0.218,
       "volAcum": 1290.0,
       "pob": 2080,
-      "n": 14
+      "n": 13
     },
     {
       "depto": "AREQUIPA",
@@ -219,7 +205,7 @@
       "kmAcum": 0.04,
       "volAcum": 1590.0,
       "pob": 380,
-      "n": 15
+      "n": 14
     },
     {
       "depto": "AREQUIPA",
@@ -233,7 +219,7 @@
       "kmAcum": 0.21,
       "volAcum": 2280.0,
       "pob": 900,
-      "n": 16
+      "n": 15
     },
     {
       "depto": "AREQUIPA",
@@ -247,7 +233,7 @@
       "kmAcum": 0.4,
       "volAcum": 275.15,
       "pob": 680,
-      "n": 17
+      "n": 16
     },
     {
       "depto": "AREQUIPA",
@@ -261,7 +247,7 @@
       "kmAcum": 0.475,
       "volAcum": 12060.0,
       "pob": 500,
-      "n": 18
+      "n": 17
     },
     {
       "depto": "LIMA",
@@ -275,7 +261,7 @@
       "kmAcum": 0.087,
       "volAcum": 4306.2,
       "pob": 380,
-      "n": 19
+      "n": 18
     },
     {
       "depto": "LIMA",
@@ -289,7 +275,7 @@
       "kmAcum": 0.059,
       "volAcum": 796.5,
       "pob": 940,
-      "n": 20
+      "n": 19
     },
     {
       "depto": "LIMA",
@@ -303,7 +289,7 @@
       "kmAcum": 0.024,
       "volAcum": 480.0,
       "pob": 720,
-      "n": 21
+      "n": 20
     },
     {
       "depto": "LIMA",
@@ -317,7 +303,7 @@
       "kmAcum": 0.087,
       "volAcum": 3132.0,
       "pob": 400,
-      "n": 22
+      "n": 21
     },
     {
       "depto": "LIMA",
@@ -331,7 +317,7 @@
       "kmAcum": 0.118,
       "volAcum": 8088.0,
       "pob": 500,
-      "n": 23
+      "n": 22
     }
   ]
 }
