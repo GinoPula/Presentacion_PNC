@@ -1265,25 +1265,6 @@ const mapaIntervenciones = {
     "enlace": null
   },
   {
-    "id": 10709,
-    "lat": -3.483739,
-    "lng": -80.269287,
-    "estado": "En ejecución",
-    "tipo": "Emergencia",
-    "provincia": "Zarumilla",
-    "distrito": "Aguas Verdes",
-    "sector": "El Canario - San Martin",
-    "descripcion": "ATENCIÓN DE LA TRANSITABILIDAD DE LAS VÍAS EN LOS SECTORES EL CANARIO - SAN MARTIN DEL DISTRITO DE AGUAS VERDES, PROVINCIA DE ZARUMILLA, DEPARTAMENTO DE TUMBES",
-    "ficha": "082-2026-LETV-E-TUM",
-    "fechaInicio": "30/11/2026",
-    "fechaFin": "14/12/2026",
-    "poblacion": 816,
-    "poblacionSinDuplicar": 816,
-    "volumen": 1200,
-    "km": 0.56,
-    "enlace": null
-  },
-  {
     "id": 10691,
     "lat": -3.482805,
     "lng": -80.255082,
@@ -1300,6 +1281,25 @@ const mapaIntervenciones = {
     "poblacionSinDuplicar": 204,
     "volumen": 4600,
     "km": 0.36,
+    "enlace": null
+  },
+  {
+    "id": 10709,
+    "lat": -3.483739,
+    "lng": -80.269287,
+    "estado": "Ejecutada",
+    "tipo": "Emergencia",
+    "provincia": "Zarumilla",
+    "distrito": "Aguas Verdes",
+    "sector": "El Canario - San Martin",
+    "descripcion": "ATENCIÓN DE LA TRANSITABILIDAD DE LAS VÍAS EN LOS SECTORES EL CANARIO - SAN MARTIN DEL DISTRITO DE AGUAS VERDES, PROVINCIA DE ZARUMILLA, DEPARTAMENTO DE TUMBES ",
+    "ficha": "082-2026-LETV-E-TUM",
+    "fechaInicio": "30/11/2026",
+    "fechaFin": "14/12/2026",
+    "poblacion": 816,
+    "poblacionSinDuplicar": 816,
+    "volumen": 3360,
+    "km": 1.6,
     "enlace": null
   },
   {
