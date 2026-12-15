@@ -13514,7 +13514,7 @@ const mapaIntervenciones = {
     "provincia": "Huamanga",
     "distrito": "Santiago De Pischa",
     "sector": "Anyana",
-    "descripcion": "ENCAUZAMIENTO Y REFORZAMIENTO DE DIQUE CON MATERIAL PROPIO EN EL MARGEN DERECHO DEL RIO CACHI TRAMO III - IV,ANEXO DE ANYANA, DISTRITO DE SANTIAGO DE PISCHA, PROVINCIA DE HUAMANGA, REGIÓN AYACUCHO          ",
+    "descripcion": "ENCAUZAMIENTO Y REFORZAMIENTO DE DIQUE CON MATERIAL PROPIO EN EL MARGEN DERECHO DEL RIO CACHI TRAMO III - IV,ANEXO DE ANYANA, DISTRITO DE SANTIAGO DE PISCHA, PROVINCIA DE HUAMANGA, REGIÓN AYACUCHO           ",
     "ficha": "43-2026- LD-PI-AYAC ",
     "fechaInicio": "28/10/2026",
     "fechaFin": "11/11/2026",
@@ -13522,7 +13522,7 @@ const mapaIntervenciones = {
     "poblacionSinDuplicar": 40,
     "volumen": 5250,
     "km": 0.315,
-    "enlace": null
+    "enlace": "https://drive.google.com/drive/folders/1D_Iw4oYmE5Nxsy6AvCoDZzeY0E_6HBMF"
   },
   {
     "id": 10527,
