@@ -27,12 +27,14 @@ export default {
 
   programadasCols: ['provincia', 'distrito'],
   programadas: [
+    { provincia: 'Cajamarca', distrito: 'Jesus', cantidad: 1, metaVol: 3600.0, metaKm: 1.2, poblacion: 700 },
     { provincia: 'San Ignacio', distrito: 'Chirinos', cantidad: 1, metaVol: 2767.0, metaKm: 1778.0, poblacion: 98 },
   ],
-  programadasTotal: { cantidad: 1, metaVol: 2767.0, metaKm: 1778.0, poblacion: 98 },
+  programadasTotal: { cantidad: 2, metaVol: 6367.0, metaKm: 1779.2, poblacion: 798 },
 
   programadasDetalle: [
     { provincia: 'San Ignacio', distrito: 'Chirinos', sector: 'Caserio Cunia Y Sector Tembla.', ficha: 'N°087-2026-RLEU-AMZ', descripcion: ' “REMOCION, LIMPIEZA DE ESCOMBROS Y RECUPERACION DE LA TRANSITABILIDAD DE LA VIA DE ACCESO QUE UNE EL CASERIO CUNIA – SECTOR TEMBLA, DEL DISTRITO DE CHIRINOS, PROVINCIA DE SAN IGNACIO, REGIÓN CAJAMARCA”', fechaInicio: '14/12/2026', fechaFin: '22/12/2026', metaVol: 2767.0, metaKm: 1778.0, poblacion: 98, poblacionSinDuplicar: 98 },
+    { provincia: 'Cajamarca', distrito: 'Jesus', sector: 'Yanamango', ficha: 'FTI N° 021-2026-LD-PI-CAJ', descripcion: '"LIMPIEZA, DESCOLMATACIÓN Y ENCAUZAMIENTO DE LA QUEBRADA LA COLPA EL GAVILÁN, DESDE LA PROG. KM 00+000 HASTA LA PROG. KM 01+200, EN EL CASERÍO LA COLPA, DISTRITO DE JESÚS, PROVINCIA DE CAJAMARCA, DEPARTAMENTO DE CAJAMARCA”.    ', fechaInicio: '17/12/2026', fechaFin: '24/12/2026', metaVol: 3600.0, metaKm: 1.2, poblacion: 700, poblacionSinDuplicar: 700 },
   ],
 
   puntosCriticos: [
