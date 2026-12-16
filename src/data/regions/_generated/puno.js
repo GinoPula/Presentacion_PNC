@@ -2,11 +2,11 @@
 // Este archivo se sobreescribe completo en cada corrida del pipeline de datos.
 export default {
   ejecutadasPorTipo: [
-    { tipo: 'Emergencia', cantidad: 13, m3: 118988.95, km: 16.45, poblacion: 18031, provincias: ['Azangaro', 'Carabaya', 'El Collao', 'Lampa', 'Melgar', 'Puno', 'Sandia'] },
-    { tipo: 'Prevención', cantidad: 20, m3: 179647.49, km: 43.29, poblacion: 9591, provincias: ['Azangaro', 'El Collao', 'Lampa', 'Melgar', 'Puno', 'Sandia', 'San Roman', 'Yunguyo'] },
-    { tipo: 'Urgente atención', cantidad: 12, m3: 55969.56, km: 188.35, poblacion: 23645, provincias: ['Azangaro', 'El Collao', 'Lampa', 'Melgar', 'San Roman'] },
+    { tipo: 'Emergencia', cantidad: 14, m3: 124428.95, km: 19.85, poblacion: 18071, provincias: ['Azangaro', 'Carabaya', 'El Collao', 'Lampa', 'Melgar', 'Puno', 'Sandia', 'San Roman'] },
+    { tipo: 'Prevención', cantidad: 21, m3: 186577.49, km: 44.69, poblacion: 9675, provincias: ['Azangaro', 'El Collao', 'Huancane', 'Lampa', 'Melgar', 'Puno', 'Sandia', 'San Roman', 'Yunguyo'] },
+    { tipo: 'Urgente atención', cantidad: 13, m3: 57683.16, km: 193.45, poblacion: 23645, provincias: ['Azangaro', 'El Collao', 'Lampa', 'Melgar', 'San Roman'] },
   ],
-  ejecutadasTotal: { cantidad: 45, m3: 354606.0, m3AguaPotable: 8612.02, km: 248.09, poblacion: 51267 },
+  ejecutadasTotal: { cantidad: 48, m3: 368689.6, m3AguaPotable: 10325.62, km: 257.99, poblacion: 51391 },
 
   anioAnterior: '2025',
   ejecutadasPorTipoAnioAnterior: [
@@ -17,8 +17,9 @@ export default {
   ejecutadasTotalAnioAnterior: { cantidad: 79, m3: 654264.81, m3AguaPotable: 16698.56, km: 186.63, poblacion: 37757 },
 
   enEjecucion: [
-    { provincia: 'San Roman', distrito: 'Cabanillas', tipo: 'Urgente atención', descripcion: ' MEJORAMIENTO DE TRANSITABILIDAD DE VÍA PARA DISTRIBUCIÓN DE AGUA POTABLE DEL SECTOR CHILLO, DISTRITO DE CABANILLAS, PROVINCIA DE SAN ROMÁN, DEPARTAMENTO DE PUNO', inicio: '13/11/2026', fin: '19/11/2026', volAcum: 0.0, kmAcum: 0.0, poblacion: null, poblacionSinDuplicar: null },
-    { provincia: 'Huancane', distrito: 'Rosaspata', tipo: 'Prevención', descripcion: 'LIMPIEZA Y DESCOLMATACIÓN DE CAUCE DEL RIACHUELO HUARIHUMAÑA, EN LA LOCALIDAD DE HUARIHUMAÑA DEL DISTRITO DE ROSASPATA DE LA PROVINCIA DE HUANCANÉ - PUNO\n      ', inicio: '17/11/2026', fin: '25/11/2026', volAcum: 0.0, kmAcum: 0.0, poblacion: 84, poblacionSinDuplicar: 84 },
+    { provincia: 'Melgar', distrito: 'Ayaviri', tipo: 'Emergencia', descripcion: 'LIMPIEZA Y DESCOLMATACIÓN EN EL CAUCE DEL RIO SAN LUIS EN EL SECTOR TACAÑAHUI DEL DISTRITO DE AYAVIRI, PROVINCIA DE MELGAR, REGIÓN PUNO    ', inicio: '10/08/2026', fin: '21/08/2026', volAcum: 0.0, kmAcum: 0.0, poblacion: 120, poblacionSinDuplicar: 120 },
+    { provincia: 'Puno', distrito: 'Tiquillaca', tipo: 'Prevención', descripcion: ' LIMPIEZA, DESCOLMATACION Y ENCAUZAMENTO DEL RIO CONDORIRI EN EL SECTOR MICARAPE, DISTRITO DE TIQUILLACA, PROVINCIA PUNO, REGION PUNO', inicio: '12/12/2026', fin: '22/12/2026', volAcum: 0.0, kmAcum: 0.0, poblacion: 360, poblacionSinDuplicar: 360 },
+    { provincia: 'Azangaro', distrito: 'Chupa', tipo: 'Emergencia', descripcion: ' LIMPIEZA Y DESCOLMATACIÓN DE LOS CANALES AFLUENTES A LA LAGUNA ARAPA EN LAS COMUNIDADES DE CAMINACOLLA Y CHOCCO DEL DISTRITO DE CHUPA, PROVINCIA DE AZÁNGARO – DEPARTAMENTO DE PUNO', inicio: '15/12/2026', fin: '22/12/2026', volAcum: 0.0, kmAcum: 0.0, poblacion: 500, poblacionSinDuplicar: 500 },
   ],
 
   programadasCols: ['provincia', 'distrito'],
@@ -26,13 +27,11 @@ export default {
     { provincia: 'Azangaro', distrito: 'Muñani', cantidad: 1, metaVol: 7282.8, metaKm: 3.47, poblacion: 245 },
     { provincia: 'Huancane', distrito: 'Rosaspata', cantidad: 1, metaVol: 3654.0, metaKm: 1.4, poblacion: 136 },
     { provincia: 'San Roman', distrito: 'Cabana', cantidad: 1, metaVol: 6235.0, metaKm: 2.9, poblacion: 350 },
-    { provincia: 'San Roman', distrito: 'Cabanillas', cantidad: 1, metaVol: 5709.6, metaKm: 2.38, poblacion: 40 },
     { provincia: 'San Roman', distrito: 'San Miguel', cantidad: 1, metaVol: 11664.0, metaKm: 2.43, poblacion: 150 },
   ],
-  programadasTotal: { cantidad: 5, metaVol: 34545.4, metaKm: 12.58, poblacion: 921 },
+  programadasTotal: { cantidad: 4, metaVol: 28835.8, metaKm: 10.2, poblacion: 881 },
 
   programadasDetalle: [
-    { provincia: 'San Roman', distrito: 'Cabanillas', sector: 'Huataquita - Chillo', ficha: 'FTI N°020-2026-LDE-PUN', descripcion: ' LIMPIEZA Y DESCOLMATACIÓN DEL RIO CHILLO EN LA COMUNIDAD DE HUATAQUITA - CHILLO, DISTRITO DE CABANILLAS, PROVINCIA DE SAN ROMÁN, DEPARTAMENTO DE PUNO        ', fechaInicio: '01/12/2026', fechaFin: '10/12/2026', metaVol: 5709.6, metaKm: 2.38, poblacion: 40, poblacionSinDuplicar: 40 },
     { provincia: 'Huancane', distrito: 'Rosaspata', sector: 'Cahuaya', ficha: 'FTI N° 040-2026-LDE-PUN', descripcion: 'LIMPIEZA Y DESCOLMATACIÓN DE CAUCE DEL RIACHUELO CAHUAYA, EN LA LOCALIDAD DE CAHUAYA DEL DISTRITO DE ROSASPATA DE LA PROVINCIA DE HUANCANÉ - PUNO\n    ', fechaInicio: '02/12/2026', fechaFin: '06/12/2026', metaVol: 3654.0, metaKm: 1.4, poblacion: 136, poblacionSinDuplicar: 136 },
     { provincia: 'San Roman', distrito: 'San Miguel', sector: 'Paucarcolla', ficha: 'FTI N°019-2026-LDP-PUN', descripcion: ' LIMPIEZA Y DESCOLMATACION DEL RIO COATA DEL DISTRITO DE SAN MIGUEL - PROVINCIA DE SAN ROMAN - DEPARTAMENTO DE PUNO               ', fechaInicio: '03/12/2026', fechaFin: '12/12/2026', metaVol: 11664.0, metaKm: 2.43, poblacion: 150, poblacionSinDuplicar: 150 },
     { provincia: 'San Roman', distrito: 'Cabana', sector: 'Fundicion', ficha: 'FTI N° 017-2026-LDP-PUN', descripcion: 'REFORZAMIENTO DE TALUD IZQUIERDO DEL CAUCE DEL RIO ILLPA, EN EL SECTOR FUNDICION, DISTRITO DE CABANA, PROVINCIA SAN ROMAN, REGION PUNO       ', fechaInicio: '15/12/2026', fechaFin: '21/12/2026', metaVol: 6235.0, metaKm: 2.9, poblacion: 350, poblacionSinDuplicar: 350 },

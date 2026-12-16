@@ -2,7 +2,7 @@
   "meta": {
     "fuente": "Consulta en vivo a MAIN (producción), periodo 2026",
     "fechaCorte": "16/12/2026",
-    "horaCorte": "16:58",
+    "horaCorte": "17:29",
     "filtros": {
       "tipo": "Emergencia y Prevención",
       "estado": "En ejecución",
@@ -84,6 +84,20 @@
     {
       "depto": "LA LIBERTAD",
       "deptoLabel": "La Libertad",
+      "provincia": "Ascope",
+      "distrito": "Chicama",
+      "ficha": "086-2026-LD-P-LIB",
+      "tipo": "PREVENCIÓN",
+      "estado": "EN EJECUCIÓN",
+      "descripcion": "REFORZAMIENTO DE DIQUE CON MATERIAL DE PRESTAMO, MARGEN IZQUIERDO DEL EL RIO CHICAMA, SECTOR TOMA MALA MUERTE, DISTRITO DE CHICAMA, PROVINCIA DE ASCOPE, DEPARTAMENTO DE LA LIBERTAD",
+      "kmAcum": 0.0,
+      "volAcum": 0.0,
+      "pob": 144,
+      "n": 6
+    },
+    {
+      "depto": "LA LIBERTAD",
+      "deptoLabel": "La Libertad",
       "provincia": "Pacasmayo",
       "distrito": "San Pedro De Lloc",
       "ficha": "085-2026-LD-P-LIB",
@@ -93,7 +107,7 @@
       "kmAcum": 0.0,
       "volAcum": 0.0,
       "pob": 5000,
-      "n": 6
+      "n": 7
     },
     {
       "depto": "LA LIBERTAD",
@@ -107,7 +121,7 @@
       "kmAcum": 0.04,
       "volAcum": 170.0,
       "pob": 120,
-      "n": 7
+      "n": 8
     },
     {
       "depto": "LA LIBERTAD",
@@ -121,7 +135,7 @@
       "kmAcum": 0.038,
       "volAcum": 1640.0,
       "pob": 45024,
-      "n": 8
+      "n": 9
     },
     {
       "depto": "ICA",
@@ -135,7 +149,7 @@
       "kmAcum": 0.0,
       "volAcum": 0.0,
       "pob": 18,
-      "n": 9
+      "n": 10
     },
     {
       "depto": "ANCASH",
@@ -149,7 +163,7 @@
       "kmAcum": 0.404,
       "volAcum": 2400.0,
       "pob": 2080,
-      "n": 10
+      "n": 11
     },
     {
       "depto": "AREQUIPA",
@@ -163,7 +177,7 @@
       "kmAcum": 0.06,
       "volAcum": 2330.0,
       "pob": 380,
-      "n": 11
+      "n": 12
     },
     {
       "depto": "AREQUIPA",
@@ -177,7 +191,7 @@
       "kmAcum": 0.27,
       "volAcum": 2940.0,
       "pob": 900,
-      "n": 12
+      "n": 13
     },
     {
       "depto": "AREQUIPA",
@@ -191,7 +205,7 @@
       "kmAcum": 0.0,
       "volAcum": 0.0,
       "pob": 0,
-      "n": 13
+      "n": 14
     },
     {
       "depto": "LIMA",
@@ -205,7 +219,7 @@
       "kmAcum": 0.087,
       "volAcum": 4306.2,
       "pob": 380,
-      "n": 14
+      "n": 15
     },
     {
       "depto": "LIMA",
@@ -219,7 +233,7 @@
       "kmAcum": 0.059,
       "volAcum": 796.5,
       "pob": 940,
-      "n": 15
+      "n": 16
     },
     {
       "depto": "LIMA",
@@ -233,7 +247,7 @@
       "kmAcum": 0.024,
       "volAcum": 480.0,
       "pob": 720,
-      "n": 16
+      "n": 17
     },
     {
       "depto": "LIMA",
@@ -247,7 +261,7 @@
       "kmAcum": 0.087,
       "volAcum": 3132.0,
       "pob": 400,
-      "n": 17
+      "n": 18
     },
     {
       "depto": "LIMA",
@@ -261,7 +275,7 @@
       "kmAcum": 0.118,
       "volAcum": 8088.0,
       "pob": 500,
-      "n": 18
+      "n": 19
     },
     {
       "depto": "LIMA",
@@ -275,7 +289,7 @@
       "kmAcum": 0.0,
       "volAcum": 0.0,
       "pob": 0,
-      "n": 19
+      "n": 20
     }
   ]
 }
