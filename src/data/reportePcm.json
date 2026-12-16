@@ -2,7 +2,7 @@
   "meta": {
     "fuente": "Consulta en vivo a MAIN (producción), periodo 2026",
     "fechaCorte": "16/12/2026",
-    "horaCorte": "11:24",
+    "horaCorte": "11:54",
     "filtros": {
       "tipo": "Emergencia y Prevención",
       "estado": "En ejecución",
@@ -76,8 +76,8 @@
       "tipo": "EMERGENCIA",
       "estado": "EN EJECUCIÓN",
       "descripcion": "“LIMPIEZA Y DESCOLMATACIÓN DE 0.75 KM DE LA QUEBRADA “PALO BLANCO” EN EL CASERIO “NICHIPO” DEL DISTRITO DE OLMOS, PROVINCIA DE LAMBAYEQUE, REGIÓN LAMBAYEQUE”",
-      "kmAcum": 0.0,
-      "volAcum": 0.0,
+      "kmAcum": 0.09,
+      "volAcum": 2100.0,
       "pob": 2000,
       "n": 5
     },
