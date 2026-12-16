@@ -2,7 +2,7 @@
   "meta": {
     "fuente": "Consulta en vivo a MAIN (producción), periodo 2026",
     "fechaCorte": "16/12/2026",
-    "horaCorte": "08:20",
+    "horaCorte": "08:51",
     "filtros": {
       "tipo": "Emergencia y Prevención",
       "estado": "En ejecución",
@@ -198,28 +198,14 @@
       "deptoLabel": "Arequipa",
       "provincia": "Arequipa",
       "distrito": "Yanahuara",
-      "ficha": "115-2026-LDE-ARE",
+      "ficha": "122-2026-LDE-ARE",
       "tipo": "EMERGENCIA",
       "estado": "EN EJECUCIÓN",
-      "descripcion": "LIMPIEZA Y DESCOLMATACIÓN DEL CAUCE DE LA QUEBRADA CHULLO, EN EL SECTOR URB. SAN RAFAEL - PUENTE CONCORDIA AGUAS ABAJO, DISTRITO DE YANAHUARA, PROVINCIA DE AREQUIPA, DEPARTAMENTO AREQUIPA DS180-P",
-      "kmAcum": 0.601,
-      "volAcum": 423.53,
-      "pob": 680,
+      "descripcion": "LIMPIEZA Y DESCOLMATACIÓN DEL CAUCE DE LA QUEBRADA CHULLO, EN EL SECTOR URB. MAGISTERIAL 3RA ETAPA, DISTRITO DE YANAHUARA, PROVINCIA DE AREQUIPA, DEPARTAMENTO AREQUIPA DS180-P",
+      "kmAcum": 0.0,
+      "volAcum": 0.0,
+      "pob": 0,
       "n": 14
-    },
-    {
-      "depto": "AREQUIPA",
-      "deptoLabel": "Arequipa",
-      "provincia": "Caraveli",
-      "distrito": "Caraveli",
-      "ficha": "78-2026-LDP-ARE",
-      "tipo": "PREVENCIÓN",
-      "estado": "EN EJECUCIÓN",
-      "descripcion": "“LIMPIEZA, DESCOLMATACIÓN Y REFORZAMIENTO DE DIQUE CON MATERIAL PROPIO DEL RÍO CARAVELÍ, SECTOR TIÑERIA, DISTRITO DE CARAVELÍ, PROVINCIA DE CARAVELÍ, DEPARTAMENTO AREQUIPA\".",
-      "kmAcum": 0.475,
-      "volAcum": 12060.0,
-      "pob": 500,
-      "n": 15
     },
     {
       "depto": "LIMA",
@@ -233,7 +219,7 @@
       "kmAcum": 0.087,
       "volAcum": 4306.2,
       "pob": 380,
-      "n": 16
+      "n": 15
     },
     {
       "depto": "LIMA",
@@ -247,7 +233,7 @@
       "kmAcum": 0.059,
       "volAcum": 796.5,
       "pob": 940,
-      "n": 17
+      "n": 16
     },
     {
       "depto": "LIMA",
@@ -261,7 +247,7 @@
       "kmAcum": 0.024,
       "volAcum": 480.0,
       "pob": 720,
-      "n": 18
+      "n": 17
     },
     {
       "depto": "LIMA",
@@ -275,7 +261,7 @@
       "kmAcum": 0.087,
       "volAcum": 3132.0,
       "pob": 400,
-      "n": 19
+      "n": 18
     },
     {
       "depto": "LIMA",
@@ -289,7 +275,7 @@
       "kmAcum": 0.118,
       "volAcum": 8088.0,
       "pob": 500,
-      "n": 20
+      "n": 19
     },
     {
       "depto": "LIMA",
@@ -303,7 +289,7 @@
       "kmAcum": 0.0,
       "volAcum": 0.0,
       "pob": 0,
-      "n": 21
+      "n": 20
     }
   ]
 }

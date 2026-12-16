@@ -2,11 +2,11 @@
 // Este archivo se sobreescribe completo en cada corrida del pipeline de datos.
 export default {
   ejecutadasPorTipo: [
-    { tipo: 'Emergencia', cantidad: 30, m3: 266230.96, km: 73.19, poblacion: 44270, provincias: ['Arequipa', 'Caraveli', 'La Union'] },
-    { tipo: 'Prevención', cantidad: 18, m3: 210178.82, km: 10.9, poblacion: 13700, provincias: ['Arequipa', 'Caraveli', 'La Union'] },
+    { tipo: 'Emergencia', cantidad: 31, m3: 266654.49, km: 73.8, poblacion: 44950, provincias: ['Arequipa', 'Caraveli', 'La Union'] },
+    { tipo: 'Prevención', cantidad: 19, m3: 222238.82, km: 11.38, poblacion: 14200, provincias: ['Arequipa', 'Caraveli', 'La Union'] },
     { tipo: 'Urgente atención', cantidad: 32, m3: 20690.0, km: 0.15, poblacion: 18708, provincias: ['Arequipa', 'Camana', 'Caraveli', 'Condesuyos'] },
   ],
-  ejecutadasTotal: { cantidad: 80, m3: 497099.78, m3AguaPotable: 20300.0, km: 84.24, poblacion: 76678 },
+  ejecutadasTotal: { cantidad: 82, m3: 509583.31, m3AguaPotable: 20300.0, km: 85.32, poblacion: 77858 },
 
   anioAnterior: '2025',
   ejecutadasPorTipoAnioAnterior: [
@@ -17,23 +17,20 @@ export default {
   ejecutadasTotalAnioAnterior: { cantidad: 53, m3: 363160.6, m3AguaPotable: 18540.0, km: 42.88, poblacion: 52610 },
 
   enEjecucion: [
-    { provincia: 'Caraveli', distrito: 'Caraveli', tipo: 'Prevención', descripcion: '“LIMPIEZA, DESCOLMATACIÓN Y REFORZAMIENTO DE DIQUE CON MATERIAL PROPIO DEL RÍO CARAVELÍ, SECTOR TIÑERIA, DISTRITO DE CARAVELÍ, PROVINCIA DE CARAVELÍ, DEPARTAMENTO AREQUIPA".          ', inicio: '21/09/2026', fin: '23/12/2026', volAcum: 12060.0, kmAcum: 0.47, poblacion: 500, poblacionSinDuplicar: 500 },
-    { provincia: 'Caraveli', distrito: 'Caraveli', tipo: 'Urgente atención', descripcion: ' “ABASTECIMIENTO DE AGUA PARA CONSUMO HUMANO PARA LA POBLACIÓN DEL A.H. ISIDORO BERROCAL, DEL DISTRITO DE CARAVELÍ, PROVINCIA DE CARAVELÍ, DEPARTAMENTO AREQUIPA ', inicio: '16/11/2026', fin: '15/12/2026', volAcum: 435.0, kmAcum: 0.0, poblacion: 640, poblacionSinDuplicar: 640 },
+    { provincia: 'Caraveli', distrito: 'Caraveli', tipo: 'Urgente atención', descripcion: ' “ABASTECIMIENTO DE AGUA PARA CONSUMO HUMANO PARA LA POBLACIÓN DEL A.H. ISIDORO BERROCAL, DEL DISTRITO DE CARAVELÍ, PROVINCIA DE CARAVELÍ, DEPARTAMENTO AREQUIPA  ', inicio: '16/11/2026', fin: '18/12/2026', volAcum: 435.0, kmAcum: 0.0, poblacion: 640, poblacionSinDuplicar: 640 },
     { provincia: 'Camana', distrito: 'Mariano Nicolas Valcarcel', tipo: 'Urgente atención', descripcion: '“ABASTECIMIENTO DE AGUA PARA CONSUMO HUMANO PARA LA POBLACIÓN DE LOS SECTORES DE ANCHALO HUACAN, SURITA, LA TRANCA PLATANAL, CERRO BARROSO, INFIERNILLO, LA I.E.I. CARLOS PORTOCARRERO DONGO, LA I.E. RICARDO PALMA, Y EL PUESTO DE SALUD DEL C.P. SECOCHA, DISTRITO DE MARIANO NICOLÁS VALCÁRCEL, PROVINCIA DE CAMANÁ, DEPARTAMENTO AREQUIPA”.    ', inicio: '20/11/2026', fin: '19/12/2026', volAcum: 525.0, kmAcum: 0.0, poblacion: 504, poblacionSinDuplicar: 504 },
     { provincia: 'Arequipa', distrito: 'Mariano Melgar', tipo: 'Prevención', descripcion: '“LIMPIEZA Y DESCOLMATACIÓN DE CAUCE DE QUEBRADA, EN EL SECTOR   ASOCIACIÓN MANUEL MANRIQUE Y P.J SR. DE HUANCA, DISTRITO DE MARIANO MELGAR, PROVINCIA DE AREQUIPA, DEPARTAMENTO DE AREQUIPA”.       ', inicio: '06/12/2026', fin: '30/12/2026', volAcum: 2940.0, kmAcum: 0.27, poblacion: 900, poblacionSinDuplicar: 900 },
     { provincia: 'Arequipa', distrito: 'Characato', tipo: 'Prevención', descripcion: '"LIMPIEZA, DESCOLMATACIÓN Y REFORZAMIENTO DE TALUDES CON MATERIAL PROPIO DE LA QUEBRADA LA HUAYLLA, EN LOS SECTORES DE YANAYACO Y BUENAVISTA, DISTRITO DE CHARACATO, PROVINCIA DE AREQUIPA, DEPARTAMENTO AREQUIPA".  \n\n      ', inicio: '09/12/2026', fin: '30/12/2026', volAcum: 2330.0, kmAcum: 0.06, poblacion: 380, poblacionSinDuplicar: 380 },
-    { provincia: 'Arequipa', distrito: 'Yanahuara', tipo: 'Emergencia', descripcion: ' LIMPIEZA Y DESCOLMATACIÓN DEL CAUCE DE LA QUEBRADA CHULLO, EN EL SECTOR URB. SAN RAFAEL - PUENTE CONCORDIA AGUAS ABAJO, DISTRITO DE YANAHUARA, PROVINCIA DE AREQUIPA, DEPARTAMENTO AREQUIPA  DS180-P  ', inicio: '11/12/2026', fin: '15/12/2026', volAcum: 423.53, kmAcum: 0.6, poblacion: 680, poblacionSinDuplicar: 680 },
     { provincia: 'Camana', distrito: 'Ocoña', tipo: 'Urgente atención', descripcion: '"ABASTECIMIENTO DE AGUA PARA CONSUMO HUMANO PARA LA POBLACIÓN DE LOS ANEXOS DE HUANTAY, PANARCANA, CHIGUAY, HUARANGAL, ALTO MOLLEBAMBA, HUALLA, CHULE, ALTO OCOÑA, CHIRA Y LA PLANCHADA, DEL DISTRITO DE OCOÑA, PROVINCIA DE CAMANÁ, DEPARTAMENTO AREQUIPA "  ', inicio: '11/12/2026', fin: '25/12/2026', volAcum: 135.0, kmAcum: 0.0, poblacion: 525, poblacionSinDuplicar: 525 },
+    { provincia: 'Arequipa', distrito: 'Yanahuara', tipo: 'Emergencia', descripcion: 'LIMPIEZA Y DESCOLMATACIÓN DEL CAUCE DE LA QUEBRADA CHULLO, EN EL SECTOR URB. MAGISTERIAL 3RA ETAPA, DISTRITO DE YANAHUARA, PROVINCIA DE AREQUIPA, DEPARTAMENTO AREQUIPA DS180-P    ', inicio: '16/12/2026', fin: '19/12/2026', volAcum: 0.0, kmAcum: 0.0, poblacion: null, poblacionSinDuplicar: null },
   ],
 
   programadasCols: ['provincia', 'distrito'],
   programadas: [
-    { provincia: 'Arequipa', distrito: 'Yanahuara', cantidad: 1, metaVol: 366.15, metaKm: 0.68, poblacion: 0 },
   ],
-  programadasTotal: { cantidad: 1, metaVol: 366.15, metaKm: 0.68, poblacion: 0 },
+  programadasTotal: { cantidad: 0, metaVol: 0, metaKm: 0, poblacion: 0 },
 
   programadasDetalle: [
-    { provincia: 'Arequipa', distrito: 'Yanahuara', sector: '', ficha: '122-2026-LDE-ARE', descripcion: 'LIMPIEZA Y DESCOLMATACIÓN DEL CAUCE DE LA QUEBRADA CHULLO, EN EL SECTOR URB. MAGISTERIAL 3RA ETAPA, DISTRITO DE YANAHUARA, PROVINCIA DE AREQUIPA, DEPARTAMENTO AREQUIPA DS180-P   ', fechaInicio: '16/12/2026', fechaFin: '19/12/2026', metaVol: 366.15, metaKm: 0.68, poblacion: null, poblacionSinDuplicar: null },
   ],
 
   puntosCriticos: [
@@ -54,8 +51,8 @@ export default {
     { provincia: 'Arequipa', distrito: 'Cayma', sector: 'Puente Valdivia Aguas Arriba', fichaTecnica: '153-2026-LD-E-ARE', descripcion: ' “LIMPIEZA Y DESCOLMATACIÓN DE CAUCE DE QUEBRADA SAN PEDRO, SECTOR PUENTE VALDIVIA AGUAS ARRIBA, DISTRITO DE CAYMA, PROVINCIA DE AREQUIPA, DEPARTAMENTO AREQUIPA”. DS180-R    ', estado: 'Ejecutada', mes: '', metaKm: 1.4, metaVol: 8664.8, poblacion: 830 },
     { provincia: 'Arequipa', distrito: 'Cerro Colorado', sector: '', fichaTecnica: '140-2026-LD-E-ARE', descripcion: ' “LIMPIEZA Y DESCOLMATACIÓN DEL CAUCE DE LA QUEBRADA GAMARRA, EN EL SECTOR FUNDO CABRERÍA 3RA ETAPA, DISTRITO DE CERRO COLORADO, PROVINCIA DE AREQUIPA, DEPARTAMENTO AREQUIPA".   DS180-R       ', estado: 'Ejecutada', mes: '', metaKm: 0.23, metaVol: 2828.51, poblacion: 270 },
     { provincia: 'Arequipa', distrito: 'Cerro Colorado', sector: 'Villa Cerrillos - Fundo Cabrerías', fichaTecnica: '164-2026-LD-E-ARE', descripcion: ' “LIMPIEZA Y DESCOLMATACIÓN DEL CAUCE EN EL AFLUENTE 2 DE LA QUEBRADA EL AZUFRAL, EN EL SECTOR VILLA CERRILLOS - FUNDO CABRERÍAS, DISTRITO DE CERRO COLORADO, PROVINCIA DE AREQUIPA, DEPARTAMENTO AREQUIPA".   DS180-R      ', estado: 'Ejecutada', mes: '', metaKm: 2.16, metaVol: 12724.43, poblacion: 520 },
-    { provincia: 'Arequipa', distrito: 'Yanahuara', sector: 'Urb. San Rafael - Puente Concordia Aguas Abajo,', fichaTecnica: '115-2026-LDE-ARE', descripcion: ' LIMPIEZA Y DESCOLMATACIÓN DEL CAUCE DE LA QUEBRADA CHULLO, EN EL SECTOR URB. SAN RAFAEL - PUENTE CONCORDIA AGUAS ABAJO, DISTRITO DE YANAHUARA, PROVINCIA DE AREQUIPA, DEPARTAMENTO AREQUIPA  DS180-P  ', estado: 'En ejecución', mes: '', metaKm: 0.6, metaVol: 423.53, poblacion: 680 },
-    { provincia: 'Arequipa', distrito: 'Yanahuara', sector: '', fichaTecnica: '122-2026-LDE-ARE', descripcion: 'LIMPIEZA Y DESCOLMATACIÓN DEL CAUCE DE LA QUEBRADA CHULLO, EN EL SECTOR URB. MAGISTERIAL 3RA ETAPA, DISTRITO DE YANAHUARA, PROVINCIA DE AREQUIPA, DEPARTAMENTO AREQUIPA DS180-P   ', estado: 'Programada', mes: 'Diciembre', metaKm: 0.68, metaVol: 366.15, poblacion: null },
+    { provincia: 'Arequipa', distrito: 'Yanahuara', sector: '', fichaTecnica: '122-2026-LDE-ARE', descripcion: 'LIMPIEZA Y DESCOLMATACIÓN DEL CAUCE DE LA QUEBRADA CHULLO, EN EL SECTOR URB. MAGISTERIAL 3RA ETAPA, DISTRITO DE YANAHUARA, PROVINCIA DE AREQUIPA, DEPARTAMENTO AREQUIPA DS180-P    ', estado: 'En ejecución', mes: '', metaKm: 0.68, metaVol: 366.15, poblacion: null },
+    { provincia: 'Arequipa', distrito: 'Yanahuara', sector: 'Urb. San Rafael - Puente Concordia Aguas Abajo,', fichaTecnica: '115-2026-LDE-ARE', descripcion: ' LIMPIEZA Y DESCOLMATACIÓN DEL CAUCE DE LA QUEBRADA CHULLO, EN EL SECTOR URB. SAN RAFAEL - PUENTE CONCORDIA AGUAS ABAJO, DISTRITO DE YANAHUARA, PROVINCIA DE AREQUIPA, DEPARTAMENTO AREQUIPA  DS180-P   ', estado: 'Ejecutada', mes: '', metaKm: 0.6, metaVol: 423.53, poblacion: 680 },
   ],
 
   conveniosCount: 7,
