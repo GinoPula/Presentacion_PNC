@@ -21,12 +21,14 @@ export default {
 
   programadasCols: ['provincia', 'distrito'],
   programadas: [
+    { provincia: 'Moyobamba', distrito: 'Soritor', cantidad: 1, metaVol: 0.0, metaKm: 0.0, poblacion: 0 },
     { provincia: 'Rioja', distrito: 'Pardo Miguel', cantidad: 1, metaVol: 1170.0, metaKm: 0.0, poblacion: 1125 },
   ],
-  programadasTotal: { cantidad: 1, metaVol: 1170.0, metaKm: 0.0, poblacion: 1125 },
+  programadasTotal: { cantidad: 2, metaVol: 1170.0, metaKm: 0.0, poblacion: 1125 },
 
   programadasDetalle: [
     { provincia: 'Rioja', distrito: 'Pardo Miguel', sector: 'Centro, Los Angeles Y Miraflores', ficha: '009-2026-AA-U-SAM', descripcion: 'ABASTECIMIENTO DE AGUA POTABLE PARA EL CONSUMO HUMANO EN EL SECTOR CENTRO, LOS ANGELES Y MIRAFLORES, DEL DISTRITO DE PARDO MIGUEL, PROVINCIA DE RIOJA, REGIÓN SAN MARTÍN    ', fechaInicio: '21/12/2026', fechaFin: '19/01/2027', metaVol: 1170.0, metaKm: 0.0, poblacion: 1125, poblacionSinDuplicar: 1125 },
+    { provincia: 'Moyobamba', distrito: 'Soritor', sector: 'Soritor', ficha: '003-2027-AA-U-SAM', descripcion: ' ABASTECIMIENTO DE AGUA POTABLE PARA EL CONSUMO HUMANO EN  LA ZONA URBANA DEL DISTRITO DE PARDO MIGUEL, PROVINCIA DE RIOJA, REGIÓN SAN MARTÍN', fechaInicio: '02/02/2027', fechaFin: '03/03/2027', metaVol: 0.0, metaKm: 0.0, poblacion: null, poblacionSinDuplicar: null },
   ],
 
   puntosCriticos: [

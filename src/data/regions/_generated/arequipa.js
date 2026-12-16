@@ -3,10 +3,10 @@
 export default {
   ejecutadasPorTipo: [
     { tipo: 'Emergencia', cantidad: 31, m3: 266654.49, km: 73.8, poblacion: 44950, provincias: ['Arequipa', 'Caraveli', 'La Union'] },
-    { tipo: 'Prevención', cantidad: 19, m3: 222238.82, km: 11.38, poblacion: 14200, provincias: ['Arequipa', 'Caraveli', 'La Union'] },
+    { tipo: 'Prevención', cantidad: 19, m3: 222348.82, km: 11.38, poblacion: 14200, provincias: ['Arequipa', 'Caraveli', 'La Union'] },
     { tipo: 'Urgente atención', cantidad: 32, m3: 20690.0, km: 0.15, poblacion: 18708, provincias: ['Arequipa', 'Camana', 'Caraveli', 'Condesuyos'] },
   ],
-  ejecutadasTotal: { cantidad: 82, m3: 509583.31, m3AguaPotable: 20300.0, km: 85.32, poblacion: 77858 },
+  ejecutadasTotal: { cantidad: 82, m3: 509693.31, m3AguaPotable: 20300.0, km: 85.33, poblacion: 77858 },
 
   anioAnterior: '2025',
   ejecutadasPorTipoAnioAnterior: [

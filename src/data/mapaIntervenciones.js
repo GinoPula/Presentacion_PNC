@@ -6951,8 +6951,8 @@ const mapaIntervenciones = {
     "fechaFin": "19/12/2026",
     "poblacion": 800,
     "poblacionSinDuplicar": 800,
-    "volumen": 5100,
-    "km": 0.33,
+    "volumen": 9100,
+    "km": 0.387,
     "enlace": null
   },
   {
@@ -11823,8 +11823,8 @@ const mapaIntervenciones = {
     "fechaFin": "11/12/2026",
     "poblacion": 500,
     "poblacionSinDuplicar": 500,
-    "volumen": 12060,
-    "km": 0.475,
+    "volumen": 12170,
+    "km": 0.48,
     "enlace": null
   },
   {
@@ -12159,10 +12159,10 @@ const mapaIntervenciones = {
     "provincia": "Camana",
     "distrito": "Camana",
     "sector": "",
-    "descripcion": " ABASTECIMIENTO DE AGUA PARA CONSUMO HUMANO PARA LA POBLACIÓN DE LOS ANEXOS DE HUANTAY, PANARCANA, CHIGUAY, HUARANGAL, ALTO MOLLEBAMBA, HUALLA, CHULE, ALTO OCOÑA, CHIRA Y LA PLANCHADA, DEL DISTRITO DE OCOÑA, PROVINCIA DE CAMANÁ, DEPARTAMENTO AREQUIPA ",
+    "descripcion": " ABASTECIMIENTO DE AGUA PARA CONSUMO HUMANO PARA LA POBLACIÓN DE LOS ANEXOS DE HUANTAY, PANARCANA, CHIGUAY, HUARANGAL, ALTO MOLLEBAMBA, HUALLA, CHULE, ALTO OCOÑA, CHIRA Y LA PLANCHADA, DEL DISTRITO DE OCOÑA, PROVINCIA DE CAMANÁ, DEPARTAMENTO AREQUIPA  ",
     "ficha": "91-2026-AA-U-ARE",
     "fechaInicio": "10/11/2026",
-    "fechaFin": "09/12/2026",
+    "fechaFin": "07/12/2026",
     "poblacion": 525,
     "poblacionSinDuplicar": 525,
     "volumen": 720,
