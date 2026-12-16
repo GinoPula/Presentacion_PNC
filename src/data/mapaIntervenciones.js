@@ -11589,7 +11589,7 @@ const mapaIntervenciones = {
     "provincia": "Camana",
     "distrito": "Mariano Nicolas Valcarcel",
     "sector": "Varios Anexos",
-    "descripcion": "“ABASTECIMIENTO DE AGUA PARA CONSUMO HUMANO PARA LA POBLACIÓN DE LOS SECTORES DE ANCHALO HUACAN, SURITA, LA TRANCA PLATANAL, CERRO BARROSO, INFIERNILLO, LA I.E.I. CARLOS PORTOCARRERO DONGO, LA I.E. RICARDO PALMA, Y EL PUESTO DE SALUD DEL C.P. SECOCHA, DISTRITO DE MARIANO NICOLÁS VALCÁRCEL, PROVINCIA DE CAMANÁ, DEPARTAMENTO AREQUIPA”.   ",
+    "descripcion": "“ABASTECIMIENTO DE AGUA PARA CONSUMO HUMANO PARA LA POBLACIÓN DE LOS SECTORES DE ANCHALO HUACAN, SURITA, LA TRANCA PLATANAL, CERRO BARROSO, INFIERNILLO, LA I.E.I. CARLOS PORTOCARRERO DONGO, LA I.E. RICARDO PALMA, Y EL PUESTO DE SALUD DEL C.P. SECOCHA, DISTRITO DE MARIANO NICOLÁS VALCÁRCEL, PROVINCIA DE CAMANÁ, DEPARTAMENTO AREQUIPA”.    ",
     "ficha": "70-2026-AA-U-ARE",
     "fechaInicio": "17/07/2026",
     "fechaFin": "14/08/2026",
@@ -11597,7 +11597,7 @@ const mapaIntervenciones = {
     "poblacionSinDuplicar": 504,
     "volumen": 720,
     "km": 0,
-    "enlace": "https://drive.google.com/file/d/12oHmJ2zN471mDgF51fOr8tY3LWu_F2jP/view?usp=drive_link"
+    "enlace": "https://drive.google.com/file/d/1rXCk3CeXMPL5EhtixkXs4wKMpj2_2dF-/view?usp=drive_link"
   },
   {
     "id": 10349,
@@ -11608,7 +11608,7 @@ const mapaIntervenciones = {
     "provincia": "La Union",
     "distrito": "Toro",
     "sector": "Huachuy A Llallihua",
-    "descripcion": "“LIMPIEZA DE ESCOMBROS PARA TRANSITABILIDAD VIAL Y PEATONAL, EN EL ACCESO A LOS SECTORES DE HUACHUY A LLALLIHUA, DEL DISTRITO DE TORO, PROVINCIA DE LA UNIÓN, DEPARTAMENTO AREQUIPA”.        ",
+    "descripcion": "“LIMPIEZA DE ESCOMBROS PARA TRANSITABILIDAD VIAL Y PEATONAL, EN EL ACCESO A LOS SECTORES DE HUACHUY A LLALLIHUA, DEL DISTRITO DE TORO, PROVINCIA DE LA UNIÓN, DEPARTAMENTO AREQUIPA”.         ",
     "ficha": "68-2026-LETV-E-ARE",
     "fechaInicio": "22/07/2026",
     "fechaFin": "12/08/2026",
@@ -11616,7 +11616,7 @@ const mapaIntervenciones = {
     "poblacionSinDuplicar": 200,
     "volumen": 6720,
     "km": 3,
-    "enlace": "https://drive.google.com/file/d/1q1qU5sV93AoI0mXoSDsVhkYY2YWXiSAx/view?usp=drive_link"
+    "enlace": "https://drive.google.com/file/d/1Yft1wKoZc81q9g263_1tFk5ip6wK2LQB/view?usp=drive_link"
   },
   {
     "id": 10397,
@@ -11627,7 +11627,7 @@ const mapaIntervenciones = {
     "provincia": "Camana",
     "distrito": "Ocoña",
     "sector": "Varios Anexos",
-    "descripcion": "“ABASTECIMIENTO DE AGUA PARA CONSUMO HUMANO PARA LA POBLACIÓN DE LOS ANEXOS DE HUANTAY, PANARCANA, CHIGUAY, HUARANGAL, ALTO MOLLEBAMBA, HUALLA, CHULE, ALTO OCOÑA, CHIRA Y LA PLANCHADA, DEL DISTRITO DE OCOÑA, PROVINCIA DE CAMANÁ, DEPARTAMENTO AREQUIPA”.      ",
+    "descripcion": "“ABASTECIMIENTO DE AGUA PARA CONSUMO HUMANO PARA LA POBLACIÓN DE LOS ANEXOS DE HUANTAY, PANARCANA, CHIGUAY, HUARANGAL, ALTO MOLLEBAMBA, HUALLA, CHULE, ALTO OCOÑA, CHIRA Y LA PLANCHADA, DEL DISTRITO DE OCOÑA, PROVINCIA DE CAMANÁ, DEPARTAMENTO AREQUIPA”.       ",
     "ficha": "71-2026-AA-U-ARE",
     "fechaInicio": "04/08/2026",
     "fechaFin": "02/09/2026",
@@ -11635,7 +11635,7 @@ const mapaIntervenciones = {
     "poblacionSinDuplicar": 525,
     "volumen": 720,
     "km": 0,
-    "enlace": "https://drive.google.com/file/d/1wvmnKRU0JRztERPfOQqKo0UlffgPVKyh/view?usp=drive_link"
+    "enlace": "https://drive.google.com/file/d/15yzxF_w543esjJxFEdPUwkC96O7Dx3JN/view?usp=drive_link"
   },
   {
     "id": 10085,
@@ -11684,7 +11684,7 @@ const mapaIntervenciones = {
     "provincia": "Caraveli",
     "distrito": "Chaparra",
     "sector": "Monte Quemado",
-    "descripcion": "“REFORZAMIENTO DE TALUD DE LA MARGEN DERECHA DEL RÍO CHAPARRA EN EL SECTOR MONTE QUEMADO, DISTRITO DE CHAPARRA, PROVINCIA DE CARAVELÍ, DEPARTAMENTO AREQUIPA\".      ",
+    "descripcion": "“REFORZAMIENTO DE TALUD DE LA MARGEN DERECHA DEL RÍO CHAPARRA EN EL SECTOR MONTE QUEMADO, DISTRITO DE CHAPARRA, PROVINCIA DE CARAVELÍ, DEPARTAMENTO AREQUIPA\".       ",
     "ficha": "60-2026-LDP-ARE",
     "fechaInicio": "12/08/2026",
     "fechaFin": "27/08/2026",
@@ -11692,7 +11692,7 @@ const mapaIntervenciones = {
     "poblacionSinDuplicar": 400,
     "volumen": 5500,
     "km": 0.22,
-    "enlace": null
+    "enlace": "https://drive.google.com/file/d/173aIhIcLBodlH2zks8zQNgre3kNx0-Mn/view?usp=drive_link"
   },
   {
     "id": 10430,
@@ -11741,7 +11741,7 @@ const mapaIntervenciones = {
     "provincia": "La Union",
     "distrito": "Alca",
     "sector": "Quebrada Chococo",
-    "descripcion": "“LIMPIEZA Y DESCOLMATACIÓN DEL CAUCE DE LA QUEBRADA CHOCOCO, SECTOR CHOCOCO, DISTRITO DE ALCA, PROVINCIA DE LA UNIÓN, DEPARTAMENTO AREQUIPA”.      ",
+    "descripcion": "“LIMPIEZA Y DESCOLMATACIÓN DEL CAUCE DE LA QUEBRADA CHOCOCO, SECTOR CHOCOCO, DISTRITO DE ALCA, PROVINCIA DE LA UNIÓN, DEPARTAMENTO AREQUIPA”.       ",
     "ficha": "72-2026-LDP-ARE",
     "fechaInicio": "01/09/2026",
     "fechaFin": "22/09/2026",
@@ -11749,7 +11749,7 @@ const mapaIntervenciones = {
     "poblacionSinDuplicar": 1300,
     "volumen": 8667.06,
     "km": 0.83,
-    "enlace": null
+    "enlace": "https://drive.google.com/file/d/1OOytWy8faTTtJwpRp87WWj-1L0ojmrIm/view?usp=drive_link"
   },
   {
     "id": 10469,
