@@ -2,7 +2,7 @@
   "meta": {
     "fuente": "Consulta en vivo a bd_geovivienda (pnc.tb_em_intervencion), periodo 2026",
     "fechaCorte": "16/12/2026",
-    "horaCorte": "14:57",
+    "horaCorte": "15:27",
     "generadoDesc": "ESTADO = \"EN EJECUCIÓN\" sobre el reporte nacional de intervenciones del MAIN, las 23 UBO/departamentos."
   },
   "items": [
@@ -57,14 +57,14 @@
       "fechaInicio": "01/12/2026",
       "fechaFin": "03/01/2027",
       "maquinaria": [
-        "VOLQUETE ( EGM-924)",
-        "VOLQUETE ( EGM-824)",
-        "VOLQUETE ( EGV-808)",
-        "REMOLCADOR ( EAJ-560)",
         "PLATAFORMA (CAMA BAJA) ( EAJ-572)",
-        "CAMIONETA ( EAJ-733)",
+        "VOLQUETE ( EGV-808)",
+        "VOLQUETE ( EGM-924)",
+        "TRACTOR SOBRE ORUGA ( 81373)",
         "EXCAVADORA HIDRAULICA ( TJT10129)",
-        "TRACTOR SOBRE ORUGA ( 81373)"
+        "CAMIONETA ( EAJ-733)",
+        "REMOLCADOR ( EAJ-560)",
+        "VOLQUETE ( EGM-824)"
       ]
     },
     {
@@ -82,9 +82,9 @@
       "fechaInicio": "11/12/2026",
       "fechaFin": "30/12/2026",
       "maquinaria": [
+        "CARGADOR FRONTAL ( JLX00832)",
         "REMOLCADOR ( EGV-851)",
         "VOLQUETE ( EGM-780)",
-        "CARGADOR FRONTAL ( JLX00832)",
         "VOLQUETE ( EGM-828)",
         "TRACTOR SOBRE ORUGA ( 82538)"
       ]
@@ -104,11 +104,11 @@
       "fechaInicio": "28/11/2026",
       "fechaFin": "20/12/2026",
       "maquinaria": [
+        "REMOLCADOR ( EGV-851)",
         "EXCAVADORA HIDRAULICA ( 810370)",
-        "VOLQUETE ( EGV-778)",
         "VOLQUETE ( EGM-777)",
-        "CARGADOR FRONTAL ( JLX00277)",
-        "REMOLCADOR ( EGV-851)"
+        "VOLQUETE ( EGV-778)",
+        "CARGADOR FRONTAL ( JLX00277)"
       ]
     },
     {
@@ -126,12 +126,12 @@
       "fechaInicio": "09/12/2026",
       "fechaFin": "30/12/2026",
       "maquinaria": [
-        "EXCAVADORA HIDRAULICA ( D523227)",
-        "VOLQUETE ( EGM-805)",
-        "CAMIONETA ( EGM-015)",
-        "PLATAFORMA (CAMA BAJA) ( EGO-464)",
         "REMOLCADOR ( EGM-982)",
-        "VOLQUETE ( EGM-822)"
+        "VOLQUETE ( EGM-805)",
+        "VOLQUETE ( EGM-822)",
+        "EXCAVADORA HIDRAULICA ( D523227)",
+        "CAMIONETA ( EGM-015)",
+        "PLATAFORMA (CAMA BAJA) ( EGO-464)"
       ]
     },
     {
@@ -149,12 +149,12 @@
       "fechaInicio": "06/12/2026",
       "fechaFin": "30/12/2026",
       "maquinaria": [
+        "VOLQUETE ( EGV-782)",
+        "VOLQUETE ( EGN-052)",
         "EXCAVADORA HIDRAULICA ( D523227)",
         "CAMIONETA ( EGM-015)",
         "PLATAFORMA (CAMA BAJA) ( EGO-464)",
-        "REMOLCADOR ( EGM-982)",
-        "VOLQUETE ( EGV-782)",
-        "VOLQUETE ( EGN-052)"
+        "REMOLCADOR ( EGM-982)"
       ]
     },
     {
@@ -254,9 +254,9 @@
       "fechaInicio": "14/12/2026",
       "fechaFin": "20/12/2026",
       "maquinaria": [
+        "VOLQUETE ( EGM-790)",
         "EXCAVADORA HIDRAULICA ( TJT10119)",
-        "VOLQUETE ( EGM-836)",
-        "VOLQUETE ( EGM-790)"
+        "VOLQUETE ( EGM-836)"
       ]
     },
     {
@@ -296,12 +296,12 @@
       "fechaFin": "21/12/2026",
       "maquinaria": [
         "PLATAFORMA (CAMA BAJA) ( EGO-137)",
-        "VOLQUETE ( EGM-771)",
+        "VOLQUETE ( EGM-809)",
         "CAMIONETA ( EGL-971)",
         "CARGADOR FRONTAL ( JLX00213)",
+        "REMOLCADOR ( EGO-046)",
         "EXCAVADORA HIDRAULICA ( D810408)",
-        "VOLQUETE ( EGM-809)",
-        "REMOLCADOR ( EGO-046)"
+        "VOLQUETE ( EGM-771)"
       ]
     },
     {
@@ -383,8 +383,8 @@
       "fechaInicio": "14/12/2026",
       "fechaFin": "23/12/2026",
       "maquinaria": [
-        "CAMIONETA ( EGL-971)",
         "RETROEXCAVADORA ( 284442)",
+        "CAMIONETA ( EGL-971)",
         "VOLQUETE ( EGM-793)"
       ]
     },
@@ -616,8 +616,8 @@
       "fechaInicio": "07/12/2026",
       "fechaFin": "23/12/2026",
       "maquinaria": [
-        "RETROEXCAVADORA ( 286754)",
         "VOLQUETE ( EGV-818)",
+        "RETROEXCAVADORA ( 286754)",
         "CAMION GRUA ( EGQ-986)"
       ]
     },
@@ -636,11 +636,11 @@
       "fechaInicio": "09/10/2026",
       "fechaFin": "24/12/2026",
       "maquinaria": [
-        "VOLQUETE ( EAJ-393)",
+        "REMOLCADOR ( EAJ-379)",
         "EXCAVADORA HIDRAULICA ( TJT10075)",
         "CARGADOR FRONTAL ( D001607)",
-        "VOLQUETE ( EAJ-398)",
-        "REMOLCADOR ( EAJ-379)"
+        "VOLQUETE ( EAJ-393)",
+        "VOLQUETE ( EAJ-398)"
       ]
     },
     {
@@ -663,29 +663,6 @@
     },
     {
       "n": 33,
-      "idIntervencion": "9174",
-      "departamento": "LAMBAYEQUE",
-      "deptoLabel": "Lambayeque",
-      "regionId": "lambayeque",
-      "provincia": "Chiclayo",
-      "distrito": "La Victoria",
-      "sector": "Chacupe Y Urb Santa Rosa",
-      "tipo": "PREVENCIÓN",
-      "marcoLegal": "ADENDA 03-CONVENIO Nº036-2022/PLIA",
-      "descripcion": "LIMPIEZA Y DESCOLMATACION DE 3.22 KM DEL CANAL TOCNOPE, ENTRE LOS SECTORES CHACUPE Y URB SANTA ROSA, EN EL DISTRITO DE LA VICTORIA, PROVINCIA DE CHICLAYO, REGION LAMBAYEQUE -00",
-      "fechaInicio": "21/11/2026",
-      "fechaFin": "15/12/2026",
-      "maquinaria": [
-        "VOLQUETE ( EGV-824)",
-        "CARGADOR FRONTAL ( D001614)",
-        "RETROEXCAVADORA ( 286748)",
-        "CAMIONETA ( EGL-972)",
-        "VOLQUETE ( EGV-821)",
-        "VOLQUETE ( EGV-788)"
-      ]
-    },
-    {
-      "n": 34,
       "idIntervencion": "9154",
       "departamento": "LAMBAYEQUE",
       "deptoLabel": "Lambayeque",
@@ -699,12 +676,12 @@
       "fechaInicio": "04/12/2026",
       "fechaFin": "19/12/2026",
       "maquinaria": [
-        "TRACTOR SOBRE ORUGA ( AE800570)",
-        "REMOLCADOR ( EGV-721)"
+        "REMOLCADOR ( EGV-721)",
+        "TRACTOR SOBRE ORUGA ( AE800570)"
       ]
     },
     {
-      "n": 35,
+      "n": 34,
       "idIntervencion": "9177",
       "departamento": "LAMBAYEQUE",
       "deptoLabel": "Lambayeque",
@@ -718,14 +695,14 @@
       "fechaInicio": "14/12/2026",
       "fechaFin": "25/12/2026",
       "maquinaria": [
-        "REMOLCADOR ( EAJ-387)",
         "EXCAVADORA HIDRAULICA ( TJT10108)",
         "PLATAFORMA (CAMA BAJA) ( EAK-067)",
-        "CAMIONETA ( EGL-972)"
+        "CAMIONETA ( EGL-972)",
+        "REMOLCADOR ( EAJ-387)"
       ]
     },
     {
-      "n": 36,
+      "n": 35,
       "idIntervencion": "10618",
       "departamento": "LAMBAYEQUE",
       "deptoLabel": "Lambayeque",
@@ -743,7 +720,7 @@
       ]
     },
     {
-      "n": 37,
+      "n": 36,
       "idIntervencion": "10738",
       "departamento": "LIMA",
       "deptoLabel": "Lima",
@@ -763,7 +740,7 @@
       ]
     },
     {
-      "n": 38,
+      "n": 37,
       "idIntervencion": "10764",
       "departamento": "LIMA",
       "deptoLabel": "Lima",
@@ -781,7 +758,7 @@
       ]
     },
     {
-      "n": 39,
+      "n": 38,
       "idIntervencion": "10713",
       "departamento": "LIMA",
       "deptoLabel": "Lima",
@@ -799,7 +776,7 @@
       ]
     },
     {
-      "n": 40,
+      "n": 39,
       "idIntervencion": "10715",
       "departamento": "LIMA",
       "deptoLabel": "Lima",
@@ -817,7 +794,7 @@
       ]
     },
     {
-      "n": 41,
+      "n": 40,
       "idIntervencion": "10662",
       "departamento": "LIMA",
       "deptoLabel": "Lima",
@@ -839,7 +816,7 @@
       ]
     },
     {
-      "n": 42,
+      "n": 41,
       "idIntervencion": "10778",
       "departamento": "LIMA",
       "deptoLabel": "Lima",
@@ -855,7 +832,7 @@
       "maquinaria": []
     },
     {
-      "n": 43,
+      "n": 42,
       "idIntervencion": "10756",
       "departamento": "LIMA",
       "deptoLabel": "Lima",
@@ -871,6 +848,26 @@
       "maquinaria": [
         "CARGADOR FRONTAL ( JLX00207)",
         "VOLQUETE ( EGV-775)"
+      ]
+    },
+    {
+      "n": 43,
+      "idIntervencion": "10688",
+      "departamento": "LORETO",
+      "deptoLabel": "Loreto",
+      "regionId": "loreto",
+      "provincia": "Maynas",
+      "distrito": "San Juan Bautista",
+      "sector": "Aa.hh. 01 De Noviembre",
+      "tipo": "URGENTE ATENCIÓN",
+      "marcoLegal": "INFORME TECNICO N° 094-2026-CAHT-SGIMV-MDSJB",
+      "descripcion": "CARGUÍO Y TRASLADO DE MATERIAL DE PRÉSTAMO PARA RELLENOS DE VÍAS DE ACCESO EN EL AA.HH. 01 DE NOVIEMBRE DEL DISTRITO DE SAN JUAN BAUTISTA, PROVINCIA DE MAYNAS, DEPARTAMENTO DE LORETO",
+      "fechaInicio": "01/12/2026",
+      "fechaFin": "15/12/2026",
+      "maquinaria": [
+        "CARGADOR FRONTAL ( JLX00249)",
+        "VOLQUETE ( EGP-009)",
+        "VOLQUETE ( EGV-806)"
       ]
     },
     {
@@ -893,26 +890,6 @@
     },
     {
       "n": 45,
-      "idIntervencion": "10688",
-      "departamento": "LORETO",
-      "deptoLabel": "Loreto",
-      "regionId": "loreto",
-      "provincia": "Maynas",
-      "distrito": "San Juan Bautista",
-      "sector": "Aa.hh. 01 De Noviembre",
-      "tipo": "URGENTE ATENCIÓN",
-      "marcoLegal": "INFORME TECNICO N° 094-2026-CAHT-SGIMV-MDSJB",
-      "descripcion": "CARGUÍO Y TRASLADO DE MATERIAL DE PRÉSTAMO PARA RELLENOS DE VÍAS DE ACCESO EN EL AA.HH. 01 DE NOVIEMBRE DEL DISTRITO DE SAN JUAN BAUTISTA, PROVINCIA DE MAYNAS, DEPARTAMENTO DE LORETO",
-      "fechaInicio": "01/12/2026",
-      "fechaFin": "15/12/2026",
-      "maquinaria": [
-        "CARGADOR FRONTAL ( JLX00249)",
-        "VOLQUETE ( EGP-009)",
-        "VOLQUETE ( EGV-806)"
-      ]
-    },
-    {
-      "n": 46,
       "idIntervencion": "10762",
       "departamento": "PASCO",
       "deptoLabel": "Pasco",
@@ -931,7 +908,7 @@
       ]
     },
     {
-      "n": 47,
+      "n": 46,
       "idIntervencion": "10550",
       "departamento": "PIURA",
       "deptoLabel": "Piura",
@@ -951,7 +928,7 @@
       ]
     },
     {
-      "n": 48,
+      "n": 47,
       "idIntervencion": "10760",
       "departamento": "PIURA",
       "deptoLabel": "Piura",
@@ -972,7 +949,7 @@
       ]
     },
     {
-      "n": 49,
+      "n": 48,
       "idIntervencion": "10192",
       "departamento": "PUNO",
       "deptoLabel": "Puno",
@@ -988,7 +965,7 @@
       "maquinaria": []
     },
     {
-      "n": 50,
+      "n": 49,
       "idIntervencion": "10708",
       "departamento": "PUNO",
       "deptoLabel": "Puno",
@@ -1004,7 +981,7 @@
       "maquinaria": []
     },
     {
-      "n": 51,
+      "n": 50,
       "idIntervencion": "10717",
       "departamento": "TACNA",
       "deptoLabel": "Tacna",
@@ -1022,7 +999,7 @@
       ]
     },
     {
-      "n": 52,
+      "n": 51,
       "idIntervencion": "10718",
       "departamento": "TACNA",
       "deptoLabel": "Tacna",
@@ -1040,7 +1017,7 @@
       ]
     },
     {
-      "n": 53,
+      "n": 52,
       "idIntervencion": "10776",
       "departamento": "TUMBES",
       "deptoLabel": "Tumbes",
@@ -1060,7 +1037,7 @@
       ]
     },
     {
-      "n": 54,
+      "n": 53,
       "idIntervencion": "10734",
       "departamento": "TUMBES",
       "deptoLabel": "Tumbes",
@@ -1079,7 +1056,7 @@
       ]
     },
     {
-      "n": 55,
+      "n": 54,
       "idIntervencion": "10733",
       "departamento": "TUMBES",
       "deptoLabel": "Tumbes",

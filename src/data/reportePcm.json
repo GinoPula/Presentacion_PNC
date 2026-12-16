@@ -2,7 +2,7 @@
   "meta": {
     "fuente": "Consulta en vivo a MAIN (producción), periodo 2026",
     "fechaCorte": "16/12/2026",
-    "horaCorte": "14:57",
+    "horaCorte": "15:27",
     "filtros": {
       "tipo": "Emergencia y Prevención",
       "estado": "En ejecución",
@@ -56,20 +56,6 @@
     {
       "depto": "LAMBAYEQUE",
       "deptoLabel": "Lambayeque",
-      "provincia": "Chiclayo",
-      "distrito": "La Victoria",
-      "ficha": "033-2026-LD-P-LAM",
-      "tipo": "PREVENCIÓN",
-      "estado": "EN EJECUCIÓN",
-      "descripcion": "LIMPIEZA Y DESCOLMATACION DE 3.22 KM DEL CANAL TOCNOPE, ENTRE LOS SECTORES CHACUPE Y URB SANTA ROSA, EN EL DISTRITO DE LA VICTORIA, PROVINCIA DE CHICLAYO, REGION LAMBAYEQUE -00",
-      "kmAcum": 3.22,
-      "volAcum": 2620.75,
-      "pob": 7500,
-      "n": 4
-    },
-    {
-      "depto": "LAMBAYEQUE",
-      "deptoLabel": "Lambayeque",
       "provincia": "Lambayeque",
       "distrito": "Olmos",
       "ficha": "023-2026-LD-E-LAM",
@@ -79,7 +65,7 @@
       "kmAcum": 0.09,
       "volAcum": 2100.0,
       "pob": 2000,
-      "n": 5
+      "n": 4
     },
     {
       "depto": "LAMBAYEQUE",
@@ -93,7 +79,7 @@
       "kmAcum": 0.387,
       "volAcum": 9100.0,
       "pob": 800,
-      "n": 6
+      "n": 5
     },
     {
       "depto": "LA LIBERTAD",
@@ -107,7 +93,7 @@
       "kmAcum": 0.0,
       "volAcum": 0.0,
       "pob": 5000,
-      "n": 7
+      "n": 6
     },
     {
       "depto": "LA LIBERTAD",
@@ -121,7 +107,7 @@
       "kmAcum": 0.04,
       "volAcum": 170.0,
       "pob": 120,
-      "n": 8
+      "n": 7
     },
     {
       "depto": "LA LIBERTAD",
@@ -135,7 +121,7 @@
       "kmAcum": 0.038,
       "volAcum": 1640.0,
       "pob": 45024,
-      "n": 9
+      "n": 8
     },
     {
       "depto": "ICA",
@@ -149,7 +135,7 @@
       "kmAcum": 0.0,
       "volAcum": 0.0,
       "pob": 18,
-      "n": 10
+      "n": 9
     },
     {
       "depto": "ANCASH",
@@ -163,7 +149,7 @@
       "kmAcum": 0.404,
       "volAcum": 2400.0,
       "pob": 2080,
-      "n": 11
+      "n": 10
     },
     {
       "depto": "AREQUIPA",
@@ -177,7 +163,7 @@
       "kmAcum": 0.06,
       "volAcum": 2330.0,
       "pob": 380,
-      "n": 12
+      "n": 11
     },
     {
       "depto": "AREQUIPA",
@@ -191,7 +177,7 @@
       "kmAcum": 0.27,
       "volAcum": 2940.0,
       "pob": 900,
-      "n": 13
+      "n": 12
     },
     {
       "depto": "AREQUIPA",
@@ -205,7 +191,7 @@
       "kmAcum": 0.0,
       "volAcum": 0.0,
       "pob": 0,
-      "n": 14
+      "n": 13
     },
     {
       "depto": "LIMA",
@@ -219,7 +205,7 @@
       "kmAcum": 0.087,
       "volAcum": 4306.2,
       "pob": 380,
-      "n": 15
+      "n": 14
     },
     {
       "depto": "LIMA",
@@ -233,7 +219,7 @@
       "kmAcum": 0.059,
       "volAcum": 796.5,
       "pob": 940,
-      "n": 16
+      "n": 15
     },
     {
       "depto": "LIMA",
@@ -247,7 +233,7 @@
       "kmAcum": 0.024,
       "volAcum": 480.0,
       "pob": 720,
-      "n": 17
+      "n": 16
     },
     {
       "depto": "LIMA",
@@ -261,7 +247,7 @@
       "kmAcum": 0.087,
       "volAcum": 3132.0,
       "pob": 400,
-      "n": 18
+      "n": 17
     },
     {
       "depto": "LIMA",
@@ -275,7 +261,7 @@
       "kmAcum": 0.118,
       "volAcum": 8088.0,
       "pob": 500,
-      "n": 19
+      "n": 18
     },
     {
       "depto": "LIMA",
@@ -289,7 +275,7 @@
       "kmAcum": 0.0,
       "volAcum": 0.0,
       "pob": 0,
-      "n": 20
+      "n": 19
     }
   ]
 }
