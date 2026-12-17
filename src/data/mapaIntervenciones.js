@@ -10776,8 +10776,8 @@ const mapaIntervenciones = {
     "fechaFin": "26/12/2026",
     "poblacion": 400,
     "poblacionSinDuplicar": 400,
-    "volumen": 8940,
-    "km": 0.227,
+    "volumen": 10866,
+    "km": 0.268,
     "enlace": null
   },
   {
@@ -10814,8 +10814,8 @@ const mapaIntervenciones = {
     "fechaFin": "25/12/2026",
     "poblacion": 380,
     "poblacionSinDuplicar": 380,
-    "volumen": 4306.2,
-    "km": 0.087,
+    "volumen": 5098.2,
+    "km": 0.103,
     "enlace": null
   },
   {
@@ -16773,7 +16773,7 @@ const mapaIntervenciones = {
     "provincia": "Ambo",
     "distrito": "Ambo",
     "sector": "Zona Urbana",
-    "descripcion": " LIMPIEZA, DESCOLMATACIÓN, Y ELIMINACIÓN DE MATERIAL DESCOLMATADO, DEL RIO HUALLAGA, DE LA PROG. 0+000 A LA PROG. 0+095, MARGEN DERECHA, SECTOR HUANCAPATA, EN LA ZONA URBANA DEL DISTRITO DE AMBO, PROVINCIA AMBO, REGIÓN HUÁNUCO       ",
+    "descripcion": " LIMPIEZA, DESCOLMATACIÓN, Y ELIMINACIÓN DE MATERIAL DESCOLMATADO, DEL RIO HUALLAGA, DE LA PROG. 0+000 A LA PROG. 0+095, MARGEN DERECHA, SECTOR HUANCAPATA, EN LA ZONA URBANA DEL DISTRITO DE AMBO, PROVINCIA AMBO, REGIÓN HUÁNUCO        ",
     "ficha": "N° 040-2026-LD-P-HCO",
     "fechaInicio": "04/08/2026",
     "fechaFin": "12/08/2026",
@@ -16781,7 +16781,7 @@ const mapaIntervenciones = {
     "poblacionSinDuplicar": 3000,
     "volumen": 1320,
     "km": 0.127,
-    "enlace": null
+    "enlace": "https://drive.google.com/drive/folders/1Z44rOabyT4XCgOFL7sv6VXPJ9lawp8xI"
   },
   {
     "id": 10406,
