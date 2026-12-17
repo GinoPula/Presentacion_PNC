@@ -2,11 +2,11 @@
 // Este archivo se sobreescribe completo en cada corrida del pipeline de datos.
 export default {
   ejecutadasPorTipo: [
-    { tipo: 'Emergencia', cantidad: 24, m3: 147597.53, km: 35.41, poblacion: 45838, provincias: ['Ayabaca', 'Huancabamba', 'Morropon', 'Talara'] },
+    { tipo: 'Emergencia', cantidad: 25, m3: 155297.53, km: 35.56, poblacion: 46738, provincias: ['Ayabaca', 'Huancabamba', 'Morropon', 'Talara'] },
     { tipo: 'Prevención', cantidad: 33, m3: 189602.4, km: 58.85, poblacion: 143097, provincias: ['Ayabaca', 'Huancabamba', 'Morropon', 'Piura', 'Sechura', 'Sullana', 'Talara'] },
     { tipo: 'Urgente atención', cantidad: 12, m3: 40579.2, km: 35.83, poblacion: 16442, provincias: ['Huancabamba', 'Morropon', 'Talara'] },
   ],
-  ejecutadasTotal: { cantidad: 69, m3: 377779.13, m3AguaPotable: 300.0, km: 130.09, poblacion: 205377 },
+  ejecutadasTotal: { cantidad: 70, m3: 385479.13, m3AguaPotable: 300.0, km: 130.24, poblacion: 206277 },
 
   anioAnterior: '2025',
   ejecutadasPorTipoAnioAnterior: [
@@ -17,8 +17,7 @@ export default {
   ejecutadasTotalAnioAnterior: { cantidad: 101, m3: 501543.11, m3AguaPotable: 2735.0, km: 194.1, poblacion: 299874 },
 
   enEjecucion: [
-    { provincia: 'Huancabamba', distrito: 'San Miguel De El Faique', tipo: 'Emergencia', descripcion: ' LIMPIEZA, DESCOLMATACION Y CONFORMACION DE DIQUE CON MATERIAL PROPIO EN AMBAS MARGENES DE LA QUEBRADA SAN ANTONIO, DISTRITO DE SAN MIGUEL DE EL FAIQUE, PROVINCIA DE HUANCABAMBA DS180-P       ', inicio: '11/11/2026', fin: '12/12/2026', volAcum: 7700.0, kmAcum: 0.14, poblacion: 900, poblacionSinDuplicar: 900 },
-    { provincia: 'Sechura', distrito: 'Sechura', tipo: 'Prevención', descripcion: 'LIMPIEZA Y DESCOLMATACIÓN DE LA ZONA URBANA DEL DREN SECHURA TRAMO SAN PEDRO, (PROG. KM 8+970 – KM 07+470), DISTRITO DE SECHURA, PROVINCIA DE SECHURA, DEPARTAMENTO DE PIURA', inicio: '02/12/2026', fin: '18/12/2026', volAcum: 2700.0, kmAcum: 0.6, poblacion: 15000, poblacionSinDuplicar: 15000 },
+    { provincia: 'Sechura', distrito: 'Sechura', tipo: 'Prevención', descripcion: 'LIMPIEZA Y DESCOLMATACIÓN DE LA ZONA URBANA DEL DREN SECHURA TRAMO SAN PEDRO, (PROG. KM 8+970 – KM 07+470), DISTRITO DE SECHURA, PROVINCIA DE SECHURA, DEPARTAMENTO DE PIURA', inicio: '02/12/2026', fin: '18/12/2026', volAcum: 6750.0, kmAcum: 0.96, poblacion: 15000, poblacionSinDuplicar: 15000 },
     { provincia: 'Huancabamba', distrito: 'Huarmaca', tipo: 'Emergencia', descripcion: ' LIMPIEZA, DESCOLMATACION Y CONFORMACION DE DIQUE CON MATERIAL PROPIO EN AMBAS MARGENES DE LA QUEBRADA CEMENTERIO, SECTOR HUALCAS, DISTRITO HUARMACA, PROVINCIA HUANCABAMBA, DEPARTAMENTO DE PIURA DS180-R          ', inicio: '16/12/2026', fin: '23/12/2026', volAcum: 0.0, kmAcum: 0.0, poblacion: 235, poblacionSinDuplicar: 235 },
     { provincia: 'Piura', distrito: 'Veintiseis De Octubre', tipo: 'Prevención', descripcion: ' LIMPIEZA Y DESCOLMATACIÓN DE CAJA HIDRÁULICA DEL DREN PETRO PERU - EN EL DISTRITO DE VEINTISÉIS DE OCTUBRE, PROVINCIA PIURA – DEPARTAMENTO PIURA', inicio: '16/12/2026', fin: '26/12/2026', volAcum: 0.0, kmAcum: 0.0, poblacion: 5268, poblacionSinDuplicar: 5268 },
   ],
@@ -59,7 +58,7 @@ export default {
     { provincia: 'Huancabamba', distrito: 'Canchaque', sector: 'Cashupampa', fichaTecnica: '150-2026-LD-E-PIU', descripcion: ' LIMPIEZA, DESCOLMATACIÓN Y CONFORMACION DE DIQUE CON MATERIAL PROPIO EN AMBOS LADOS DEL CAUCE DE LA QUEBRADA EL CHORRO BLANCO, DISTRITO DE CANCHAQUE, PROVINCIA DE HUANCABAMBA DS180-P    ', estado: 'Ejecutada', mes: '', metaKm: 0.25, metaVol: 7500.0, poblacion: 108 },
     { provincia: 'Huancabamba', distrito: 'Huarmaca', sector: 'Hualcas', fichaTecnica: '159-2026-LD-E-PIU', descripcion: ' LIMPIEZA, DESCOLMATACION Y CONFORMACION DE DIQUE CON MATERIAL PROPIO EN AMBAS MARGENES DE LA QUEBRADA CEMENTERIO, SECTOR HUALCAS, DISTRITO HUARMACA, PROVINCIA HUANCABAMBA, DEPARTAMENTO DE PIURA DS180-R          ', estado: 'En ejecución', mes: '', metaKm: 0.61, metaVol: 9150.0, poblacion: 235 },
     { provincia: 'Huancabamba', distrito: 'Huarmaca', sector: 'El Progreso', fichaTecnica: '154-2026-LD-E-PIU', descripcion: ' LIMPIEZA, DESCOLMATACION Y CONFORMACION DE DIQUE CON MATERIAL PROPIO EN AMBAS MARGENES DE LA QUEBRADA EL PROGRESO, SECTOR EL PROGRESO, DISTRITO HUARMACA, PROVINCIA HUANCABAMBA, DEPARTAMENTO DE PIURA DS180-R       ', estado: 'Programada', mes: 'Diciembre', metaKm: 0.6, metaVol: 21000.0, poblacion: 80 },
-    { provincia: 'Huancabamba', distrito: 'San Miguel De El Faique', sector: 'San Cristobal', fichaTecnica: '153-2026-LD-E-PIU', descripcion: ' LIMPIEZA, DESCOLMATACION Y CONFORMACION DE DIQUE CON MATERIAL PROPIO EN AMBAS MARGENES DE LA QUEBRADA SAN ANTONIO, DISTRITO DE SAN MIGUEL DE EL FAIQUE, PROVINCIA DE HUANCABAMBA DS180-P       ', estado: 'En ejecución', mes: '', metaKm: 0.44, metaVol: 22000.0, poblacion: 900 },
+    { provincia: 'Huancabamba', distrito: 'San Miguel De El Faique', sector: 'San Cristobal', fichaTecnica: '153-2026-LD-E-PIU', descripcion: ' LIMPIEZA, DESCOLMATACION Y CONFORMACION DE DIQUE CON MATERIAL PROPIO EN AMBAS MARGENES DE LA QUEBRADA SAN ANTONIO, DISTRITO DE SAN MIGUEL DE EL FAIQUE, PROVINCIA DE HUANCABAMBA DS180-P        ', estado: 'Ejecutada', mes: '', metaKm: 0.44, metaVol: 22000.0, poblacion: 900 },
   ],
 
   conveniosCount: 19,

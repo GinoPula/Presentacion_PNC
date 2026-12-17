@@ -2,7 +2,7 @@
   "meta": {
     "fuente": "Consulta en vivo a bd_geovivienda (pnc.tb_em_intervencion), periodo 2026",
     "fechaCorte": "17/12/2026",
-    "horaCorte": "10:46",
+    "horaCorte": "11:17",
     "generadoDesc": "PROGRAMADA con fecha_inicio vencida, o EN EJECUCIÓN con fecha_fin vencida, sin margen de días."
   },
   "items": [
@@ -65,25 +65,6 @@
     },
     {
       "n": 4,
-      "idIntervencion": "10702",
-      "tipoAlerta": "EN_EJECUCION_ATRASADA",
-      "estado": "EN EJECUCIÓN",
-      "tipo": "URGENTE ATENCIÓN",
-      "departamento": "CAJAMARCA",
-      "deptoLabel": "Cajamarca",
-      "regionId": "cajamarca",
-      "provincia": "San Ignacio",
-      "distrito": "Chirinos",
-      "sector": "Caserio La Palma Y Sectores",
-      "ficha": "N°082-2025-MTVU-AMZ",
-      "descripcion": "“MEJORAMIENTO Y RECUPERACION DE LA TRANSITABILIDAD DE LAS VIAS DE ACCESO QUE UNE EL DISTRITO DE CHIRINOS, TRAMO: CASERIO LA PALMA Y SECTORES, DEL DISTRITO DE CHIRINOS, PROVINCIA DE SAN IGNACIO, DEPARTAMENTO DE CAJAMARCA”",
-      "marcoLegal": "ACUERDO DE CONCEJO N°039-2026-MDCH",
-      "fechaInicio": "11/11/2026",
-      "fechaFin": "03/12/2026",
-      "diasAtraso": 14
-    },
-    {
-      "n": 5,
       "idIntervencion": "7634",
       "tipoAlerta": "PROGRAMADA_ATRASADA",
       "estado": "PROGRAMADA DICIEMBRE",
@@ -99,6 +80,25 @@
       "marcoLegal": "CONVENIO Nº021-2026",
       "fechaInicio": "03/12/2026",
       "fechaFin": "12/12/2026",
+      "diasAtraso": 14
+    },
+    {
+      "n": 5,
+      "idIntervencion": "10702",
+      "tipoAlerta": "EN_EJECUCION_ATRASADA",
+      "estado": "EN EJECUCIÓN",
+      "tipo": "URGENTE ATENCIÓN",
+      "departamento": "CAJAMARCA",
+      "deptoLabel": "Cajamarca",
+      "regionId": "cajamarca",
+      "provincia": "San Ignacio",
+      "distrito": "Chirinos",
+      "sector": "Caserio La Palma Y Sectores",
+      "ficha": "N°082-2025-MTVU-AMZ",
+      "descripcion": "“MEJORAMIENTO Y RECUPERACION DE LA TRANSITABILIDAD DE LAS VIAS DE ACCESO QUE UNE EL DISTRITO DE CHIRINOS, TRAMO: CASERIO LA PALMA Y SECTORES, DEL DISTRITO DE CHIRINOS, PROVINCIA DE SAN IGNACIO, DEPARTAMENTO DE CAJAMARCA”",
+      "marcoLegal": "ACUERDO DE CONCEJO N°039-2026-MDCH",
+      "fechaInicio": "11/11/2026",
+      "fechaFin": "03/12/2026",
       "diasAtraso": 14
     },
     {
@@ -141,6 +141,25 @@
     },
     {
       "n": 8,
+      "idIntervencion": "10208",
+      "tipoAlerta": "PROGRAMADA_ATRASADA",
+      "estado": "PROGRAMADA DICIEMBRE",
+      "tipo": "PREVENCIÓN",
+      "departamento": "HUANUCO",
+      "deptoLabel": "Huanuco",
+      "regionId": "huanuco",
+      "provincia": "Puerto Inca",
+      "distrito": "Codo Del Pozuzo",
+      "sector": "Cp Huitoyacu",
+      "ficha": "036-2026-LD-P-HCO.",
+      "descripcion": "LIMPIEZA, DESCOLMATACIÓN Y ENCAUZAMIENTO EN EL RIO HUITO, TRAMO I - ENTRE EL KM 00+000 Y EL KM 00+608, SECTOR HUITOYACU, DISTRITO DE CODO DEL POZUZO, PROVINCIA DE PUERTO INCA, DEPARTAMENTO DE HUANUCO",
+      "marcoLegal": "CONVENIO N° 093-2023 - ADENDA 02",
+      "fechaInicio": "09/12/2026",
+      "fechaFin": "23/12/2026",
+      "diasAtraso": 8
+    },
+    {
+      "n": 9,
       "idIntervencion": "9654",
       "tipoAlerta": "PROGRAMADA_ATRASADA",
       "estado": "PROGRAMADA DICIEMBRE",
@@ -159,7 +178,7 @@
       "diasAtraso": 8
     },
     {
-      "n": 9,
+      "n": 10,
       "idIntervencion": "10336",
       "tipoAlerta": "PROGRAMADA_ATRASADA",
       "estado": "PROGRAMADA DICIEMBRE",
@@ -178,7 +197,7 @@
       "diasAtraso": 8
     },
     {
-      "n": 10,
+      "n": 11,
       "idIntervencion": "10552",
       "tipoAlerta": "PROGRAMADA_ATRASADA",
       "estado": "PROGRAMADA DICIEMBRE",
@@ -197,7 +216,7 @@
       "diasAtraso": 8
     },
     {
-      "n": 11,
+      "n": 12,
       "idIntervencion": "10699",
       "tipoAlerta": "PROGRAMADA_ATRASADA",
       "estado": "PROGRAMADA DICIEMBRE",
@@ -211,25 +230,6 @@
       "ficha": "053-2026-LD-P-HCO",
       "descripcion": "LIMPIEZA, DESCOLMATACIóN Y ELIMINACION DE MATERIAL DESCOLMATADO, DEL RíO HIGUERAS, DE LA PROG. 0+000 A LA PROG. 1+140, DEL SECTOR PUENTE TINGO, EN LA ZONA URBANA DE LA PROVINCIA DE HUáNUCO, REGION HUáNUCO",
       "marcoLegal": "CONVENIO Nº 002-2021 - ADENDA 05",
-      "fechaInicio": "09/12/2026",
-      "fechaFin": "23/12/2026",
-      "diasAtraso": 8
-    },
-    {
-      "n": 12,
-      "idIntervencion": "10208",
-      "tipoAlerta": "PROGRAMADA_ATRASADA",
-      "estado": "PROGRAMADA DICIEMBRE",
-      "tipo": "PREVENCIÓN",
-      "departamento": "HUANUCO",
-      "deptoLabel": "Huanuco",
-      "regionId": "huanuco",
-      "provincia": "Puerto Inca",
-      "distrito": "Codo Del Pozuzo",
-      "sector": "Cp Huitoyacu",
-      "ficha": "036-2026-LD-P-HCO.",
-      "descripcion": "LIMPIEZA, DESCOLMATACIÓN Y ENCAUZAMIENTO EN EL RIO HUITO, TRAMO I - ENTRE EL KM 00+000 Y EL KM 00+608, SECTOR HUITOYACU, DISTRITO DE CODO DEL POZUZO, PROVINCIA DE PUERTO INCA, DEPARTAMENTO DE HUANUCO",
-      "marcoLegal": "CONVENIO N° 093-2023 - ADENDA 02",
       "fechaInicio": "09/12/2026",
       "fechaFin": "23/12/2026",
       "diasAtraso": 8
@@ -255,22 +255,22 @@
     },
     {
       "n": 14,
-      "idIntervencion": "10550",
+      "idIntervencion": "10618",
       "tipoAlerta": "EN_EJECUCION_ATRASADA",
       "estado": "EN EJECUCIÓN",
-      "tipo": "EMERGENCIA",
-      "departamento": "PIURA",
-      "deptoLabel": "Piura",
-      "regionId": "piura",
-      "provincia": "Huancabamba",
-      "distrito": "San Miguel De El Faique",
-      "sector": "San Cristobal",
-      "ficha": "FTI N° 153-2026-LD-E-PIU",
-      "descripcion": "LIMPIEZA, DESCOLMATACION Y CONFORMACION DE DIQUE CON MATERIAL PROPIO EN AMBAS MARGENES DE LA QUEBRADA SAN ANTONIO, DISTRITO DE SAN MIGUEL DE EL FAIQUE, PROVINCIA DE HUANCABAMBA DS180-P",
-      "marcoLegal": "DECRETO SUPREMO N°124-2026-PCM",
-      "fechaInicio": "11/11/2026",
-      "fechaFin": "12/12/2026",
-      "diasAtraso": 5
+      "tipo": "URGENTE ATENCIÓN",
+      "departamento": "LAMBAYEQUE",
+      "deptoLabel": "Lambayeque",
+      "regionId": "lambayeque",
+      "provincia": "Lambayeque",
+      "distrito": "Olmos",
+      "sector": "",
+      "ficha": "066-2026–AA –U-LAM",
+      "descripcion": "ABASTECIMIENTO Y DISTRIBUCION DE AGUA POTABLE A DIFERENTES CASERIOS DEL DISTRITO DE OLMOS, PROVINCIA DE LAMBAYEQUE, REGION LAMBAYEQUE.",
+      "marcoLegal": "ACUERDO DE CONCEJO N° 060-2026-MDO/CM",
+      "fechaInicio": "16/10/2026",
+      "fechaFin": "14/12/2026",
+      "diasAtraso": 3
     },
     {
       "n": 15,
@@ -312,25 +312,6 @@
     },
     {
       "n": 17,
-      "idIntervencion": "10604",
-      "tipoAlerta": "PROGRAMADA_ATRASADA",
-      "estado": "PROGRAMADA DICIEMBRE",
-      "tipo": "EMERGENCIA",
-      "departamento": "PIURA",
-      "deptoLabel": "Piura",
-      "regionId": "piura",
-      "provincia": "Huancabamba",
-      "distrito": "Canchaque",
-      "sector": "Shuturumbe",
-      "ficha": "FTI N° 158-2026-LD-E-PIU.",
-      "descripcion": "LIMPIEZA, DESCOLMATACIÓN Y CONFORMACION DE DIQUE CON MATERIAL PROPIO A AMBOS MARGENES DEL CAUCE DE LA QUEBRADA SHUTURUMBE, DEL SECTOR SHUTURUMBE, DISTRITO DE CANCHAQUE, PROVINCIA HUANCABAMBA, DEPARTAMENTO PIURA DS180-R",
-      "marcoLegal": "D.S N°149-2026-PCM",
-      "fechaInicio": "14/12/2026",
-      "fechaFin": "12/01/2027",
-      "diasAtraso": 3
-    },
-    {
-      "n": 18,
       "idIntervencion": "10780",
       "tipoAlerta": "PROGRAMADA_ATRASADA",
       "estado": "PROGRAMADA DICIEMBRE",
@@ -346,6 +327,25 @@
       "marcoLegal": "ACUERDO DE CONCEJO N°039-2026-MDCH",
       "fechaInicio": "14/12/2026",
       "fechaFin": "22/12/2026",
+      "diasAtraso": 3
+    },
+    {
+      "n": 18,
+      "idIntervencion": "10578",
+      "tipoAlerta": "PROGRAMADA_ATRASADA",
+      "estado": "PROGRAMADA DICIEMBRE",
+      "tipo": "EMERGENCIA",
+      "departamento": "PIURA",
+      "deptoLabel": "Piura",
+      "regionId": "piura",
+      "provincia": "Huancabamba",
+      "distrito": "Canchaque",
+      "sector": "Potreros",
+      "ficha": "FTI N° 156-2026-LD-E-PIU",
+      "descripcion": "LIMPIEZA, DESCOLMATACIÓN Y CONFORMACION DE DIQUE CON MATERIAL PROPIO DEL CAUCE DE LA QUEBRADA LOS POTREROS, SECTOR POTREROS, DISTRITO CANCHAQUE, PROVINCIA HUANCABAMBA, DEPARTAMENTO PIURA DS180-R",
+      "marcoLegal": "DECRETO SUPREMO N°149-2026-PCM",
+      "fechaInicio": "14/12/2026",
+      "fechaFin": "15/01/2027",
       "diasAtraso": 3
     },
     {
@@ -388,7 +388,7 @@
     },
     {
       "n": 21,
-      "idIntervencion": "10578",
+      "idIntervencion": "10604",
       "tipoAlerta": "PROGRAMADA_ATRASADA",
       "estado": "PROGRAMADA DICIEMBRE",
       "tipo": "EMERGENCIA",
@@ -397,35 +397,16 @@
       "regionId": "piura",
       "provincia": "Huancabamba",
       "distrito": "Canchaque",
-      "sector": "Potreros",
-      "ficha": "FTI N° 156-2026-LD-E-PIU",
-      "descripcion": "LIMPIEZA, DESCOLMATACIÓN Y CONFORMACION DE DIQUE CON MATERIAL PROPIO DEL CAUCE DE LA QUEBRADA LOS POTREROS, SECTOR POTREROS, DISTRITO CANCHAQUE, PROVINCIA HUANCABAMBA, DEPARTAMENTO PIURA DS180-R",
-      "marcoLegal": "DECRETO SUPREMO N°149-2026-PCM",
+      "sector": "Shuturumbe",
+      "ficha": "FTI N° 158-2026-LD-E-PIU.",
+      "descripcion": "LIMPIEZA, DESCOLMATACIÓN Y CONFORMACION DE DIQUE CON MATERIAL PROPIO A AMBOS MARGENES DEL CAUCE DE LA QUEBRADA SHUTURUMBE, DEL SECTOR SHUTURUMBE, DISTRITO DE CANCHAQUE, PROVINCIA HUANCABAMBA, DEPARTAMENTO PIURA DS180-R",
+      "marcoLegal": "D.S N°149-2026-PCM",
       "fechaInicio": "14/12/2026",
-      "fechaFin": "15/01/2027",
+      "fechaFin": "12/01/2027",
       "diasAtraso": 3
     },
     {
       "n": 22,
-      "idIntervencion": "10618",
-      "tipoAlerta": "EN_EJECUCION_ATRASADA",
-      "estado": "EN EJECUCIÓN",
-      "tipo": "URGENTE ATENCIÓN",
-      "departamento": "LAMBAYEQUE",
-      "deptoLabel": "Lambayeque",
-      "regionId": "lambayeque",
-      "provincia": "Lambayeque",
-      "distrito": "Olmos",
-      "sector": "",
-      "ficha": "066-2026–AA –U-LAM",
-      "descripcion": "ABASTECIMIENTO Y DISTRIBUCION DE AGUA POTABLE A DIFERENTES CASERIOS DEL DISTRITO DE OLMOS, PROVINCIA DE LAMBAYEQUE, REGION LAMBAYEQUE.",
-      "marcoLegal": "ACUERDO DE CONCEJO N° 060-2026-MDO/CM",
-      "fechaInicio": "16/10/2026",
-      "fechaFin": "14/12/2026",
-      "diasAtraso": 3
-    },
-    {
-      "n": 23,
       "idIntervencion": "10768",
       "tipoAlerta": "EN_EJECUCION_ATRASADA",
       "estado": "EN EJECUCIÓN",
@@ -444,7 +425,7 @@
       "diasAtraso": 2
     },
     {
-      "n": 24,
+      "n": 23,
       "idIntervencion": "9851",
       "tipoAlerta": "PROGRAMADA_ATRASADA",
       "estado": "PROGRAMADA DICIEMBRE",
@@ -463,7 +444,7 @@
       "diasAtraso": 2
     },
     {
-      "n": 25,
+      "n": 24,
       "idIntervencion": "9579",
       "tipoAlerta": "PROGRAMADA_ATRASADA",
       "estado": "PROGRAMADA DICIEMBRE",
@@ -482,7 +463,7 @@
       "diasAtraso": 2
     },
     {
-      "n": 26,
+      "n": 25,
       "idIntervencion": "9685",
       "tipoAlerta": "PROGRAMADA_ATRASADA",
       "estado": "PROGRAMADA DICIEMBRE",
@@ -501,7 +482,7 @@
       "diasAtraso": 2
     },
     {
-      "n": 27,
+      "n": 26,
       "idIntervencion": "10333",
       "tipoAlerta": "PROGRAMADA_ATRASADA",
       "estado": "PROGRAMADA DICIEMBRE",
@@ -520,7 +501,7 @@
       "diasAtraso": 2
     },
     {
-      "n": 28,
+      "n": 27,
       "idIntervencion": "10467",
       "tipoAlerta": "PROGRAMADA_ATRASADA",
       "estado": "PROGRAMADA DICIEMBRE",
@@ -539,7 +520,7 @@
       "diasAtraso": 2
     },
     {
-      "n": 29,
+      "n": 28,
       "idIntervencion": "10763",
       "tipoAlerta": "EN_EJECUCION_ATRASADA",
       "estado": "EN EJECUCIÓN",
@@ -558,7 +539,7 @@
       "diasAtraso": 2
     },
     {
-      "n": 30,
+      "n": 29,
       "idIntervencion": "7640",
       "tipoAlerta": "PROGRAMADA_ATRASADA",
       "estado": "PROGRAMADA DICIEMBRE",
@@ -577,7 +558,7 @@
       "diasAtraso": 2
     },
     {
-      "n": 31,
+      "n": 30,
       "idIntervencion": "10688",
       "tipoAlerta": "EN_EJECUCION_ATRASADA",
       "estado": "EN EJECUCIÓN",
@@ -596,7 +577,7 @@
       "diasAtraso": 2
     },
     {
-      "n": 32,
+      "n": 31,
       "idIntervencion": "10769",
       "tipoAlerta": "EN_EJECUCION_ATRASADA",
       "estado": "EN EJECUCIÓN",
@@ -615,7 +596,7 @@
       "diasAtraso": 2
     },
     {
-      "n": 33,
+      "n": 32,
       "idIntervencion": "10722",
       "tipoAlerta": "PROGRAMADA_ATRASADA",
       "estado": "PROGRAMADA DICIEMBRE",
@@ -634,7 +615,7 @@
       "diasAtraso": 1
     },
     {
-      "n": 34,
+      "n": 33,
       "idIntervencion": "9522",
       "tipoAlerta": "PROGRAMADA_ATRASADA",
       "estado": "PROGRAMADA DICIEMBRE",
