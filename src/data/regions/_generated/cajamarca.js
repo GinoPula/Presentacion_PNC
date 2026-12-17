@@ -3,10 +3,10 @@
 export default {
   ejecutadasPorTipo: [
     { tipo: 'Emergencia', cantidad: 4, m3: 29550.0, km: 1.85, poblacion: 1892, provincias: ['San Ignacio'] },
-    { tipo: 'Prevención', cantidad: 31, m3: 198887.05, km: 14.75, poblacion: 17845, provincias: ['Cajabamba', 'Cajamarca', 'Contumaza', 'San Marcos', 'San Miguel'] },
+    { tipo: 'Prevención', cantidad: 32, m3: 199252.03, km: 14.96, poblacion: 17845, provincias: ['Cajabamba', 'Cajamarca', 'Contumaza', 'San Marcos', 'San Miguel'] },
     { tipo: 'Urgente atención', cantidad: 58, m3: 249046.11, km: 197.69, poblacion: 64956, provincias: ['Cajamarca', 'Celendin', 'Contumaza', 'Cutervo', 'Jaen', 'San Ignacio'] },
   ],
-  ejecutadasTotal: { cantidad: 93, m3: 477483.16, m3AguaPotable: 3540.0, km: 214.29, poblacion: 84693 },
+  ejecutadasTotal: { cantidad: 94, m3: 477848.14, m3AguaPotable: 3540.0, km: 214.5, poblacion: 84693 },
 
   anioAnterior: '2025',
   ejecutadasPorTipoAnioAnterior: [
@@ -21,7 +21,6 @@ export default {
     { provincia: 'Cutervo', distrito: 'La Ramada', tipo: 'Urgente atención', descripcion: ' “MEJORAMIENTO DE LA TRANSITABILIDAD DE LA VIA: LOS PUENTES SINSHAHUAL, DISTRITO DE LA RAMADA, PROVINCIA DE CUTERVO, DEPARTAMENTO CAJAMARCA”  ', inicio: '30/11/2026', fin: '19/12/2026', volAcum: 0.0, kmAcum: 0.0, poblacion: 233, poblacionSinDuplicar: 233 },
     { provincia: 'San Ignacio', distrito: 'Chirinos', tipo: 'Urgente atención', descripcion: ' “MEJORAMIENTO Y RECUPERACION DE LA TRANSITABILIDAD DE LAS VIAS DE ACCESO QUE UNE EL DISTRITO DE CHIRINOS, TRAMO: CENTRO POBLADO LAS PIRIAS-SECTOR VISTA HERMOSA, DEL DISTRITO DE CHIRINOS, PROVINCIA DE SAN IGNACIO, DEPARTAMENTO DE CAJAMARCA” ', inicio: '04/12/2026', fin: '15/12/2026', volAcum: 0.0, kmAcum: 0.0, poblacion: 677, poblacionSinDuplicar: 677 },
     { provincia: 'Cajamarca', distrito: 'Los Baños Del Inca', tipo: 'Prevención', descripcion: '“LIMPIEZA, DESCOLMATACIÓN Y CONFORMACIÓN DE DIQUE EN EL RIO CHONTA, DESDE LA PROG. KM 00+000 HASTA LA PROG. KM 01+140, EN EL SECTOR LAS CASITAS, DISTRITO DE LOS BAÑOS DEL INCA, PROVINCIA DE CAJAMARCA, DEPARTAMENTO DE CAJAMARCA”. ', inicio: '07/12/2026', fin: '21/12/2026', volAcum: 3300.0, kmAcum: 0.1, poblacion: 2800, poblacionSinDuplicar: 2800 },
-    { provincia: 'Cajamarca', distrito: 'Cajamarca', tipo: 'Prevención', descripcion: '“LIMPIEZA Y DESCOLMATACIÓN DEL CANAL DE DRENAJE, DESDE LA PROG. KM 00+000 HASTA LA PROG. KM 00+210, EN EL SECTOR VILLA HUACARIZ (COSTADO DEL CENTRO PENITENCIARIO DE CAJAMARCA), DISTRITO DE CAJAMARCA, PROVINCIA DE CAJAMARCA, DEPARTAMENTO DE CAJAMARCA”. ', inicio: '10/12/2026', fin: '14/12/2026', volAcum: 364.98, kmAcum: 0.21, poblacion: null, poblacionSinDuplicar: null },
     { provincia: 'San Marcos', distrito: 'Eduardo Villanueva', tipo: 'Prevención', descripcion: '"LIMPIEZA, DESCOLMATACIÓN Y CONFORMACIÓN DE DIQUE EN LA QUEBRADA CEDROCUCHO, DESDE LA PROGRESIVA KM 00+000 HASTA LA PROGRESIVA KM 00+XXX, EN EL CASERÍO CHOROPAMPA (PARTE ALTA), DISTRITO DE EDUARDO VILLANUEVA, PROVINCIA DE SAN MARCOS, DEPARTAMENTO DE CAJAMARCA".-00        ', inicio: '14/12/2026', fin: '23/12/2026', volAcum: 0.0, kmAcum: 0.0, poblacion: 250, poblacionSinDuplicar: 250 },
     { provincia: 'Cajamarca', distrito: 'Jesus', tipo: 'Prevención', descripcion: '“LIMPIEZA, DESCOLMATACIÓN Y CONFORMACIÓN DE DIQUE EN LA QUEBRADA CARGASHMAYO (EL BADEN), DESDE LA PROG. KM 00+000 HASTA LA PROG. KM 00+100, CASERIO YANAMANGO, DISTRITO DE JESÚS, PROVINCIA DE CAJAMARCA, DEPARTAMENTO DE CAJAMARCA”.', inicio: '17/12/2026', fin: '24/12/2026', volAcum: 0.0, kmAcum: 0.0, poblacion: 525, poblacionSinDuplicar: 525 },
   ],
