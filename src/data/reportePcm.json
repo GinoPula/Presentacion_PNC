@@ -2,7 +2,7 @@
   "meta": {
     "fuente": "Consulta en vivo a MAIN (producción), periodo 2026",
     "fechaCorte": "17/12/2026",
-    "horaCorte": "10:15",
+    "horaCorte": "10:46",
     "filtros": {
       "tipo": "Emergencia y Prevención",
       "estado": "En ejecución",
@@ -15,6 +15,20 @@
       "depto": "PIURA",
       "deptoLabel": "Piura",
       "provincia": "Huancabamba",
+      "distrito": "Huarmaca",
+      "ficha": "159-2026-LD-E-PIU",
+      "tipo": "EMERGENCIA",
+      "estado": "EN EJECUCIÓN",
+      "descripcion": "LIMPIEZA, DESCOLMATACION Y CONFORMACION DE DIQUE CON MATERIAL PROPIO EN AMBAS MARGENES DE LA QUEBRADA CEMENTERIO, SECTOR HUALCAS, DISTRITO HUARMACA, PROVINCIA HUANCABAMBA, DEPARTAMENTO DE PIURA DS180-R",
+      "kmAcum": 0.0,
+      "volAcum": 0.0,
+      "pob": 235,
+      "n": 1
+    },
+    {
+      "depto": "PIURA",
+      "deptoLabel": "Piura",
+      "provincia": "Huancabamba",
       "distrito": "San Miguel De El Faique",
       "ficha": "153-2026-LD-E-PIU",
       "tipo": "EMERGENCIA",
@@ -23,7 +37,21 @@
       "kmAcum": 0.143,
       "volAcum": 7700.0,
       "pob": 900,
-      "n": 1
+      "n": 2
+    },
+    {
+      "depto": "PIURA",
+      "deptoLabel": "Piura",
+      "provincia": "Piura",
+      "distrito": "Veintiseis De Octubre",
+      "ficha": "162-2026-LD-PI-PIU",
+      "tipo": "PREVENCIÓN",
+      "estado": "EN EJECUCIÓN",
+      "descripcion": "LIMPIEZA Y DESCOLMATACIÓN DE CAJA HIDRÁULICA DEL DREN PETRO PERU - EN EL DISTRITO DE VEINTISÉIS DE OCTUBRE, PROVINCIA PIURA – DEPARTAMENTO PIURA",
+      "kmAcum": 0.0,
+      "volAcum": 0.0,
+      "pob": 5268,
+      "n": 3
     },
     {
       "depto": "PIURA",
@@ -37,7 +65,7 @@
       "kmAcum": 0.6,
       "volAcum": 2700.0,
       "pob": 15000,
-      "n": 2
+      "n": 4
     },
     {
       "depto": "TUMBES",
@@ -51,7 +79,7 @@
       "kmAcum": 0.0,
       "volAcum": 0.0,
       "pob": 1516,
-      "n": 3
+      "n": 5
     },
     {
       "depto": "LAMBAYEQUE",
@@ -65,7 +93,7 @@
       "kmAcum": 0.09,
       "volAcum": 2100.0,
       "pob": 2000,
-      "n": 4
+      "n": 6
     },
     {
       "depto": "LAMBAYEQUE",
@@ -79,7 +107,7 @@
       "kmAcum": 0.387,
       "volAcum": 9100.0,
       "pob": 800,
-      "n": 5
+      "n": 7
     },
     {
       "depto": "LA LIBERTAD",
@@ -93,7 +121,7 @@
       "kmAcum": 0.0,
       "volAcum": 0.0,
       "pob": 144,
-      "n": 6
+      "n": 8
     },
     {
       "depto": "LA LIBERTAD",
@@ -107,7 +135,7 @@
       "kmAcum": 0.0,
       "volAcum": 0.0,
       "pob": 5000,
-      "n": 7
+      "n": 9
     },
     {
       "depto": "LA LIBERTAD",
@@ -121,7 +149,7 @@
       "kmAcum": 0.04,
       "volAcum": 170.0,
       "pob": 120,
-      "n": 8
+      "n": 10
     },
     {
       "depto": "LA LIBERTAD",
@@ -135,7 +163,7 @@
       "kmAcum": 0.038,
       "volAcum": 1640.0,
       "pob": 45024,
-      "n": 9
+      "n": 11
     },
     {
       "depto": "ICA",
@@ -149,7 +177,7 @@
       "kmAcum": 0.0,
       "volAcum": 0.0,
       "pob": 18,
-      "n": 10
+      "n": 12
     },
     {
       "depto": "ANCASH",
@@ -163,7 +191,7 @@
       "kmAcum": 0.404,
       "volAcum": 2400.0,
       "pob": 2080,
-      "n": 11
+      "n": 13
     },
     {
       "depto": "AREQUIPA",
@@ -177,7 +205,7 @@
       "kmAcum": 0.085,
       "volAcum": 3140.0,
       "pob": 380,
-      "n": 12
+      "n": 14
     },
     {
       "depto": "AREQUIPA",
@@ -191,7 +219,7 @@
       "kmAcum": 0.32,
       "volAcum": 3540.0,
       "pob": 900,
-      "n": 13
+      "n": 15
     },
     {
       "depto": "AREQUIPA",
@@ -205,7 +233,7 @@
       "kmAcum": 0.2,
       "volAcum": 103.03,
       "pob": 0,
-      "n": 14
+      "n": 16
     },
     {
       "depto": "LIMA",
@@ -219,7 +247,7 @@
       "kmAcum": 0.087,
       "volAcum": 4306.2,
       "pob": 380,
-      "n": 15
+      "n": 17
     },
     {
       "depto": "LIMA",
@@ -233,7 +261,7 @@
       "kmAcum": 0.162,
       "volAcum": 2087.0,
       "pob": 940,
-      "n": 16
+      "n": 18
     },
     {
       "depto": "LIMA",
@@ -247,7 +275,7 @@
       "kmAcum": 0.047,
       "volAcum": 976.0,
       "pob": 720,
-      "n": 17
+      "n": 19
     },
     {
       "depto": "LIMA",
@@ -261,7 +289,7 @@
       "kmAcum": 0.227,
       "volAcum": 8940.0,
       "pob": 400,
-      "n": 18
+      "n": 20
     },
     {
       "depto": "LIMA",
@@ -275,7 +303,7 @@
       "kmAcum": 0.334,
       "volAcum": 14500.5,
       "pob": 500,
-      "n": 19
+      "n": 21
     },
     {
       "depto": "LIMA",
@@ -289,7 +317,7 @@
       "kmAcum": 0.0,
       "volAcum": 0.0,
       "pob": 0,
-      "n": 20
+      "n": 22
     }
   ]
 }
