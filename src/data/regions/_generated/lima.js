@@ -35,7 +35,7 @@ export default {
 
   programadasDetalle: [
     { provincia: 'Lima', distrito: 'Ate', sector: 'Ucv 205 F Ampliación Ang', ficha: '171-2026-LDP-LIM', descripcion: ' “LIMPIEZA, DESCOLMATACIÓN Y ELIMINACIÓN DE MATERIAL EXCEDENTE EN EL CAUCE DE LA QUEBRADA – ZONA R: SECTOR UCV 205 F AMPLIACIÓN ANG ATE-PROVINCIA DE LIMA – DEPARTAMENTO DE LIMA”', fechaInicio: '20/12/2026', fechaFin: '03/01/2027', metaVol: 2160.26, metaKm: 0.2, poblacion: 710, poblacionSinDuplicar: 710 },
-    { provincia: 'Lima', distrito: 'Chaclacayo', sector: 'Los Cóndores - Tributario N.° 03', ficha: '162-2026-LDP-LIM', descripcion: ' “LIMPIEZA, DESCOLMATACIÓN Y CONFORMACIÓN DE DIQUES CON MATERIAL PROPIO EN EL CAUCE TRIBUTARIO N.° 03 (TRAMO 1) DE LA QUEBRADA LOS CÓNDORES, DISTRITO DE CHACLACAYO, PROVINCIA Y DEPARTAMENTO DE LIMA”.   ', fechaInicio: '23/12/2026', fechaFin: '04/01/2027', metaVol: 2475.0, metaKm: 0.17, poblacion: 720, poblacionSinDuplicar: 720 },
+    { provincia: 'Lima', distrito: 'Chaclacayo', sector: 'Los Cóndores - Tributario N.° 03', ficha: '162-2026-LDP-LIM', descripcion: ' “LIMPIEZA, DESCOLMATACIÓN Y CONFORMACIÓN DE DIQUES CON MATERIAL PROPIO EN EL CAUCE TRIBUTARIO N.° 03 (TRAMO 1) DE LA QUEBRADA LOS CÓNDORES, DISTRITO DE CHACLACAYO, PROVINCIA Y DEPARTAMENTO DE LIMA”.    ', fechaInicio: '24/12/2026', fechaFin: '05/01/2027', metaVol: 2475.0, metaKm: 0.17, poblacion: 720, poblacionSinDuplicar: 720 },
   ],
 
   puntosCriticos: [

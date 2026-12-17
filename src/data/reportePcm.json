@@ -2,7 +2,7 @@
   "meta": {
     "fuente": "Consulta en vivo a MAIN (producción), periodo 2026",
     "fechaCorte": "17/12/2026",
-    "horaCorte": "15:20",
+    "horaCorte": "15:51",
     "filtros": {
       "tipo": "Emergencia y Prevención",
       "estado": "En ejecución",
@@ -168,6 +168,20 @@
     {
       "depto": "ANCASH",
       "deptoLabel": "Áncash",
+      "provincia": "Huaraz",
+      "distrito": "Huaraz",
+      "ficha": "108-2026-LDP-ANC",
+      "tipo": "PREVENCIÓN",
+      "estado": "EN EJECUCIÓN",
+      "descripcion": "LIMPIEZA, DESCOLMATACIÓN Y CONFORMACIÓN DE TALUD EN AMBAS MARGENES DEL RÍO SANTA, SECTOR SAN PEDRO, DISTRITO DE HUARAZ, PROVINCIA HUARAZ, REGIÓN ANCASH",
+      "kmAcum": 0.0,
+      "volAcum": 0.0,
+      "pob": 30,
+      "n": 12
+    },
+    {
+      "depto": "ANCASH",
+      "deptoLabel": "Áncash",
       "provincia": "Santa",
       "distrito": "Nuevo Chimbote",
       "ficha": "110-2026-LDP-ANC-ANIN",
@@ -177,7 +191,7 @@
       "kmAcum": 0.404,
       "volAcum": 2400.0,
       "pob": 2080,
-      "n": 12
+      "n": 13
     },
     {
       "depto": "AREQUIPA",
@@ -191,7 +205,7 @@
       "kmAcum": 0.085,
       "volAcum": 3140.0,
       "pob": 380,
-      "n": 13
+      "n": 14
     },
     {
       "depto": "AREQUIPA",
@@ -205,7 +219,7 @@
       "kmAcum": 0.32,
       "volAcum": 3540.0,
       "pob": 900,
-      "n": 14
+      "n": 15
     },
     {
       "depto": "AREQUIPA",
@@ -219,7 +233,7 @@
       "kmAcum": 0.2,
       "volAcum": 103.03,
       "pob": 0,
-      "n": 15
+      "n": 16
     },
     {
       "depto": "LIMA",
@@ -233,7 +247,7 @@
       "kmAcum": 0.103,
       "volAcum": 5098.2,
       "pob": 380,
-      "n": 16
+      "n": 17
     },
     {
       "depto": "LIMA",
@@ -247,7 +261,7 @@
       "kmAcum": 0.184,
       "volAcum": 2483.0,
       "pob": 940,
-      "n": 17
+      "n": 18
     },
     {
       "depto": "LIMA",
@@ -261,7 +275,7 @@
       "kmAcum": 0.069,
       "volAcum": 1504.0,
       "pob": 720,
-      "n": 18
+      "n": 19
     },
     {
       "depto": "LIMA",
@@ -275,7 +289,7 @@
       "kmAcum": 0.268,
       "volAcum": 10866.0,
       "pob": 400,
-      "n": 19
+      "n": 20
     },
     {
       "depto": "LIMA",
@@ -289,7 +303,7 @@
       "kmAcum": 0.395,
       "volAcum": 15415.5,
       "pob": 500,
-      "n": 20
+      "n": 21
     },
     {
       "depto": "LIMA",
@@ -303,7 +317,7 @@
       "kmAcum": 0.071,
       "volAcum": 511.2,
       "pob": 0,
-      "n": 21
+      "n": 22
     }
   ]
 }
