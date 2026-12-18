@@ -18,7 +18,7 @@ export default {
 
   enEjecucion: [
     { provincia: 'Tacna', distrito: 'Sama', tipo: 'Emergencia', descripcion: ' DISTRIBUCION TEMPORAL DE AGUA PARA LA POBLACION DE SAMA  Y ANEXOS VI ETAPA, DISTRITO DE SAMA, PROVINCIA DE TACNA, REGION DE TACNA   ', inicio: '01/12/2026', fin: '30/12/2026', volAcum: 185.0, kmAcum: 0.0, poblacion: 300, poblacionSinDuplicar: 300 },
-    { provincia: 'Tacna', distrito: 'Inclan', tipo: 'Emergencia', descripcion: ' DISTRIBUCION TEMPORAL DE AGUA PARA LA POBLACION DE INCLAN Y ANEXOS V ETAPA, DISTRITO DE INCLAN, PROVINCIA DE TACNA, REGION DE TACNA    ', inicio: '01/12/2026', fin: '30/12/2026', volAcum: 150.0, kmAcum: 0.0, poblacion: 400, poblacionSinDuplicar: 400 },
+    { provincia: 'Tacna', distrito: 'Inclan', tipo: 'Emergencia', descripcion: ' DISTRIBUCION TEMPORAL DE AGUA PARA LA POBLACION DE INCLAN Y ANEXOS V ETAPA, DISTRITO DE INCLAN, PROVINCIA DE TACNA, REGION DE TACNA    ', inicio: '01/12/2026', fin: '30/12/2026', volAcum: 165.0, kmAcum: 0.0, poblacion: 400, poblacionSinDuplicar: 400 },
   ],
 
   programadasCols: ['provincia', 'distrito'],
