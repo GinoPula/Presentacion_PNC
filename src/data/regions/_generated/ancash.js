@@ -23,11 +23,13 @@ export default {
   programadasCols: ['provincia', 'distrito'],
   programadas: [
     { provincia: 'Recuay', distrito: 'Pararin', cantidad: 1, metaVol: 4815.0, metaKm: 0.45, poblacion: 882 },
+    { provincia: 'Santa', distrito: 'Chimbote', cantidad: 1, metaVol: 3024.0, metaKm: 0.72, poblacion: 256 },
   ],
-  programadasTotal: { cantidad: 1, metaVol: 4815.0, metaKm: 0.45, poblacion: 882 },
+  programadasTotal: { cantidad: 2, metaVol: 7839.0, metaKm: 1.17, poblacion: 1138 },
 
   programadasDetalle: [
     { provincia: 'Recuay', distrito: 'Pararin', sector: 'Rinconada', ficha: '130-2026-LDP-ANC', descripcion: ' LIMPIEZA, DESCOLMATACION Y REFORZAMIENTO DE DIQUE DE LA QUEBRADA CORRALILLO - TRAMO I DEL CENTRO POBLADO DE RINCONADA, DISTRITO DE PARARIN, PROVINCIA DE RECUAY, DEPARTAMENTO DE ANCASH  ', fechaInicio: '16/12/2026', fechaFin: '22/12/2026', metaVol: 4815.0, metaKm: 0.45, poblacion: 882, poblacionSinDuplicar: 882 },
+    { provincia: 'Santa', distrito: 'Chimbote', sector: 'Desembocadura Del Rio', ficha: '147-2026-LDP-ANC-ANIN', descripcion: ' LIMPIEZA, DESCOLMATACIÓN Y ELIMINACIÓN DE MATERIAL EXCEDENTE DEL CAUCE DEL RÍO LACRAMARCA, SECTOR DESEMBOCADURA DEL RÍO, DISTRITO DE CHIMBOTE, PROVINCIA DEL SANTA, DEPARTAMENTO DE ÁNCASH', fechaInicio: '18/12/2026', fechaFin: '01/01/2027', metaVol: 3024.0, metaKm: 0.72, poblacion: 256, poblacionSinDuplicar: 256 },
   ],
 
   puntosCriticos: [
