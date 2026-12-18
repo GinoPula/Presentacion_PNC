@@ -2,10 +2,10 @@
 // Este archivo se sobreescribe completo en cada corrida del pipeline de datos.
 export default {
   ejecutadasPorTipo: [
-    { tipo: 'Emergencia', cantidad: 14, m3: 110585.0, km: 11.65, poblacion: 5664, provincias: ['Anta', 'Calca', 'Canchis', 'Cusco', 'La Convencion', 'Quispicanchi'] },
-    { tipo: 'Prevención', cantidad: 18, m3: 184179.0, km: 9.68, poblacion: 4619, provincias: ['Anta', 'Calca', 'Canas', 'Canchis', 'La Convencion', 'Quispicanchi'] },
+    { tipo: 'Emergencia', cantidad: 15, m3: 111815.0, km: 12.02, poblacion: 5742, provincias: ['Anta', 'Calca', 'Canchis', 'Cusco', 'La Convencion', 'Quispicanchi'] },
+    { tipo: 'Prevención', cantidad: 19, m3: 188169.0, km: 10.35, poblacion: 5289, provincias: ['Anta', 'Calca', 'Canas', 'Canchis', 'La Convencion', 'Quispicanchi'] },
   ],
-  ejecutadasTotal: { cantidad: 32, m3: 294764.0, m3AguaPotable: 0.0, km: 21.32, poblacion: 10283 },
+  ejecutadasTotal: { cantidad: 34, m3: 299984.0, m3AguaPotable: 0.0, km: 22.36, poblacion: 11031 },
 
   anioAnterior: '2025',
   ejecutadasPorTipoAnioAnterior: [
@@ -16,9 +16,7 @@ export default {
   ejecutadasTotalAnioAnterior: { cantidad: 42, m3: 333821.0, m3AguaPotable: 0.0, km: 17.96, poblacion: 14146 },
 
   enEjecucion: [
-    { provincia: 'Quispicanchi', distrito: 'Ocongate', tipo: 'Prevención', descripcion: 'LIMPIEZA Y DESCOLMATACIÓN DEL RÍO USPHAQAQA,  EN EL SECTOR C. P.  LULLUCHA Y PALCCA, DESDE LA PROGRESIVA KM 0+000 HASTA LA PROGRESIVA KM 1+100, DISTRITO DE OCONGATE, PROVINCIA DE QUISPICANCHI, REGIÓN CUSCO      ', inicio: '30/11/2026', fin: '21/12/2026', volAcum: 14985.0, kmAcum: 1.0, poblacion: 90, poblacionSinDuplicar: 90 },
-    { provincia: 'Quispicanchi', distrito: 'Urcos', tipo: 'Prevención', descripcion: ' LIMPIEZA, DESCOLMATACIÓN DE CAUCE DE LA QUEBRADA CANCHAURAN, EN EL BARRIO CENTENARIO, DE LA PROGRESIVA 0+000 KM A LA PROGRESIVA 0+670 KM, DISTRITO DE URCOS, PROVINCIA DE QUISPICANCHI, REGION CUSCO', inicio: '02/12/2026', fin: '15/12/2026', volAcum: 2930.0, kmAcum: 0.49, poblacion: 670, poblacionSinDuplicar: 670 },
-    { provincia: 'La Convencion', distrito: 'Kimbiri', tipo: 'Emergencia', descripcion: ' LIMPIEZA Y REMOCIÓN DE ESCOMBROS EN LA COMUNIDAD NATIVA POMORENI, AFECTADA POR EL DESBORDE DEL RÍO KIMBIRI ALTO, DESDE LA PROGRESIVA KM 0+000 HASTA LA PROGRESIVA KM 0+160, DISTRITO DE KIMBIRI, PROVINCIA DE LA CONVENCIÓN, REGIÓN CUSCO     ', inicio: '02/12/2026', fin: '15/12/2026', volAcum: 1230.0, kmAcum: 0.37, poblacion: 78, poblacionSinDuplicar: 78 },
+    { provincia: 'Quispicanchi', distrito: 'Ocongate', tipo: 'Prevención', descripcion: 'LIMPIEZA Y DESCOLMATACIÓN DEL RÍO USPHAQAQA,  EN EL SECTOR C. P.  LULLUCHA Y PALCCA, DESDE LA PROGRESIVA KM 0+000 HASTA LA PROGRESIVA KM 1+100, DISTRITO DE OCONGATE, PROVINCIA DE QUISPICANCHI, REGIÓN CUSCO      ', inicio: '30/11/2026', fin: '21/12/2026', volAcum: 16115.0, kmAcum: 1.07, poblacion: 90, poblacionSinDuplicar: 90 },
     { provincia: 'Quispicanchi', distrito: 'Urcos', tipo: 'Emergencia', descripcion: 'LIMPIEZA, DESCOLMATACIÓN DE CAUCE DEL RIO CCATCCAMAYO, EN EL SECTOR DE PAMPACCAMARA, DE LA PROGRESIVA 0+000 KM A LA PROGRESIVA 0+600 KM, DISTRITO DE URCOS, PROVINCIA DE QUISPICANCHI, REGION CUSCO ', inicio: '12/12/2026', fin: '25/12/2026', volAcum: 0.0, kmAcum: 0.0, poblacion: 630, poblacionSinDuplicar: 630 },
     { provincia: 'La Convencion', distrito: 'Santa Teresa', tipo: 'Prevención', descripcion: 'LIMPIEZA Y DESCOLMATACIÓN DE CAUCE DEL RIO SALKANTAY, EN EL SECTOR SAUCEPAMPA-ALTO, DE LA PROGRESIVA 0+000 KM A LA PROGRESIVA 0+260 KM, DISTRITO DE SANTA TERESA, PROVINCIA DE LA CONVENCION, REGION CUSCO.', inicio: '12/12/2026', fin: '25/12/2026', volAcum: 0.0, kmAcum: 0.0, poblacion: 105, poblacionSinDuplicar: 105 },
   ],
