@@ -2,7 +2,7 @@
   "meta": {
     "fuente": "Consulta en vivo a bd_geovivienda (pnc.tb_em_intervencion), periodo 2026",
     "fechaCorte": "18/12/2026",
-    "horaCorte": "11:09",
+    "horaCorte": "11:39",
     "generadoDesc": "ESTADO = \"EN EJECUCIÓN\" sobre el reporte nacional de intervenciones del MAIN, las 23 UBO/departamentos."
   },
   "items": [
@@ -55,7 +55,7 @@
       "marcoLegal": "CONVENIO Nº029-2026",
       "descripcion": "LIMPIEZA, DESCOLMATACIÓN Y REFORZAMIENTO DE DIQUE EN EL RÍO LACRAMARCA EN LA LOCALIDAD DE 3 DE OCTUBRE, DISTRITO DE NUEVO CHIMBOTE, PROVINCIA DE SANTA, DEPARTAMENTO DE ÁNCASH",
       "fechaInicio": "01/12/2026",
-      "fechaFin": "17/12/2026",
+      "fechaFin": "18/12/2026",
       "maquinaria": [
         "VOLQUETE ( EGM-824)",
         "VOLQUETE ( EGM-924)",

@@ -27,9 +27,10 @@ export default {
   puntosCriticos: [
   ],
 
-  conveniosCount: 1,
+  conveniosCount: 2,
   conveniosVigentes: [
     { entidad: 'Municipalidad Provincial Oxapampa', detail: 'hasta 27/04/2027' },
+    { entidad: 'Municipalidad Distrital Villa Rica', detail: 'hasta 27/11/2027' },
   ],
 
   flota: [
