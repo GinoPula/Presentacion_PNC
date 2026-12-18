@@ -32,8 +32,9 @@ export default {
   puntosCriticos: [
   ],
 
-  conveniosCount: 1,
+  conveniosCount: 2,
   conveniosVigentes: [
+    { entidad: 'Gobierno Regional', detail: 'hasta 10/11/2027' },
     { entidad: 'Municipalidad Provincial Tacna', detail: 'hasta 19/02/2027' },
   ],
 
