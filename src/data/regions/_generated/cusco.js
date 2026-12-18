@@ -2,10 +2,10 @@
 // Este archivo se sobreescribe completo en cada corrida del pipeline de datos.
 export default {
   ejecutadasPorTipo: [
-    { tipo: 'Emergencia', cantidad: 15, m3: 111815.0, km: 12.02, poblacion: 5742, provincias: ['Anta', 'Calca', 'Canchis', 'Cusco', 'La Convencion', 'Quispicanchi'] },
-    { tipo: 'Prevención', cantidad: 19, m3: 188169.0, km: 10.35, poblacion: 5289, provincias: ['Anta', 'Calca', 'Canas', 'Canchis', 'La Convencion', 'Quispicanchi'] },
+    { tipo: 'Emergencia', cantidad: 15, m3: 111825.0, km: 12.03, poblacion: 5742, provincias: ['Anta', 'Calca', 'Canchis', 'Cusco', 'La Convencion', 'Quispicanchi'] },
+    { tipo: 'Prevención', cantidad: 19, m3: 188179.0, km: 10.35, poblacion: 5289, provincias: ['Anta', 'Calca', 'Canas', 'Canchis', 'La Convencion', 'Quispicanchi'] },
   ],
-  ejecutadasTotal: { cantidad: 34, m3: 299984.0, m3AguaPotable: 0.0, km: 22.36, poblacion: 11031 },
+  ejecutadasTotal: { cantidad: 34, m3: 300004.0, m3AguaPotable: 0.0, km: 22.38, poblacion: 11031 },
 
   anioAnterior: '2025',
   ejecutadasPorTipoAnioAnterior: [
