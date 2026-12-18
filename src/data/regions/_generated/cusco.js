@@ -17,7 +17,7 @@ export default {
 
   enEjecucion: [
     { provincia: 'Quispicanchi', distrito: 'Ocongate', tipo: 'Prevención', descripcion: 'LIMPIEZA Y DESCOLMATACIÓN DEL RÍO USPHAQAQA,  EN EL SECTOR C. P.  LULLUCHA Y PALCCA, DESDE LA PROGRESIVA KM 0+000 HASTA LA PROGRESIVA KM 1+100, DISTRITO DE OCONGATE, PROVINCIA DE QUISPICANCHI, REGIÓN CUSCO      ', inicio: '30/11/2026', fin: '21/12/2026', volAcum: 16115.0, kmAcum: 1.07, poblacion: 90, poblacionSinDuplicar: 90 },
-    { provincia: 'Quispicanchi', distrito: 'Urcos', tipo: 'Emergencia', descripcion: 'LIMPIEZA, DESCOLMATACIÓN DE CAUCE DEL RIO CCATCCAMAYO, EN EL SECTOR DE PAMPACCAMARA, DE LA PROGRESIVA 0+000 KM A LA PROGRESIVA 0+600 KM, DISTRITO DE URCOS, PROVINCIA DE QUISPICANCHI, REGION CUSCO ', inicio: '12/12/2026', fin: '25/12/2026', volAcum: 0.0, kmAcum: 0.0, poblacion: 630, poblacionSinDuplicar: 630 },
+    { provincia: 'Quispicanchi', distrito: 'Urcos', tipo: 'Emergencia', descripcion: 'LIMPIEZA, DESCOLMATACIÓN DE CAUCE DEL RIO CCATCCAMAYO, EN EL SECTOR DE PAMPACCAMARA, DE LA PROGRESIVA 0+000 KM A LA PROGRESIVA 0+600 KM, DISTRITO DE URCOS, PROVINCIA DE QUISPICANCHI, REGION CUSCO ', inicio: '12/12/2026', fin: '25/12/2026', volAcum: 2700.0, kmAcum: 0.14, poblacion: 630, poblacionSinDuplicar: 630 },
     { provincia: 'La Convencion', distrito: 'Santa Teresa', tipo: 'Prevención', descripcion: 'LIMPIEZA Y DESCOLMATACIÓN DE CAUCE DEL RIO SALKANTAY, EN EL SECTOR SAUCEPAMPA-ALTO, DE LA PROGRESIVA 0+000 KM A LA PROGRESIVA 0+260 KM, DISTRITO DE SANTA TERESA, PROVINCIA DE LA CONVENCION, REGION CUSCO.', inicio: '12/12/2026', fin: '25/12/2026', volAcum: 3765.0, kmAcum: 0.12, poblacion: 105, poblacionSinDuplicar: 105 },
   ],
 
