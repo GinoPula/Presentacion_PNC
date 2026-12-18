@@ -55,8 +55,9 @@ export default {
     { provincia: 'Arequipa', distrito: 'Yanahuara', sector: 'Urb. San Rafael - Puente Concordia Aguas Abajo,', fichaTecnica: '115-2026-LDE-ARE', descripcion: ' LIMPIEZA Y DESCOLMATACIÓN DEL CAUCE DE LA QUEBRADA CHULLO, EN EL SECTOR URB. SAN RAFAEL - PUENTE CONCORDIA AGUAS ABAJO, DISTRITO DE YANAHUARA, PROVINCIA DE AREQUIPA, DEPARTAMENTO AREQUIPA  DS180-P    ', estado: 'Ejecutada', mes: '', metaKm: 0.6, metaVol: 423.53, poblacion: 680 },
   ],
 
-  conveniosCount: 7,
+  conveniosCount: 8,
   conveniosVigentes: [
+    { entidad: 'Gobierno Regional', detail: 'hasta 02/11/2027' },
     { entidad: 'Municipalidad Distrital Chiguata', detail: 'hasta 26/01/2027' },
     { entidad: 'Municipalidad Distrital Mariano Melgar', detail: 'hasta 13/02/2027' },
     { entidad: 'Municipalidad Distrital Characato', detail: 'hasta 16/06/2027' },
