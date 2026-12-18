@@ -6107,14 +6107,14 @@ const mapaIntervenciones = {
     "provincia": "Santa",
     "distrito": "Nuevo Chimbote",
     "sector": "3 De Octubre",
-    "descripcion": "LIMPIEZA, DESCOLMATACIÓN Y REFORZAMIENTO DE DIQUE EN EL RÍO LACRAMARCA EN LA LOCALIDAD DE 3 DE OCTUBRE, DISTRITO DE NUEVO CHIMBOTE, PROVINCIA DE SANTA, DEPARTAMENTO DE ÁNCASH",
+    "descripcion": "LIMPIEZA, DESCOLMATACIÓN Y REFORZAMIENTO DE DIQUE EN EL RÍO LACRAMARCA EN LA LOCALIDAD DE 3 DE OCTUBRE, DISTRITO DE NUEVO CHIMBOTE, PROVINCIA DE SANTA, DEPARTAMENTO DE ÁNCASH ",
     "ficha": "110-2026-LDP-ANC-ANIN",
     "fechaInicio": "01/12/2026",
-    "fechaFin": "03/01/2027",
+    "fechaFin": "17/12/2026",
     "poblacion": 2080,
     "poblacionSinDuplicar": 2080,
-    "volumen": 2400,
-    "km": 0.404,
+    "volumen": 2850,
+    "km": 0.479,
     "enlace": null
   },
   {
