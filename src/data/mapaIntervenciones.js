@@ -3101,7 +3101,7 @@ const mapaIntervenciones = {
     "provincia": "Tacna",
     "distrito": "Pachia",
     "sector": "Bocatoma Challata Ii Etapa",
-    "descripcion": " LIMPIEZA Y DESCOLMATACION EN EL CAUCE DEL RIO CAPLINA, SECTOR BOCATOMA CHALLATA II ETAPA, DISTRITO DE PACHIA, PROVINCIA DE TACNA, REGION DE TACNA         ",
+    "descripcion": " LIMPIEZA Y DESCOLMATACION EN EL CAUCE DEL RIO CAPLINA, SECTOR BOCATOMA CHALLATA II ETAPA, DISTRITO DE PACHIA, PROVINCIA DE TACNA, REGION DE TACNA          ",
     "ficha": "036-2026-LD-P-TAC",
     "fechaInicio": "23/11/2026",
     "fechaFin": "12/12/2026",
@@ -3109,7 +3109,7 @@ const mapaIntervenciones = {
     "poblacionSinDuplicar": 2389,
     "volumen": 7200,
     "km": 0.15,
-    "enlace": null
+    "enlace": "https://drive.google.com/file/d/12ZFHT4iOQ1TPdQ4yl4kYrYt-frXgbrPk/view?usp=drive_link"
   },
   {
     "id": 10666,
