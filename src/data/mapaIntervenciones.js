@@ -1339,6 +1339,25 @@ const mapaIntervenciones = {
     "volumen": 5000,
     "km": 5,
     "enlace": null
+  },
+  {
+    "id": 10342,
+    "lat": -3.613854,
+    "lng": -80.517696,
+    "estado": "En ejecución",
+    "tipo": "Prevención",
+    "provincia": "Tumbes",
+    "distrito": "Corrales",
+    "sector": "San Isidro",
+    "descripcion": "LIMPIEZA Y DESCOLMATACIÓN DEL CAUCE DE LA QUEBRADA EL NIÑO, LOCALIDAD SAN ISIDRO, DISTRITO CORRALES, PROVINCIA TUMBES, DEPARTAMENTO TUMBES         ",
+    "ficha": "063-2026-LD-PI-TUM",
+    "fechaInicio": "19/12/2026",
+    "fechaFin": "26/12/2026",
+    "poblacion": 878,
+    "poblacionSinDuplicar": 878,
+    "volumen": 3111,
+    "km": 0.61,
+    "enlace": null
   }
 ],
   puno: [
