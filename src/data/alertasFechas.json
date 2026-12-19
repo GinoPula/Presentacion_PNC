@@ -1,8 +1,8 @@
 {
   "meta": {
     "fuente": "Consulta en vivo a bd_geovivienda (pnc.tb_em_intervencion), periodo 2026",
-    "fechaCorte": "18/12/2026",
-    "horaCorte": "23:50",
+    "fechaCorte": "19/12/2026",
+    "horaCorte": "00:21",
     "generadoDesc": "PROGRAMADA con fecha_inicio vencida, o EN EJECUCIÓN con fecha_fin vencida, sin margen de días."
   },
   "items": [
@@ -23,7 +23,7 @@
       "marcoLegal": "D.S. N° 149-2026-PCM",
       "fechaInicio": "10/08/2026",
       "fechaFin": "21/08/2026",
-      "diasAtraso": 119
+      "diasAtraso": 120
     },
     {
       "n": 2,
@@ -42,7 +42,7 @@
       "marcoLegal": "CONVENIO Nº015-2024-ADENDA 02",
       "fechaInicio": "01/12/2026",
       "fechaFin": "25/12/2026",
-      "diasAtraso": 17
+      "diasAtraso": 18
     },
     {
       "n": 3,
@@ -61,7 +61,7 @@
       "marcoLegal": "D.S. N° 149-2026-PCM",
       "fechaInicio": "02/12/2026",
       "fechaFin": "06/12/2026",
-      "diasAtraso": 16
+      "diasAtraso": 17
     },
     {
       "n": 4,
@@ -80,7 +80,7 @@
       "marcoLegal": "CONVENIO Nº021-2026",
       "fechaInicio": "03/12/2026",
       "fechaFin": "12/12/2026",
-      "diasAtraso": 15
+      "diasAtraso": 16
     },
     {
       "n": 5,
@@ -99,7 +99,7 @@
       "marcoLegal": "ACUERDO DE CONCEJO N°039-2026-MDCH",
       "fechaInicio": "11/11/2026",
       "fechaFin": "03/12/2026",
-      "diasAtraso": 15
+      "diasAtraso": 16
     },
     {
       "n": 6,
@@ -118,7 +118,7 @@
       "marcoLegal": "ACUERDO DE CONCEJO N°078-2026-CM/MPU",
       "fechaInicio": "03/11/2026",
       "fechaFin": "07/12/2026",
-      "diasAtraso": 11
+      "diasAtraso": 12
     },
     {
       "n": 7,
@@ -137,7 +137,7 @@
       "marcoLegal": "CONVENIO Nº083-2023-ADENDA 02",
       "fechaInicio": "09/12/2026",
       "fechaFin": "23/12/2026",
-      "diasAtraso": 9
+      "diasAtraso": 10
     },
     {
       "n": 8,
@@ -156,7 +156,7 @@
       "marcoLegal": "ADENDA N°02 AL CONVENIO N° 12-2024-VIVIENDAVMVU/PNC",
       "fechaInicio": "12/12/2026",
       "fechaFin": "05/01/2027",
-      "diasAtraso": 6
+      "diasAtraso": 7
     },
     {
       "n": 9,
@@ -175,7 +175,7 @@
       "marcoLegal": "ACUERDO DE CONCEJO N°039-2026-MDCH",
       "fechaInicio": "14/12/2026",
       "fechaFin": "22/12/2026",
-      "diasAtraso": 4
+      "diasAtraso": 5
     },
     {
       "n": 10,
@@ -194,7 +194,7 @@
       "marcoLegal": "ACUERDO DE CONCEJO N° 060-2026-MDO/CM",
       "fechaInicio": "16/10/2026",
       "fechaFin": "14/12/2026",
-      "diasAtraso": 4
+      "diasAtraso": 5
     },
     {
       "n": 11,
@@ -213,7 +213,7 @@
       "marcoLegal": "CONVENIO Nº017-2025 / PLIA",
       "fechaInicio": "15/12/2026",
       "fechaFin": "21/12/2026",
-      "diasAtraso": 3
+      "diasAtraso": 4
     },
     {
       "n": 12,
@@ -232,7 +232,7 @@
       "marcoLegal": "CONVENIO Nº069-2025",
       "fechaInicio": "15/12/2026",
       "fechaFin": "25/12/2026",
-      "diasAtraso": 3
+      "diasAtraso": 4
     },
     {
       "n": 13,
@@ -251,7 +251,7 @@
       "marcoLegal": "CONVENIO Nº072-2024-ADENDA 01",
       "fechaInicio": "15/12/2026",
       "fechaFin": "23/12/2026",
-      "diasAtraso": 3
+      "diasAtraso": 4
     },
     {
       "n": 14,
@@ -270,7 +270,7 @@
       "marcoLegal": "CONVENIO Nº036-2022-ADENDA 03",
       "fechaInicio": "15/12/2026",
       "fechaFin": "13/01/2027",
-      "diasAtraso": 3
+      "diasAtraso": 4
     },
     {
       "n": 15,
@@ -289,7 +289,7 @@
       "marcoLegal": "ACUERDO DE CONCEJO N°039-2026-MDCH",
       "fechaInicio": "04/12/2026",
       "fechaFin": "15/12/2026",
-      "diasAtraso": 3
+      "diasAtraso": 4
     },
     {
       "n": 16,
@@ -308,7 +308,7 @@
       "marcoLegal": "CONVENIO Nº012-2022-ADENDA 03 / PLIA",
       "fechaInicio": "16/12/2026",
       "fechaFin": "16/12/2026",
-      "diasAtraso": 2
+      "diasAtraso": 3
     },
     {
       "n": 17,
@@ -327,6 +327,120 @@
       "marcoLegal": "ADENDA N° 03 - CONVENIO N° 012-2022-VIVIENDA/VMVU/PNC",
       "fechaInicio": "17/12/2026",
       "fechaFin": "26/12/2026",
+      "diasAtraso": 2
+    },
+    {
+      "n": 18,
+      "idIntervencion": "10711",
+      "tipoAlerta": "EN_EJECUCION_ATRASADA",
+      "estado": "EN EJECUCIÓN",
+      "tipo": "URGENTE ATENCIÓN",
+      "departamento": "AREQUIPA",
+      "deptoLabel": "Arequipa",
+      "regionId": "arequipa",
+      "provincia": "Caraveli",
+      "distrito": "Caraveli",
+      "sector": "A.h. Isidoro Berrocal",
+      "ficha": "92-2026-AA-U-ARE",
+      "descripcion": "“ABASTECIMIENTO DE AGUA PARA CONSUMO HUMANO PARA LA POBLACIÓN DEL A.H. ISIDORO BERROCAL, DEL DISTRITO DE CARAVELÍ, PROVINCIA DE CARAVELÍ, DEPARTAMENTO AREQUIPA",
+      "marcoLegal": "ACUERDO DE CONCEJO N° 001-2026-MPC",
+      "fechaInicio": "16/11/2026",
+      "fechaFin": "18/12/2026",
+      "diasAtraso": 1
+    },
+    {
+      "n": 19,
+      "idIntervencion": "10782",
+      "tipoAlerta": "EN_EJECUCION_ATRASADA",
+      "estado": "EN EJECUCIÓN",
+      "tipo": "EMERGENCIA",
+      "departamento": "ICA",
+      "deptoLabel": "Ica",
+      "regionId": "ica",
+      "provincia": "Ica",
+      "distrito": "San Jose De Los Molinos",
+      "sector": "Quebrada Rancheria Sector Tramo Ii",
+      "ficha": "FT I N°051-2026-LDE- ICA",
+      "descripcion": "LIMPIEZA, DESCOLMATACIÓN Y CONFORMACION DE BORDOS CON MATERIAL PROPIO EN EL CAUCE DE LA QUEBRADA RANCHERÍA ZONA ALTA, SECTOR TRAMO II, DISTRITO SAN JOSE DE LOS MOLINOS, PROVINCIA DE ICA, DEPARTAMENTO DE ICA.",
+      "marcoLegal": "D.S. N° 0149-2026-PCM",
+      "fechaInicio": "15/12/2026",
+      "fechaFin": "18/12/2026",
+      "diasAtraso": 1
+    },
+    {
+      "n": 20,
+      "idIntervencion": "10765",
+      "tipoAlerta": "EN_EJECUCION_ATRASADA",
+      "estado": "EN EJECUCIÓN",
+      "tipo": "PREVENCIÓN",
+      "departamento": "JUNIN",
+      "deptoLabel": "Junin",
+      "regionId": "junin",
+      "provincia": "Huancayo",
+      "distrito": "Quichuay",
+      "sector": "Zona Urbana",
+      "ficha": "078-2026-LD-P-JUN",
+      "descripcion": "LIMPIEZA, DESCOLMATACION Y ENCAUZAMIENTO CON MATERIAL PROPIO DEL RIO ACHAMAYO DE LA PROG. 0+000 A LA PROG. 0+636.92 KM, EN LA ZONA URBANA DEL DISTRITO DE QUICHUAY, PROVINCIA DE HUANCAYO, DEPARTAMENTO DE JUNIN",
+      "marcoLegal": "CONVENIO Nº021-2022-ADENDA 04",
+      "fechaInicio": "04/12/2026",
+      "fechaFin": "18/12/2026",
+      "diasAtraso": 1
+    },
+    {
+      "n": 21,
+      "idIntervencion": "10463",
+      "tipoAlerta": "EN_EJECUCION_ATRASADA",
+      "estado": "EN EJECUCIÓN",
+      "tipo": "PREVENCIÓN",
+      "departamento": "ANCASH",
+      "deptoLabel": "Ancash",
+      "regionId": "ancash",
+      "provincia": "Santa",
+      "distrito": "Nuevo Chimbote",
+      "sector": "3 De Octubre",
+      "ficha": "110-2026-LDP-ANC-ANIN",
+      "descripcion": "LIMPIEZA, DESCOLMATACIÓN Y REFORZAMIENTO DE DIQUE EN EL RÍO LACRAMARCA EN LA LOCALIDAD DE 3 DE OCTUBRE, DISTRITO DE NUEVO CHIMBOTE, PROVINCIA DE SANTA, DEPARTAMENTO DE ÁNCASH",
+      "marcoLegal": "CONVENIO Nº029-2026",
+      "fechaInicio": "01/12/2026",
+      "fechaFin": "18/12/2026",
+      "diasAtraso": 1
+    },
+    {
+      "n": 22,
+      "idIntervencion": "10579",
+      "tipoAlerta": "PROGRAMADA_ATRASADA",
+      "estado": "PROGRAMADA DICIEMBRE",
+      "tipo": "EMERGENCIA",
+      "departamento": "PIURA",
+      "deptoLabel": "Piura",
+      "regionId": "piura",
+      "provincia": "Huancabamba",
+      "distrito": "Canchaque",
+      "sector": "Coyona",
+      "ficha": "FTI N° 157-2026-LD-E-PIU",
+      "descripcion": "LIMPIEZA, DESCOLMATACIÓN Y CONFORMACION DE DIQUE CON MATERIAL PROPIO A AMBOS DEL CAUCES DE LA QUEBRADA SINGUCATE, DEL SECTOR COYONA, DISTRITO DE CANCHAQUE, PROVINCIA HUANCABAMBA, DEPARTAMENTO PIURA DS180-R",
+      "marcoLegal": "DECRETO SUPREMO N°149-2026-PCM",
+      "fechaInicio": "18/12/2026",
+      "fechaFin": "29/12/2026",
+      "diasAtraso": 1
+    },
+    {
+      "n": 23,
+      "idIntervencion": "10552",
+      "tipoAlerta": "PROGRAMADA_ATRASADA",
+      "estado": "PROGRAMADA DICIEMBRE",
+      "tipo": "EMERGENCIA",
+      "departamento": "PIURA",
+      "deptoLabel": "Piura",
+      "regionId": "piura",
+      "provincia": "Huancabamba",
+      "distrito": "Huarmaca",
+      "sector": "El Progreso",
+      "ficha": "FTI N° 154-2026-LD-E-PIU",
+      "descripcion": "LIMPIEZA, DESCOLMATACION Y CONFORMACION DE DIQUE CON MATERIAL PROPIO EN AMBAS MARGENES DE LA QUEBRADA EL PROGRESO, SECTOR EL PROGRESO, DISTRITO HUARMACA, PROVINCIA HUANCABAMBA, DEPARTAMENTO DE PIURA DS180-R",
+      "marcoLegal": "DECRETO SUPREMO N°149-2026-PCM",
+      "fechaInicio": "18/12/2026",
+      "fechaFin": "27/12/2026",
       "diasAtraso": 1
     }
   ]
