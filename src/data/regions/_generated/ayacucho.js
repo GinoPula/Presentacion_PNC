@@ -21,12 +21,10 @@ export default {
   programadasCols: ['provincia', 'distrito'],
   programadas: [
     { provincia: 'Cangallo', distrito: 'Cangallo', cantidad: 1, metaVol: 8000.0, metaKm: 555.0, poblacion: 100 },
-    { provincia: 'Huamanga', distrito: 'Andres Avelino Caceres Dorregaray', cantidad: 1, metaVol: 1920.0, metaKm: 0.16, poblacion: 12 },
   ],
-  programadasTotal: { cantidad: 2, metaVol: 9920.0, metaKm: 555.16, poblacion: 112 },
+  programadasTotal: { cantidad: 1, metaVol: 8000.0, metaKm: 555.0, poblacion: 100 },
 
   programadasDetalle: [
-    { provincia: 'Huamanga', distrito: 'Andres Avelino Caceres Dorregaray', sector: 'Valle De Huatatas', ficha: '50-2026-LD-PI-AYAC  ', descripcion: ' LIMPIEZA, DESCOLMATACIÓN Y CONFORMACIÓN DEL DIQUE CON MATERIAL PROPIO EN EL CAUCE DEL RIO HUATATAS (TRAMO II), SECTOR DEL VALLE DE HUATATAS DEL DISTRITO DE ANDRÉS AVELINO CACERES DORREGARAY, PROVINCIA DE HUAMANGA, DEPARTAMENTO AYACUCHO', fechaInicio: '21/12/2026', fechaFin: '24/12/2026', metaVol: 1920.0, metaKm: 0.16, poblacion: 12, poblacionSinDuplicar: 12 },
     { provincia: 'Cangallo', distrito: 'Cangallo', sector: '', ficha: '01-2027-LD-PI-AYAC  ', descripcion: ' LIMPIEZA ', fechaInicio: '01/10/2027', fechaFin: '10/10/2027', metaVol: 8000.0, metaKm: 555.0, poblacion: 100, poblacionSinDuplicar: 100 },
   ],
 

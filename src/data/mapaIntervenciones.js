@@ -16514,6 +16514,25 @@ const mapaIntervenciones = {
     "volumen": 1240,
     "km": 0.31,
     "enlace": "https://drive.google.com/drive/folders/1D_Iw4oYmE5Nxsy6AvCoDZzeY0E_6HBMF"
+  },
+  {
+    "id": 10808,
+    "lat": -12.779001,
+    "lng": -74.983997,
+    "estado": "En ejecución",
+    "tipo": "Emergencia",
+    "provincia": "Huancavelica",
+    "distrito": "Ascension",
+    "sector": "Quinta Boliviana",
+    "descripcion": "LIMPIEZA DE ESCOMBROS EN EL SECTOR QUINTA BOLIVIANA, DISTRITO DE ASCENCION, PROVINCIA DE HUANCAVELICA, DEPARTAMENTO DE HUANCAVELICA",
+    "ficha": "51-2026-LETV-E-AYAC                                                                                                                                                                                                          ",
+    "fechaInicio": "18/12/2026",
+    "fechaFin": "31/12/2026",
+    "poblacion": 400,
+    "poblacionSinDuplicar": 400,
+    "volumen": 5312.45,
+    "km": 0.38,
+    "enlace": null
   }
 ],
   huanuco: [
