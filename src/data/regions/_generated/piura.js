@@ -18,7 +18,7 @@ export default {
 
   enEjecucion: [
     { provincia: 'Sechura', distrito: 'Sechura', tipo: 'Prevención', descripcion: 'LIMPIEZA Y DESCOLMATACIÓN DE LA ZONA URBANA DEL DREN SECHURA TRAMO SAN PEDRO, (PROG. KM 8+970 – KM 07+470), DISTRITO DE SECHURA, PROVINCIA DE SECHURA, DEPARTAMENTO DE PIURA ', inicio: '02/12/2026', fin: '21/12/2026', volAcum: 8000.0, kmAcum: 1.26, poblacion: 15000, poblacionSinDuplicar: 15000 },
-    { provincia: 'Huancabamba', distrito: 'Huarmaca', tipo: 'Emergencia', descripcion: ' LIMPIEZA, DESCOLMATACION Y CONFORMACION DE DIQUE CON MATERIAL PROPIO EN AMBAS MARGENES DE LA QUEBRADA CEMENTERIO, SECTOR HUALCAS, DISTRITO HUARMACA, PROVINCIA HUANCABAMBA, DEPARTAMENTO DE PIURA DS180-R          ', inicio: '16/12/2026', fin: '23/12/2026', volAcum: 4000.0, kmAcum: 0.3, poblacion: 235, poblacionSinDuplicar: 235 },
+    { provincia: 'Huancabamba', distrito: 'Huarmaca', tipo: 'Emergencia', descripcion: ' LIMPIEZA, DESCOLMATACION Y CONFORMACION DE DIQUE CON MATERIAL PROPIO EN AMBAS MARGENES DE LA QUEBRADA CEMENTERIO, SECTOR HUALCAS, DISTRITO HUARMACA, PROVINCIA HUANCABAMBA, DEPARTAMENTO DE PIURA DS180-R          ', inicio: '16/12/2026', fin: '23/12/2026', volAcum: 8500.0, kmAcum: 0.61, poblacion: 235, poblacionSinDuplicar: 235 },
     { provincia: 'Piura', distrito: 'Veintiseis De Octubre', tipo: 'Prevención', descripcion: ' LIMPIEZA Y DESCOLMATACIÓN DE CAJA HIDRÁULICA DEL DREN PETRO PERU - EN EL DISTRITO DE VEINTISÉIS DE OCTUBRE, PROVINCIA PIURA – DEPARTAMENTO PIURA', inicio: '16/12/2026', fin: '26/12/2026', volAcum: 1400.0, kmAcum: 0.2, poblacion: 5268, poblacionSinDuplicar: 5268 },
   ],
 

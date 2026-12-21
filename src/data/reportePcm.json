@@ -2,7 +2,7 @@
   "meta": {
     "fuente": "Consulta en vivo a MAIN (producción), periodo 2026",
     "fechaCorte": "21/12/2026",
-    "horaCorte": "08:12",
+    "horaCorte": "08:42",
     "filtros": {
       "tipo": "Emergencia y Prevención",
       "estado": "En ejecución",
@@ -20,8 +20,8 @@
       "tipo": "EMERGENCIA",
       "estado": "EN EJECUCIÓN",
       "descripcion": "LIMPIEZA, DESCOLMATACION Y CONFORMACION DE DIQUE CON MATERIAL PROPIO EN AMBAS MARGENES DE LA QUEBRADA CEMENTERIO, SECTOR HUALCAS, DISTRITO HUARMACA, PROVINCIA HUANCABAMBA, DEPARTAMENTO DE PIURA DS180-R",
-      "kmAcum": 0.3,
-      "volAcum": 4000.0,
+      "kmAcum": 0.61,
+      "volAcum": 8500.0,
       "pob": 235,
       "n": 1
     },
