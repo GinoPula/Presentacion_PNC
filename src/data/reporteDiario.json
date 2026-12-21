@@ -2,7 +2,7 @@
   "meta": {
     "fuente": "Consulta en vivo a bd_geovivienda (pnc.tb_em_intervencion), periodo 2026",
     "fechaCorte": "20/12/2026",
-    "horaCorte": "20:32",
+    "horaCorte": "21:02",
     "generadoDesc": "ESTADO = \"EN EJECUCIÓN\" sobre el reporte nacional de intervenciones del MAIN, las 23 UBO/departamentos."
   },
   "items": [
@@ -358,8 +358,8 @@
       "distrito": "Eduardo Villanueva",
       "sector": "Choropampa (p. Alta)",
       "tipo": "PREVENCIÓN",
-      "marcoLegal": "CONVENIO N° 210-2019-VIVIENDA (ADENDA N° 6)",
-      "descripcion": "LIMPIEZA, DESCOLMATACIÓN Y CONFORMACIÓN DE DIQUE EN LA QUEBRADA CEDROCUCHO, DESDE LA PROGRESIVA KM 00+000 HASTA LA PROGRESIVA KM 00+XXX, EN EL CASERÍO CHOROPAMPA (PARTE ALTA), DISTRITO DE EDUARDO VILLANUEVA, PROVINCIA DE SAN MARCOS, DEPARTAMENTO DE CAJAMARCA\".-00",
+      "marcoLegal": "CONVENIO N° 210-2019-VIVIENDA (ADENDA N° 7)",
+      "descripcion": "“DESCOLMATACIÓN Y CONFORMACIÓN DE DIQUE EN EL MARGEN IZQUIERDO DE LA QUEBRADA CEDROCUCHO, DESDE LA PROGRESIVA KM 00+000 HASTA LA PROGRESIVA KM 00+450, CASERÍO CHOROPAMPA (PARTE ALTA), DISTRITO DE EDUARDO VILLANUEVA, PROVINCIA DE SAN MARCOS, DEPARTAMENTO DE CAJAMARCA”.",
       "fechaInicio": "14/12/2026",
       "fechaFin": "23/12/2026",
       "maquinaria": [
