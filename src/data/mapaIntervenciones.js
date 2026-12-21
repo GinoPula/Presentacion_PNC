@@ -16619,7 +16619,7 @@ const mapaIntervenciones = {
     "provincia": "Huancavelica",
     "distrito": "Ascension",
     "sector": "Quinta Boliviana",
-    "descripcion": "LIMPIEZA DE ESCOMBROS EN EL SECTOR QUINTA BOLIVIANA, DISTRITO DE ASCENCION, PROVINCIA DE HUANCAVELICA, DEPARTAMENTO DE HUANCAVELICA       ",
+    "descripcion": "LIMPIEZA DE ESCOMBROS EN EL SECTOR QUINTA BOLIVIANA, DISTRITO DE ASCENCION, PROVINCIA DE HUANCAVELICA, DEPARTAMENTO DE HUANCAVELICA        ",
     "ficha": "51-2026-LETV-E-AYAC                                                                                                                                                                                                          ",
     "fechaInicio": "18/12/2026",
     "fechaFin": "31/12/2026",
@@ -16963,7 +16963,7 @@ const mapaIntervenciones = {
     "provincia": "Ambo",
     "distrito": "Ambo",
     "sector": "Huancapata",
-    "descripcion": " \"LIMPIEZA, DESCOLMATACIÓN, Y ELIMINACIÓN DE MATERIAL DESCOLMATADO, DEL RIO HUALLAGA, DE LA PROG. 0+000 A LA PROG. 0+175 KM, SEGUNDO TRAMO, MARGEN DERECHA, SECTOR HUANCAPATA, EN LA ZONA URBANA DEL DISTRITO DE AMBO, PROVINCIA AMBO, REGIÓN HUÁNUCO\".        ",
+    "descripcion": " \"LIMPIEZA, DESCOLMATACIÓN, Y ELIMINACIÓN DE MATERIAL DESCOLMATADO, DEL RIO HUALLAGA, DE LA PROG. 0+000 A LA PROG. 0+175 KM, SEGUNDO TRAMO, MARGEN DERECHA, SECTOR HUANCAPATA, EN LA ZONA URBANA DEL DISTRITO DE AMBO, PROVINCIA AMBO, REGIÓN HUÁNUCO\".         ",
     "ficha": "N° 044-2026-LD-P-HCO.",
     "fechaInicio": "18/08/2026",
     "fechaFin": "05/09/2026",
@@ -16971,7 +16971,7 @@ const mapaIntervenciones = {
     "poblacionSinDuplicar": 3000,
     "volumen": 4005,
     "km": 0.185,
-    "enlace": null
+    "enlace": "https://drive.google.com/drive/folders/1AeryWCcdEY5iAzWwdEdD1vVVr94tvCX5"
   },
   {
     "id": 10437,
@@ -17489,25 +17489,6 @@ const mapaIntervenciones = {
     "enlace": "https://drive.google.com/file/d/11pzh7pUvA_nsg2qQVCeZWEJ9RlXAcj3d/view?usp=drive_link"
   },
   {
-    "id": 9450,
-    "lat": -12.092061,
-    "lng": -75.217538,
-    "estado": "Ejecutada",
-    "tipo": "Prevención",
-    "provincia": "Huancayo",
-    "distrito": "Chilca",
-    "sector": "Canal",
-    "descripcion": "LIMPIEZA Y DESCOLMATACION Y ELIMINACION DE MATERIAL DESCOLMATADO DEL CAUCE DEL CANAL COMPRENDIDO EN LA  PROG. 0+000 A LA PROG. 1+1162.53, EN LA ZONA URBANA DEL DISTRITO DE CHILCA, PROVINCIA HUANCAYO, REGION JUNIN      ",
-    "ficha": "019-2026-LD-P-JUN",
-    "fechaInicio": "09/06/2026",
-    "fechaFin": "27/06/2026",
-    "poblacion": 12000,
-    "poblacionSinDuplicar": 12000,
-    "volumen": 4640,
-    "km": 1.163,
-    "enlace": null
-  },
-  {
     "id": 10275,
     "lat": -12.072864,
     "lng": -74.058155,
@@ -17525,6 +17506,25 @@ const mapaIntervenciones = {
     "volumen": 2500,
     "km": 0.473,
     "enlace": "https://drive.google.com/file/d/1vVW8iaw0DUiDu2rb7Jvhpen9xe4ThzIR/view?usp=drive_link"
+  },
+  {
+    "id": 9450,
+    "lat": -12.092061,
+    "lng": -75.217538,
+    "estado": "Ejecutada",
+    "tipo": "Prevención",
+    "provincia": "Huancayo",
+    "distrito": "Chilca",
+    "sector": "Canal",
+    "descripcion": "LIMPIEZA Y DESCOLMATACION Y ELIMINACION DE MATERIAL DESCOLMATADO DEL CAUCE DEL CANAL COMPRENDIDO EN LA  PROG. 0+000 A LA PROG. 1+1162.53, EN LA ZONA URBANA DEL DISTRITO DE CHILCA, PROVINCIA HUANCAYO, REGION JUNIN      ",
+    "ficha": "019-2026-LD-P-JUN",
+    "fechaInicio": "09/06/2026",
+    "fechaFin": "27/06/2026",
+    "poblacion": 12000,
+    "poblacionSinDuplicar": 12000,
+    "volumen": 4640,
+    "km": 1.163,
+    "enlace": null
   },
   {
     "id": 10361,
@@ -17573,7 +17573,7 @@ const mapaIntervenciones = {
     "provincia": "Chupaca",
     "distrito": "Chongos Bajo",
     "sector": "Anexo De Pumpunya",
-    "descripcion": "LIMPIEZA DE ACUMULACION DE ESCOMBROS, EN AFECTACION DE VIVIENDAS Y VIAS DE ACCESO EN LA  PROG. 0+000 A LA PROG. 0+115.09 KM EN EL ANEXO PUMPUYA, DISTRITO DE CHONGOS BAJO,PROVINCIA DE CHUPACA, REGION JUNIN                ",
+    "descripcion": "LIMPIEZA DE ACUMULACION DE ESCOMBROS, EN AFECTACION DE VIVIENDAS Y VIAS DE ACCESO EN LA  PROG. 0+000 A LA PROG. 0+115.09 KM EN EL ANEXO PUMPUYA, DISTRITO DE CHONGOS BAJO,PROVINCIA DE CHUPACA, REGION JUNIN                 ",
     "ficha": "036-2026-LETV-E-JUN",
     "fechaInicio": "19/07/2026",
     "fechaFin": "21/07/2026",
@@ -17611,7 +17611,7 @@ const mapaIntervenciones = {
     "provincia": "Chupaca",
     "distrito": "Chongos Bajo",
     "sector": "Anexo De Pumpunya",
-    "descripcion": "LIMPIEZA Y REMOCION DE ESCOMBROS PARA LA TRANSITABILIDAD DE VIAS ANEXO DE PUMPUNYA, ZONA BAJA, DISTRITO DE CHONGOS BAJO, PROVINCIA DE CHUPACA, REGION JUNIN            ",
+    "descripcion": "LIMPIEZA Y REMOCION DE ESCOMBROS PARA LA TRANSITABILIDAD DE VIAS ANEXO DE PUMPUNYA, ZONA BAJA, DISTRITO DE CHONGOS BAJO, PROVINCIA DE CHUPACA, REGION JUNIN             ",
     "ficha": "058-2026-LETV-E-JUN ",
     "fechaInicio": "21/07/2026",
     "fechaFin": "30/07/2026",
@@ -17619,7 +17619,7 @@ const mapaIntervenciones = {
     "poblacionSinDuplicar": 89,
     "volumen": 14895,
     "km": 0.16,
-    "enlace": null
+    "enlace": "https://drive.google.com/file/d/1QIYNUhTq2FK38Rqbv1G0E7-h0aN59Ox-/view?usp=drive_link"
   },
   {
     "id": 10386,
@@ -17630,7 +17630,7 @@ const mapaIntervenciones = {
     "provincia": "Chupaca",
     "distrito": "Chongos Bajo",
     "sector": "Anexo De Pumpunya",
-    "descripcion": "LIMPIEZA Y REMOCION DE ESCOMBROS A CONSECUENCIA DEL TERREMOTO GRADO 5.1 DEL 19 DE JULIO DEL 2026 EN LA ZONA BAJA DEL ANEXO DE PUMPUYA, DISTRITO DE CHONGOS BAJO, PROVINCIA DE CHUPACA, REGION JUNIN  ",
+    "descripcion": "LIMPIEZA Y REMOCION DE ESCOMBROS A CONSECUENCIA DEL TERREMOTO GRADO 5.1 DEL 19 DE JULIO DEL 2026 EN LA ZONA BAJA DEL ANEXO DE PUMPUYA, DISTRITO DE CHONGOS BAJO, PROVINCIA DE CHUPACA, REGION JUNIN   ",
     "ficha": "055-2026-LETV-E-JUN ",
     "fechaInicio": "22/07/2026",
     "fechaFin": "27/07/2026",
@@ -17638,45 +17638,7 @@ const mapaIntervenciones = {
     "poblacionSinDuplicar": 25,
     "volumen": 2250,
     "km": 0.134,
-    "enlace": null
-  },
-  {
-    "id": 10389,
-    "lat": -12.152072,
-    "lng": -75.228102,
-    "estado": "Ejecutada",
-    "tipo": "Emergencia",
-    "provincia": "Huancayo",
-    "distrito": "Viques",
-    "sector": "Zona Urbana",
-    "descripcion": " LIMPIEZA Y REMOCIÓN DE ESCOMBROS A CONSECUENCIA DEL SISMO GRADO 5.1 DEL 18 DE JULIO DEL 2026 EN EL DISTRITO DE VIQUES, PROVINCIA DE HUANCAYO, REGION JUNIN         ",
-    "ficha": "061-2026-LETV-E-JUN ",
-    "fechaInicio": "25/07/2026",
-    "fechaFin": "08/08/2026",
-    "poblacion": 175,
-    "poblacionSinDuplicar": 175,
-    "volumen": 10215,
-    "km": 2.002,
-    "enlace": "https://drive.google.com/file/d/1qFscsl5yh9peePYrZM3yxhHr-Ayb90To/view?usp=drive_link"
-  },
-  {
-    "id": 10390,
-    "lat": -12.153571,
-    "lng": -75.24533,
-    "estado": "Ejecutada",
-    "tipo": "Emergencia",
-    "provincia": "Huancayo",
-    "distrito": "Chupuro",
-    "sector": "Zona Urbana",
-    "descripcion": "LIMPIEZA Y REMOCION DE ESCOMBROS A CONSECUENCIA DEL SISMO GRADO 5.1 DEL 18 DE JULIO DEL 2026 EN EL DISTRITO DE CHUPURO, PROVINCIA DE HUANCAYO, REGION JUNIN        ",
-    "ficha": "062-2026-LETV-E-JUN ",
-    "fechaInicio": "25/07/2026",
-    "fechaFin": "08/08/2026",
-    "poblacion": 210,
-    "poblacionSinDuplicar": 210,
-    "volumen": 10530,
-    "km": 1.921,
-    "enlace": null
+    "enlace": "https://drive.google.com/file/d/1Nbu0cIzke0xo1P8QZehx_hjEZVa5pIlE/view?usp=drive_link"
   },
   {
     "id": 10385,
@@ -17687,7 +17649,7 @@ const mapaIntervenciones = {
     "provincia": "Chupaca",
     "distrito": "Chongos Bajo",
     "sector": "Anexo De Pumpunya",
-    "descripcion": " LIMPIEZA Y REMOCION DE ESCOMBROS A CONSECUENCIA DEL TERREMOTO GRADO 5.1 DEL 19 DE JULIO DEL 2026 EN LA ZONA ALTA DEL ANEXO DE PUMPUYA, DISTRITO DE CHONGOS BAJO, PROVINCIA DE CHUPACA, REGION JUNIN                 ",
+    "descripcion": " LIMPIEZA Y REMOCION DE ESCOMBROS A CONSECUENCIA DEL TERREMOTO GRADO 5.1 DEL 19 DE JULIO DEL 2026 EN LA ZONA ALTA DEL ANEXO DE PUMPUYA, DISTRITO DE CHONGOS BAJO, PROVINCIA DE CHUPACA, REGION JUNIN                  ",
     "ficha": "056-2026-LETV-E-JUN ",
     "fechaInicio": "25/07/2026",
     "fechaFin": "17/08/2026",
@@ -17698,6 +17660,44 @@ const mapaIntervenciones = {
     "enlace": "https://drive.google.com/file/d/1pYuHqXCKpdRO2auWtwTxBwP8SiEyGUZm/view?usp=drive_link"
   },
   {
+    "id": 10390,
+    "lat": -12.153571,
+    "lng": -75.24533,
+    "estado": "Ejecutada",
+    "tipo": "Emergencia",
+    "provincia": "Huancayo",
+    "distrito": "Chupuro",
+    "sector": "Zona Urbana",
+    "descripcion": "LIMPIEZA Y REMOCION DE ESCOMBROS A CONSECUENCIA DEL SISMO GRADO 5.1 DEL 18 DE JULIO DEL 2026 EN EL DISTRITO DE CHUPURO, PROVINCIA DE HUANCAYO, REGION JUNIN         ",
+    "ficha": "062-2026-LETV-E-JUN ",
+    "fechaInicio": "25/07/2026",
+    "fechaFin": "08/08/2026",
+    "poblacion": 210,
+    "poblacionSinDuplicar": 210,
+    "volumen": 10530,
+    "km": 1.921,
+    "enlace": "https://drive.google.com/file/d/1bSJ_7UJPhVe_B1kbtbsQKgR76EbYzgf8/view?usp=drive_link"
+  },
+  {
+    "id": 10389,
+    "lat": -12.152072,
+    "lng": -75.228102,
+    "estado": "Ejecutada",
+    "tipo": "Emergencia",
+    "provincia": "Huancayo",
+    "distrito": "Viques",
+    "sector": "Zona Urbana",
+    "descripcion": " LIMPIEZA Y REMOCIÓN DE ESCOMBROS A CONSECUENCIA DEL SISMO GRADO 5.1 DEL 18 DE JULIO DEL 2026 EN EL DISTRITO DE VIQUES, PROVINCIA DE HUANCAYO, REGION JUNIN          ",
+    "ficha": "061-2026-LETV-E-JUN ",
+    "fechaInicio": "25/07/2026",
+    "fechaFin": "08/08/2026",
+    "poblacion": 175,
+    "poblacionSinDuplicar": 175,
+    "volumen": 10215,
+    "km": 2.002,
+    "enlace": "https://drive.google.com/file/d/1qFscsl5yh9peePYrZM3yxhHr-Ayb90To/view?usp=drive_link"
+  },
+  {
     "id": 10393,
     "lat": -12.157963,
     "lng": -75.264487,
@@ -17706,7 +17706,7 @@ const mapaIntervenciones = {
     "provincia": "Chupaca",
     "distrito": "Chongos Bajo",
     "sector": "Anexo De Pumpunya",
-    "descripcion": "LIMPIEZA Y REMOCION DE ESCOMBROS A CONSECUENCIA DEL SISMO GRADO 5.1 DEL 18 DE JULIO DEL 2026 EN EL ANEXO DE PUMPUNYA-ZONA CENTRO, DISTRITO DE CHONGOS BAJO, PROVINCIA DE CHUPACA, REGION JUNIN         ",
+    "descripcion": "LIMPIEZA Y REMOCION DE ESCOMBROS A CONSECUENCIA DEL SISMO GRADO 5.1 DEL 18 DE JULIO DEL 2026 EN EL ANEXO DE PUMPUNYA-ZONA CENTRO, DISTRITO DE CHONGOS BAJO, PROVINCIA DE CHUPACA, REGION JUNIN          ",
     "ficha": "065-2026-LETV-E-JUN ",
     "fechaInicio": "25/07/2026",
     "fechaFin": "31/07/2026",
@@ -17725,7 +17725,7 @@ const mapaIntervenciones = {
     "provincia": "Chupaca",
     "distrito": "Chongos Bajo",
     "sector": "Barrio Inai",
-    "descripcion": "LIMPIEZA Y REMOCION DE ESCOMBROS A CONSECUENCIA DEL SISMO GRADO 5.1 DEL 18 DE JULIO DEL 2026 EN EL ANEXO DE PUMPUNYA-BARRIO INCAI, DISTRITO DE CHONGOS BAJO, PROVINCIA DE CHUPACA, REGION JUNIN          ",
+    "descripcion": "LIMPIEZA Y REMOCION DE ESCOMBROS A CONSECUENCIA DEL SISMO GRADO 5.1 DEL 18 DE JULIO DEL 2026 EN EL ANEXO DE PUMPUNYA-BARRIO INCAI, DISTRITO DE CHONGOS BAJO, PROVINCIA DE CHUPACA, REGION JUNIN           ",
     "ficha": "066-2026-LETV-E-JUN ",
     "fechaInicio": "01/08/2026",
     "fechaFin": "27/08/2026",
@@ -17733,7 +17733,7 @@ const mapaIntervenciones = {
     "poblacionSinDuplicar": 402,
     "volumen": 13630,
     "km": 0.306,
-    "enlace": null
+    "enlace": "https://drive.google.com/file/d/1ir3exzVyGqFzwM36vSTQH6SmwArTx7bx/view?usp=drive_link"
   },
   {
     "id": 10402,
@@ -17782,7 +17782,7 @@ const mapaIntervenciones = {
     "provincia": "Huancayo",
     "distrito": "Viques",
     "sector": "Zona Urbana",
-    "descripcion": "LIMPIEZA Y REMOCION DE ESCOMBROS A CONSECUENCIA DEL SISMO GRADO 5.1 DEL 18 DE JULIO DEL 2026 QUE INTERRUMPEN LA TRANSITABILIDAD EN EL DISTRITO DE VIQUES, PROVINCIA DE HUANCAYO, REGION JUNIN      ",
+    "descripcion": "LIMPIEZA Y REMOCION DE ESCOMBROS A CONSECUENCIA DEL SISMO GRADO 5.1 DEL 18 DE JULIO DEL 2026 QUE INTERRUMPEN LA TRANSITABILIDAD EN EL DISTRITO DE VIQUES, PROVINCIA DE HUANCAYO, REGION JUNIN       ",
     "ficha": "069-2026-LETV-E-JUN",
     "fechaInicio": "02/09/2026",
     "fechaFin": "01/10/2026",
@@ -17790,7 +17790,7 @@ const mapaIntervenciones = {
     "poblacionSinDuplicar": 336,
     "volumen": 12365,
     "km": 3.586,
-    "enlace": null
+    "enlace": "https://drive.google.com/file/d/1o5352bIjmgsBXmvwQ3n8LklnRjnbuERe/view?usp=drive_link"
   },
   {
     "id": 10447,
@@ -17801,7 +17801,7 @@ const mapaIntervenciones = {
     "provincia": "Huancayo",
     "distrito": "Chupuro",
     "sector": "Zona Urbana",
-    "descripcion": " LIMPIEZA Y REMOCION DE ESCOMBROS A CONSECUENCIA DEL SISMO GRADO 5.1 DEL 18 DE JULIO DEL 2026 QUE INTERRUMPEN LA TRANSITABILIDAD EN EL DISTRITO DE CHUPURO, PROVINCIA DE HUANCAYO, REGION JUNIN    ",
+    "descripcion": " LIMPIEZA Y REMOCION DE ESCOMBROS A CONSECUENCIA DEL SISMO GRADO 5.1 DEL 18 DE JULIO DEL 2026 QUE INTERRUMPEN LA TRANSITABILIDAD EN EL DISTRITO DE CHUPURO, PROVINCIA DE HUANCAYO, REGION JUNIN     ",
     "ficha": "070-2026-LETV-E-JUN",
     "fechaInicio": "02/09/2026",
     "fechaFin": "01/10/2026",
@@ -17809,7 +17809,7 @@ const mapaIntervenciones = {
     "poblacionSinDuplicar": 360,
     "volumen": 13520,
     "km": 5.023,
-    "enlace": null
+    "enlace": "https://drive.google.com/file/d/1NdRrpD6Kuc74pl-S-4fTXzJHa2ajQbZb/view?usp=drive_link"
   },
   {
     "id": 10450,
@@ -17820,7 +17820,7 @@ const mapaIntervenciones = {
     "provincia": "Chupaca",
     "distrito": "Chongos Bajo",
     "sector": "Zona Urbana",
-    "descripcion": " LIMPIEZA Y REMOCION DE ESCOMBROS PARA LA TRANSITABILIDAD DE VIAS EN C.P DE CHONGOS BAJO ETAPA 3 Y ALEDAÑOS, DISTRITO DE CHONGOS BAJO, PROVINCIA DE CHUPACA, REGION JUNIN       ",
+    "descripcion": " LIMPIEZA Y REMOCION DE ESCOMBROS PARA LA TRANSITABILIDAD DE VIAS EN C.P DE CHONGOS BAJO ETAPA 3 Y ALEDAÑOS, DISTRITO DE CHONGOS BAJO, PROVINCIA DE CHUPACA, REGION JUNIN        ",
     "ficha": "071-2026-LETV-E-JUN ",
     "fechaInicio": "04/09/2026",
     "fechaFin": "20/10/2026",
@@ -17828,7 +17828,7 @@ const mapaIntervenciones = {
     "poblacionSinDuplicar": 595,
     "volumen": 20855,
     "km": 8.247,
-    "enlace": null
+    "enlace": "https://drive.google.com/file/d/1ULgDMTLvWwlU8SF4vr8zqsFYklIlIZNx/view?usp=drive_link"
   },
   {
     "id": 9457,
