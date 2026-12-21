@@ -3,9 +3,9 @@
 export default {
   ejecutadasPorTipo: [
     { tipo: 'Emergencia', cantidad: 6, m3: 23970.0, km: 1.93, poblacion: 2120, provincias: ['Abancay', 'Andahuaylas', 'Aymaraes'] },
-    { tipo: 'Prevención', cantidad: 18, m3: 132108.87, km: 23.77, poblacion: 10030, provincias: ['Abancay', 'Andahuaylas', 'Antabamba', 'Aymaraes'] },
+    { tipo: 'Prevención', cantidad: 19, m3: 140333.12, km: 24.12, poblacion: 10330, provincias: ['Abancay', 'Andahuaylas', 'Antabamba', 'Aymaraes'] },
   ],
-  ejecutadasTotal: { cantidad: 24, m3: 156078.87, m3AguaPotable: 0.0, km: 25.7, poblacion: 12150 },
+  ejecutadasTotal: { cantidad: 25, m3: 164303.12, m3AguaPotable: 0.0, km: 26.05, poblacion: 12450 },
 
   anioAnterior: '2025',
   ejecutadasPorTipoAnioAnterior: [
@@ -16,8 +16,7 @@ export default {
   ejecutadasTotalAnioAnterior: { cantidad: 26, m3: 240071.42, m3AguaPotable: 0.0, km: 18.12, poblacion: 17398 },
 
   enEjecucion: [
-    { provincia: 'Aymaraes', distrito: 'Capaya', tipo: 'Prevención', descripcion: '" ENCAUZAMIENTO Y REFORZAMIENTO DE DIQUES DEL CAUCE EN MARGEN IZQUIERDO Y DERECHO DEL RIO CHALHUANCA PROGRESIVA KM 0+000 A KM 0+350 EN EL SECTOR CHACAPUENTE, DISTRITO DE CAPAYA, PROVINCIA DE AYMARAES, REGIÓN APURIMAC"               ', inicio: '28/11/2026', fin: '20/12/2026', volAcum: 8224.25, kmAcum: 0.35, poblacion: 300, poblacionSinDuplicar: 300 },
-    { provincia: 'Andahuaylas', distrito: 'San Jeronimo', tipo: 'Prevención', descripcion: '  LIMPIEZA Y DESCOLMATACIÓN DEL CAUCE DEL RIO CHUMBAO DEL KILOMETRO 2+650 AL KM 5+240 (PUENTE CATATAY – PUENTE MERCADO DE PAPAS) DISTRITO SAN JERÓNIMO, PROVINCIA DE ANDAHUAYLAS, DEPARTAMENTO APURÍMAC-00          ', inicio: '11/12/2026', fin: '30/12/2026', volAcum: 2750.0, kmAcum: 0.95, poblacion: 1250, poblacionSinDuplicar: 1250 },
+    { provincia: 'Andahuaylas', distrito: 'San Jeronimo', tipo: 'Prevención', descripcion: '  LIMPIEZA Y DESCOLMATACIÓN DEL CAUCE DEL RIO CHUMBAO DEL KILOMETRO 2+650 AL KM 5+240 (PUENTE CATATAY – PUENTE MERCADO DE PAPAS) DISTRITO SAN JERÓNIMO, PROVINCIA DE ANDAHUAYLAS, DEPARTAMENTO APURÍMAC-00          ', inicio: '11/12/2026', fin: '30/12/2026', volAcum: 3300.0, kmAcum: 1.15, poblacion: 1250, poblacionSinDuplicar: 1250 },
   ],
 
   programadasCols: ['provincia', 'distrito'],
