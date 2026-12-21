@@ -2,7 +2,7 @@
   "meta": {
     "fuente": "Consulta en vivo a MAIN (producción), periodo 2026",
     "fechaCorte": "20/12/2026",
-    "horaCorte": "22:03",
+    "horaCorte": "22:33",
     "filtros": {
       "tipo": "Emergencia y Prevención",
       "estado": "En ejecución",
@@ -244,8 +244,8 @@
       "tipo": "PREVENCIÓN",
       "estado": "EN EJECUCIÓN",
       "descripcion": "“LIMPIEZA, DESCOLMATACIÓN Y CONFORMACION DE DIQUE CON MATERIAL PROPIO DEL CAUCE DE LA RÍO CHILLÓN, SECTOR PUENTE TRAPICHE, DISTRITO DE SANTA ROSA DE QUIVES, PROVINCIA DE CANTA, DEPARTAMENTO DE LIMA”.",
-      "kmAcum": 0.103,
-      "volAcum": 5098.2,
+      "kmAcum": 0.151,
+      "volAcum": 7474.2,
       "pob": 380,
       "n": 17
     },
@@ -254,13 +254,13 @@
       "deptoLabel": "Lima",
       "provincia": "Lima",
       "distrito": "Ate",
-      "ficha": "169-2026-LDP-LIM",
+      "ficha": "171-2026-LDP-LIM",
       "tipo": "PREVENCIÓN",
       "estado": "EN EJECUCIÓN",
-      "descripcion": "“LIMPIEZA, DESCOLMATACIÓN Y ELIMINACIÓN DE MATERIAL EXCEDENTE EN EL CAUCE DE LA QUEBRADA – ZONA R: TRAMO 1, SECTOR UCV 205 F ATE-PROVINCIA DE LIMA – DEPARTAMENTO DE LIMA”",
-      "kmAcum": 0.184,
-      "volAcum": 2483.0,
-      "pob": 940,
+      "descripcion": "“LIMPIEZA, DESCOLMATACIÓN Y ELIMINACIÓN DE MATERIAL EXCEDENTE EN EL CAUCE DE LA QUEBRADA – ZONA R: SECTOR UCV 205 F AMPLIACIÓN ANG ATE-PROVINCIA DE LIMA – DEPARTAMENTO DE LIMA”",
+      "kmAcum": 0.05,
+      "volAcum": 675.0,
+      "pob": 710,
       "n": 18
     },
     {
