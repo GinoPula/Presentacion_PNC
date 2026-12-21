@@ -2,7 +2,7 @@
   "meta": {
     "fuente": "Consulta en vivo a MAIN (producción), periodo 2026",
     "fechaCorte": "21/12/2026",
-    "horaCorte": "11:44",
+    "horaCorte": "12:14",
     "filtros": {
       "tipo": "Emergencia y Prevención",
       "estado": "En ejecución",
@@ -210,6 +210,20 @@
     {
       "depto": "ANCASH",
       "deptoLabel": "Áncash",
+      "provincia": "Huaraz",
+      "distrito": "Huaraz",
+      "ficha": "108-2026-LDP-ANC",
+      "tipo": "PREVENCIÓN",
+      "estado": "EN EJECUCIÓN",
+      "descripcion": "LIMPIEZA, DESCOLMATACIÓN Y CONFORMACIÓN DE TALUD EN AMBAS MARGENES DEL RÍO SANTA, SECTOR SAN PEDRO, DISTRITO DE HUARAZ, PROVINCIA HUARAZ, REGIÓN ANCASH",
+      "kmAcum": 0.08,
+      "volAcum": 960.0,
+      "pob": 30,
+      "n": 15
+    },
+    {
+      "depto": "ANCASH",
+      "deptoLabel": "Áncash",
       "provincia": "Santa",
       "distrito": "Chimbote",
       "ficha": "147-2026-LDP-ANC-ANIN",
@@ -219,7 +233,7 @@
       "kmAcum": 0.0,
       "volAcum": 0.0,
       "pob": 256,
-      "n": 15
+      "n": 16
     },
     {
       "depto": "AREQUIPA",
@@ -233,7 +247,7 @@
       "kmAcum": 0.13,
       "volAcum": 4760.0,
       "pob": 380,
-      "n": 16
+      "n": 17
     },
     {
       "depto": "AREQUIPA",
@@ -247,20 +261,6 @@
       "kmAcum": 0.44,
       "volAcum": 4920.0,
       "pob": 900,
-      "n": 17
-    },
-    {
-      "depto": "AREQUIPA",
-      "deptoLabel": "Arequipa",
-      "provincia": "Arequipa",
-      "distrito": "Yanahuara",
-      "ficha": "122-2026-LDE-ARE",
-      "tipo": "EMERGENCIA",
-      "estado": "EN EJECUCIÓN",
-      "descripcion": "LIMPIEZA Y DESCOLMATACIÓN DEL CAUCE DE LA QUEBRADA CHULLO, EN EL SECTOR URB. MAGISTERIAL 3RA ETAPA, DISTRITO DE YANAHUARA, PROVINCIA DE AREQUIPA, DEPARTAMENTO AREQUIPA DS180-P",
-      "kmAcum": 0.68,
-      "volAcum": 366.15,
-      "pob": 0,
       "n": 18
     },
     {
