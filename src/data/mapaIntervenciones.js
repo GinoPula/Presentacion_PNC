@@ -13309,8 +13309,8 @@ const mapaIntervenciones = {
     "fechaFin": "30/12/2026",
     "poblacion": 1250,
     "poblacionSinDuplicar": 1250,
-    "volumen": 3300,
-    "km": 1.15,
+    "volumen": 3850,
+    "km": 1.35,
     "enlace": null
   }
 ],
@@ -16619,14 +16619,14 @@ const mapaIntervenciones = {
     "provincia": "Huancavelica",
     "distrito": "Ascension",
     "sector": "Quinta Boliviana",
-    "descripcion": "LIMPIEZA DE ESCOMBROS EN EL SECTOR QUINTA BOLIVIANA, DISTRITO DE ASCENCION, PROVINCIA DE HUANCAVELICA, DEPARTAMENTO DE HUANCAVELICA   ",
+    "descripcion": "LIMPIEZA DE ESCOMBROS EN EL SECTOR QUINTA BOLIVIANA, DISTRITO DE ASCENCION, PROVINCIA DE HUANCAVELICA, DEPARTAMENTO DE HUANCAVELICA    ",
     "ficha": "51-2026-LETV-E-AYAC                                                                                                                                                                                                          ",
     "fechaInicio": "18/12/2026",
     "fechaFin": "31/12/2026",
     "poblacion": 176,
     "poblacionSinDuplicar": 176,
-    "volumen": 5312.45,
-    "km": 0.309,
+    "volumen": 0,
+    "km": 0,
     "enlace": null
   }
 ],
