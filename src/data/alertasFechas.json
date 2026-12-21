@@ -2,7 +2,7 @@
   "meta": {
     "fuente": "Consulta en vivo a bd_geovivienda (pnc.tb_em_intervencion), periodo 2026",
     "fechaCorte": "21/12/2026",
-    "horaCorte": "08:42",
+    "horaCorte": "09:12",
     "generadoDesc": "PROGRAMADA con fecha_inicio vencida, o EN EJECUCIÓN con fecha_fin vencida, sin margen de días."
   },
   "items": [
@@ -312,25 +312,6 @@
     },
     {
       "n": 17,
-      "idIntervencion": "10579",
-      "tipoAlerta": "PROGRAMADA_ATRASADA",
-      "estado": "PROGRAMADA DICIEMBRE",
-      "tipo": "EMERGENCIA",
-      "departamento": "PIURA",
-      "deptoLabel": "Piura",
-      "regionId": "piura",
-      "provincia": "Huancabamba",
-      "distrito": "Canchaque",
-      "sector": "Coyona",
-      "ficha": "FTI N° 157-2026-LD-E-PIU",
-      "descripcion": "LIMPIEZA, DESCOLMATACIÓN Y CONFORMACION DE DIQUE CON MATERIAL PROPIO A AMBOS DEL CAUCES DE LA QUEBRADA SINGUCATE, DEL SECTOR COYONA, DISTRITO DE CANCHAQUE, PROVINCIA HUANCABAMBA, DEPARTAMENTO PIURA DS180-R",
-      "marcoLegal": "DECRETO SUPREMO N°149-2026-PCM",
-      "fechaInicio": "18/12/2026",
-      "fechaFin": "29/12/2026",
-      "diasAtraso": 3
-    },
-    {
-      "n": 18,
       "idIntervencion": "10782",
       "tipoAlerta": "EN_EJECUCION_ATRASADA",
       "estado": "EN EJECUCIÓN",
@@ -349,8 +330,8 @@
       "diasAtraso": 3
     },
     {
-      "n": 19,
-      "idIntervencion": "10552",
+      "n": 18,
+      "idIntervencion": "10579",
       "tipoAlerta": "PROGRAMADA_ATRASADA",
       "estado": "PROGRAMADA DICIEMBRE",
       "tipo": "EMERGENCIA",
@@ -358,17 +339,17 @@
       "deptoLabel": "Piura",
       "regionId": "piura",
       "provincia": "Huancabamba",
-      "distrito": "Huarmaca",
-      "sector": "El Progreso",
-      "ficha": "FTI N° 154-2026-LD-E-PIU",
-      "descripcion": "LIMPIEZA, DESCOLMATACION Y CONFORMACION DE DIQUE CON MATERIAL PROPIO EN AMBAS MARGENES DE LA QUEBRADA EL PROGRESO, SECTOR EL PROGRESO, DISTRITO HUARMACA, PROVINCIA HUANCABAMBA, DEPARTAMENTO DE PIURA DS180-R",
+      "distrito": "Canchaque",
+      "sector": "Coyona",
+      "ficha": "FTI N° 157-2026-LD-E-PIU",
+      "descripcion": "LIMPIEZA, DESCOLMATACIÓN Y CONFORMACION DE DIQUE CON MATERIAL PROPIO A AMBOS DEL CAUCES DE LA QUEBRADA SINGUCATE, DEL SECTOR COYONA, DISTRITO DE CANCHAQUE, PROVINCIA HUANCABAMBA, DEPARTAMENTO PIURA DS180-R",
       "marcoLegal": "DECRETO SUPREMO N°149-2026-PCM",
       "fechaInicio": "18/12/2026",
-      "fechaFin": "27/12/2026",
+      "fechaFin": "29/12/2026",
       "diasAtraso": 3
     },
     {
-      "n": 20,
+      "n": 19,
       "idIntervencion": "10463",
       "tipoAlerta": "EN_EJECUCION_ATRASADA",
       "estado": "EN EJECUCIÓN",
@@ -387,7 +368,7 @@
       "diasAtraso": 3
     },
     {
-      "n": 21,
+      "n": 20,
       "idIntervencion": "10765",
       "tipoAlerta": "EN_EJECUCION_ATRASADA",
       "estado": "EN EJECUCIÓN",
@@ -406,7 +387,7 @@
       "diasAtraso": 3
     },
     {
-      "n": 22,
+      "n": 21,
       "idIntervencion": "10711",
       "tipoAlerta": "EN_EJECUCION_ATRASADA",
       "estado": "EN EJECUCIÓN",
@@ -425,7 +406,7 @@
       "diasAtraso": 3
     },
     {
-      "n": 23,
+      "n": 22,
       "idIntervencion": "10759",
       "tipoAlerta": "EN_EJECUCION_ATRASADA",
       "estado": "EN EJECUCIÓN",
@@ -444,7 +425,7 @@
       "diasAtraso": 2
     },
     {
-      "n": 24,
+      "n": 23,
       "idIntervencion": "9487",
       "tipoAlerta": "PROGRAMADA_ATRASADA",
       "estado": "PROGRAMADA DICIEMBRE",
@@ -463,7 +444,7 @@
       "diasAtraso": 2
     },
     {
-      "n": 25,
+      "n": 24,
       "idIntervencion": "10802",
       "tipoAlerta": "PROGRAMADA_ATRASADA",
       "estado": "PROGRAMADA DICIEMBRE",
@@ -482,7 +463,7 @@
       "diasAtraso": 2
     },
     {
-      "n": 26,
+      "n": 25,
       "idIntervencion": "9154",
       "tipoAlerta": "EN_EJECUCION_ATRASADA",
       "estado": "EN EJECUCIÓN",
@@ -501,7 +482,7 @@
       "diasAtraso": 2
     },
     {
-      "n": 27,
+      "n": 26,
       "idIntervencion": "10662",
       "tipoAlerta": "EN_EJECUCION_ATRASADA",
       "estado": "EN EJECUCIÓN",
@@ -520,7 +501,7 @@
       "diasAtraso": 2
     },
     {
-      "n": 28,
+      "n": 27,
       "idIntervencion": "10726",
       "tipoAlerta": "EN_EJECUCION_ATRASADA",
       "estado": "EN EJECUCIÓN",
@@ -539,7 +520,7 @@
       "diasAtraso": 2
     },
     {
-      "n": 29,
+      "n": 28,
       "idIntervencion": "10737",
       "tipoAlerta": "EN_EJECUCION_ATRASADA",
       "estado": "EN EJECUCIÓN",
@@ -558,7 +539,7 @@
       "diasAtraso": 2
     },
     {
-      "n": 30,
+      "n": 29,
       "idIntervencion": "10766",
       "tipoAlerta": "EN_EJECUCION_ATRASADA",
       "estado": "EN EJECUCIÓN",
@@ -577,7 +558,7 @@
       "diasAtraso": 2
     },
     {
-      "n": 31,
+      "n": 30,
       "idIntervencion": "10771",
       "tipoAlerta": "EN_EJECUCION_ATRASADA",
       "estado": "EN EJECUCIÓN",
@@ -596,7 +577,7 @@
       "diasAtraso": 2
     },
     {
-      "n": 32,
+      "n": 31,
       "idIntervencion": "9762",
       "tipoAlerta": "EN_EJECUCION_ATRASADA",
       "estado": "EN EJECUCIÓN",
@@ -615,7 +596,7 @@
       "diasAtraso": 1
     },
     {
-      "n": 33,
+      "n": 32,
       "idIntervencion": "5977",
       "tipoAlerta": "PROGRAMADA_ATRASADA",
       "estado": "PROGRAMADA DICIEMBRE",
