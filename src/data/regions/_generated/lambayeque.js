@@ -2,11 +2,11 @@
 // Este archivo se sobreescribe completo en cada corrida del pipeline de datos.
 export default {
   ejecutadasPorTipo: [
-    { tipo: 'Emergencia', cantidad: 11, m3: 116023.75, km: 10.7, poblacion: 19139, provincias: ['Chiclayo', 'Lambayeque'] },
-    { tipo: 'Prevención', cantidad: 28, m3: 164047.1, km: 62.29, poblacion: 81260, provincias: ['Chiclayo', 'Ferreñafe', 'Lambayeque'] },
+    { tipo: 'Emergencia', cantidad: 13, m3: 138523.75, km: 11.95, poblacion: 21939, provincias: ['Chiclayo', 'Lambayeque'] },
+    { tipo: 'Prevención', cantidad: 28, m3: 164047.1, km: 62.3, poblacion: 81260, provincias: ['Chiclayo', 'Ferreñafe', 'Lambayeque'] },
     { tipo: 'Urgente atención', cantidad: 7, m3: 6332.0, km: null, poblacion: 14931, provincias: ['Chiclayo', 'Lambayeque'] },
   ],
-  ejecutadasTotal: { cantidad: 46, m3: 286402.85, m3AguaPotable: 6332.0, km: 73.0, poblacion: 115330 },
+  ejecutadasTotal: { cantidad: 48, m3: 308902.85, m3AguaPotable: 6332.0, km: 74.25, poblacion: 118130 },
 
   anioAnterior: '2025',
   ejecutadasPorTipoAnioAnterior: [
@@ -19,8 +19,6 @@ export default {
   enEjecucion: [
     { provincia: 'Lambayeque', distrito: 'Olmos', tipo: 'Urgente atención', descripcion: 'ABASTECIMIENTO Y DISTRIBUCION DE AGUA POTABLE A DIFERENTES CASERIOS DEL DISTRITO DE OLMOS, PROVINCIA DE LAMBAYEQUE, REGION LAMBAYEQUE.     ', inicio: '16/10/2026', fin: '14/12/2026', volAcum: 393.0, kmAcum: 0.0, poblacion: 3350, poblacionSinDuplicar: 3350 },
     { provincia: 'Chiclayo', distrito: 'Lagunas', tipo: 'Urgente atención', descripcion: ' ABASTECIMIENTO DE AGUA POTABLE A DIFERENTES SECTORES DEL DISTRITO DE LAGUNAS, PROVINCIA DE CHICLAYO, REGION LAMBAYEQUE   ', inicio: '12/11/2026', fin: '29/12/2026', volAcum: 840.0, kmAcum: 0.0, poblacion: 1100, poblacionSinDuplicar: 1100 },
-    { provincia: 'Lambayeque', distrito: 'Olmos', tipo: 'Emergencia', descripcion: '“LIMPIEZA Y DESCOLMATACIÓN DE 0.50 KM DE LA QUEBRADA “GRANDE” EN EL CASERIO “NICHIPO” DEL DISTRITO DE OLMOS, PROVINCIA DE LAMBAYEQUE, REGIÓN LAMBAYEQUE”                  ', inicio: '04/12/2026', fin: '19/12/2026', volAcum: 15000.0, kmAcum: 0.5, poblacion: 800, poblacionSinDuplicar: 800 },
-    { provincia: 'Lambayeque', distrito: 'Olmos', tipo: 'Emergencia', descripcion: '“LIMPIEZA Y DESCOLMATACIÓN DE 0.75 KM DE LA QUEBRADA “PALO BLANCO” EN EL CASERIO “NICHIPO” DEL DISTRITO DE OLMOS, PROVINCIA DE LAMBAYEQUE, REGIÓN LAMBAYEQUE”             ', inicio: '14/12/2026', fin: '25/12/2026', volAcum: 7500.0, kmAcum: 0.75, poblacion: 2000, poblacionSinDuplicar: 2000 },
   ],
 
   programadasCols: ['provincia', 'distrito'],

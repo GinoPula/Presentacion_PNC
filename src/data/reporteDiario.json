@@ -2,7 +2,7 @@
   "meta": {
     "fuente": "Consulta en vivo a bd_geovivienda (pnc.tb_em_intervencion), periodo 2026",
     "fechaCorte": "21/12/2026",
-    "horaCorte": "15:17",
+    "horaCorte": "15:48",
     "generadoDesc": "ESTADO = \"EN EJECUCIÓN\" sobre el reporte nacional de intervenciones del MAIN, las 23 UBO/departamentos."
   },
   "items": [
@@ -57,11 +57,11 @@
       "fechaInicio": "19/12/2026",
       "fechaFin": "02/01/2027",
       "maquinaria": [
-        "VOLQUETE ( EGV-808)",
         "EXCAVADORA HIDRAULICA ( TJT10129)",
-        "TRACTOR SOBRE ORUGA ( 81373)",
+        "VOLQUETE ( EGV-808)",
+        "VOLQUETE ( EGM-824)",
         "VOLQUETE ( EGM-924)",
-        "VOLQUETE ( EGM-824)"
+        "TRACTOR SOBRE ORUGA ( 81373)"
       ]
     },
     {
@@ -80,9 +80,9 @@
       "fechaFin": "30/12/2026",
       "maquinaria": [
         "TRACTOR SOBRE ORUGA ( 82538)",
-        "VOLQUETE ( EGM-780)",
         "VOLQUETE ( EGM-828)",
         "CARGADOR FRONTAL ( JLX00832)",
+        "VOLQUETE ( EGM-780)",
         "REMOLCADOR ( EGV-851)"
       ]
     },
@@ -101,12 +101,12 @@
       "fechaInicio": "09/12/2026",
       "fechaFin": "30/12/2026",
       "maquinaria": [
-        "CAMIONETA ( EGM-015)",
         "EXCAVADORA HIDRAULICA ( D523227)",
-        "VOLQUETE ( EGM-822)",
-        "REMOLCADOR ( EGM-982)",
+        "CAMIONETA ( EGM-015)",
+        "VOLQUETE ( EGM-805)",
         "PLATAFORMA (CAMA BAJA) ( EGO-464)",
-        "VOLQUETE ( EGM-805)"
+        "REMOLCADOR ( EGM-982)",
+        "VOLQUETE ( EGM-822)"
       ]
     },
     {
@@ -124,12 +124,12 @@
       "fechaInicio": "06/12/2026",
       "fechaFin": "30/12/2026",
       "maquinaria": [
-        "CAMIONETA ( EGM-015)",
         "VOLQUETE ( EGN-052)",
-        "REMOLCADOR ( EGM-982)",
-        "VOLQUETE ( EGV-782)",
+        "PLATAFORMA (CAMA BAJA) ( EGO-464)",
+        "CAMIONETA ( EGM-015)",
         "EXCAVADORA HIDRAULICA ( D523227)",
-        "PLATAFORMA (CAMA BAJA) ( EGO-464)"
+        "REMOLCADOR ( EGM-982)",
+        "VOLQUETE ( EGV-782)"
       ]
     },
     {
@@ -166,10 +166,10 @@
       "fechaInicio": "17/12/2026",
       "fechaFin": "24/12/2026",
       "maquinaria": [
-        "EXCAVADORA HIDRAULICA ( 85462)",
         "REMOLCADOR ( EGO-046)",
-        "PLATAFORMA (CAMA BAJA) ( EGO-137)",
-        "CAMIONETA ( EGL-971)"
+        "CAMIONETA ( EGL-971)",
+        "EXCAVADORA HIDRAULICA ( 85462)",
+        "PLATAFORMA (CAMA BAJA) ( EGO-137)"
       ]
     },
     {
@@ -187,13 +187,13 @@
       "fechaInicio": "07/12/2026",
       "fechaFin": "21/12/2026",
       "maquinaria": [
-        "CAMIONETA ( EGL-971)",
-        "EXCAVADORA HIDRAULICA ( D810408)",
+        "PLATAFORMA (CAMA BAJA) ( EGO-137)",
         "REMOLCADOR ( EGO-046)",
         "CARGADOR FRONTAL ( JLX00213)",
-        "PLATAFORMA (CAMA BAJA) ( EGO-137)",
-        "VOLQUETE ( EGM-771)",
-        "VOLQUETE ( EGM-809)"
+        "EXCAVADORA HIDRAULICA ( D810408)",
+        "CAMIONETA ( EGL-971)",
+        "VOLQUETE ( EGM-809)",
+        "VOLQUETE ( EGM-771)"
       ]
     },
     {
@@ -218,28 +218,6 @@
     },
     {
       "n": 11,
-      "idIntervencion": "10702",
-      "departamento": "CAJAMARCA",
-      "deptoLabel": "Cajamarca",
-      "regionId": "cajamarca",
-      "provincia": "San Ignacio",
-      "distrito": "Chirinos",
-      "sector": "Caserio La Palma Y Sectores",
-      "tipo": "URGENTE ATENCIÓN",
-      "marcoLegal": "ACUERDO DE CONCEJO N°039-2026-MDCH",
-      "descripcion": "“MEJORAMIENTO Y RECUPERACION DE LA TRANSITABILIDAD DE LAS VIAS DE ACCESO QUE UNE EL DISTRITO DE CHIRINOS, TRAMO: CASERIO LA PALMA Y SECTORES, DEL DISTRITO DE CHIRINOS, PROVINCIA DE SAN IGNACIO, DEPARTAMENTO DE CAJAMARCA”",
-      "fechaInicio": "11/11/2026",
-      "fechaFin": "03/12/2026",
-      "maquinaria": [
-        "CARGADOR FRONTAL ( JLX00219)",
-        "VOLQUETE ( EGV-848)",
-        "VOLQUETE ( EGV-835)",
-        "VOLQUETE ( EGV-774)",
-        "RODILLO COMPACTADOR ( H1762462)"
-      ]
-    },
-    {
-      "n": 12,
       "idIntervencion": "10763",
       "departamento": "CAJAMARCA",
       "deptoLabel": "Cajamarca",
@@ -253,10 +231,32 @@
       "fechaInicio": "04/12/2026",
       "fechaFin": "15/12/2026",
       "maquinaria": [
-        "RODILLO COMPACTADOR ( H1762462)",
         "VOLQUETE ( EGV-848)",
         "VOLQUETE ( EGV-835)",
+        "VOLQUETE ( EGV-774)",
+        "RODILLO COMPACTADOR ( H1762462)",
+        "CARGADOR FRONTAL ( JLX00219)"
+      ]
+    },
+    {
+      "n": 12,
+      "idIntervencion": "10702",
+      "departamento": "CAJAMARCA",
+      "deptoLabel": "Cajamarca",
+      "regionId": "cajamarca",
+      "provincia": "San Ignacio",
+      "distrito": "Chirinos",
+      "sector": "Caserio La Palma Y Sectores",
+      "tipo": "URGENTE ATENCIÓN",
+      "marcoLegal": "ACUERDO DE CONCEJO N°039-2026-MDCH",
+      "descripcion": "“MEJORAMIENTO Y RECUPERACION DE LA TRANSITABILIDAD DE LAS VIAS DE ACCESO QUE UNE EL DISTRITO DE CHIRINOS, TRAMO: CASERIO LA PALMA Y SECTORES, DEL DISTRITO DE CHIRINOS, PROVINCIA DE SAN IGNACIO, DEPARTAMENTO DE CAJAMARCA”",
+      "fechaInicio": "11/11/2026",
+      "fechaFin": "03/12/2026",
+      "maquinaria": [
+        "RODILLO COMPACTADOR ( H1762462)",
         "CARGADOR FRONTAL ( JLX00219)",
+        "VOLQUETE ( EGV-848)",
+        "VOLQUETE ( EGV-835)",
         "VOLQUETE ( EGV-774)"
       ]
     },
@@ -296,8 +296,8 @@
       "fechaFin": "25/12/2026",
       "maquinaria": [
         "EXCAVADORA HIDRAULICA ( A10877)",
-        "REMOLCADOR ( EGN-096)",
-        "CAMIONETA ( EGM-019)"
+        "CAMIONETA ( EGM-019)",
+        "REMOLCADOR ( EGN-096)"
       ]
     },
     {
@@ -315,9 +315,9 @@
       "fechaInicio": "30/11/2026",
       "fechaFin": "21/12/2026",
       "maquinaria": [
-        "CAMIONETA ( EGM-019)",
+        "REMOLCADOR ( EGN-096)",
         "TRACTOR SOBRE ORUGA ( 81384)",
-        "REMOLCADOR ( EGN-096)"
+        "CAMIONETA ( EGM-019)"
       ]
     },
     {
@@ -335,12 +335,12 @@
       "fechaInicio": "12/12/2026",
       "fechaFin": "25/12/2026",
       "maquinaria": [
+        "CAMIONETA ( EGM-019)",
         "CARGADOR FRONTAL ( JLX00830)",
         "REMOLCADOR ( EGN-096)",
-        "CAMIONETA ( EGM-019)",
-        "EXCAVADORA HIDRAULICA ( A10878)",
         "VOLQUETE ( EGM-818)",
-        "VOLQUETE ( EGM-819)"
+        "VOLQUETE ( EGM-819)",
+        "EXCAVADORA HIDRAULICA ( A10878)"
       ]
     },
     {
@@ -363,26 +363,6 @@
     },
     {
       "n": 18,
-      "idIntervencion": "10782",
-      "departamento": "ICA",
-      "deptoLabel": "Ica",
-      "regionId": "ica",
-      "provincia": "Ica",
-      "distrito": "San Jose De Los Molinos",
-      "sector": "Quebrada Rancheria Sector Tramo Ii",
-      "tipo": "EMERGENCIA",
-      "marcoLegal": "D.S. N° 0149-2026-PCM",
-      "descripcion": "LIMPIEZA, DESCOLMATACIÓN Y CONFORMACION DE BORDOS CON MATERIAL PROPIO EN EL CAUCE DE LA QUEBRADA RANCHERÍA ZONA ALTA, SECTOR TRAMO II, DISTRITO SAN JOSE DE LOS MOLINOS, PROVINCIA DE ICA, DEPARTAMENTO DE ICA.",
-      "fechaInicio": "15/12/2026",
-      "fechaFin": "18/12/2026",
-      "maquinaria": [
-        "EXCAVADORA HIDRAULICA ( D523572)",
-        "CAMIONETA ( EGL-967)",
-        "REMOLCADOR ( EAJ-543)"
-      ]
-    },
-    {
-      "n": 19,
       "idIntervencion": "9448",
       "departamento": "JUNIN",
       "deptoLabel": "Junin",
@@ -398,7 +378,7 @@
       "maquinaria": []
     },
     {
-      "n": 20,
+      "n": 19,
       "idIntervencion": "10765",
       "departamento": "JUNIN",
       "deptoLabel": "Junin",
@@ -416,7 +396,7 @@
       ]
     },
     {
-      "n": 21,
+      "n": 20,
       "idIntervencion": "10766",
       "departamento": "JUNIN",
       "deptoLabel": "Junin",
@@ -432,7 +412,7 @@
       "maquinaria": []
     },
     {
-      "n": 22,
+      "n": 21,
       "idIntervencion": "10774",
       "departamento": "LA LIBERTAD",
       "deptoLabel": "La Libertad",
@@ -446,15 +426,15 @@
       "fechaInicio": "09/12/2026",
       "fechaFin": "23/12/2026",
       "maquinaria": [
+        "EXCAVADORA HIDRAULICA ( 810399)",
         "VOLQUETE ( EGV-818)",
         "VOLQUETE ( EGV-795)",
         "REMOLCADOR ( EAJ-379)",
-        "EXCAVADORA HIDRAULICA ( 810409)",
-        "EXCAVADORA HIDRAULICA ( 810399)"
+        "EXCAVADORA HIDRAULICA ( 810409)"
       ]
     },
     {
-      "n": 23,
+      "n": 22,
       "idIntervencion": "10773",
       "departamento": "LA LIBERTAD",
       "deptoLabel": "La Libertad",
@@ -473,7 +453,7 @@
       ]
     },
     {
-      "n": 24,
+      "n": 23,
       "idIntervencion": "10541",
       "departamento": "LA LIBERTAD",
       "deptoLabel": "La Libertad",
@@ -487,13 +467,13 @@
       "fechaInicio": "07/12/2026",
       "fechaFin": "23/12/2026",
       "maquinaria": [
-        "RETROEXCAVADORA ( 286754)",
         "CAMION GRUA ( EGQ-986)",
+        "RETROEXCAVADORA ( 286754)",
         "VOLQUETE ( EGV-818)"
       ]
     },
     {
-      "n": 25,
+      "n": 24,
       "idIntervencion": "10575",
       "departamento": "LA LIBERTAD",
       "deptoLabel": "La Libertad",
@@ -507,15 +487,15 @@
       "fechaInicio": "09/10/2026",
       "fechaFin": "24/12/2026",
       "maquinaria": [
-        "EXCAVADORA HIDRAULICA ( TJT10075)",
-        "VOLQUETE ( EAJ-393)",
+        "CARGADOR FRONTAL ( D001607)",
         "VOLQUETE ( EAJ-398)",
         "REMOLCADOR ( EAJ-379)",
-        "CARGADOR FRONTAL ( D001607)"
+        "VOLQUETE ( EAJ-393)",
+        "EXCAVADORA HIDRAULICA ( TJT10075)"
       ]
     },
     {
-      "n": 26,
+      "n": 25,
       "idIntervencion": "10685",
       "departamento": "LAMBAYEQUE",
       "deptoLabel": "Lambayeque",
@@ -533,7 +513,7 @@
       ]
     },
     {
-      "n": 27,
+      "n": 26,
       "idIntervencion": "10618",
       "departamento": "LAMBAYEQUE",
       "deptoLabel": "Lambayeque",
@@ -551,47 +531,7 @@
       ]
     },
     {
-      "n": 28,
-      "idIntervencion": "9177",
-      "departamento": "LAMBAYEQUE",
-      "deptoLabel": "Lambayeque",
-      "regionId": "lambayeque",
-      "provincia": "Lambayeque",
-      "distrito": "Olmos",
-      "sector": "Caserio Nichipo",
-      "tipo": "EMERGENCIA",
-      "marcoLegal": "DECRETO SUPREMO 149-2026 PCM",
-      "descripcion": "“LIMPIEZA Y DESCOLMATACIÓN DE 0.75 KM DE LA QUEBRADA “PALO BLANCO” EN EL CASERIO “NICHIPO” DEL DISTRITO DE OLMOS, PROVINCIA DE LAMBAYEQUE, REGIÓN LAMBAYEQUE”",
-      "fechaInicio": "14/12/2026",
-      "fechaFin": "25/12/2026",
-      "maquinaria": [
-        "EXCAVADORA HIDRAULICA ( TJT10108)",
-        "CAMIONETA ( EGL-972)",
-        "PLATAFORMA (CAMA BAJA) ( EAK-067)",
-        "REMOLCADOR ( EAJ-387)"
-      ]
-    },
-    {
-      "n": 29,
-      "idIntervencion": "9154",
-      "departamento": "LAMBAYEQUE",
-      "deptoLabel": "Lambayeque",
-      "regionId": "lambayeque",
-      "provincia": "Lambayeque",
-      "distrito": "Olmos",
-      "sector": "Caserio “nichipo”",
-      "tipo": "EMERGENCIA",
-      "marcoLegal": "DECRETO SUPREMO N° 149-2026 - PCM",
-      "descripcion": "“LIMPIEZA Y DESCOLMATACIÓN DE 0.50 KM DE LA QUEBRADA “GRANDE” EN EL CASERIO “NICHIPO” DEL DISTRITO DE OLMOS, PROVINCIA DE LAMBAYEQUE, REGIÓN LAMBAYEQUE”",
-      "fechaInicio": "04/12/2026",
-      "fechaFin": "19/12/2026",
-      "maquinaria": [
-        "REMOLCADOR ( EGV-721)",
-        "TRACTOR SOBRE ORUGA ( AE800570)"
-      ]
-    },
-    {
-      "n": 30,
+      "n": 27,
       "idIntervencion": "10738",
       "departamento": "LIMA",
       "deptoLabel": "Lima",
@@ -605,13 +545,13 @@
       "fechaInicio": "01/12/2026",
       "fechaFin": "25/12/2026",
       "maquinaria": [
-        "VOLQUETE ( EGV-840)",
         "EXCAVADORA HIDRAULICA ( D810454)",
+        "VOLQUETE ( EGV-840)",
         "VOLQUETE ( EGV-784)"
       ]
     },
     {
-      "n": 31,
+      "n": 28,
       "idIntervencion": "10781",
       "departamento": "LIMA",
       "deptoLabel": "Lima",
@@ -627,7 +567,7 @@
       "maquinaria": []
     },
     {
-      "n": 32,
+      "n": 29,
       "idIntervencion": "10713",
       "departamento": "LIMA",
       "deptoLabel": "Lima",
@@ -645,7 +585,7 @@
       ]
     },
     {
-      "n": 33,
+      "n": 30,
       "idIntervencion": "10715",
       "departamento": "LIMA",
       "deptoLabel": "Lima",
@@ -663,7 +603,7 @@
       ]
     },
     {
-      "n": 34,
+      "n": 31,
       "idIntervencion": "10662",
       "departamento": "LIMA",
       "deptoLabel": "Lima",
@@ -677,15 +617,15 @@
       "fechaInicio": "25/11/2026",
       "fechaFin": "19/12/2026",
       "maquinaria": [
-        "VOLQUETE ( EGV-825)",
-        "EXCAVADORA HIDRAULICA ( TJT10116)",
         "CARGADOR FRONTAL ( D001610)",
+        "EXCAVADORA HIDRAULICA ( TJT10116)",
         "VOLQUETE ( EGV-832)",
+        "VOLQUETE ( EGV-825)",
         "TRACTOR SOBRE ORUGA ( J8B05106)"
       ]
     },
     {
-      "n": 35,
+      "n": 32,
       "idIntervencion": "10756",
       "departamento": "LIMA",
       "deptoLabel": "Lima",
@@ -699,12 +639,12 @@
       "fechaInicio": "04/12/2026",
       "fechaFin": "28/12/2026",
       "maquinaria": [
-        "VOLQUETE ( EGV-775)",
-        "CARGADOR FRONTAL ( JLX00207)"
+        "CARGADOR FRONTAL ( JLX00207)",
+        "VOLQUETE ( EGV-775)"
       ]
     },
     {
-      "n": 36,
+      "n": 33,
       "idIntervencion": "10687",
       "departamento": "LORETO",
       "deptoLabel": "Loreto",
@@ -722,7 +662,7 @@
       ]
     },
     {
-      "n": 37,
+      "n": 34,
       "idIntervencion": "10762",
       "departamento": "PASCO",
       "deptoLabel": "Pasco",
@@ -741,23 +681,7 @@
       ]
     },
     {
-      "n": 38,
-      "idIntervencion": "10551",
-      "departamento": "PIURA",
-      "deptoLabel": "Piura",
-      "regionId": "piura",
-      "provincia": "Huancabamba",
-      "distrito": "Huarmaca",
-      "sector": "Hualcas",
-      "tipo": "EMERGENCIA",
-      "marcoLegal": "DECRETO SUPREMO N°149-2026-PCM",
-      "descripcion": "LIMPIEZA, DESCOLMATACION Y CONFORMACION DE DIQUE CON MATERIAL PROPIO EN AMBAS MARGENES DE LA QUEBRADA CEMENTERIO, SECTOR HUALCAS, DISTRITO HUARMACA, PROVINCIA HUANCABAMBA, DEPARTAMENTO DE PIURA DS180-R",
-      "fechaInicio": "16/12/2026",
-      "fechaFin": "23/12/2026",
-      "maquinaria": []
-    },
-    {
-      "n": 39,
+      "n": 35,
       "idIntervencion": "10552",
       "departamento": "PIURA",
       "deptoLabel": "Piura",
@@ -773,7 +697,23 @@
       "maquinaria": []
     },
     {
-      "n": 40,
+      "n": 36,
+      "idIntervencion": "10551",
+      "departamento": "PIURA",
+      "deptoLabel": "Piura",
+      "regionId": "piura",
+      "provincia": "Huancabamba",
+      "distrito": "Huarmaca",
+      "sector": "Hualcas",
+      "tipo": "EMERGENCIA",
+      "marcoLegal": "DECRETO SUPREMO N°149-2026-PCM",
+      "descripcion": "LIMPIEZA, DESCOLMATACION Y CONFORMACION DE DIQUE CON MATERIAL PROPIO EN AMBAS MARGENES DE LA QUEBRADA CEMENTERIO, SECTOR HUALCAS, DISTRITO HUARMACA, PROVINCIA HUANCABAMBA, DEPARTAMENTO DE PIURA DS180-R",
+      "fechaInicio": "16/12/2026",
+      "fechaFin": "23/12/2026",
+      "maquinaria": []
+    },
+    {
+      "n": 37,
       "idIntervencion": "10799",
       "departamento": "PIURA",
       "deptoLabel": "Piura",
@@ -792,7 +732,7 @@
       ]
     },
     {
-      "n": 41,
+      "n": 38,
       "idIntervencion": "10760",
       "departamento": "PIURA",
       "deptoLabel": "Piura",
@@ -806,14 +746,14 @@
       "fechaInicio": "02/12/2026",
       "fechaFin": "21/12/2026",
       "maquinaria": [
-        "VOLQUETE ( EAJ-390)",
-        "EXCAVADORA HIDRAULICA ( 810139)",
         "VOLQUETE ( EAJ-455)",
-        "CARGADOR FRONTAL ( D001580)"
+        "CARGADOR FRONTAL ( D001580)",
+        "EXCAVADORA HIDRAULICA ( 810139)",
+        "VOLQUETE ( EAJ-390)"
       ]
     },
     {
-      "n": 42,
+      "n": 39,
       "idIntervencion": "10796",
       "departamento": "PUNO",
       "deptoLabel": "Puno",
@@ -829,7 +769,7 @@
       "maquinaria": []
     },
     {
-      "n": 43,
+      "n": 40,
       "idIntervencion": "9844",
       "departamento": "PUNO",
       "deptoLabel": "Puno",
@@ -845,7 +785,7 @@
       "maquinaria": []
     },
     {
-      "n": 44,
+      "n": 41,
       "idIntervencion": "10797",
       "departamento": "PUNO",
       "deptoLabel": "Puno",
@@ -861,7 +801,7 @@
       "maquinaria": []
     },
     {
-      "n": 45,
+      "n": 42,
       "idIntervencion": "10717",
       "departamento": "TACNA",
       "deptoLabel": "Tacna",
@@ -879,7 +819,7 @@
       ]
     },
     {
-      "n": 46,
+      "n": 43,
       "idIntervencion": "10718",
       "departamento": "TACNA",
       "deptoLabel": "Tacna",
@@ -897,7 +837,7 @@
       ]
     },
     {
-      "n": 47,
+      "n": 44,
       "idIntervencion": "10776",
       "departamento": "TUMBES",
       "deptoLabel": "Tumbes",
@@ -911,36 +851,13 @@
       "fechaInicio": "12/12/2026",
       "fechaFin": "23/12/2026",
       "maquinaria": [
-        "CARGADOR FRONTAL ( D001613)",
         "CAMIONETA ( EGM-052)",
+        "CARGADOR FRONTAL ( D001613)",
         "RETROEXCAVADORA ( 285283)"
       ]
     },
     {
-      "n": 48,
-      "idIntervencion": "10342",
-      "departamento": "TUMBES",
-      "deptoLabel": "Tumbes",
-      "regionId": "tumbes",
-      "provincia": "Tumbes",
-      "distrito": "Corrales",
-      "sector": "San Isidro",
-      "tipo": "PREVENCIÓN",
-      "marcoLegal": "ADENDA N° 03 - CONVENIO N° 012-2022-VIVIENDA/VMVU/PNC",
-      "descripcion": "LIMPIEZA Y DESCOLMATACIÓN DEL CAUCE DE LA QUEBRADA EL NIÑO, LOCALIDAD SAN ISIDRO, DISTRITO CORRALES, PROVINCIA TUMBES, DEPARTAMENTO TUMBES",
-      "fechaInicio": "19/12/2026",
-      "fechaFin": "26/12/2026",
-      "maquinaria": [
-        "VOLQUETE ( EAJ-392)",
-        "REMOLCADOR ( EAJ-355)",
-        "CAMIONETA ( EGM-052)",
-        "CARGADOR FRONTAL ( D001608)",
-        "EXCAVADORA HIDRAULICA ( TJT10112)",
-        "VOLQUETE ( EAJ-395)"
-      ]
-    },
-    {
-      "n": 49,
+      "n": 45,
       "idIntervencion": "10733",
       "departamento": "TUMBES",
       "deptoLabel": "Tumbes",
@@ -954,12 +871,35 @@
       "fechaInicio": "27/11/2026",
       "fechaFin": "26/12/2026",
       "maquinaria": [
-        "CAMION CISTERNA DE AGUA ( EGN-007)",
+        "CAMIONETA ( EGM-052)",
+        "CAMION CISTERNA DE AGUA ( EGN-007)"
+      ]
+    },
+    {
+      "n": 46,
+      "idIntervencion": "10342",
+      "departamento": "TUMBES",
+      "deptoLabel": "Tumbes",
+      "regionId": "tumbes",
+      "provincia": "Tumbes",
+      "distrito": "Corrales",
+      "sector": "San Isidro",
+      "tipo": "PREVENCIÓN",
+      "marcoLegal": "ADENDA N° 03 - CONVENIO N° 012-2022-VIVIENDA/VMVU/PNC",
+      "descripcion": "LIMPIEZA Y DESCOLMATACIÓN DEL CAUCE DE LA QUEBRADA EL NIÑO, LOCALIDAD SAN ISIDRO, DISTRITO CORRALES, PROVINCIA TUMBES, DEPARTAMENTO TUMBES",
+      "fechaInicio": "19/12/2026",
+      "fechaFin": "26/12/2026",
+      "maquinaria": [
+        "CARGADOR FRONTAL ( D001608)",
+        "EXCAVADORA HIDRAULICA ( TJT10112)",
+        "VOLQUETE ( EAJ-392)",
+        "VOLQUETE ( EAJ-395)",
+        "REMOLCADOR ( EAJ-355)",
         "CAMIONETA ( EGM-052)"
       ]
     },
     {
-      "n": 50,
+      "n": 47,
       "idIntervencion": "10734",
       "departamento": "TUMBES",
       "deptoLabel": "Tumbes",
@@ -978,7 +918,7 @@
       ]
     },
     {
-      "n": 51,
+      "n": 48,
       "idIntervencion": "9522",
       "departamento": "TUMBES",
       "deptoLabel": "Tumbes",
@@ -993,9 +933,9 @@
       "fechaFin": "22/12/2026",
       "maquinaria": [
         "VOLQUETE ( EAJ-394)",
-        "CAMIONETA ( EGM-052)",
+        "EXCAVADORA HIDRAULICA ( TJT10094)",
         "REMOLCADOR ( EAJ-355)",
-        "EXCAVADORA HIDRAULICA ( TJT10094)"
+        "CAMIONETA ( EGM-052)"
       ]
     }
   ]

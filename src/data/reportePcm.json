@@ -2,7 +2,7 @@
   "meta": {
     "fuente": "Consulta en vivo a MAIN (producción), periodo 2026",
     "fechaCorte": "21/12/2026",
-    "horaCorte": "15:17",
+    "horaCorte": "15:48",
     "filtros": {
       "tipo": "Emergencia y Prevención",
       "estado": "En ejecución",
@@ -110,34 +110,6 @@
       "n": 7
     },
     {
-      "depto": "LAMBAYEQUE",
-      "deptoLabel": "Lambayeque",
-      "provincia": "Lambayeque",
-      "distrito": "Olmos",
-      "ficha": "023-2026-LD-E-LAM",
-      "tipo": "EMERGENCIA",
-      "estado": "EN EJECUCIÓN",
-      "descripcion": "“LIMPIEZA Y DESCOLMATACIÓN DE 0.75 KM DE LA QUEBRADA “PALO BLANCO” EN EL CASERIO “NICHIPO” DEL DISTRITO DE OLMOS, PROVINCIA DE LAMBAYEQUE, REGIÓN LAMBAYEQUE”",
-      "kmAcum": 0.75,
-      "volAcum": 7500.0,
-      "pob": 2000,
-      "n": 8
-    },
-    {
-      "depto": "LAMBAYEQUE",
-      "deptoLabel": "Lambayeque",
-      "provincia": "Lambayeque",
-      "distrito": "Olmos",
-      "ficha": "038-2026-LD-E-LAM",
-      "tipo": "EMERGENCIA",
-      "estado": "EN EJECUCIÓN",
-      "descripcion": "“LIMPIEZA Y DESCOLMATACIÓN DE 0.50 KM DE LA QUEBRADA “GRANDE” EN EL CASERIO “NICHIPO” DEL DISTRITO DE OLMOS, PROVINCIA DE LAMBAYEQUE, REGIÓN LAMBAYEQUE”",
-      "kmAcum": 0.5,
-      "volAcum": 15000.0,
-      "pob": 800,
-      "n": 9
-    },
-    {
       "depto": "LA LIBERTAD",
       "deptoLabel": "La Libertad",
       "provincia": "Ascope",
@@ -149,7 +121,7 @@
       "kmAcum": 0.0,
       "volAcum": 0.0,
       "pob": 144,
-      "n": 10
+      "n": 8
     },
     {
       "depto": "LA LIBERTAD",
@@ -163,7 +135,7 @@
       "kmAcum": 0.0,
       "volAcum": 0.0,
       "pob": 5000,
-      "n": 11
+      "n": 9
     },
     {
       "depto": "LA LIBERTAD",
@@ -177,7 +149,7 @@
       "kmAcum": 0.04,
       "volAcum": 170.0,
       "pob": 120,
-      "n": 12
+      "n": 10
     },
     {
       "depto": "LA LIBERTAD",
@@ -191,21 +163,7 @@
       "kmAcum": 0.038,
       "volAcum": 1640.0,
       "pob": 45024,
-      "n": 13
-    },
-    {
-      "depto": "ICA",
-      "deptoLabel": "Ica",
-      "provincia": "Ica",
-      "distrito": "San Jose De Los Molinos",
-      "ficha": "051-2026-LDE-ICA",
-      "tipo": "EMERGENCIA",
-      "estado": "EN EJECUCIÓN",
-      "descripcion": "LIMPIEZA, DESCOLMATACIÓN Y CONFORMACION DE BORDOS CON MATERIAL PROPIO EN EL CAUCE DE LA QUEBRADA RANCHERÍA ZONA ALTA, SECTOR TRAMO II, DISTRITO SAN JOSE DE LOS MOLINOS, PROVINCIA DE ICA, DEPARTAMENTO DE ICA.",
-      "kmAcum": 0.014,
-      "volAcum": 560.0,
-      "pob": 18,
-      "n": 14
+      "n": 11
     },
     {
       "depto": "ANCASH",
@@ -219,7 +177,7 @@
       "kmAcum": 0.0,
       "volAcum": 0.0,
       "pob": 256,
-      "n": 15
+      "n": 12
     },
     {
       "depto": "AREQUIPA",
@@ -233,7 +191,7 @@
       "kmAcum": 0.13,
       "volAcum": 4760.0,
       "pob": 380,
-      "n": 16
+      "n": 13
     },
     {
       "depto": "AREQUIPA",
@@ -247,7 +205,7 @@
       "kmAcum": 0.44,
       "volAcum": 4920.0,
       "pob": 900,
-      "n": 17
+      "n": 14
     },
     {
       "depto": "LIMA",
@@ -261,7 +219,7 @@
       "kmAcum": 0.151,
       "volAcum": 7474.2,
       "pob": 380,
-      "n": 18
+      "n": 15
     },
     {
       "depto": "LIMA",
@@ -275,7 +233,7 @@
       "kmAcum": 0.05,
       "volAcum": 675.0,
       "pob": 710,
-      "n": 19
+      "n": 16
     },
     {
       "depto": "LIMA",
@@ -289,7 +247,7 @@
       "kmAcum": 0.091,
       "volAcum": 2032.0,
       "pob": 720,
-      "n": 20
+      "n": 17
     },
     {
       "depto": "LIMA",
@@ -303,7 +261,7 @@
       "kmAcum": 0.299,
       "volAcum": 12396.0,
       "pob": 400,
-      "n": 21
+      "n": 18
     },
     {
       "depto": "LIMA",
@@ -317,7 +275,7 @@
       "kmAcum": 0.456,
       "volAcum": 16393.5,
       "pob": 500,
-      "n": 22
+      "n": 19
     }
   ]
 }

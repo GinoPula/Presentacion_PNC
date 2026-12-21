@@ -2,11 +2,11 @@
 // Este archivo se sobreescribe completo en cada corrida del pipeline de datos.
 export default {
   ejecutadasPorTipo: [
-    { tipo: 'Emergencia', cantidad: 11, m3: 134700.04, km: 4.53, poblacion: 21444, provincias: ['Ica', 'Nasca', 'Pisco'] },
+    { tipo: 'Emergencia', cantidad: 12, m3: 135870.04, km: 4.56, poblacion: 21462, provincias: ['Ica', 'Nasca', 'Pisco'] },
     { tipo: 'Prevención', cantidad: 15, m3: 107916.58, km: 4.81, poblacion: 14040, provincias: ['Ica', 'Nasca'] },
     { tipo: 'Urgente atención', cantidad: 6, m3: 4110.0, km: null, poblacion: 4500, provincias: ['Palpa'] },
   ],
-  ejecutadasTotal: { cantidad: 32, m3: 246726.62, m3AguaPotable: 4110.0, km: 9.35, poblacion: 39984 },
+  ejecutadasTotal: { cantidad: 33, m3: 247896.62, m3AguaPotable: 4110.0, km: 9.38, poblacion: 40002 },
 
   anioAnterior: '2025',
   ejecutadasPorTipoAnioAnterior: [
@@ -17,7 +17,6 @@ export default {
   ejecutadasTotalAnioAnterior: { cantidad: 40, m3: 240560.5, m3AguaPotable: 3585.0, km: 9.94, poblacion: 25247 },
 
   enEjecucion: [
-    { provincia: 'Ica', distrito: 'San Jose De Los Molinos', tipo: 'Emergencia', descripcion: 'LIMPIEZA, DESCOLMATACIÓN Y CONFORMACION DE BORDOS CON MATERIAL PROPIO EN EL CAUCE DE LA QUEBRADA RANCHERÍA ZONA ALTA, SECTOR TRAMO II, DISTRITO SAN JOSE DE LOS MOLINOS, PROVINCIA DE ICA, DEPARTAMENTO DE ICA. ', inicio: '15/12/2026', fin: '18/12/2026', volAcum: 560.0, kmAcum: 0.01, poblacion: 18, poblacionSinDuplicar: 18 },
   ],
 
   programadasCols: ['provincia', 'distrito'],
