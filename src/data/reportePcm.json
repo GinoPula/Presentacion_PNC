@@ -2,7 +2,7 @@
   "meta": {
     "fuente": "Consulta en vivo a MAIN (producción), periodo 2026",
     "fechaCorte": "20/12/2026",
-    "horaCorte": "21:02",
+    "horaCorte": "21:33",
     "filtros": {
       "tipo": "Emergencia y Prevención",
       "estado": "En ejecución",
@@ -272,8 +272,8 @@
       "tipo": "PREVENCIÓN",
       "estado": "EN EJECUCIÓN",
       "descripcion": "“LIMPIEZA, DESCOLMATACIÓN Y CONFORMACIÓN DE DIQUES CON MATERIAL PROPIO EN EL CAUCE TRIBUTARIO N.° 04 (TRAMO 1) DE LA QUEBRADA LOS CÓNDORES, DISTRITO DE CHACLACAYO, PROVINCIA Y DEPARTAMENTO DE LIMA”.",
-      "kmAcum": 0.069,
-      "volAcum": 1504.0,
+      "kmAcum": 0.091,
+      "volAcum": 2032.0,
       "pob": 720,
       "n": 19
     },
@@ -286,8 +286,8 @@
       "tipo": "PREVENCIÓN",
       "estado": "EN EJECUCIÓN",
       "descripcion": "“LIMPIEZA, DESCOLMATACIÓN Y CONFORMACION DE DIQUE CON MATERIAL PROPIO EN AMBAS MÁRGENES DEL RÍO LURÍN DE LA PROGRESIVA 0+404 HASTA 0+808, SECTOR PUENTE MOLLE (RANCHITO) TRAMO 2, DISTRITO DE CIENEGUILLA, PROVINCIA LIMA – DEPARTAMENTO LIMA”.",
-      "kmAcum": 0.268,
-      "volAcum": 10866.0,
+      "kmAcum": 0.299,
+      "volAcum": 12396.0,
       "pob": 400,
       "n": 20
     },
@@ -300,24 +300,10 @@
       "tipo": "PREVENCIÓN",
       "estado": "EN EJECUCIÓN",
       "descripcion": "“LIMPIEZA, DESCOLMATACIÓN Y CONFORMACIÓN DE DIQUE CON MATERIAL PROPIO EN EL CAUCE DEL RIO CHILLÓN, SECTOR MALECON CHILLÓN – BRISAS DEL CHILLÓN, DISTRITO DE COMAS PROVINCIA DE LIMA, DEPARTAMENTO DE LIMA”",
-      "kmAcum": 0.395,
-      "volAcum": 15415.5,
+      "kmAcum": 0.456,
+      "volAcum": 16393.5,
       "pob": 500,
       "n": 21
-    },
-    {
-      "depto": "LIMA",
-      "deptoLabel": "Lima",
-      "provincia": "Lima",
-      "distrito": "Lurigancho",
-      "ficha": "170-2026-LDP-LIM",
-      "tipo": "PREVENCIÓN",
-      "estado": "EN EJECUCIÓN",
-      "descripcion": "“LIMPIEZA, DESCOLMATACIÓN Y CONFORMACIÓN DE DIQUE EN LOS AFLUENTES DE LA QUEBRADA VIZCACHERA, AFLUENTE 8, SECTOR RIVERA TRAMO II, DISTRITO DE LURIGANCHO, PROVINCIA DE LIMA, DEPARTAMENTO DE LIMA”",
-      "kmAcum": 0.071,
-      "volAcum": 511.2,
-      "pob": 0,
-      "n": 22
     }
   ]
 }

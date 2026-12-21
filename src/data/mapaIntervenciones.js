@@ -10738,8 +10738,8 @@ const mapaIntervenciones = {
     "fechaFin": "23/12/2026",
     "poblacion": 720,
     "poblacionSinDuplicar": 720,
-    "volumen": 1504,
-    "km": 0.069,
+    "volumen": 2032,
+    "km": 0.091,
     "enlace": null
   },
   {
@@ -10776,8 +10776,8 @@ const mapaIntervenciones = {
     "fechaFin": "19/12/2026",
     "poblacion": 500,
     "poblacionSinDuplicar": 500,
-    "volumen": 15415.5,
-    "km": 0.395,
+    "volumen": 16393.5,
+    "km": 0.456,
     "enlace": null
   },
   {
@@ -10814,8 +10814,8 @@ const mapaIntervenciones = {
     "fechaFin": "26/12/2026",
     "poblacion": 400,
     "poblacionSinDuplicar": 400,
-    "volumen": 10866,
-    "km": 0.268,
+    "volumen": 12396,
+    "km": 0.299,
     "enlace": null
   },
   {
@@ -10936,19 +10936,19 @@ const mapaIntervenciones = {
     "id": 10778,
     "lat": -11.950922,
     "lng": -76.779561,
-    "estado": "En ejecución",
+    "estado": "Ejecutada",
     "tipo": "Prevención",
     "provincia": "Lima",
     "distrito": "Lurigancho",
     "sector": "Distrito : Lurigancho",
-    "descripcion": " “LIMPIEZA, DESCOLMATACIÓN Y CONFORMACIÓN DE DIQUE EN LOS AFLUENTES DE LA QUEBRADA VIZCACHERA, AFLUENTE 8, SECTOR RIVERA TRAMO II, DISTRITO DE LURIGANCHO, PROVINCIA DE LIMA, DEPARTAMENTO DE LIMA” ",
+    "descripcion": " “LIMPIEZA, DESCOLMATACIÓN Y CONFORMACIÓN DE DIQUE EN LOS AFLUENTES DE LA QUEBRADA VIZCACHERA, AFLUENTE 8, SECTOR RIVERA TRAMO II, DISTRITO DE LURIGANCHO, PROVINCIA DE LIMA, DEPARTAMENTO DE LIMA”  ",
     "ficha": "170-2026-LDP-LIM",
     "fechaInicio": "15/12/2026",
-    "fechaFin": "21/12/2026",
+    "fechaFin": "19/12/2026",
     "poblacion": 873,
     "poblacionSinDuplicar": 0,
-    "volumen": 511.2,
-    "km": 0.071,
+    "volumen": 1080,
+    "km": 0.15,
     "enlace": null
   }
 ],
@@ -15707,8 +15707,8 @@ const mapaIntervenciones = {
     "fechaFin": "21/12/2026",
     "poblacion": 2800,
     "poblacionSinDuplicar": 2800,
-    "volumen": 8300,
-    "km": 0.44,
+    "volumen": 9600,
+    "km": 0.74,
     "enlace": null
   },
   {
@@ -15745,8 +15745,8 @@ const mapaIntervenciones = {
     "fechaFin": "23/12/2026",
     "poblacion": 350,
     "poblacionSinDuplicar": 350,
-    "volumen": 7800,
-    "km": 0.3,
+    "volumen": 9540,
+    "km": 0.37,
     "enlace": null
   },
   {
@@ -15764,8 +15764,8 @@ const mapaIntervenciones = {
     "fechaFin": "24/12/2026",
     "poblacion": 525,
     "poblacionSinDuplicar": 525,
-    "volumen": 40,
-    "km": 0.01,
+    "volumen": 100,
+    "km": 0.025,
     "enlace": null
   }
 ],
