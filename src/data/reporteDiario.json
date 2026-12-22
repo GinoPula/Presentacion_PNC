@@ -2,7 +2,7 @@
   "meta": {
     "fuente": "Consulta en vivo a bd_geovivienda (pnc.tb_em_intervencion), periodo 2026",
     "fechaCorte": "22/12/2026",
-    "horaCorte": "14:36",
+    "horaCorte": "15:07",
     "generadoDesc": "ESTADO = \"EN EJECUCIÓN\" sobre el reporte nacional de intervenciones del MAIN, las 23 UBO/departamentos."
   },
   "items": [
@@ -57,11 +57,11 @@
       "fechaInicio": "19/12/2026",
       "fechaFin": "02/01/2027",
       "maquinaria": [
-        "VOLQUETE ( EGV-808)",
         "VOLQUETE ( EGM-824)",
         "VOLQUETE ( EGM-924)",
+        "EXCAVADORA HIDRAULICA ( TJT10129)",
         "TRACTOR SOBRE ORUGA ( 81373)",
-        "EXCAVADORA HIDRAULICA ( TJT10129)"
+        "VOLQUETE ( EGV-808)"
       ]
     },
     {
@@ -271,11 +271,11 @@
       "fechaInicio": "04/12/2026",
       "fechaFin": "15/12/2026",
       "maquinaria": [
-        "VOLQUETE ( EGV-835)",
         "CARGADOR FRONTAL ( JLX00219)",
-        "RODILLO COMPACTADOR ( H1762462)",
+        "VOLQUETE ( EGV-835)",
         "VOLQUETE ( EGV-774)",
-        "VOLQUETE ( EGV-848)"
+        "VOLQUETE ( EGV-848)",
+        "RODILLO COMPACTADOR ( H1762462)"
       ]
     },
     {
@@ -353,11 +353,11 @@
       "fechaInicio": "12/12/2026",
       "fechaFin": "25/12/2026",
       "maquinaria": [
+        "VOLQUETE ( EGM-818)",
+        "EXCAVADORA HIDRAULICA ( A10878)",
+        "VOLQUETE ( EGM-819)",
         "CARGADOR FRONTAL ( JLX00830)",
         "CAMIONETA ( EGM-019)",
-        "VOLQUETE ( EGM-818)",
-        "VOLQUETE ( EGM-819)",
-        "EXCAVADORA HIDRAULICA ( A10878)",
         "REMOLCADOR ( EGN-096)"
       ]
     },
@@ -444,11 +444,11 @@
       "fechaInicio": "09/12/2026",
       "fechaFin": "23/12/2026",
       "maquinaria": [
-        "REMOLCADOR ( EAJ-379)",
-        "EXCAVADORA HIDRAULICA ( 810399)",
-        "VOLQUETE ( EGV-818)",
         "VOLQUETE ( EGV-795)",
-        "EXCAVADORA HIDRAULICA ( 810409)"
+        "REMOLCADOR ( EAJ-379)",
+        "EXCAVADORA HIDRAULICA ( 810409)",
+        "EXCAVADORA HIDRAULICA ( 810399)",
+        "VOLQUETE ( EGV-818)"
       ]
     },
     {
@@ -584,9 +584,9 @@
       "fechaInicio": "01/12/2026",
       "fechaFin": "25/12/2026",
       "maquinaria": [
-        "VOLQUETE ( EGV-784)",
         "EXCAVADORA HIDRAULICA ( D810454)",
-        "VOLQUETE ( EGV-840)"
+        "VOLQUETE ( EGV-840)",
+        "VOLQUETE ( EGV-784)"
       ]
     },
     {
@@ -603,7 +603,9 @@
       "descripcion": "“LIMPIEZA, DESCOLMATACIÓN Y ELIMINACIÓN DE MATERIAL EXCEDENTE EN EL CAUCE DE LA QUEBRADA – ZONA R: SECTOR UCV 205 F AMPLIACIÓN ANG ATE-PROVINCIA DE LIMA – DEPARTAMENTO DE LIMA”",
       "fechaInicio": "18/12/2026",
       "fechaFin": "01/01/2027",
-      "maquinaria": []
+      "maquinaria": [
+        "EXCAVADORA HIDRAULICA ( TJT10120)"
+      ]
     },
     {
       "n": 31,
@@ -764,9 +766,9 @@
       "fechaFin": "21/12/2026",
       "maquinaria": [
         "VOLQUETE ( EAJ-390)",
+        "EXCAVADORA HIDRAULICA ( 810139)",
         "CARGADOR FRONTAL ( D001580)",
-        "VOLQUETE ( EAJ-455)",
-        "EXCAVADORA HIDRAULICA ( 810139)"
+        "VOLQUETE ( EAJ-455)"
       ]
     },
     {
