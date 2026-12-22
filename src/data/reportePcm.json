@@ -2,7 +2,7 @@
   "meta": {
     "fuente": "Consulta en vivo a MAIN (producción), periodo 2026",
     "fechaCorte": "22/12/2026",
-    "horaCorte": "05:30",
+    "horaCorte": "06:00",
     "filtros": {
       "tipo": "Emergencia y Prevención",
       "estado": "En ejecución",
@@ -104,8 +104,8 @@
       "tipo": "PREVENCIÓN",
       "estado": "EN EJECUCIÓN",
       "descripcion": "“LIMPIEZA Y DESCOLMATACIÓN DEL CAUCE DE LA QUEBRADA LA ANTENA, EN EL DISTRITO DE PAPAYAL, PROVINCIA DE ZARUMILLA, DEPARTAMENTO DE TUMBES” -00",
-      "kmAcum": 0.0,
-      "volAcum": 0.0,
+      "kmAcum": 0.13,
+      "volAcum": 624.0,
       "pob": 500,
       "n": 7
     },
@@ -188,8 +188,8 @@
       "tipo": "PREVENCIÓN",
       "estado": "EN EJECUCIÓN",
       "descripcion": "LIMPIEZA, DESCOLMATACIÓN Y REFORZAMIENTO DE TALUDES CON MATERIAL PROPIO DE LA QUEBRADA LA HUAYLLA, EN LOS SECTORES DE YANAYACO Y BUENAVISTA, DISTRITO DE CHARACATO, PROVINCIA DE AREQUIPA, DEPARTAMENTO AREQUIPA\".",
-      "kmAcum": 0.13,
-      "volAcum": 4760.0,
+      "kmAcum": 0.145,
+      "volAcum": 5470.0,
       "pob": 380,
       "n": 13
     },
@@ -202,8 +202,8 @@
       "tipo": "PREVENCIÓN",
       "estado": "EN EJECUCIÓN",
       "descripcion": "“LIMPIEZA Y DESCOLMATACIÓN DE CAUCE DE QUEBRADA, EN EL SECTOR ASOCIACIÓN MANUEL MANRIQUE Y P.J SR. DE HUANCA, DISTRITO DE MARIANO MELGAR, PROVINCIA DE AREQUIPA, DEPARTAMENTO DE AREQUIPA”.",
-      "kmAcum": 0.44,
-      "volAcum": 4920.0,
+      "kmAcum": 0.5,
+      "volAcum": 5580.0,
       "pob": 900,
       "n": 14
     },
