@@ -7084,7 +7084,7 @@ const mapaIntervenciones = {
     "fechaFin": "29/12/2026",
     "poblacion": 1100,
     "poblacionSinDuplicar": 1100,
-    "volumen": 840,
+    "volumen": 1095,
     "km": 0,
     "enlace": null
   },
@@ -7181,6 +7181,25 @@ const mapaIntervenciones = {
     "poblacionSinDuplicar": 2000,
     "volumen": 7500,
     "km": 0.75,
+    "enlace": null
+  },
+  {
+    "id": 10467,
+    "lat": -6.79441,
+    "lng": -79.863788,
+    "estado": "En ejecución",
+    "tipo": "Prevención",
+    "provincia": "Chiclayo",
+    "distrito": "Pimentel",
+    "sector": "",
+    "descripcion": " “LIMPIEZA Y DESCOLMATACIÓN DEL CANAL  \"ESCUTE” ENTRE LOS SECTORES PP. JJ. AMPLIACIÓN VICTOR RAÚL HAYA DE LA TORRE, URB. SANTA MARGARITA, CONDOMINIO VILLA CLUB PALMERAS, CONDOMINO NUESTRA SEÑORA DE LA PAZ, CONDOMINIO VILLA LOS SAUCES, URBANIZACIÓN EL SANTUARIO, URB. LOS TREBOLES, URB. LAS LOMAS DE PIMENTEL, LA GARITA I Y II, CONDOMINO LA JOYITA, LA JOYITA I Y II, CONDOMINIO ALAMEDA, CONDOMINO REAL, RESIDENCIAL LOMAS DE SAN AGUSTIN, URB. SOL DE PIMENTEL, EN EL DISTRITO DE PIMENTEL, PROVINCIA DE CHICLAYO, REGIÓN LAMBAYEQUE”       ",
+    "ficha": "063-2026 -LD-P-LAM",
+    "fechaInicio": "15/12/2026",
+    "fechaFin": "13/01/2027",
+    "poblacion": null,
+    "poblacionSinDuplicar": null,
+    "volumen": 2078.45,
+    "km": 7.2,
     "enlace": null
   }
 ],
