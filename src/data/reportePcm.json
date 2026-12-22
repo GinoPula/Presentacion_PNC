@@ -2,7 +2,7 @@
   "meta": {
     "fuente": "Consulta en vivo a MAIN (producción), periodo 2026",
     "fechaCorte": "22/12/2026",
-    "horaCorte": "12:35",
+    "horaCorte": "13:05",
     "filtros": {
       "tipo": "Emergencia y Prevención",
       "estado": "En ejecución",
@@ -276,20 +276,6 @@
       "volAcum": 12396.0,
       "pob": 400,
       "n": 19
-    },
-    {
-      "depto": "LIMA",
-      "deptoLabel": "Lima",
-      "provincia": "Lima",
-      "distrito": "Comas",
-      "ficha": "155-2026-LDP-LIM",
-      "tipo": "PREVENCIÓN",
-      "estado": "EN EJECUCIÓN",
-      "descripcion": "“LIMPIEZA, DESCOLMATACIÓN Y CONFORMACIÓN DE DIQUE CON MATERIAL PROPIO EN EL CAUCE DEL RIO CHILLÓN, SECTOR MALECON CHILLÓN – BRISAS DEL CHILLÓN, DISTRITO DE COMAS PROVINCIA DE LIMA, DEPARTAMENTO DE LIMA”",
-      "kmAcum": 0.456,
-      "volAcum": 16393.5,
-      "pob": 500,
-      "n": 20
     }
   ]
 }
