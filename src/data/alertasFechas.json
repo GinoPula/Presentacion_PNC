@@ -1,8 +1,8 @@
 {
   "meta": {
     "fuente": "Consulta en vivo a bd_geovivienda (pnc.tb_em_intervencion), periodo 2026",
-    "fechaCorte": "21/12/2026",
-    "horaCorte": "23:55",
+    "fechaCorte": "22/12/2026",
+    "horaCorte": "00:26",
     "generadoDesc": "PROGRAMADA con fecha_inicio vencida, o EN EJECUCIÓN con fecha_fin vencida, sin margen de días."
   },
   "items": [
@@ -23,7 +23,7 @@
       "marcoLegal": "D.S. N° 149-2026-PCM",
       "fechaInicio": "10/08/2026",
       "fechaFin": "21/08/2026",
-      "diasAtraso": 122
+      "diasAtraso": 123
     },
     {
       "n": 2,
@@ -42,7 +42,7 @@
       "marcoLegal": "CONVENIO Nº015-2024-ADENDA 02",
       "fechaInicio": "01/12/2026",
       "fechaFin": "25/12/2026",
-      "diasAtraso": 20
+      "diasAtraso": 21
     },
     {
       "n": 3,
@@ -61,7 +61,7 @@
       "marcoLegal": "D.S. N° 149-2026-PCM",
       "fechaInicio": "02/12/2026",
       "fechaFin": "06/12/2026",
-      "diasAtraso": 19
+      "diasAtraso": 20
     },
     {
       "n": 4,
@@ -80,7 +80,7 @@
       "marcoLegal": "CONVENIO Nº021-2026",
       "fechaInicio": "03/12/2026",
       "fechaFin": "12/12/2026",
-      "diasAtraso": 18
+      "diasAtraso": 19
     },
     {
       "n": 5,
@@ -99,7 +99,7 @@
       "marcoLegal": "ACUERDO DE CONCEJO N°039-2026-MDCH",
       "fechaInicio": "11/11/2026",
       "fechaFin": "03/12/2026",
-      "diasAtraso": 18
+      "diasAtraso": 19
     },
     {
       "n": 6,
@@ -118,7 +118,7 @@
       "marcoLegal": "ACUERDO DE CONCEJO N°078-2026-CM/MPU",
       "fechaInicio": "03/11/2026",
       "fechaFin": "07/12/2026",
-      "diasAtraso": 14
+      "diasAtraso": 15
     },
     {
       "n": 7,
@@ -137,7 +137,7 @@
       "marcoLegal": "CONVENIO Nº083-2023-ADENDA 02",
       "fechaInicio": "09/12/2026",
       "fechaFin": "23/12/2026",
-      "diasAtraso": 12
+      "diasAtraso": 13
     },
     {
       "n": 8,
@@ -156,7 +156,7 @@
       "marcoLegal": "ADENDA N°02 AL CONVENIO N° 12-2024-VIVIENDAVMVU/PNC",
       "fechaInicio": "12/12/2026",
       "fechaFin": "05/01/2027",
-      "diasAtraso": 9
+      "diasAtraso": 10
     },
     {
       "n": 9,
@@ -175,7 +175,7 @@
       "marcoLegal": "ACUERDO DE CONCEJO N°039-2026-MDCH",
       "fechaInicio": "14/12/2026",
       "fechaFin": "22/12/2026",
-      "diasAtraso": 7
+      "diasAtraso": 8
     },
     {
       "n": 10,
@@ -194,7 +194,7 @@
       "marcoLegal": "ACUERDO DE CONCEJO N° 060-2026-MDO/CM",
       "fechaInicio": "16/10/2026",
       "fechaFin": "14/12/2026",
-      "diasAtraso": 7
+      "diasAtraso": 8
     },
     {
       "n": 11,
@@ -213,29 +213,10 @@
       "marcoLegal": "CONVENIO Nº017-2025 / PLIA",
       "fechaInicio": "15/12/2026",
       "fechaFin": "21/12/2026",
-      "diasAtraso": 6
+      "diasAtraso": 7
     },
     {
       "n": 12,
-      "idIntervencion": "9851",
-      "tipoAlerta": "PROGRAMADA_ATRASADA",
-      "estado": "PROGRAMADA DICIEMBRE",
-      "tipo": "PREVENCIÓN",
-      "departamento": "PUNO",
-      "deptoLabel": "Puno",
-      "regionId": "puno",
-      "provincia": "Azangaro",
-      "distrito": "Muñani",
-      "sector": "Muñani Chico",
-      "ficha": "FTI N° 037-2026-LDP-PUN",
-      "descripcion": "LIMPIEZA Y DESCOLMATACIÓN DEL RÍO HUARPO EN LA COMUNIDAD DE MUÑANI CHICO, SECTOR HUARPO- VILMOCCO, DISTRITO DE MUÑANI, PROVINCIA DE AZÁNGARO, DEPAR-TAMENTO PUNO",
-      "marcoLegal": "CONVENIO Nº069-2025",
-      "fechaInicio": "15/12/2026",
-      "fechaFin": "25/12/2026",
-      "diasAtraso": 6
-    },
-    {
-      "n": 13,
       "idIntervencion": "10333",
       "tipoAlerta": "PROGRAMADA_ATRASADA",
       "estado": "PROGRAMADA DICIEMBRE",
@@ -251,29 +232,29 @@
       "marcoLegal": "CONVENIO Nº072-2024-ADENDA 01",
       "fechaInicio": "15/12/2026",
       "fechaFin": "23/12/2026",
-      "diasAtraso": 6
+      "diasAtraso": 7
     },
     {
-      "n": 14,
-      "idIntervencion": "10467",
+      "n": 13,
+      "idIntervencion": "9851",
       "tipoAlerta": "PROGRAMADA_ATRASADA",
       "estado": "PROGRAMADA DICIEMBRE",
       "tipo": "PREVENCIÓN",
-      "departamento": "LAMBAYEQUE",
-      "deptoLabel": "Lambayeque",
-      "regionId": "lambayeque",
-      "provincia": "Chiclayo",
-      "distrito": "Pimentel",
-      "sector": "",
-      "ficha": "063-2026 -LD-P-LAM",
-      "descripcion": "“LIMPIEZA Y DESCOLMATACIÓN DEL CANAL \"ESCUTE” ENTRE LOS SECTORES PP. JJ. AMPLIACIÓN VICTOR RAÚL HAYA DE LA TORRE, URB. SANTA MARGARITA, CONDOMINIO VILLA CLUB PALMERAS, CONDOMINO NUESTRA SEÑORA DE LA PAZ, CONDOMINIO VILLA LOS SAUCES, URBANIZACIÓN EL SANTUARIO, URB. LOS TREBOLES, URB. LAS LOMAS DE PIMENTEL, LA GARITA I Y II, CONDOMINO LA JOYITA, LA JOYITA I Y II, CONDOMINIO ALAMEDA, CONDOMINO REAL, RESIDENCIAL LOMAS DE SAN AGUSTIN, URB. SOL DE PIMENTEL, EN EL DISTRITO DE PIMENTEL, PROVINCIA DE CHICLAYO, REGIÓN LAMBAYEQUE”",
-      "marcoLegal": "CONVENIO Nº036-2022-ADENDA 03",
+      "departamento": "PUNO",
+      "deptoLabel": "Puno",
+      "regionId": "puno",
+      "provincia": "Azangaro",
+      "distrito": "Muñani",
+      "sector": "Muñani Chico",
+      "ficha": "FTI N° 037-2026-LDP-PUN",
+      "descripcion": "LIMPIEZA Y DESCOLMATACIÓN DEL RÍO HUARPO EN LA COMUNIDAD DE MUÑANI CHICO, SECTOR HUARPO- VILMOCCO, DISTRITO DE MUÑANI, PROVINCIA DE AZÁNGARO, DEPAR-TAMENTO PUNO",
+      "marcoLegal": "CONVENIO Nº069-2025",
       "fechaInicio": "15/12/2026",
-      "fechaFin": "13/01/2027",
-      "diasAtraso": 6
+      "fechaFin": "25/12/2026",
+      "diasAtraso": 7
     },
     {
-      "n": 15,
+      "n": 14,
       "idIntervencion": "10763",
       "tipoAlerta": "EN_EJECUCION_ATRASADA",
       "estado": "EN EJECUCIÓN",
@@ -289,7 +270,26 @@
       "marcoLegal": "ACUERDO DE CONCEJO N°039-2026-MDCH",
       "fechaInicio": "04/12/2026",
       "fechaFin": "15/12/2026",
-      "diasAtraso": 6
+      "diasAtraso": 7
+    },
+    {
+      "n": 15,
+      "idIntervencion": "10467",
+      "tipoAlerta": "PROGRAMADA_ATRASADA",
+      "estado": "PROGRAMADA DICIEMBRE",
+      "tipo": "PREVENCIÓN",
+      "departamento": "LAMBAYEQUE",
+      "deptoLabel": "Lambayeque",
+      "regionId": "lambayeque",
+      "provincia": "Chiclayo",
+      "distrito": "Pimentel",
+      "sector": "",
+      "ficha": "063-2026 -LD-P-LAM",
+      "descripcion": "“LIMPIEZA Y DESCOLMATACIÓN DEL CANAL \"ESCUTE” ENTRE LOS SECTORES PP. JJ. AMPLIACIÓN VICTOR RAÚL HAYA DE LA TORRE, URB. SANTA MARGARITA, CONDOMINIO VILLA CLUB PALMERAS, CONDOMINO NUESTRA SEÑORA DE LA PAZ, CONDOMINIO VILLA LOS SAUCES, URBANIZACIÓN EL SANTUARIO, URB. LOS TREBOLES, URB. LAS LOMAS DE PIMENTEL, LA GARITA I Y II, CONDOMINO LA JOYITA, LA JOYITA I Y II, CONDOMINIO ALAMEDA, CONDOMINO REAL, RESIDENCIAL LOMAS DE SAN AGUSTIN, URB. SOL DE PIMENTEL, EN EL DISTRITO DE PIMENTEL, PROVINCIA DE CHICLAYO, REGIÓN LAMBAYEQUE”",
+      "marcoLegal": "CONVENIO Nº036-2022-ADENDA 03",
+      "fechaInicio": "15/12/2026",
+      "fechaFin": "13/01/2027",
+      "diasAtraso": 7
     },
     {
       "n": 16,
@@ -308,7 +308,7 @@
       "marcoLegal": "CONVENIO Nº021-2022-ADENDA 04",
       "fechaInicio": "04/12/2026",
       "fechaFin": "18/12/2026",
-      "diasAtraso": 3
+      "diasAtraso": 4
     },
     {
       "n": 17,
@@ -327,67 +327,10 @@
       "marcoLegal": "DECRETO SUPREMO N°149-2026-PCM",
       "fechaInicio": "18/12/2026",
       "fechaFin": "29/12/2026",
-      "diasAtraso": 3
+      "diasAtraso": 4
     },
     {
       "n": 18,
-      "idIntervencion": "10737",
-      "tipoAlerta": "EN_EJECUCION_ATRASADA",
-      "estado": "EN EJECUCIÓN",
-      "tipo": "URGENTE ATENCIÓN",
-      "departamento": "CAJAMARCA",
-      "deptoLabel": "Cajamarca",
-      "regionId": "cajamarca",
-      "provincia": "Cutervo",
-      "distrito": "La Ramada",
-      "sector": "C.p. Los Puentes – C.p. Sinshahual",
-      "ficha": "N°084– 2026 – MTVU -AMZ",
-      "descripcion": "“MEJORAMIENTO DE LA TRANSITABILIDAD DE LA VIA: LOS PUENTES SINSHAHUAL, DISTRITO DE LA RAMADA, PROVINCIA DE CUTERVO, DEPARTAMENTO CAJAMARCA”",
-      "marcoLegal": "ACUERDO DE CONCEJO N° 016-2026-MDLR/CM",
-      "fechaInicio": "30/11/2026",
-      "fechaFin": "19/12/2026",
-      "diasAtraso": 2
-    },
-    {
-      "n": 19,
-      "idIntervencion": "10662",
-      "tipoAlerta": "EN_EJECUCION_ATRASADA",
-      "estado": "EN EJECUCIÓN",
-      "tipo": "PREVENCIÓN",
-      "departamento": "LIMA",
-      "deptoLabel": "Lima",
-      "regionId": "lima",
-      "provincia": "Lima",
-      "distrito": "Comas",
-      "sector": "Malecon Chillón – Brisas Del Chillón",
-      "ficha": "155-2026-LDP-LIM",
-      "descripcion": "“LIMPIEZA, DESCOLMATACIÓN Y CONFORMACIÓN DE DIQUE CON MATERIAL PROPIO EN EL CAUCE DEL RIO CHILLÓN, SECTOR MALECON CHILLÓN – BRISAS DEL CHILLÓN, DISTRITO DE COMAS PROVINCIA DE LIMA, DEPARTAMENTO DE LIMA”",
-      "marcoLegal": "CONVENIO N° 70-2025-VIVIENDA/VMVU/PNC – ADENDA N° 01",
-      "fechaInicio": "25/11/2026",
-      "fechaFin": "19/12/2026",
-      "diasAtraso": 2
-    },
-    {
-      "n": 20,
-      "idIntervencion": "10766",
-      "tipoAlerta": "EN_EJECUCION_ATRASADA",
-      "estado": "EN EJECUCIÓN",
-      "tipo": "PREVENCIÓN",
-      "departamento": "JUNIN",
-      "deptoLabel": "Junin",
-      "regionId": "junin",
-      "provincia": "Tarma",
-      "distrito": "Tarma",
-      "sector": "Zona Urbana",
-      "ficha": "068-2026-LD-P-JUN",
-      "descripcion": "LIMPIEZA, DESCOLMATACION Y ENCAUZAMIENTO DEL RIO TARMA COMPRENDIDO DEL KILOMETRO 0+000 AL KILOMETRO 0+523.77 (523.77 ML), EN LA ZONA URBANA DEL DISTRITO DE TARMA, PROVINCIA TARMA, REGION JUNIN",
-      "marcoLegal": "CONVENIO Nº021-2022-ADENDA 04",
-      "fechaInicio": "05/12/2026",
-      "fechaFin": "19/12/2026",
-      "diasAtraso": 2
-    },
-    {
-      "n": 21,
       "idIntervencion": "10771",
       "tipoAlerta": "EN_EJECUCION_ATRASADA",
       "estado": "EN EJECUCIÓN",
@@ -403,10 +346,10 @@
       "marcoLegal": "CONVENIO N°032-2026-VIVIENDA/VMVU/PNC.",
       "fechaInicio": "07/12/2026",
       "fechaFin": "19/12/2026",
-      "diasAtraso": 2
+      "diasAtraso": 3
     },
     {
-      "n": 22,
+      "n": 19,
       "idIntervencion": "9487",
       "tipoAlerta": "PROGRAMADA_ATRASADA",
       "estado": "PROGRAMADA DICIEMBRE",
@@ -422,7 +365,64 @@
       "marcoLegal": "CONVENIO Nº034-2022-ADENDA 03",
       "fechaInicio": "19/12/2026",
       "fechaFin": "21/12/2026",
-      "diasAtraso": 2
+      "diasAtraso": 3
+    },
+    {
+      "n": 20,
+      "idIntervencion": "10662",
+      "tipoAlerta": "EN_EJECUCION_ATRASADA",
+      "estado": "EN EJECUCIÓN",
+      "tipo": "PREVENCIÓN",
+      "departamento": "LIMA",
+      "deptoLabel": "Lima",
+      "regionId": "lima",
+      "provincia": "Lima",
+      "distrito": "Comas",
+      "sector": "Malecon Chillón – Brisas Del Chillón",
+      "ficha": "155-2026-LDP-LIM",
+      "descripcion": "“LIMPIEZA, DESCOLMATACIÓN Y CONFORMACIÓN DE DIQUE CON MATERIAL PROPIO EN EL CAUCE DEL RIO CHILLÓN, SECTOR MALECON CHILLÓN – BRISAS DEL CHILLÓN, DISTRITO DE COMAS PROVINCIA DE LIMA, DEPARTAMENTO DE LIMA”",
+      "marcoLegal": "CONVENIO N° 70-2025-VIVIENDA/VMVU/PNC – ADENDA N° 01",
+      "fechaInicio": "25/11/2026",
+      "fechaFin": "19/12/2026",
+      "diasAtraso": 3
+    },
+    {
+      "n": 21,
+      "idIntervencion": "10737",
+      "tipoAlerta": "EN_EJECUCION_ATRASADA",
+      "estado": "EN EJECUCIÓN",
+      "tipo": "URGENTE ATENCIÓN",
+      "departamento": "CAJAMARCA",
+      "deptoLabel": "Cajamarca",
+      "regionId": "cajamarca",
+      "provincia": "Cutervo",
+      "distrito": "La Ramada",
+      "sector": "C.p. Los Puentes – C.p. Sinshahual",
+      "ficha": "N°084– 2026 – MTVU -AMZ",
+      "descripcion": "“MEJORAMIENTO DE LA TRANSITABILIDAD DE LA VIA: LOS PUENTES SINSHAHUAL, DISTRITO DE LA RAMADA, PROVINCIA DE CUTERVO, DEPARTAMENTO CAJAMARCA”",
+      "marcoLegal": "ACUERDO DE CONCEJO N° 016-2026-MDLR/CM",
+      "fechaInicio": "30/11/2026",
+      "fechaFin": "19/12/2026",
+      "diasAtraso": 3
+    },
+    {
+      "n": 22,
+      "idIntervencion": "10766",
+      "tipoAlerta": "EN_EJECUCION_ATRASADA",
+      "estado": "EN EJECUCIÓN",
+      "tipo": "PREVENCIÓN",
+      "departamento": "JUNIN",
+      "deptoLabel": "Junin",
+      "regionId": "junin",
+      "provincia": "Tarma",
+      "distrito": "Tarma",
+      "sector": "Zona Urbana",
+      "ficha": "068-2026-LD-P-JUN",
+      "descripcion": "LIMPIEZA, DESCOLMATACION Y ENCAUZAMIENTO DEL RIO TARMA COMPRENDIDO DEL KILOMETRO 0+000 AL KILOMETRO 0+523.77 (523.77 ML), EN LA ZONA URBANA DEL DISTRITO DE TARMA, PROVINCIA TARMA, REGION JUNIN",
+      "marcoLegal": "CONVENIO Nº021-2022-ADENDA 04",
+      "fechaInicio": "05/12/2026",
+      "fechaFin": "19/12/2026",
+      "diasAtraso": 3
     },
     {
       "n": 23,
@@ -441,6 +441,139 @@
       "marcoLegal": "CONVENIO Nº010-2022-ADENDA 01 / PLIA",
       "fechaInicio": "20/12/2026",
       "fechaFin": "18/01/2027",
+      "diasAtraso": 2
+    },
+    {
+      "n": 24,
+      "idIntervencion": "10578",
+      "tipoAlerta": "PROGRAMADA_ATRASADA",
+      "estado": "PROGRAMADA DICIEMBRE",
+      "tipo": "EMERGENCIA",
+      "departamento": "PIURA",
+      "deptoLabel": "Piura",
+      "regionId": "piura",
+      "provincia": "Huancabamba",
+      "distrito": "Canchaque",
+      "sector": "Potreros",
+      "ficha": "FTI N° 156-2026-LD-E-PIU",
+      "descripcion": "LIMPIEZA, DESCOLMATACIÓN Y CONFORMACION DE DIQUE CON MATERIAL PROPIO DEL CAUCE DE LA QUEBRADA LOS POTREROS, SECTOR POTREROS, DISTRITO CANCHAQUE, PROVINCIA HUANCABAMBA, DEPARTAMENTO PIURA DS180-R",
+      "marcoLegal": "DECRETO SUPREMO N°149-2026-PCM",
+      "fechaInicio": "21/12/2026",
+      "fechaFin": "01/01/2027",
+      "diasAtraso": 1
+    },
+    {
+      "n": 25,
+      "idIntervencion": "10760",
+      "tipoAlerta": "EN_EJECUCION_ATRASADA",
+      "estado": "EN EJECUCIÓN",
+      "tipo": "PREVENCIÓN",
+      "departamento": "PIURA",
+      "deptoLabel": "Piura",
+      "regionId": "piura",
+      "provincia": "Sechura",
+      "distrito": "Sechura",
+      "sector": "San Pedro",
+      "ficha": "FTI N°046-2026-LD-P-PIU",
+      "descripcion": "LIMPIEZA Y DESCOLMATACIÓN DE LA ZONA URBANA DEL DREN SECHURA TRAMO SAN PEDRO, (PROG. KM 8+970 – KM 07+470), DISTRITO DE SECHURA, PROVINCIA DE SECHURA, DEPARTAMENTO DE PIURA",
+      "marcoLegal": "CONVENIO N°053-2023 VIVIENDA/VMVU/PNC ADENDA N°03",
+      "fechaInicio": "02/12/2026",
+      "fechaFin": "21/12/2026",
+      "diasAtraso": 1
+    },
+    {
+      "n": 26,
+      "idIntervencion": "10604",
+      "tipoAlerta": "PROGRAMADA_ATRASADA",
+      "estado": "PROGRAMADA DICIEMBRE",
+      "tipo": "EMERGENCIA",
+      "departamento": "PIURA",
+      "deptoLabel": "Piura",
+      "regionId": "piura",
+      "provincia": "Huancabamba",
+      "distrito": "Canchaque",
+      "sector": "Shuturumbe",
+      "ficha": "FTI N° 158-2026-LD-E-PIU.",
+      "descripcion": "LIMPIEZA, DESCOLMATACIÓN Y CONFORMACION DE DIQUE CON MATERIAL PROPIO A AMBOS MARGENES DEL CAUCE DE LA QUEBRADA SHUTURUMBE, DEL SECTOR SHUTURUMBE, DISTRITO DE CANCHAQUE, PROVINCIA HUANCABAMBA, DEPARTAMENTO PIURA DS180-R",
+      "marcoLegal": "D.S N°149-2026-PCM",
+      "fechaInicio": "21/12/2026",
+      "fechaFin": "30/12/2026",
+      "diasAtraso": 1
+    },
+    {
+      "n": 27,
+      "idIntervencion": "10627",
+      "tipoAlerta": "EN_EJECUCION_ATRASADA",
+      "estado": "EN EJECUCIÓN",
+      "tipo": "PREVENCIÓN",
+      "departamento": "CUSCO",
+      "deptoLabel": "Cusco",
+      "regionId": "cusco",
+      "provincia": "Quispicanchi",
+      "distrito": "Ocongate",
+      "sector": "C. P. Llullucha Y Palcca",
+      "ficha": "035-2026-LD-P-CUS",
+      "descripcion": "LIMPIEZA Y DESCOLMATACIÓN DEL RÍO USPHAQAQA, EN EL SECTOR C. P. LULLUCHA Y PALCCA, DESDE LA PROGRESIVA KM 0+000 HASTA LA PROGRESIVA KM 1+100, DISTRITO DE OCONGATE, PROVINCIA DE QUISPICANCHI, REGIÓN CUSCO",
+      "marcoLegal": "CONVENIO Nº019-2026",
+      "fechaInicio": "30/11/2026",
+      "fechaFin": "21/12/2026",
+      "diasAtraso": 1
+    },
+    {
+      "n": 28,
+      "idIntervencion": "9784",
+      "tipoAlerta": "EN_EJECUCION_ATRASADA",
+      "estado": "EN EJECUCIÓN",
+      "tipo": "PREVENCIÓN",
+      "departamento": "CAJAMARCA",
+      "deptoLabel": "Cajamarca",
+      "regionId": "cajamarca",
+      "provincia": "Cajamarca",
+      "distrito": "Los Baños Del Inca",
+      "sector": "Los Baños Del Inca",
+      "ficha": "FTI N° 026-2026-LD-PI-CAJ",
+      "descripcion": "“LIMPIEZA, DESCOLMATACIÓN Y CONFORMACIÓN DE DIQUE EN EL RIO CHONTA, DESDE LA PROG. KM 00+000 HASTA LA PROG. KM 01+140, EN EL SECTOR LAS CASITAS, DISTRITO DE LOS BAÑOS DEL INCA, PROVINCIA DE CAJAMARCA, DEPARTAMENTO DE CAJAMARCA”.",
+      "marcoLegal": "CONVENIO N° 210-2019-VIVIENDA (ADENDA N° 7).",
+      "fechaInicio": "07/12/2026",
+      "fechaFin": "21/12/2026",
+      "diasAtraso": 1
+    },
+    {
+      "n": 29,
+      "idIntervencion": "10724",
+      "tipoAlerta": "PROGRAMADA_ATRASADA",
+      "estado": "PROGRAMADA DICIEMBRE",
+      "tipo": "PREVENCIÓN",
+      "departamento": "JUNIN",
+      "deptoLabel": "Junin",
+      "regionId": "junin",
+      "provincia": "Huancayo",
+      "distrito": "Chilca",
+      "sector": "Zona Urbana",
+      "ficha": "082-2026-LD-P-JUN",
+      "descripcion": "LIMPIEZA Y DESCOLMATACION DE DRENES VECINALES DE LA PROG. 0+000 A LA PROG. 1+164.90 KM EN LA ZONA URBANA DEL DISTRITO DE CHILCA, PROVINCIA DE HUANCAYO, REGION JUNIN”",
+      "marcoLegal": "CONVENIO Nº021-2022-ADENDA 04",
+      "fechaInicio": "21/12/2026",
+      "fechaFin": "04/01/2027",
+      "diasAtraso": 1
+    },
+    {
+      "n": 30,
+      "idIntervencion": "9441",
+      "tipoAlerta": "PROGRAMADA_ATRASADA",
+      "estado": "PROGRAMADA DICIEMBRE",
+      "tipo": "URGENTE ATENCIÓN",
+      "departamento": "SAN MARTIN",
+      "deptoLabel": "San Martin",
+      "regionId": "san-martin",
+      "provincia": "Rioja",
+      "distrito": "Pardo Miguel",
+      "sector": "Centro, Los Angeles Y Miraflores",
+      "ficha": "009-2026-AA-U-SAM",
+      "descripcion": "ABASTECIMIENTO DE AGUA POTABLE PARA EL CONSUMO HUMANO EN EL SECTOR CENTRO, LOS ANGELES Y MIRAFLORES, DEL DISTRITO DE PARDO MIGUEL, PROVINCIA DE RIOJA, REGIÓN SAN MARTÍN",
+      "marcoLegal": "ACUERDO DE CONCEJO MUNICIPAL N°080-2025-CM/MDPM",
+      "fechaInicio": "21/12/2026",
+      "fechaFin": "19/01/2027",
       "diasAtraso": 1
     }
   ]
