@@ -14,7 +14,7 @@ export default {
   ejecutadasTotalAnioAnterior: { cantidad: 7, m3: 14580.0, m3AguaPotable: 0.0, km: 2.2, poblacion: 546 },
 
   enEjecucion: [
-    { provincia: 'Huancavelica', distrito: 'Ascension', tipo: 'Emergencia', descripcion: 'LIMPIEZA DE ESCOMBROS EN EL SECTOR QUINTA BOLIVIANA, DISTRITO DE ASCENCION, PROVINCIA DE HUANCAVELICA, DEPARTAMENTO DE HUANCAVELICA        ', inicio: '18/12/2026', fin: '31/12/2026', volAcum: 1000.0, kmAcum: 0.06, poblacion: 176, poblacionSinDuplicar: 176 },
+    { provincia: 'Huancavelica', distrito: 'Ascension', tipo: 'Emergencia', descripcion: 'LIMPIEZA DE ESCOMBROS EN EL SECTOR QUINTA BOLIVIANA, DISTRITO DE ASCENCION, PROVINCIA DE HUANCAVELICA, DEPARTAMENTO DE HUANCAVELICA        ', inicio: '18/12/2026', fin: '31/12/2026', volAcum: 1700.0, kmAcum: 0.1, poblacion: 176, poblacionSinDuplicar: 176 },
   ],
 
   programadasCols: ['provincia', 'distrito'],
