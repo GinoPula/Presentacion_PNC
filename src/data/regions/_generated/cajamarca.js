@@ -3,10 +3,10 @@
 export default {
   ejecutadasPorTipo: [
     { tipo: 'Emergencia', cantidad: 4, m3: 29550.0, km: 1.85, poblacion: 1892, provincias: ['San Ignacio'] },
-    { tipo: 'Prevención', cantidad: 33, m3: 210592.03, km: 15.4, poblacion: 18195, provincias: ['Cajabamba', 'Cajamarca', 'Contumaza', 'San Marcos', 'San Miguel'] },
+    { tipo: 'Prevención', cantidad: 34, m3: 211015.03, km: 15.5, poblacion: 18720, provincias: ['Cajabamba', 'Cajamarca', 'Contumaza', 'San Marcos', 'San Miguel'] },
     { tipo: 'Urgente atención', cantidad: 58, m3: 249046.11, km: 197.69, poblacion: 64956, provincias: ['Cajamarca', 'Celendin', 'Contumaza', 'Cutervo', 'Jaen', 'San Ignacio'] },
   ],
-  ejecutadasTotal: { cantidad: 95, m3: 489188.14, m3AguaPotable: 3540.0, km: 214.95, poblacion: 85043 },
+  ejecutadasTotal: { cantidad: 96, m3: 489611.14, m3AguaPotable: 3540.0, km: 215.05, poblacion: 85568 },
 
   anioAnterior: '2025',
   ejecutadasPorTipoAnioAnterior: [
@@ -22,7 +22,6 @@ export default {
     { provincia: 'San Ignacio', distrito: 'Chirinos', tipo: 'Urgente atención', descripcion: ' “MEJORAMIENTO Y RECUPERACION DE LA TRANSITABILIDAD DE LAS VIAS DE ACCESO QUE UNE EL DISTRITO DE CHIRINOS, TRAMO: CENTRO POBLADO LAS PIRIAS-SECTOR VISTA HERMOSA, DEL DISTRITO DE CHIRINOS, PROVINCIA DE SAN IGNACIO, DEPARTAMENTO DE CAJAMARCA” ', inicio: '04/12/2026', fin: '15/12/2026', volAcum: 0.0, kmAcum: 0.0, poblacion: 677, poblacionSinDuplicar: 677 },
     { provincia: 'Cajamarca', distrito: 'Los Baños Del Inca', tipo: 'Prevención', descripcion: '“LIMPIEZA, DESCOLMATACIÓN Y CONFORMACIÓN DE DIQUE EN EL RIO CHONTA, DESDE LA PROG. KM 00+000 HASTA LA PROG. KM 01+140, EN EL SECTOR LAS CASITAS, DISTRITO DE LOS BAÑOS DEL INCA, PROVINCIA DE CAJAMARCA, DEPARTAMENTO DE CAJAMARCA”.  ', inicio: '07/12/2026', fin: '24/12/2026', volAcum: 10500.0, kmAcum: 0.95, poblacion: 2800, poblacionSinDuplicar: 2800 },
     { provincia: 'San Ignacio', distrito: 'Chirinos', tipo: 'Urgente atención', descripcion: ' “REMOCION, LIMPIEZA DE ESCOMBROS Y RECUPERACION DE LA TRANSITABILIDAD DE LA VIA DE ACCESO QUE UNE EL CASERIO CUNIA – SECTOR TEMBLA, DEL DISTRITO DE CHIRINOS, PROVINCIA DE SAN IGNACIO, REGIÓN CAJAMARCA” ', inicio: '14/12/2026', fin: '22/12/2026', volAcum: 0.0, kmAcum: 0.0, poblacion: 98, poblacionSinDuplicar: 98 },
-    { provincia: 'Cajamarca', distrito: 'Jesus', tipo: 'Prevención', descripcion: '“LIMPIEZA, DESCOLMATACIÓN Y CONFORMACIÓN DE DIQUE EN LA QUEBRADA CARGASHMAYO (EL BADEN), DESDE LA PROG. KM 00+000 HASTA LA PROG. KM 00+100, CASERIO YANAMANGO, DISTRITO DE JESÚS, PROVINCIA DE CAJAMARCA, DEPARTAMENTO DE CAJAMARCA”.', inicio: '17/12/2026', fin: '24/12/2026', volAcum: 318.0, kmAcum: 0.07, poblacion: 525, poblacionSinDuplicar: 525 },
   ],
 
   programadasCols: ['provincia', 'distrito'],
