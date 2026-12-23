@@ -2,11 +2,11 @@
 // Este archivo se sobreescribe completo en cada corrida del pipeline de datos.
 export default {
   ejecutadasPorTipo: [
-    { tipo: 'Emergencia', cantidad: 32, m3: 265094.05, km: 74.48, poblacion: 44950, provincias: ['Arequipa', 'Caraveli', 'La Union'] },
+    { tipo: 'Emergencia', cantidad: 32, m3: 261319.32, km: 73.55, poblacion: 44950, provincias: ['Arequipa', 'Caraveli', 'La Union'] },
     { tipo: 'Prevención', cantidad: 19, m3: 222348.82, km: 11.38, poblacion: 14200, provincias: ['Arequipa', 'Caraveli', 'La Union'] },
     { tipo: 'Urgente atención', cantidad: 34, m3: 21845.0, km: 0.15, poblacion: 19852, provincias: ['Arequipa', 'Camana', 'Caraveli', 'Condesuyos'] },
   ],
-  ejecutadasTotal: { cantidad: 85, m3: 509287.87, m3AguaPotable: 21455.0, km: 86.01, poblacion: 79002 },
+  ejecutadasTotal: { cantidad: 85, m3: 505513.14, m3AguaPotable: 21455.0, km: 85.08, poblacion: 79002 },
 
   anioAnterior: '2025',
   ejecutadasPorTipoAnioAnterior: [
