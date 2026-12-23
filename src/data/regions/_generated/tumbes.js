@@ -22,6 +22,7 @@ export default {
     { provincia: 'Contralmirante Villar', distrito: 'Casitas', tipo: 'Emergencia', descripcion: ' ATENCIÓN DE LA TRANSITABILIDAD DE LA VÍA EN LOS SECTORES CHERRELIQUE - LA CHOZA DEL DISTRITO DE CASITAS, PROVINCIA DE CONTRALMIRANTE VILLAR, DEPARTAMENTO DE TUMBES   ', inicio: '12/12/2026', fin: '23/12/2026', volAcum: 0.0, kmAcum: 0.0, poblacion: 1516, poblacionSinDuplicar: 1516 },
     { provincia: 'Tumbes', distrito: 'Corrales', tipo: 'Prevención', descripcion: 'LIMPIEZA Y DESCOLMATACIÓN DEL CAUCE DE LA QUEBRADA EL NIÑO, LOCALIDAD SAN ISIDRO, DISTRITO CORRALES, PROVINCIA TUMBES, DEPARTAMENTO TUMBES         ', inicio: '19/12/2026', fin: '26/12/2026', volAcum: 2100.0, kmAcum: 0.42, poblacion: 878, poblacionSinDuplicar: 878 },
     { provincia: 'Zarumilla', distrito: 'Papayal', tipo: 'Prevención', descripcion: '“LIMPIEZA Y DESCOLMATACIÓN DEL CAUCE DE LA QUEBRADA LA ANTENA, EN EL DISTRITO DE PAPAYAL, PROVINCIA DE ZARUMILLA, DEPARTAMENTO DE TUMBES” -00        ', inicio: '21/12/2026', fin: '22/12/2026', volAcum: 624.0, kmAcum: 0.13, poblacion: 500, poblacionSinDuplicar: 500 },
+    { provincia: 'Tumbes', distrito: 'Tumbes', tipo: 'Prevención', descripcion: ' LIMPIEZA Y DESCOLMATACIÓN DEL CAUCE DEL DREN PUERTO RICO, EN EL SECTOR PUERTO RICO DEL DISTRITO DE TUMBES, PROVINCIA DE TUMBES, DEPARTAMENTO DE TUMBES', inicio: '22/12/2026', fin: '22/12/2026', volAcum: 0.0, kmAcum: 0.0, poblacion: 2000, poblacionSinDuplicar: 2000 },
   ],
 
   programadasCols: ['provincia', 'distrito'],

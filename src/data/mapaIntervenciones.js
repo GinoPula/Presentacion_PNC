@@ -1377,6 +1377,25 @@ const mapaIntervenciones = {
     "volumen": 624,
     "km": 0.13,
     "enlace": null
+  },
+  {
+    "id": 10839,
+    "lat": -3.548011,
+    "lng": -80.450429,
+    "estado": "En ejecución",
+    "tipo": "Prevención",
+    "provincia": "Tumbes",
+    "distrito": "Tumbes",
+    "sector": "Puerto Rico",
+    "descripcion": " LIMPIEZA Y DESCOLMATACIÓN DEL CAUCE DEL DREN PUERTO RICO, EN EL SECTOR PUERTO RICO DEL DISTRITO DE TUMBES, PROVINCIA DE TUMBES, DEPARTAMENTO DE TUMBES",
+    "ficha": "092-2026-LD-PI-TUM",
+    "fechaInicio": "22/12/2026",
+    "fechaFin": "22/12/2026",
+    "poblacion": 2000,
+    "poblacionSinDuplicar": 2000,
+    "volumen": 297,
+    "km": 0.022,
+    "enlace": null
   }
 ],
   puno: [
