@@ -2,11 +2,11 @@
 // Este archivo se sobreescribe completo en cada corrida del pipeline de datos.
 export default {
   ejecutadasPorTipo: [
-    { tipo: 'Emergencia', cantidad: 10, m3: 62775.27, km: 2.96, poblacion: 21664, provincias: ['Cañete', 'Canta', 'Huarochiri', 'Lima'] },
+    { tipo: 'Emergencia', cantidad: 10, m3: 61295.27, km: 2.91, poblacion: 21664, provincias: ['Cañete', 'Canta', 'Huarochiri', 'Lima'] },
     { tipo: 'Prevención', cantidad: 95, m3: 743971.07, km: 26.95, poblacion: 2612339, provincias: ['Cañete', 'Canta', 'Huarochiri', 'Lima', 'Yauyos'] },
     { tipo: 'Urgente atención', cantidad: 9, m3: 19947.1, km: 16.37, poblacion: 18834, provincias: ['Canta', 'Lima', 'Yauyos'] },
   ],
-  ejecutadasTotal: { cantidad: 114, m3: 826693.44, m3AguaPotable: 0.0, km: 46.28, poblacion: 2652837 },
+  ejecutadasTotal: { cantidad: 114, m3: 825213.44, m3AguaPotable: 0.0, km: 46.23, poblacion: 2652837 },
 
   anioAnterior: '2025',
   ejecutadasPorTipoAnioAnterior: [
