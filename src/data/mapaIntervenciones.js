@@ -11004,8 +11004,8 @@ const mapaIntervenciones = {
     "fechaFin": "28/12/2026",
     "poblacion": 9500,
     "poblacionSinDuplicar": 9500,
-    "volumen": 1238,
-    "km": 0.128,
+    "volumen": 1414,
+    "km": 0.15,
     "enlace": null
   },
   {
@@ -16536,19 +16536,19 @@ const mapaIntervenciones = {
     "id": 10627,
     "lat": -13.686509,
     "lng": -73.400963,
-    "estado": "En ejecución",
+    "estado": "Ejecutada",
     "tipo": "Prevención",
     "provincia": "Quispicanchi",
     "distrito": "Ocongate",
     "sector": "C. P. Llullucha Y Palcca",
-    "descripcion": "LIMPIEZA Y DESCOLMATACIÓN DEL RÍO USPHAQAQA,  EN EL SECTOR C. P.  LULLUCHA Y PALCCA, DESDE LA PROGRESIVA KM 0+000 HASTA LA PROGRESIVA KM 1+100, DISTRITO DE OCONGATE, PROVINCIA DE QUISPICANCHI, REGIÓN CUSCO        ",
+    "descripcion": "LIMPIEZA Y DESCOLMATACIÓN DEL RÍO USPHAQAQA,  EN EL SECTOR C. P.  LULLUCHA Y PALCCA, DESDE LA PROGRESIVA KM 0+000 HASTA LA PROGRESIVA KM 1+100, DISTRITO DE OCONGATE, PROVINCIA DE QUISPICANCHI, REGIÓN CUSCO         ",
     "ficha": "035-2026-LD-P-CUS",
     "fechaInicio": "30/11/2026",
     "fechaFin": "21/12/2026",
     "poblacion": 50,
     "poblacionSinDuplicar": 50,
-    "volumen": 16115,
-    "km": 1.074,
+    "volumen": 16885,
+    "km": 1.125,
     "enlace": null
   },
   {
@@ -16623,8 +16623,8 @@ const mapaIntervenciones = {
     "fechaFin": "25/12/2026",
     "poblacion": 105,
     "poblacionSinDuplicar": 105,
-    "volumen": 3765,
-    "km": 0.116,
+    "volumen": 4490,
+    "km": 0.138,
     "enlace": null
   }
 ],
