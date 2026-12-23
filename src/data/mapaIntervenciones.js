@@ -11004,8 +11004,8 @@ const mapaIntervenciones = {
     "fechaFin": "28/12/2026",
     "poblacion": 9500,
     "poblacionSinDuplicar": 9500,
-    "volumen": 1062,
-    "km": 0.106,
+    "volumen": 1238,
+    "km": 0.128,
     "enlace": null
   },
   {
@@ -17172,7 +17172,7 @@ const mapaIntervenciones = {
     "provincia": "Dos De Mayo",
     "distrito": "La Union",
     "sector": "Sector Urbano",
-    "descripcion": " LIMPIEZA, DESCOLMATACIóN, ENCAUZAMIENTO Y CONFORMACION DE DIQUES EN AMBAS MARGENES DEL RIO CHACAMAYO, ENTRE EL KM 00+000 Y EL KM 00+330, SECTOR URBANO, DISTRITO DE LA UNION, PROVINCIA DE DOS DE MAYO, DEPARTAMENTO DE HUáNUCO        ",
+    "descripcion": " LIMPIEZA, DESCOLMATACIóN, ENCAUZAMIENTO Y CONFORMACION DE DIQUES EN AMBAS MARGENES DEL RIO CHACAMAYO, ENTRE EL KM 00+000 Y EL KM 00+330, SECTOR URBANO, DISTRITO DE LA UNION, PROVINCIA DE DOS DE MAYO, DEPARTAMENTO DE HUáNUCO         ",
     "ficha": "051-2026-LD-P-HCO",
     "fechaInicio": "04/12/2026",
     "fechaFin": "18/12/2026",
@@ -17180,7 +17180,7 @@ const mapaIntervenciones = {
     "poblacionSinDuplicar": 150,
     "volumen": 5429,
     "km": 0.31,
-    "enlace": null
+    "enlace": "https://drive.google.com/drive/folders/1YOW-pPj4g1kGRUJLozy4kzjCfyd9tQqS"
   }
 ],
   junin: [
@@ -18683,7 +18683,7 @@ const mapaIntervenciones = {
     "fechaFin": "31/12/2026",
     "poblacion": 1000,
     "poblacionSinDuplicar": 1000,
-    "volumen": 360,
+    "volumen": 380,
     "km": 0,
     "enlace": null
   }
