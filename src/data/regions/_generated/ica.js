@@ -26,7 +26,7 @@ export default {
   programadasTotal: { cantidad: 1, metaVol: 936.0, metaKm: 0.31, poblacion: 560 },
 
   programadasDetalle: [
-    { provincia: 'Pisco', distrito: 'Pisco', sector: 'Pachinga', ficha: 'FT I N°012-2026-LDP- ICA', descripcion: ' LIMPIEZA Y DESCOLMATACION DEL CAUCE DEL DREN PACHINGA, SECTOR PACHINGA TRAMO I, DISTRITO PISCO, PROVINCIA PISCO, DPTO ICA.-00            ', fechaInicio: '19/12/2026', fechaFin: '21/12/2026', metaVol: 936.0, metaKm: 0.31, poblacion: 560, poblacionSinDuplicar: 560 },
+    { provincia: 'Pisco', distrito: 'Pisco', sector: 'Pachinga', ficha: 'FT I N°012-2026-LDP- ICA', descripcion: ' LIMPIEZA Y DESCOLMATACION DEL CAUCE DEL DREN PACHINGA, SECTOR PACHINGA TRAMO I, DISTRITO PISCO, PROVINCIA PISCO, DPTO ICA.-00             ', fechaInicio: '28/12/2026', fechaFin: '30/12/2026', metaVol: 936.0, metaKm: 0.31, poblacion: 560, poblacionSinDuplicar: 560 },
   ],
 
   puntosCriticos: [
