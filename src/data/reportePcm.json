@@ -2,7 +2,7 @@
   "meta": {
     "fuente": "Consulta en vivo a MAIN (producción), periodo 2026",
     "fechaCorte": "23/12/2026",
-    "horaCorte": "10:53",
+    "horaCorte": "11:24",
     "filtros": {
       "tipo": "Emergencia y Prevención",
       "estado": "En ejecución",
@@ -15,6 +15,20 @@
       "depto": "PIURA",
       "deptoLabel": "Piura",
       "provincia": "Huancabamba",
+      "distrito": "Canchaque",
+      "ficha": "157-2026-LD-E-PIU",
+      "tipo": "EMERGENCIA",
+      "estado": "EN EJECUCIÓN",
+      "descripcion": "LIMPIEZA, DESCOLMATACIÓN Y CONFORMACION DE DIQUE CON MATERIAL PROPIO A AMBOS DEL CAUCES DE LA QUEBRADA SINGUCATE, DEL SECTOR COYONA, DISTRITO DE CANCHAQUE, PROVINCIA HUANCABAMBA, DEPARTAMENTO PIURA DS180-R",
+      "kmAcum": 0.0,
+      "volAcum": 0.0,
+      "pob": 600,
+      "n": 1
+    },
+    {
+      "depto": "PIURA",
+      "deptoLabel": "Piura",
+      "provincia": "Huancabamba",
       "distrito": "Huarmaca",
       "ficha": "154-2026-LD-E-PIU",
       "tipo": "EMERGENCIA",
@@ -23,20 +37,6 @@
       "kmAcum": 0.0,
       "volAcum": 0.0,
       "pob": 80,
-      "n": 1
-    },
-    {
-      "depto": "PIURA",
-      "deptoLabel": "Piura",
-      "provincia": "Huancabamba",
-      "distrito": "Huarmaca",
-      "ficha": "159-2026-LD-E-PIU",
-      "tipo": "EMERGENCIA",
-      "estado": "EN EJECUCIÓN",
-      "descripcion": "LIMPIEZA, DESCOLMATACION Y CONFORMACION DE DIQUE CON MATERIAL PROPIO EN AMBAS MARGENES DE LA QUEBRADA CEMENTERIO, SECTOR HUALCAS, DISTRITO HUARMACA, PROVINCIA HUANCABAMBA, DEPARTAMENTO DE PIURA DS180-R",
-      "kmAcum": 0.61,
-      "volAcum": 8500.0,
-      "pob": 235,
       "n": 2
     },
     {

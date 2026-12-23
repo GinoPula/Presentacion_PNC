@@ -2,7 +2,7 @@
   "meta": {
     "fuente": "Consulta en vivo a bd_geovivienda (pnc.tb_em_intervencion), periodo 2026",
     "fechaCorte": "23/12/2026",
-    "horaCorte": "10:53",
+    "horaCorte": "11:24",
     "generadoDesc": "ESTADO = \"EN EJECUCIÓN\" sobre el reporte nacional de intervenciones del MAIN, las 23 UBO/departamentos."
   },
   "items": [
@@ -683,18 +683,18 @@
     },
     {
       "n": 35,
-      "idIntervencion": "10551",
+      "idIntervencion": "10579",
       "departamento": "PIURA",
       "deptoLabel": "Piura",
       "regionId": "piura",
       "provincia": "Huancabamba",
-      "distrito": "Huarmaca",
-      "sector": "Hualcas",
+      "distrito": "Canchaque",
+      "sector": "Coyona",
       "tipo": "EMERGENCIA",
       "marcoLegal": "DECRETO SUPREMO N°149-2026-PCM",
-      "descripcion": "LIMPIEZA, DESCOLMATACION Y CONFORMACION DE DIQUE CON MATERIAL PROPIO EN AMBAS MARGENES DE LA QUEBRADA CEMENTERIO, SECTOR HUALCAS, DISTRITO HUARMACA, PROVINCIA HUANCABAMBA, DEPARTAMENTO DE PIURA DS180-R",
-      "fechaInicio": "16/12/2026",
-      "fechaFin": "23/12/2026",
+      "descripcion": "LIMPIEZA, DESCOLMATACIÓN Y CONFORMACION DE DIQUE CON MATERIAL PROPIO A AMBOS DEL CAUCES DE LA QUEBRADA SINGUCATE, DEL SECTOR COYONA, DISTRITO DE CANCHAQUE, PROVINCIA HUANCABAMBA, DEPARTAMENTO PIURA DS180-R",
+      "fechaInicio": "18/12/2026",
+      "fechaFin": "29/12/2026",
       "maquinaria": []
     },
     {
