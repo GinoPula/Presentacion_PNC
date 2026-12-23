@@ -2,7 +2,7 @@
   "meta": {
     "fuente": "Consulta en vivo a MAIN (producción), periodo 2026",
     "fechaCorte": "23/12/2026",
-    "horaCorte": "05:19",
+    "horaCorte": "05:49",
     "filtros": {
       "tipo": "Emergencia y Prevención",
       "estado": "En ejecución",
@@ -90,24 +90,10 @@
       "tipo": "PREVENCIÓN",
       "estado": "EN EJECUCIÓN",
       "descripcion": "LIMPIEZA Y DESCOLMATACIÓN DEL CAUCE DE LA QUEBRADA EL NIÑO, LOCALIDAD SAN ISIDRO, DISTRITO CORRALES, PROVINCIA TUMBES, DEPARTAMENTO TUMBES",
-      "kmAcum": 0.42,
-      "volAcum": 2100.0,
+      "kmAcum": 0.46,
+      "volAcum": 6000.0,
       "pob": 878,
       "n": 6
-    },
-    {
-      "depto": "TUMBES",
-      "deptoLabel": "Tumbes",
-      "provincia": "Tumbes",
-      "distrito": "Tumbes",
-      "ficha": "092-2026-LD-PI-TUM",
-      "tipo": "PREVENCIÓN",
-      "estado": "EN EJECUCIÓN",
-      "descripcion": "LIMPIEZA Y DESCOLMATACIÓN DEL CAUCE DEL DREN PUERTO RICO, EN EL SECTOR PUERTO RICO DEL DISTRITO DE TUMBES, PROVINCIA DE TUMBES, DEPARTAMENTO DE TUMBES",
-      "kmAcum": 0.022,
-      "volAcum": 297.0,
-      "pob": 2000,
-      "n": 7
     },
     {
       "depto": "LAMBAYEQUE",
@@ -121,7 +107,7 @@
       "kmAcum": 0.0,
       "volAcum": 0.0,
       "pob": 0,
-      "n": 8
+      "n": 7
     },
     {
       "depto": "LA LIBERTAD",
@@ -135,7 +121,7 @@
       "kmAcum": 0.0,
       "volAcum": 0.0,
       "pob": 144,
-      "n": 9
+      "n": 8
     },
     {
       "depto": "LA LIBERTAD",
@@ -149,7 +135,7 @@
       "kmAcum": 0.0,
       "volAcum": 0.0,
       "pob": 5000,
-      "n": 10
+      "n": 9
     },
     {
       "depto": "LA LIBERTAD",
@@ -163,7 +149,7 @@
       "kmAcum": 0.04,
       "volAcum": 170.0,
       "pob": 120,
-      "n": 11
+      "n": 10
     },
     {
       "depto": "LA LIBERTAD",
@@ -177,7 +163,7 @@
       "kmAcum": 0.038,
       "volAcum": 1640.0,
       "pob": 45024,
-      "n": 12
+      "n": 11
     },
     {
       "depto": "ANCASH",
@@ -191,7 +177,7 @@
       "kmAcum": 0.0,
       "volAcum": 0.0,
       "pob": 256,
-      "n": 13
+      "n": 12
     },
     {
       "depto": "AREQUIPA",
@@ -205,7 +191,7 @@
       "kmAcum": 0.145,
       "volAcum": 5470.0,
       "pob": 380,
-      "n": 14
+      "n": 13
     },
     {
       "depto": "AREQUIPA",
@@ -219,7 +205,7 @@
       "kmAcum": 0.5,
       "volAcum": 5580.0,
       "pob": 900,
-      "n": 15
+      "n": 14
     },
     {
       "depto": "LIMA",
@@ -233,7 +219,7 @@
       "kmAcum": 0.157,
       "volAcum": 7771.2,
       "pob": 380,
-      "n": 16
+      "n": 15
     },
     {
       "depto": "LIMA",
@@ -247,7 +233,7 @@
       "kmAcum": 0.13,
       "volAcum": 1650.0,
       "pob": 710,
-      "n": 17
+      "n": 16
     },
     {
       "depto": "LIMA",
@@ -261,7 +247,7 @@
       "kmAcum": 0.114,
       "volAcum": 2584.0,
       "pob": 720,
-      "n": 18
+      "n": 17
     },
     {
       "depto": "LIMA",
@@ -275,7 +261,7 @@
       "kmAcum": 0.366,
       "volAcum": 14280.0,
       "pob": 400,
-      "n": 19
+      "n": 18
     }
   ]
 }

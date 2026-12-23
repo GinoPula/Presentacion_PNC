@@ -3,10 +3,10 @@
 export default {
   ejecutadasPorTipo: [
     { tipo: 'Emergencia', cantidad: 17, m3: 64079.45, km: 26.31, poblacion: 16811, provincias: ['Contralmirante Villar', 'Tumbes', 'Zarumilla'] },
-    { tipo: 'Prevención', cantidad: 34, m3: 123140.95, km: 16.62, poblacion: 37322, provincias: ['Contralmirante Villar', 'Tumbes', 'Zarumilla'] },
+    { tipo: 'Prevención', cantidad: 35, m3: 123437.95, km: 16.64, poblacion: 39322, provincias: ['Contralmirante Villar', 'Tumbes', 'Zarumilla'] },
     { tipo: 'Urgente atención', cantidad: 17, m3: 10710.0, km: null, poblacion: 23197, provincias: ['Tumbes'] },
   ],
-  ejecutadasTotal: { cantidad: 68, m3: 197930.4, m3AguaPotable: 10710.0, km: 42.93, poblacion: 77330 },
+  ejecutadasTotal: { cantidad: 69, m3: 198227.4, m3AguaPotable: 10710.0, km: 42.95, poblacion: 79330 },
 
   anioAnterior: '2025',
   ejecutadasPorTipoAnioAnterior: [
@@ -20,8 +20,7 @@ export default {
     { provincia: 'Tumbes', distrito: 'Corrales', tipo: 'Urgente atención', descripcion: 'ABASTECIMIENTO DE AGUA PARA CONSUMO HUMANO EN EL DISTRITO DE CORRALES, PROVINCIA DE TUMBES, DEPARTAMENTO DE TUMBES ', inicio: '27/11/2026', fin: '26/12/2026', volAcum: 165.0, kmAcum: 0.0, poblacion: 1356, poblacionSinDuplicar: 1356 },
     { provincia: 'Tumbes', distrito: 'Corrales', tipo: 'Urgente atención', descripcion: 'ABASTECIMIENTO DE AGUA PARA CONSUMO HUMANO EN EL SECTOR DE SAN ISIDRO DEL DISTRITO DE CORRALES, PROVINCIA DE TUMBES, DEPARTAMENTO DE TUMBES', inicio: '28/11/2026', fin: '27/12/2026', volAcum: 150.0, kmAcum: 0.0, poblacion: 1350, poblacionSinDuplicar: 1350 },
     { provincia: 'Contralmirante Villar', distrito: 'Casitas', tipo: 'Emergencia', descripcion: ' ATENCIÓN DE LA TRANSITABILIDAD DE LA VÍA EN LOS SECTORES CHERRELIQUE - LA CHOZA DEL DISTRITO DE CASITAS, PROVINCIA DE CONTRALMIRANTE VILLAR, DEPARTAMENTO DE TUMBES   ', inicio: '12/12/2026', fin: '23/12/2026', volAcum: 0.0, kmAcum: 0.0, poblacion: 1516, poblacionSinDuplicar: 1516 },
-    { provincia: 'Tumbes', distrito: 'Corrales', tipo: 'Prevención', descripcion: 'LIMPIEZA Y DESCOLMATACIÓN DEL CAUCE DE LA QUEBRADA EL NIÑO, LOCALIDAD SAN ISIDRO, DISTRITO CORRALES, PROVINCIA TUMBES, DEPARTAMENTO TUMBES          ', inicio: '19/12/2026', fin: '26/12/2026', volAcum: 2100.0, kmAcum: 0.42, poblacion: 878, poblacionSinDuplicar: 878 },
-    { provincia: 'Tumbes', distrito: 'Tumbes', tipo: 'Prevención', descripcion: ' LIMPIEZA Y DESCOLMATACIÓN DEL CAUCE DEL DREN PUERTO RICO, EN EL SECTOR PUERTO RICO DEL DISTRITO DE TUMBES, PROVINCIA DE TUMBES, DEPARTAMENTO DE TUMBES', inicio: '22/12/2026', fin: '22/12/2026', volAcum: 297.0, kmAcum: 0.02, poblacion: 2000, poblacionSinDuplicar: 2000 },
+    { provincia: 'Tumbes', distrito: 'Corrales', tipo: 'Prevención', descripcion: 'LIMPIEZA Y DESCOLMATACIÓN DEL CAUCE DE LA QUEBRADA EL NIÑO, LOCALIDAD SAN ISIDRO, DISTRITO CORRALES, PROVINCIA TUMBES, DEPARTAMENTO TUMBES           ', inicio: '19/12/2026', fin: '26/12/2026', volAcum: 6000.0, kmAcum: 0.46, poblacion: 878, poblacionSinDuplicar: 878 },
   ],
 
   programadasCols: ['provincia', 'distrito'],

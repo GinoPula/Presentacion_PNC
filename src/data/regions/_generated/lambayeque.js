@@ -4,9 +4,9 @@ export default {
   ejecutadasPorTipo: [
     { tipo: 'Emergencia', cantidad: 13, m3: 138523.75, km: 11.95, poblacion: 21939, provincias: ['Chiclayo', 'Lambayeque'] },
     { tipo: 'Prevención', cantidad: 28, m3: 164047.1, km: 62.3, poblacion: 81260, provincias: ['Chiclayo', 'Ferreñafe', 'Lambayeque'] },
-    { tipo: 'Urgente atención', cantidad: 7, m3: 6332.0, km: null, poblacion: 14931, provincias: ['Chiclayo', 'Lambayeque'] },
+    { tipo: 'Urgente atención', cantidad: 8, m3: 6725.0, km: null, poblacion: 18281, provincias: ['Chiclayo', 'Lambayeque'] },
   ],
-  ejecutadasTotal: { cantidad: 48, m3: 308902.85, m3AguaPotable: 6332.0, km: 74.25, poblacion: 118130 },
+  ejecutadasTotal: { cantidad: 49, m3: 309295.85, m3AguaPotable: 6725.0, km: 74.25, poblacion: 121480 },
 
   anioAnterior: '2025',
   ejecutadasPorTipoAnioAnterior: [
@@ -17,7 +17,6 @@ export default {
   ejecutadasTotalAnioAnterior: { cantidad: 34, m3: 280340.0, m3AguaPotable: 2761.0, km: 71.22, poblacion: 114957 },
 
   enEjecucion: [
-    { provincia: 'Lambayeque', distrito: 'Olmos', tipo: 'Urgente atención', descripcion: 'ABASTECIMIENTO Y DISTRIBUCION DE AGUA POTABLE A DIFERENTES CASERIOS DEL DISTRITO DE OLMOS, PROVINCIA DE LAMBAYEQUE, REGION LAMBAYEQUE.     ', inicio: '16/10/2026', fin: '14/12/2026', volAcum: 393.0, kmAcum: 0.0, poblacion: 3350, poblacionSinDuplicar: 3350 },
     { provincia: 'Chiclayo', distrito: 'Lagunas', tipo: 'Urgente atención', descripcion: ' ABASTECIMIENTO DE AGUA POTABLE A DIFERENTES SECTORES DEL DISTRITO DE LAGUNAS, PROVINCIA DE CHICLAYO, REGION LAMBAYEQUE   ', inicio: '12/11/2026', fin: '29/12/2026', volAcum: 1095.0, kmAcum: 0.0, poblacion: 1100, poblacionSinDuplicar: 1100 },
     { provincia: 'Chiclayo', distrito: 'Pimentel', tipo: 'Prevención', descripcion: ' “LIMPIEZA Y DESCOLMATACIÓN DEL CANAL  "ESCUTE” ENTRE LOS SECTORES PP. JJ. AMPLIACIÓN VICTOR RAÚL HAYA DE LA TORRE, URB. SANTA MARGARITA, CONDOMINIO VILLA CLUB PALMERAS, CONDOMINO NUESTRA SEÑORA DE LA PAZ, CONDOMINIO VILLA LOS SAUCES, URBANIZACIÓN EL SANTUARIO, URB. LOS TREBOLES, URB. LAS LOMAS DE PIMENTEL, LA GARITA I Y II, CONDOMINO LA JOYITA, LA JOYITA I Y II, CONDOMINIO ALAMEDA, CONDOMINO REAL, RESIDENCIAL LOMAS DE SAN AGUSTIN, URB. SOL DE PIMENTEL, EN EL DISTRITO DE PIMENTEL, PROVINCIA DE CHICLAYO, REGIÓN LAMBAYEQUE”       ', inicio: '15/12/2026', fin: '13/01/2027', volAcum: 0.0, kmAcum: 0.0, poblacion: null, poblacionSinDuplicar: null },
   ],
