@@ -12640,7 +12640,7 @@ const mapaIntervenciones = {
     "fechaFin": "09/12/2026",
     "poblacion": 8000,
     "poblacionSinDuplicar": 0,
-    "volumen": 4346.11,
+    "volumen": 4606.78,
     "km": 0.83,
     "enlace": null
   },
@@ -12659,8 +12659,8 @@ const mapaIntervenciones = {
     "fechaFin": "10/12/2026",
     "poblacion": 8000,
     "poblacionSinDuplicar": 8000,
-    "volumen": 3313.19,
-    "km": 1.54,
+    "volumen": 3446.19,
+    "km": 1.557,
     "enlace": null
   },
   {
