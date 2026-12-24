@@ -2,7 +2,7 @@
   "meta": {
     "fuente": "Consulta en vivo a bd_geovivienda (pnc.tb_em_intervencion), periodo 2026",
     "fechaCorte": "24/12/2026",
-    "horaCorte": "18:19",
+    "horaCorte": "18:49",
     "generadoDesc": "ESTADO = \"EN EJECUCIÓN\" sobre el reporte nacional de intervenciones del MAIN, las 23 UBO/departamentos."
   },
   "items": [
@@ -57,11 +57,11 @@
       "fechaInicio": "19/12/2026",
       "fechaFin": "02/01/2027",
       "maquinaria": [
-        "VOLQUETE ( EGV-808)",
-        "VOLQUETE ( EGM-824)",
-        "VOLQUETE ( EGM-924)",
         "TRACTOR SOBRE ORUGA ( 81373)",
-        "EXCAVADORA HIDRAULICA ( TJT10129)"
+        "VOLQUETE ( EGV-808)",
+        "EXCAVADORA HIDRAULICA ( TJT10129)",
+        "VOLQUETE ( EGM-824)",
+        "VOLQUETE ( EGM-924)"
       ]
     },
     {
@@ -125,8 +125,8 @@
       "fechaFin": "30/12/2026",
       "maquinaria": [
         "PLATAFORMA (CAMA BAJA) ( EGO-464)",
-        "CAMIONETA ( EGM-015)",
         "VOLQUETE ( EGV-782)",
+        "CAMIONETA ( EGM-015)",
         "REMOLCADOR ( EGM-982)",
         "VOLQUETE ( EGN-052)",
         "EXCAVADORA HIDRAULICA ( D523227)"
@@ -250,9 +250,9 @@
       "fechaInicio": "12/12/2026",
       "fechaFin": "25/12/2026",
       "maquinaria": [
-        "REMOLCADOR ( EGN-096)",
+        "CAMIONETA ( EGM-019)",
         "EXCAVADORA HIDRAULICA ( A10877)",
-        "CAMIONETA ( EGM-019)"
+        "REMOLCADOR ( EGN-096)"
       ]
     },
     {
@@ -270,10 +270,10 @@
       "fechaInicio": "12/12/2026",
       "fechaFin": "25/12/2026",
       "maquinaria": [
-        "VOLQUETE ( EGM-819)",
-        "EXCAVADORA HIDRAULICA ( A10878)",
-        "VOLQUETE ( EGM-818)",
         "REMOLCADOR ( EGN-096)",
+        "EXCAVADORA HIDRAULICA ( A10878)",
+        "VOLQUETE ( EGM-819)",
+        "VOLQUETE ( EGM-818)",
         "CAMIONETA ( EGM-019)",
         "CARGADOR FRONTAL ( JLX00830)"
       ]
@@ -420,9 +420,9 @@
       "fechaInicio": "15/12/2026",
       "fechaFin": "13/01/2027",
       "maquinaria": [
+        "VOLQUETE ( EAJ-396)",
         "RETROEXCAVADORA ( 286748)",
         "CARGADOR FRONTAL ( D001614)",
-        "VOLQUETE ( EAJ-396)",
         "VOLQUETE ( EAJ-423)"
       ]
     },
@@ -708,7 +708,12 @@
       "descripcion": "ATENCIÓN DE LA TRANSITABILIDAD DE LA VÍA EN LOS SECTORES CRUCE DE LA BOCANA - TAMARINDO - PUEBLO NUEVO DEL DISTRITO DE CASITAS, PROVINCIA DE CONTRALMIRANTE VILLAR, DEPARTAMENTO DE TUMBES",
       "fechaInicio": "24/12/2026",
       "fechaFin": "31/12/2026",
-      "maquinaria": []
+      "maquinaria": [
+        "RETROEXCAVADORA ( 285283)",
+        "CAMIONETA ( EGM-052)",
+        "REMOLCADOR ( EAJ-355)",
+        "CARGADOR FRONTAL ( D001613)"
+      ]
     },
     {
       "n": 38,
