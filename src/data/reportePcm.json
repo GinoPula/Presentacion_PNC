@@ -2,7 +2,7 @@
   "meta": {
     "fuente": "Consulta en vivo a MAIN (producción), periodo 2026",
     "fechaCorte": "24/12/2026",
-    "horaCorte": "06:10",
+    "horaCorte": "06:40",
     "filtros": {
       "tipo": "Emergencia y Prevención",
       "estado": "En ejecución",
@@ -138,34 +138,6 @@
       "n": 9
     },
     {
-      "depto": "LA LIBERTAD",
-      "deptoLabel": "La Libertad",
-      "provincia": "Sanchez Carrion",
-      "distrito": "Cochorco",
-      "ficha": "079-2026-LD-E-LIB",
-      "tipo": "EMERGENCIA",
-      "estado": "EN EJECUCIÓN",
-      "descripcion": "LIMPIEZA, DESCOLMATACIÓN Y ELIMINACION DE MATERIAL EXCEDENTE DE LA QUEBRADA CAFE, SECTOR CORRALES, DISTRITO DE COCHORCO, PROVINCIA DE SANCHEZ CARRION, DEPARTAMENTO DE LA LIBERTAD. DS180-P",
-      "kmAcum": 0.04,
-      "volAcum": 170.0,
-      "pob": 120,
-      "n": 10
-    },
-    {
-      "depto": "LA LIBERTAD",
-      "deptoLabel": "La Libertad",
-      "provincia": "Trujillo",
-      "distrito": "Huanchaco",
-      "ficha": "074-2026-LD-P-LIB",
-      "tipo": "PREVENCIÓN",
-      "estado": "EN EJECUCIÓN",
-      "descripcion": "CONFORMACIÓN DE DIQUE CON MATERIAL DE APORTE PARA LA ESTABILIZACIÓN DE TALUDES EN EL PROYECTO: QUEBRADA EL LEÓN, SECTOR CANAL NORTE, DISTRITO DE HUANCHACO, PROVINCIA DE TRUJILLO, DEPARTAMENTO DE LA LIBERTAD",
-      "kmAcum": 0.038,
-      "volAcum": 1640.0,
-      "pob": 45024,
-      "n": 11
-    },
-    {
       "depto": "ANCASH",
       "deptoLabel": "Áncash",
       "provincia": "Santa",
@@ -177,7 +149,7 @@
       "kmAcum": 0.0,
       "volAcum": 0.0,
       "pob": 256,
-      "n": 12
+      "n": 10
     },
     {
       "depto": "AREQUIPA",
@@ -191,7 +163,7 @@
       "kmAcum": 0.155,
       "volAcum": 6070.0,
       "pob": 380,
-      "n": 13
+      "n": 11
     },
     {
       "depto": "AREQUIPA",
@@ -205,7 +177,7 @@
       "kmAcum": 0.56,
       "volAcum": 6240.0,
       "pob": 900,
-      "n": 14
+      "n": 12
     },
     {
       "depto": "LIMA",
@@ -219,7 +191,7 @@
       "kmAcum": 0.157,
       "volAcum": 7771.2,
       "pob": 380,
-      "n": 15
+      "n": 13
     },
     {
       "depto": "LIMA",
@@ -233,7 +205,7 @@
       "kmAcum": 0.13,
       "volAcum": 1650.0,
       "pob": 710,
-      "n": 16
+      "n": 14
     },
     {
       "depto": "LIMA",
@@ -247,7 +219,7 @@
       "kmAcum": 0.137,
       "volAcum": 3136.0,
       "pob": 720,
-      "n": 17
+      "n": 15
     },
     {
       "depto": "LIMA",
@@ -261,7 +233,7 @@
       "kmAcum": 0.366,
       "volAcum": 14280.0,
       "pob": 400,
-      "n": 18
+      "n": 16
     }
   ]
 }
