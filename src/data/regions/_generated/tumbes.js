@@ -21,6 +21,7 @@ export default {
     { provincia: 'Tumbes', distrito: 'Corrales', tipo: 'Urgente atención', descripcion: 'ABASTECIMIENTO DE AGUA PARA CONSUMO HUMANO EN EL SECTOR DE SAN ISIDRO DEL DISTRITO DE CORRALES, PROVINCIA DE TUMBES, DEPARTAMENTO DE TUMBES', inicio: '28/11/2026', fin: '27/12/2026', volAcum: 150.0, kmAcum: 0.0, poblacion: 1350, poblacionSinDuplicar: 1350 },
     { provincia: 'Contralmirante Villar', distrito: 'Casitas', tipo: 'Emergencia', descripcion: ' ATENCIÓN DE LA TRANSITABILIDAD DE LA VÍA EN LOS SECTORES CHERRELIQUE - LA CHOZA DEL DISTRITO DE CASITAS, PROVINCIA DE CONTRALMIRANTE VILLAR, DEPARTAMENTO DE TUMBES   ', inicio: '12/12/2026', fin: '23/12/2026', volAcum: 0.0, kmAcum: 0.0, poblacion: 1516, poblacionSinDuplicar: 1516 },
     { provincia: 'Tumbes', distrito: 'Corrales', tipo: 'Prevención', descripcion: 'LIMPIEZA Y DESCOLMATACIÓN DEL CAUCE DE LA QUEBRADA EL NIÑO, LOCALIDAD SAN ISIDRO, DISTRITO CORRALES, PROVINCIA TUMBES, DEPARTAMENTO TUMBES           ', inicio: '19/12/2026', fin: '26/12/2026', volAcum: 6000.0, kmAcum: 0.46, poblacion: 878, poblacionSinDuplicar: 878 },
+    { provincia: 'Contralmirante Villar', distrito: 'Casitas', tipo: 'Emergencia', descripcion: ' ATENCIÓN DE LA TRANSITABILIDAD DE LA VÍA EN LOS SECTORES CRUCE DE LA BOCANA - TAMARINDO - PUEBLO NUEVO DEL DISTRITO DE CASITAS, PROVINCIA DE CONTRALMIRANTE VILLAR, DEPARTAMENTO DE TUMBES', inicio: '24/12/2026', fin: '31/12/2026', volAcum: 0.0, kmAcum: 0.0, poblacion: 1516, poblacionSinDuplicar: 1516 },
   ],
 
   programadasCols: ['provincia', 'distrito'],

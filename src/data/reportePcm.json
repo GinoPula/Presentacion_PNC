@@ -2,7 +2,7 @@
   "meta": {
     "fuente": "Consulta en vivo a MAIN (producción), periodo 2026",
     "fechaCorte": "24/12/2026",
-    "horaCorte": "17:49",
+    "horaCorte": "18:19",
     "filtros": {
       "tipo": "Emergencia y Prevención",
       "estado": "En ejecución",
@@ -84,6 +84,20 @@
     {
       "depto": "TUMBES",
       "deptoLabel": "Tumbes",
+      "provincia": "Contralmirante Villar",
+      "distrito": "Casitas",
+      "ficha": "093-2026-LETV-E-TUM",
+      "tipo": "EMERGENCIA",
+      "estado": "EN EJECUCIÓN",
+      "descripcion": "ATENCIÓN DE LA TRANSITABILIDAD DE LA VÍA EN LOS SECTORES CRUCE DE LA BOCANA - TAMARINDO - PUEBLO NUEVO DEL DISTRITO DE CASITAS, PROVINCIA DE CONTRALMIRANTE VILLAR, DEPARTAMENTO DE TUMBES",
+      "kmAcum": 0.0,
+      "volAcum": 0.0,
+      "pob": 1516,
+      "n": 6
+    },
+    {
+      "depto": "TUMBES",
+      "deptoLabel": "Tumbes",
       "provincia": "Tumbes",
       "distrito": "Corrales",
       "ficha": "063-2026-LD-PI-TUM",
@@ -93,7 +107,7 @@
       "kmAcum": 0.46,
       "volAcum": 6000.0,
       "pob": 878,
-      "n": 6
+      "n": 7
     },
     {
       "depto": "LAMBAYEQUE",
@@ -107,7 +121,7 @@
       "kmAcum": 0.0,
       "volAcum": 0.0,
       "pob": 0,
-      "n": 7
+      "n": 8
     },
     {
       "depto": "LA LIBERTAD",
@@ -121,7 +135,7 @@
       "kmAcum": 0.0,
       "volAcum": 0.0,
       "pob": 144,
-      "n": 8
+      "n": 9
     },
     {
       "depto": "LA LIBERTAD",
@@ -135,7 +149,7 @@
       "kmAcum": 0.0,
       "volAcum": 0.0,
       "pob": 5000,
-      "n": 9
+      "n": 10
     },
     {
       "depto": "ANCASH",
@@ -149,7 +163,7 @@
       "kmAcum": 0.0,
       "volAcum": 0.0,
       "pob": 256,
-      "n": 10
+      "n": 11
     },
     {
       "depto": "AREQUIPA",
@@ -163,7 +177,7 @@
       "kmAcum": 0.17,
       "volAcum": 6760.0,
       "pob": 380,
-      "n": 11
+      "n": 12
     },
     {
       "depto": "AREQUIPA",
@@ -177,7 +191,7 @@
       "kmAcum": 0.62,
       "volAcum": 6900.0,
       "pob": 900,
-      "n": 12
+      "n": 13
     },
     {
       "depto": "LIMA",
@@ -191,7 +205,7 @@
       "kmAcum": 0.157,
       "volAcum": 7771.2,
       "pob": 380,
-      "n": 13
+      "n": 14
     },
     {
       "depto": "LIMA",
@@ -205,7 +219,7 @@
       "kmAcum": 0.13,
       "volAcum": 1650.0,
       "pob": 710,
-      "n": 14
+      "n": 15
     },
     {
       "depto": "LIMA",
@@ -219,7 +233,7 @@
       "kmAcum": 0.137,
       "volAcum": 3136.0,
       "pob": 720,
-      "n": 15
+      "n": 16
     },
     {
       "depto": "LIMA",
@@ -233,7 +247,7 @@
       "kmAcum": 0.366,
       "volAcum": 14280.0,
       "pob": 400,
-      "n": 16
+      "n": 17
     }
   ]
 }
