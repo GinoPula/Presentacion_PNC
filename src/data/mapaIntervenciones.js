@@ -3188,6 +3188,25 @@ const mapaIntervenciones = {
     "enlace": "https://drive.google.com/file/d/1Ok3sIH53TQKm4kXL6qTxr7_-wCUM4mfM/view?usp=drive_link"
   },
   {
+    "id": 10717,
+    "lat": -17.794843,
+    "lng": -70.49511,
+    "estado": "Ejecutada",
+    "tipo": "Emergencia",
+    "provincia": "Tacna",
+    "distrito": "Inclan",
+    "sector": "Inclan Y Anexos V Etapa",
+    "descripcion": " DISTRIBUCION TEMPORAL DE AGUA PARA LA POBLACION DE INCLAN Y ANEXOS V ETAPA, DISTRITO DE INCLAN, PROVINCIA DE TACNA, REGION DE TACNA     ",
+    "ficha": "055-2026-DA-E-TAC",
+    "fechaInicio": "01/12/2026",
+    "fechaFin": "24/12/2026",
+    "poblacion": 400,
+    "poblacionSinDuplicar": 400,
+    "volumen": 195,
+    "km": 0,
+    "enlace": null
+  },
+  {
     "id": 10718,
     "lat": -17.862902,
     "lng": -70.560014,
@@ -3203,25 +3222,6 @@ const mapaIntervenciones = {
     "poblacion": 300,
     "poblacionSinDuplicar": 300,
     "volumen": 260,
-    "km": 0,
-    "enlace": null
-  },
-  {
-    "id": 10717,
-    "lat": -17.794843,
-    "lng": -70.49511,
-    "estado": "En ejecución",
-    "tipo": "Emergencia",
-    "provincia": "Tacna",
-    "distrito": "Inclan",
-    "sector": "Inclan Y Anexos V Etapa",
-    "descripcion": " DISTRIBUCION TEMPORAL DE AGUA PARA LA POBLACION DE INCLAN Y ANEXOS V ETAPA, DISTRITO DE INCLAN, PROVINCIA DE TACNA, REGION DE TACNA    ",
-    "ficha": "055-2026-DA-E-TAC",
-    "fechaInicio": "01/12/2026",
-    "fechaFin": "30/12/2026",
-    "poblacion": 400,
-    "poblacionSinDuplicar": 400,
-    "volumen": 180,
     "km": 0,
     "enlace": null
   }

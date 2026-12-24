@@ -2,11 +2,11 @@
 // Este archivo se sobreescribe completo en cada corrida del pipeline de datos.
 export default {
   ejecutadasPorTipo: [
-    { tipo: 'Emergencia', cantidad: 8, m3: 37500.0, km: 2.08, poblacion: 5414, provincias: ['Tacna'] },
+    { tipo: 'Emergencia', cantidad: 9, m3: 37695.0, km: 2.08, poblacion: 5814, provincias: ['Tacna'] },
     { tipo: 'Prevención', cantidad: 23, m3: 126760.0, km: 6.13, poblacion: 39142, provincias: ['Tacna'] },
     { tipo: 'Urgente atención', cantidad: 12, m3: 14228.8, km: 14.56, poblacion: 6248, provincias: ['Tacna'] },
   ],
-  ejecutadasTotal: { cantidad: 43, m3: 178488.8, m3AguaPotable: 5461.8, km: 22.77, poblacion: 50804 },
+  ejecutadasTotal: { cantidad: 44, m3: 178683.8, m3AguaPotable: 5656.8, km: 22.77, poblacion: 51204 },
 
   anioAnterior: '2025',
   ejecutadasPorTipoAnioAnterior: [
@@ -18,7 +18,6 @@ export default {
 
   enEjecucion: [
     { provincia: 'Tacna', distrito: 'Sama', tipo: 'Emergencia', descripcion: ' DISTRIBUCION TEMPORAL DE AGUA PARA LA POBLACION DE SAMA  Y ANEXOS VI ETAPA, DISTRITO DE SAMA, PROVINCIA DE TACNA, REGION DE TACNA   ', inicio: '01/12/2026', fin: '30/12/2026', volAcum: 260.0, kmAcum: 0.0, poblacion: 300, poblacionSinDuplicar: 300 },
-    { provincia: 'Tacna', distrito: 'Inclan', tipo: 'Emergencia', descripcion: ' DISTRIBUCION TEMPORAL DE AGUA PARA LA POBLACION DE INCLAN Y ANEXOS V ETAPA, DISTRITO DE INCLAN, PROVINCIA DE TACNA, REGION DE TACNA    ', inicio: '01/12/2026', fin: '30/12/2026', volAcum: 180.0, kmAcum: 0.0, poblacion: 400, poblacionSinDuplicar: 400 },
   ],
 
   programadasCols: ['provincia', 'distrito'],
