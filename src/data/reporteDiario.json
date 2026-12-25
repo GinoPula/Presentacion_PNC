@@ -2,7 +2,7 @@
   "meta": {
     "fuente": "Consulta en vivo a bd_geovivienda (pnc.tb_em_intervencion), periodo 2026",
     "fechaCorte": "25/12/2026",
-    "horaCorte": "17:42",
+    "horaCorte": "18:12",
     "generadoDesc": "ESTADO = \"EN EJECUCIÓN\" sobre el reporte nacional de intervenciones del MAIN, las 23 UBO/departamentos."
   },
   "items": [
@@ -57,11 +57,11 @@
       "fechaInicio": "19/12/2026",
       "fechaFin": "02/01/2027",
       "maquinaria": [
-        "TRACTOR SOBRE ORUGA ( 81373)",
-        "VOLQUETE ( EGV-808)",
         "EXCAVADORA HIDRAULICA ( TJT10129)",
+        "VOLQUETE ( EGV-808)",
         "VOLQUETE ( EGM-824)",
-        "VOLQUETE ( EGM-924)"
+        "VOLQUETE ( EGM-924)",
+        "TRACTOR SOBRE ORUGA ( 81373)"
       ]
     },
     {
@@ -125,8 +125,8 @@
       "fechaFin": "30/12/2026",
       "maquinaria": [
         "PLATAFORMA (CAMA BAJA) ( EGO-464)",
-        "VOLQUETE ( EGV-782)",
         "CAMIONETA ( EGM-015)",
+        "VOLQUETE ( EGV-782)",
         "REMOLCADOR ( EGM-982)",
         "VOLQUETE ( EGN-052)",
         "EXCAVADORA HIDRAULICA ( D523227)"
@@ -147,8 +147,8 @@
       "fechaInicio": "11/12/2026",
       "fechaFin": "25/12/2026",
       "maquinaria": [
-        "CAMION CISTERNA DE AGUA ( EGN-983)",
-        "CAMIONETA ( EGM-015)"
+        "CAMIONETA ( EGM-015)",
+        "CAMION CISTERNA DE AGUA ( EGN-983)"
       ]
     },
     {
@@ -250,9 +250,9 @@
       "fechaInicio": "12/12/2026",
       "fechaFin": "25/12/2026",
       "maquinaria": [
-        "CAMIONETA ( EGM-019)",
         "EXCAVADORA HIDRAULICA ( A10877)",
-        "REMOLCADOR ( EGN-096)"
+        "REMOLCADOR ( EGN-096)",
+        "CAMIONETA ( EGM-019)"
       ]
     },
     {
@@ -270,10 +270,10 @@
       "fechaInicio": "12/12/2026",
       "fechaFin": "25/12/2026",
       "maquinaria": [
-        "REMOLCADOR ( EGN-096)",
+        "VOLQUETE ( EGM-818)",
         "EXCAVADORA HIDRAULICA ( A10878)",
         "VOLQUETE ( EGM-819)",
-        "VOLQUETE ( EGM-818)",
+        "REMOLCADOR ( EGN-096)",
         "CAMIONETA ( EGM-019)",
         "CARGADOR FRONTAL ( JLX00830)"
       ]
@@ -361,11 +361,11 @@
       "fechaInicio": "09/12/2026",
       "fechaFin": "31/12/2026",
       "maquinaria": [
-        "EXCAVADORA HIDRAULICA ( 810399)",
         "REMOLCADOR ( EAJ-379)",
         "EXCAVADORA HIDRAULICA ( 810409)",
         "VOLQUETE ( EGV-795)",
-        "VOLQUETE ( EGV-818)"
+        "VOLQUETE ( EGV-818)",
+        "EXCAVADORA HIDRAULICA ( 810399)"
       ]
     },
     {
@@ -420,10 +420,10 @@
       "fechaInicio": "15/12/2026",
       "fechaFin": "13/01/2027",
       "maquinaria": [
-        "VOLQUETE ( EAJ-396)",
         "RETROEXCAVADORA ( 286748)",
         "CARGADOR FRONTAL ( D001614)",
-        "VOLQUETE ( EAJ-423)"
+        "VOLQUETE ( EAJ-423)",
+        "VOLQUETE ( EAJ-396)"
       ]
     },
     {
@@ -603,8 +603,8 @@
       "fechaInicio": "16/12/2026",
       "fechaFin": "26/12/2026",
       "maquinaria": [
-        "EXCAVADORA HIDRAULICA ( TJT10107)",
-        "VOLQUETE ( EAJ-400)"
+        "VOLQUETE ( EAJ-400)",
+        "EXCAVADORA HIDRAULICA ( TJT10107)"
       ]
     },
     {
@@ -709,30 +709,33 @@
       "fechaInicio": "24/12/2026",
       "fechaFin": "31/12/2026",
       "maquinaria": [
-        "RETROEXCAVADORA ( 285283)",
         "CAMIONETA ( EGM-052)",
         "REMOLCADOR ( EAJ-355)",
-        "CARGADOR FRONTAL ( D001613)"
+        "CARGADOR FRONTAL ( D001613)",
+        "RETROEXCAVADORA ( 285283)"
       ]
     },
     {
       "n": 38,
-      "idIntervencion": "10776",
+      "idIntervencion": "10342",
       "departamento": "TUMBES",
       "deptoLabel": "Tumbes",
       "regionId": "tumbes",
-      "provincia": "Contralmirante Villar",
-      "distrito": "Casitas",
-      "sector": "",
-      "tipo": "EMERGENCIA",
-      "marcoLegal": "DECRETO SUPREMO N°149-2026-PCM",
-      "descripcion": "ATENCIÓN DE LA TRANSITABILIDAD DE LA VÍA EN LOS SECTORES CHERRELIQUE - LA CHOZA DEL DISTRITO DE CASITAS, PROVINCIA DE CONTRALMIRANTE VILLAR, DEPARTAMENTO DE TUMBES",
-      "fechaInicio": "12/12/2026",
-      "fechaFin": "23/12/2026",
+      "provincia": "Tumbes",
+      "distrito": "Corrales",
+      "sector": "San Isidro",
+      "tipo": "PREVENCIÓN",
+      "marcoLegal": "CONVENIO Nº033-2026",
+      "descripcion": "LIMPIEZA Y DESCOLMATACIÓN DEL CAUCE DE LA QUEBRADA EL NIÑO, LOCALIDAD SAN ISIDRO, DISTRITO CORRALES, PROVINCIA TUMBES, DEPARTAMENTO TUMBES",
+      "fechaInicio": "19/12/2026",
+      "fechaFin": "26/12/2026",
       "maquinaria": [
-        "RETROEXCAVADORA ( 285283)",
+        "EXCAVADORA HIDRAULICA ( TJT10112)",
+        "CARGADOR FRONTAL ( D001608)",
         "CAMIONETA ( EGM-052)",
-        "CARGADOR FRONTAL ( D001613)"
+        "REMOLCADOR ( EAJ-355)",
+        "VOLQUETE ( EAJ-395)",
+        "VOLQUETE ( EAJ-392)"
       ]
     },
     {
@@ -771,29 +774,6 @@
       "maquinaria": [
         "CAMIONETA ( EGM-052)",
         "CAMION CISTERNA DE AGUA ( EGN-007)"
-      ]
-    },
-    {
-      "n": 41,
-      "idIntervencion": "10342",
-      "departamento": "TUMBES",
-      "deptoLabel": "Tumbes",
-      "regionId": "tumbes",
-      "provincia": "Tumbes",
-      "distrito": "Corrales",
-      "sector": "San Isidro",
-      "tipo": "PREVENCIÓN",
-      "marcoLegal": "CONVENIO Nº033-2026",
-      "descripcion": "LIMPIEZA Y DESCOLMATACIÓN DEL CAUCE DE LA QUEBRADA EL NIÑO, LOCALIDAD SAN ISIDRO, DISTRITO CORRALES, PROVINCIA TUMBES, DEPARTAMENTO TUMBES",
-      "fechaInicio": "19/12/2026",
-      "fechaFin": "26/12/2026",
-      "maquinaria": [
-        "EXCAVADORA HIDRAULICA ( TJT10112)",
-        "CARGADOR FRONTAL ( D001608)",
-        "CAMIONETA ( EGM-052)",
-        "REMOLCADOR ( EAJ-355)",
-        "VOLQUETE ( EAJ-395)",
-        "VOLQUETE ( EAJ-392)"
       ]
     }
   ]
