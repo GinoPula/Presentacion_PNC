@@ -3234,7 +3234,7 @@ const mapaIntervenciones = {
     "provincia": "Tacna",
     "distrito": "Sama",
     "sector": "Sama Y Anexos Vi Etapa",
-    "descripcion": " DISTRIBUCION TEMPORAL DE AGUA PARA LA POBLACION DE SAMA  Y ANEXOS VI ETAPA, DISTRITO DE SAMA, PROVINCIA DE TACNA, REGION DE TACNA   ",
+    "descripcion": " DISTRIBUCION TEMPORAL DE AGUA PARA LA POBLACION DE SAMA  Y ANEXOS VI ETAPA, DISTRITO DE SAMA, PROVINCIA DE TACNA, REGION DE TACNA    ",
     "ficha": "056-2026-DA-E-TAC",
     "fechaInicio": "01/12/2026",
     "fechaFin": "30/12/2026",
