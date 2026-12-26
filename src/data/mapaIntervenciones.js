@@ -12425,7 +12425,7 @@ const mapaIntervenciones = {
     "provincia": "Arequipa",
     "distrito": "Cayma",
     "sector": "Puente Arquillo",
-    "descripcion": "“LIMPIEZA Y DESCOLMATACIÓN DEL CAUCE DE LA QUEBRADA CHULLO, EN EL SECTOR PUENTE ARQUILLO, DISTRITO DE CAYMA, PROVINCIA DE AREQUIPA, DEPARTAMENTO AREQUIPA\". DS180-P   ",
+    "descripcion": "“LIMPIEZA Y DESCOLMATACIÓN DEL CAUCE DE LA QUEBRADA CHULLO, EN EL SECTOR PUENTE ARQUILLO, DISTRITO DE CAYMA, PROVINCIA DE AREQUIPA, DEPARTAMENTO AREQUIPA\". DS180-P    ",
     "ficha": "120-2026-LDE-ARE",
     "fechaInicio": "05/11/2026",
     "fechaFin": "14/11/2026",
@@ -12433,7 +12433,7 @@ const mapaIntervenciones = {
     "poblacionSinDuplicar": 0,
     "volumen": 3883.19,
     "km": 0.871,
-    "enlace": "8186427.00"
+    "enlace": "https://drive.google.com/file/d/1OoKz2wvrMl5rOs4XRhRRZ4qeYpgIXN0H/view?usp=drive_link"
   },
   {
     "id": 10649,
