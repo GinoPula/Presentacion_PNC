@@ -12729,7 +12729,7 @@ const mapaIntervenciones = {
     "provincia": "Arequipa",
     "distrito": "Yanahuara",
     "sector": "Urb. San Rafael - Puente Concordia Aguas Abajo,",
-    "descripcion": " LIMPIEZA Y DESCOLMATACIÓN DEL CAUCE DE LA QUEBRADA CHULLO, EN EL SECTOR URB. SAN RAFAEL - PUENTE CONCORDIA AGUAS ABAJO, DISTRITO DE YANAHUARA, PROVINCIA DE AREQUIPA, DEPARTAMENTO AREQUIPA  DS180-P    ",
+    "descripcion": " LIMPIEZA Y DESCOLMATACIÓN DEL CAUCE DE LA QUEBRADA CHULLO, EN EL SECTOR URB. SAN RAFAEL - PUENTE CONCORDIA AGUAS ABAJO, DISTRITO DE YANAHUARA, PROVINCIA DE AREQUIPA, DEPARTAMENTO AREQUIPA  DS180-P     ",
     "ficha": "115-2026-LDE-ARE",
     "fechaInicio": "11/12/2026",
     "fechaFin": "15/12/2026",
@@ -12737,7 +12737,7 @@ const mapaIntervenciones = {
     "poblacionSinDuplicar": 680,
     "volumen": 423.53,
     "km": 0.601,
-    "enlace": null
+    "enlace": "https://drive.google.com/file/d/15VpW_EwTAx7VLK9b0JzN1_C2XjkP7Ydb/view?usp=drive_link"
   },
   {
     "id": 10777,
@@ -12767,7 +12767,7 @@ const mapaIntervenciones = {
     "provincia": "Arequipa",
     "distrito": "Yanahuara",
     "sector": "",
-    "descripcion": "LIMPIEZA Y DESCOLMATACIÓN DEL CAUCE DE LA QUEBRADA CHULLO, EN EL SECTOR URB. MAGISTERIAL 3RA ETAPA, DISTRITO DE YANAHUARA, PROVINCIA DE AREQUIPA, DEPARTAMENTO AREQUIPA DS180-P     ",
+    "descripcion": "LIMPIEZA Y DESCOLMATACIÓN DEL CAUCE DE LA QUEBRADA CHULLO, EN EL SECTOR URB. MAGISTERIAL 3RA ETAPA, DISTRITO DE YANAHUARA, PROVINCIA DE AREQUIPA, DEPARTAMENTO AREQUIPA DS180-P      ",
     "ficha": "122-2026-LDE-ARE",
     "fechaInicio": "16/12/2026",
     "fechaFin": "19/12/2026",
@@ -12775,7 +12775,7 @@ const mapaIntervenciones = {
     "poblacionSinDuplicar": null,
     "volumen": 366.15,
     "km": 0.68,
-    "enlace": null
+    "enlace": "https://drive.google.com/file/d/133-Sd1QYY8BXPbDzD7ktxY6lYDbMtw5o/view?usp=sharing"
   }
 ],
   amazonas: [
