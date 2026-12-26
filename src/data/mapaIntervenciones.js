@@ -12254,7 +12254,7 @@ const mapaIntervenciones = {
     "provincia": "Arequipa",
     "distrito": "Cayma",
     "sector": "Los Ángeles",
-    "descripcion": "“LIMPIEZA Y DESCOLMATACIÓN DEL CAUCE DE LA QUEBRADA CHULLO, EN EL SECTOR LOS ÁNGELES, DISTRITO DE CAYMA, PROVINCIA DE AREQUIPA, DEPARTAMENTO AREQUIPA\". DS180-P         ",
+    "descripcion": "“LIMPIEZA Y DESCOLMATACIÓN DEL CAUCE DE LA QUEBRADA CHULLO, EN EL SECTOR LOS ÁNGELES, DISTRITO DE CAYMA, PROVINCIA DE AREQUIPA, DEPARTAMENTO AREQUIPA\". DS180-P          ",
     "ficha": "124-2026-LDE-ARE",
     "fechaInicio": "16/10/2026",
     "fechaFin": "04/11/2026",
@@ -12262,7 +12262,7 @@ const mapaIntervenciones = {
     "poblacionSinDuplicar": 8000,
     "volumen": 6526.79,
     "km": 1.519,
-    "enlace": null
+    "enlace": "https://drive.google.com/file/d/1oknJfXISGxu51dwH_dwmeK_IYx9shxVj/view?usp=drive_link"
   },
   {
     "id": 10622,
