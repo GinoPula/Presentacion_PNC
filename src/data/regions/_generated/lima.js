@@ -3,10 +3,10 @@
 export default {
   ejecutadasPorTipo: [
     { tipo: 'Emergencia', cantidad: 10, m3: 54341.27, km: 2.38, poblacion: 21664, provincias: ['Cañete', 'Canta', 'Huarochiri', 'Lima'] },
-    { tipo: 'Prevención', cantidad: 95, m3: 743971.07, km: 26.95, poblacion: 2612339, provincias: ['Cañete', 'Canta', 'Huarochiri', 'Lima', 'Yauyos'] },
+    { tipo: 'Prevención', cantidad: 96, m3: 747659.07, km: 27.11, poblacion: 2613059, provincias: ['Cañete', 'Canta', 'Huarochiri', 'Lima', 'Yauyos'] },
     { tipo: 'Urgente atención', cantidad: 9, m3: 19947.1, km: 16.37, poblacion: 18834, provincias: ['Canta', 'Lima', 'Yauyos'] },
   ],
-  ejecutadasTotal: { cantidad: 114, m3: 818259.44, m3AguaPotable: 0.0, km: 45.7, poblacion: 2652837 },
+  ejecutadasTotal: { cantidad: 115, m3: 821947.44, m3AguaPotable: 0.0, km: 45.86, poblacion: 2653557 },
 
   anioAnterior: '2025',
   ejecutadasPorTipoAnioAnterior: [
@@ -17,7 +17,6 @@ export default {
   ejecutadasTotalAnioAnterior: { cantidad: 151, m3: 1798651.61, m3AguaPotable: 0.0, km: 89.97, poblacion: 13669350 },
 
   enEjecucion: [
-    { provincia: 'Lima', distrito: 'Chaclacayo', tipo: 'Prevención', descripcion: ' “LIMPIEZA, DESCOLMATACIÓN Y CONFORMACIÓN DE DIQUES CON MATERIAL PROPIO EN EL CAUCE TRIBUTARIO N.° 04 (TRAMO 1) DE LA  QUEBRADA LOS CÓNDORES, DISTRITO DE CHACLACAYO, PROVINCIA Y DEPARTAMENTO DE LIMA”.   ', inicio: '19/11/2026', fin: '23/12/2026', volAcum: 3136.0, kmAcum: 0.14, poblacion: 720, poblacionSinDuplicar: 720 },
     { provincia: 'Lima', distrito: 'Cieneguilla', tipo: 'Prevención', descripcion: ' “LIMPIEZA, DESCOLMATACIÓN Y CONFORMACION DE DIQUE CON MATERIAL PROPIO EN AMBAS MÁRGENES DEL RÍO LURÍN DE LA PROGRESIVA 0+404 HASTA 0+808, SECTOR PUENTE MOLLE (RANCHITO) TRAMO 2, DISTRITO DE CIENEGUILLA, PROVINCIA LIMA – DEPARTAMENTO LIMA”.  ', inicio: '27/11/2026', fin: '26/12/2026', volAcum: 14280.0, kmAcum: 0.37, poblacion: 400, poblacionSinDuplicar: 400 },
     { provincia: 'Canta', distrito: 'Santa Rosa De Quives', tipo: 'Prevención', descripcion: ' “LIMPIEZA, DESCOLMATACIÓN Y CONFORMACION DE DIQUE CON MATERIAL PROPIO DEL CAUCE DE LA RÍO CHILLÓN, SECTOR PUENTE TRAPICHE, DISTRITO DE SANTA ROSA DE QUIVES, PROVINCIA DE CANTA, DEPARTAMENTO DE LIMA”.  ', inicio: '01/12/2026', fin: '25/12/2026', volAcum: 7771.2, kmAcum: 0.16, poblacion: 380, poblacionSinDuplicar: 380 },
     { provincia: 'Lima', distrito: 'San Bartolo', tipo: 'Urgente atención', descripcion: 'MEJORAMIENTO DE LA TRANSITABILIDAD EN EL MALECON RIBERA SUR DISTRITO DE SAN BARTOLO, PROVINCIA LIMA, DEPARTAMENTO LIMA     ', inicio: '04/12/2026', fin: '28/12/2026', volAcum: 1782.0, kmAcum: 0.2, poblacion: 9500, poblacionSinDuplicar: 9500 },

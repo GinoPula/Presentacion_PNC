@@ -2,7 +2,7 @@
   "meta": {
     "fuente": "Consulta en vivo a bd_geovivienda (pnc.tb_em_intervencion), periodo 2026",
     "fechaCorte": "26/12/2026",
-    "horaCorte": "07:58",
+    "horaCorte": "08:29",
     "generadoDesc": "ESTADO = \"EN EJECUCIÓN\" sobre el reporte nacional de intervenciones del MAIN, las 23 UBO/departamentos."
   },
   "items": [
@@ -102,11 +102,11 @@
       "fechaFin": "30/12/2026",
       "maquinaria": [
         "REMOLCADOR ( EGM-982)",
-        "EXCAVADORA HIDRAULICA ( D523227)",
-        "VOLQUETE ( EGM-822)",
         "VOLQUETE ( EGM-805)",
+        "EXCAVADORA HIDRAULICA ( D523227)",
         "PLATAFORMA (CAMA BAJA) ( EGO-464)",
-        "CAMIONETA ( EGM-015)"
+        "CAMIONETA ( EGM-015)",
+        "VOLQUETE ( EGM-822)"
       ]
     },
     {
@@ -124,11 +124,11 @@
       "fechaInicio": "06/12/2026",
       "fechaFin": "30/12/2026",
       "maquinaria": [
-        "PLATAFORMA (CAMA BAJA) ( EGO-464)",
-        "CAMIONETA ( EGM-015)",
-        "VOLQUETE ( EGV-782)",
-        "REMOLCADOR ( EGM-982)",
         "VOLQUETE ( EGN-052)",
+        "CAMIONETA ( EGM-015)",
+        "PLATAFORMA (CAMA BAJA) ( EGO-464)",
+        "REMOLCADOR ( EGM-982)",
+        "VOLQUETE ( EGV-782)",
         "EXCAVADORA HIDRAULICA ( D523227)"
       ]
     },
@@ -190,8 +190,8 @@
       "fechaInicio": "30/11/2026",
       "fechaFin": "19/12/2026",
       "maquinaria": [
-        "VOLQUETE ( EGV-819)",
         "MOTONIVELADORA ( SZL03379)",
+        "VOLQUETE ( EGV-819)",
         "CARGADOR FRONTAL ( M5K00334)"
       ]
     },
@@ -228,11 +228,11 @@
       "fechaInicio": "04/12/2026",
       "fechaFin": "15/12/2026",
       "maquinaria": [
-        "VOLQUETE ( EGV-848)",
+        "VOLQUETE ( EGV-835)",
+        "VOLQUETE ( EGV-774)",
         "CARGADOR FRONTAL ( JLX00219)",
         "RODILLO COMPACTADOR ( H1762462)",
-        "VOLQUETE ( EGV-774)",
-        "VOLQUETE ( EGV-835)"
+        "VOLQUETE ( EGV-848)"
       ]
     },
     {
@@ -420,10 +420,10 @@
       "fechaInicio": "15/12/2026",
       "fechaFin": "13/01/2027",
       "maquinaria": [
-        "RETROEXCAVADORA ( 286748)",
         "CARGADOR FRONTAL ( D001614)",
         "VOLQUETE ( EAJ-423)",
-        "VOLQUETE ( EAJ-396)"
+        "VOLQUETE ( EAJ-396)",
+        "RETROEXCAVADORA ( 286748)"
       ]
     },
     {
@@ -441,9 +441,9 @@
       "fechaInicio": "01/12/2026",
       "fechaFin": "25/12/2026",
       "maquinaria": [
+        "EXCAVADORA HIDRAULICA ( D810454)",
         "VOLQUETE ( EGV-840)",
-        "VOLQUETE ( EGV-784)",
-        "EXCAVADORA HIDRAULICA ( D810454)"
+        "VOLQUETE ( EGV-784)"
       ]
     },
     {
@@ -466,24 +466,6 @@
     },
     {
       "n": 24,
-      "idIntervencion": "10713",
-      "departamento": "LIMA",
-      "deptoLabel": "Lima",
-      "regionId": "lima",
-      "provincia": "Lima",
-      "distrito": "Chaclacayo",
-      "sector": "Los Cóndores - Tributario N.° 04",
-      "tipo": "PREVENCIÓN",
-      "marcoLegal": "ADENDA N°2 CONVENIO Nº 008-2024-VIVIENDA/VMVU/PNC",
-      "descripcion": "“LIMPIEZA, DESCOLMATACIÓN Y CONFORMACIÓN DE DIQUES CON MATERIAL PROPIO EN EL CAUCE TRIBUTARIO N.° 04 (TRAMO 1) DE LA QUEBRADA LOS CÓNDORES, DISTRITO DE CHACLACAYO, PROVINCIA Y DEPARTAMENTO DE LIMA”.",
-      "fechaInicio": "19/11/2026",
-      "fechaFin": "23/12/2026",
-      "maquinaria": [
-        "EXCAVADORA HIDRAULICA ( A10912)"
-      ]
-    },
-    {
-      "n": 25,
       "idIntervencion": "10715",
       "departamento": "LIMA",
       "deptoLabel": "Lima",
@@ -501,7 +483,7 @@
       ]
     },
     {
-      "n": 26,
+      "n": 25,
       "idIntervencion": "10756",
       "departamento": "LIMA",
       "deptoLabel": "Lima",
@@ -520,7 +502,7 @@
       ]
     },
     {
-      "n": 27,
+      "n": 26,
       "idIntervencion": "10687",
       "departamento": "LORETO",
       "deptoLabel": "Loreto",
@@ -538,7 +520,7 @@
       ]
     },
     {
-      "n": 28,
+      "n": 27,
       "idIntervencion": "10762",
       "departamento": "PASCO",
       "deptoLabel": "Pasco",
@@ -557,7 +539,7 @@
       ]
     },
     {
-      "n": 29,
+      "n": 28,
       "idIntervencion": "10579",
       "departamento": "PIURA",
       "deptoLabel": "Piura",
@@ -573,7 +555,7 @@
       "maquinaria": []
     },
     {
-      "n": 30,
+      "n": 29,
       "idIntervencion": "10552",
       "departamento": "PIURA",
       "deptoLabel": "Piura",
@@ -589,7 +571,7 @@
       "maquinaria": []
     },
     {
-      "n": 31,
+      "n": 30,
       "idIntervencion": "10799",
       "departamento": "PIURA",
       "deptoLabel": "Piura",
@@ -608,7 +590,7 @@
       ]
     },
     {
-      "n": 32,
+      "n": 31,
       "idIntervencion": "10760",
       "departamento": "PIURA",
       "deptoLabel": "Piura",
@@ -629,7 +611,7 @@
       ]
     },
     {
-      "n": 33,
+      "n": 32,
       "idIntervencion": "10796",
       "departamento": "PUNO",
       "deptoLabel": "Puno",
@@ -645,7 +627,7 @@
       "maquinaria": []
     },
     {
-      "n": 34,
+      "n": 33,
       "idIntervencion": "9844",
       "departamento": "PUNO",
       "deptoLabel": "Puno",
@@ -661,7 +643,7 @@
       "maquinaria": []
     },
     {
-      "n": 35,
+      "n": 34,
       "idIntervencion": "10797",
       "departamento": "PUNO",
       "deptoLabel": "Puno",
@@ -677,7 +659,7 @@
       "maquinaria": []
     },
     {
-      "n": 36,
+      "n": 35,
       "idIntervencion": "10718",
       "departamento": "TACNA",
       "deptoLabel": "Tacna",
@@ -695,7 +677,7 @@
       ]
     },
     {
-      "n": 37,
+      "n": 36,
       "idIntervencion": "10840",
       "departamento": "TUMBES",
       "deptoLabel": "Tumbes",
@@ -716,7 +698,7 @@
       ]
     },
     {
-      "n": 38,
+      "n": 37,
       "idIntervencion": "10342",
       "departamento": "TUMBES",
       "deptoLabel": "Tumbes",
@@ -739,7 +721,7 @@
       ]
     },
     {
-      "n": 39,
+      "n": 38,
       "idIntervencion": "10734",
       "departamento": "TUMBES",
       "deptoLabel": "Tumbes",
@@ -758,7 +740,7 @@
       ]
     },
     {
-      "n": 40,
+      "n": 39,
       "idIntervencion": "10733",
       "departamento": "TUMBES",
       "deptoLabel": "Tumbes",
@@ -772,8 +754,8 @@
       "fechaInicio": "27/11/2026",
       "fechaFin": "26/12/2026",
       "maquinaria": [
-        "CAMIONETA ( EGM-052)",
-        "CAMION CISTERNA DE AGUA ( EGN-007)"
+        "CAMION CISTERNA DE AGUA ( EGN-007)",
+        "CAMIONETA ( EGM-052)"
       ]
     }
   ]

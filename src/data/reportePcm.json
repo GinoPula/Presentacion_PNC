@@ -2,7 +2,7 @@
   "meta": {
     "fuente": "Consulta en vivo a MAIN (producción), periodo 2026",
     "fechaCorte": "26/12/2026",
-    "horaCorte": "07:58",
+    "horaCorte": "08:29",
     "filtros": {
       "tipo": "Emergencia y Prevención",
       "estado": "En ejecución",
@@ -211,20 +211,6 @@
       "depto": "LIMA",
       "deptoLabel": "Lima",
       "provincia": "Lima",
-      "distrito": "Chaclacayo",
-      "ficha": "161-2026-LDP-LIM",
-      "tipo": "PREVENCIÓN",
-      "estado": "EN EJECUCIÓN",
-      "descripcion": "“LIMPIEZA, DESCOLMATACIÓN Y CONFORMACIÓN DE DIQUES CON MATERIAL PROPIO EN EL CAUCE TRIBUTARIO N.° 04 (TRAMO 1) DE LA QUEBRADA LOS CÓNDORES, DISTRITO DE CHACLACAYO, PROVINCIA Y DEPARTAMENTO DE LIMA”.",
-      "kmAcum": 0.137,
-      "volAcum": 3136.0,
-      "pob": 720,
-      "n": 15
-    },
-    {
-      "depto": "LIMA",
-      "deptoLabel": "Lima",
-      "provincia": "Lima",
       "distrito": "Cieneguilla",
       "ficha": "163-2026-LDP-LIM",
       "tipo": "PREVENCIÓN",
@@ -233,7 +219,7 @@
       "kmAcum": 0.366,
       "volAcum": 14280.0,
       "pob": 400,
-      "n": 16
+      "n": 15
     }
   ]
 }
