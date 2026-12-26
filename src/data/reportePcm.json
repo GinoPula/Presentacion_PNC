@@ -2,13 +2,15 @@
   "meta": {
     "fuente": "Consulta en vivo a MAIN (producción), periodo 2026",
     "fechaCorte": "26/12/2026",
-    "horaCorte": "09:00",
+    "horaCorte": "09:30",
     "filtros": {
       "tipo": "Emergencia y Prevención",
       "estado": "En ejecución",
       "actividad": "Todas"
     },
-    "avisos": []
+    "avisos": [
+      "Lima 163-2026-LDP-LIM: avance con fecha futura 27/12/2026 (no se suma)"
+    ]
   },
   "items": [
     {
@@ -183,20 +185,6 @@
       "depto": "LIMA",
       "deptoLabel": "Lima",
       "provincia": "Lima",
-      "distrito": "Ate",
-      "ficha": "171-2026-LDP-LIM",
-      "tipo": "PREVENCIÓN",
-      "estado": "EN EJECUCIÓN",
-      "descripcion": "“LIMPIEZA, DESCOLMATACIÓN Y ELIMINACIÓN DE MATERIAL EXCEDENTE EN EL CAUCE DE LA QUEBRADA – ZONA R: SECTOR UCV 205 F AMPLIACIÓN ANG ATE-PROVINCIA DE LIMA – DEPARTAMENTO DE LIMA”",
-      "kmAcum": 0.13,
-      "volAcum": 1650.0,
-      "pob": 710,
-      "n": 13
-    },
-    {
-      "depto": "LIMA",
-      "deptoLabel": "Lima",
-      "provincia": "Lima",
       "distrito": "Chaclacayo",
       "ficha": "162-2026-LDP-LIM",
       "tipo": "PREVENCIÓN",
@@ -205,7 +193,7 @@
       "kmAcum": 0.0,
       "volAcum": 0.0,
       "pob": 720,
-      "n": 14
+      "n": 13
     },
     {
       "depto": "LIMA",
@@ -219,7 +207,7 @@
       "kmAcum": 0.377,
       "volAcum": 14784.0,
       "pob": 400,
-      "n": 15
+      "n": 14
     }
   ]
 }

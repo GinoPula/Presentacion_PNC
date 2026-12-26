@@ -2,7 +2,7 @@
   "meta": {
     "fuente": "Consulta en vivo a bd_geovivienda (pnc.tb_em_intervencion), periodo 2026",
     "fechaCorte": "26/12/2026",
-    "horaCorte": "09:00",
+    "horaCorte": "09:30",
     "generadoDesc": "ESTADO = \"EN EJECUCIÓN\" sobre el reporte nacional de intervenciones del MAIN, las 23 UBO/departamentos."
   },
   "items": [
@@ -197,24 +197,6 @@
     },
     {
       "n": 10,
-      "idIntervencion": "10780",
-      "departamento": "CAJAMARCA",
-      "deptoLabel": "Cajamarca",
-      "regionId": "cajamarca",
-      "provincia": "San Ignacio",
-      "distrito": "Chirinos",
-      "sector": "Caserio Cunia Y Sector Tembla.",
-      "tipo": "URGENTE ATENCIÓN",
-      "marcoLegal": "ACUERDO DE CONCEJO N°039-2026-MDCH",
-      "descripcion": "“REMOCION, LIMPIEZA DE ESCOMBROS Y RECUPERACION DE LA TRANSITABILIDAD DE LA VIA DE ACCESO QUE UNE EL CASERIO CUNIA – SECTOR TEMBLA, DEL DISTRITO DE CHIRINOS, PROVINCIA DE SAN IGNACIO, REGIÓN CAJAMARCA”",
-      "fechaInicio": "14/12/2026",
-      "fechaFin": "22/12/2026",
-      "maquinaria": [
-        "TRACTOR SOBRE ORUGA ( 81492)"
-      ]
-    },
-    {
-      "n": 11,
       "idIntervencion": "10763",
       "departamento": "CAJAMARCA",
       "deptoLabel": "Cajamarca",
@@ -233,6 +215,24 @@
         "RODILLO COMPACTADOR ( H1762462)",
         "VOLQUETE ( EGV-774)",
         "VOLQUETE ( EGV-835)"
+      ]
+    },
+    {
+      "n": 11,
+      "idIntervencion": "10780",
+      "departamento": "CAJAMARCA",
+      "deptoLabel": "Cajamarca",
+      "regionId": "cajamarca",
+      "provincia": "San Ignacio",
+      "distrito": "Chirinos",
+      "sector": "Caserio Cunia Y Sector Tembla.",
+      "tipo": "URGENTE ATENCIÓN",
+      "marcoLegal": "ACUERDO DE CONCEJO N°039-2026-MDCH",
+      "descripcion": "“REMOCION, LIMPIEZA DE ESCOMBROS Y RECUPERACION DE LA TRANSITABILIDAD DE LA VIA DE ACCESO QUE UNE EL CASERIO CUNIA – SECTOR TEMBLA, DEL DISTRITO DE CHIRINOS, PROVINCIA DE SAN IGNACIO, REGIÓN CAJAMARCA”",
+      "fechaInicio": "14/12/2026",
+      "fechaFin": "22/12/2026",
+      "maquinaria": [
+        "TRACTOR SOBRE ORUGA ( 81492)"
       ]
     },
     {
@@ -270,11 +270,11 @@
       "fechaInicio": "12/12/2026",
       "fechaFin": "25/12/2026",
       "maquinaria": [
-        "CAMIONETA ( EGM-019)",
+        "REMOLCADOR ( EGN-096)",
         "EXCAVADORA HIDRAULICA ( A10878)",
         "VOLQUETE ( EGM-819)",
         "VOLQUETE ( EGM-818)",
-        "REMOLCADOR ( EGN-096)",
+        "CAMIONETA ( EGM-019)",
         "CARGADOR FRONTAL ( JLX00830)"
       ]
     },
@@ -428,24 +428,6 @@
     },
     {
       "n": 22,
-      "idIntervencion": "10781",
-      "departamento": "LIMA",
-      "deptoLabel": "Lima",
-      "regionId": "lima",
-      "provincia": "Lima",
-      "distrito": "Ate",
-      "sector": "Ucv 205 F Ampliación Ang",
-      "tipo": "PREVENCIÓN",
-      "marcoLegal": "CONVENIO N° 002-2026-VIVIENDA/VMVU/PNC",
-      "descripcion": "“LIMPIEZA, DESCOLMATACIÓN Y ELIMINACIÓN DE MATERIAL EXCEDENTE EN EL CAUCE DE LA QUEBRADA – ZONA R: SECTOR UCV 205 F AMPLIACIÓN ANG ATE-PROVINCIA DE LIMA – DEPARTAMENTO DE LIMA”",
-      "fechaInicio": "18/12/2026",
-      "fechaFin": "01/01/2027",
-      "maquinaria": [
-        "EXCAVADORA HIDRAULICA ( TJT10120)"
-      ]
-    },
-    {
-      "n": 23,
       "idIntervencion": "10714",
       "departamento": "LIMA",
       "deptoLabel": "Lima",
@@ -461,7 +443,7 @@
       "maquinaria": []
     },
     {
-      "n": 24,
+      "n": 23,
       "idIntervencion": "10715",
       "departamento": "LIMA",
       "deptoLabel": "Lima",
@@ -479,7 +461,7 @@
       ]
     },
     {
-      "n": 25,
+      "n": 24,
       "idIntervencion": "10756",
       "departamento": "LIMA",
       "deptoLabel": "Lima",
@@ -498,7 +480,7 @@
       ]
     },
     {
-      "n": 26,
+      "n": 25,
       "idIntervencion": "10687",
       "departamento": "LORETO",
       "deptoLabel": "Loreto",
@@ -516,7 +498,7 @@
       ]
     },
     {
-      "n": 27,
+      "n": 26,
       "idIntervencion": "10762",
       "departamento": "PASCO",
       "deptoLabel": "Pasco",
@@ -535,7 +517,7 @@
       ]
     },
     {
-      "n": 28,
+      "n": 27,
       "idIntervencion": "10579",
       "departamento": "PIURA",
       "deptoLabel": "Piura",
@@ -551,7 +533,7 @@
       "maquinaria": []
     },
     {
-      "n": 29,
+      "n": 28,
       "idIntervencion": "10552",
       "departamento": "PIURA",
       "deptoLabel": "Piura",
@@ -567,7 +549,7 @@
       "maquinaria": []
     },
     {
-      "n": 30,
+      "n": 29,
       "idIntervencion": "10799",
       "departamento": "PIURA",
       "deptoLabel": "Piura",
@@ -586,7 +568,7 @@
       ]
     },
     {
-      "n": 31,
+      "n": 30,
       "idIntervencion": "10760",
       "departamento": "PIURA",
       "deptoLabel": "Piura",
@@ -607,7 +589,7 @@
       ]
     },
     {
-      "n": 32,
+      "n": 31,
       "idIntervencion": "10796",
       "departamento": "PUNO",
       "deptoLabel": "Puno",
@@ -623,7 +605,7 @@
       "maquinaria": []
     },
     {
-      "n": 33,
+      "n": 32,
       "idIntervencion": "9844",
       "departamento": "PUNO",
       "deptoLabel": "Puno",
@@ -639,7 +621,7 @@
       "maquinaria": []
     },
     {
-      "n": 34,
+      "n": 33,
       "idIntervencion": "10797",
       "departamento": "PUNO",
       "deptoLabel": "Puno",
@@ -655,7 +637,7 @@
       "maquinaria": []
     },
     {
-      "n": 35,
+      "n": 34,
       "idIntervencion": "10718",
       "departamento": "TACNA",
       "deptoLabel": "Tacna",
@@ -673,7 +655,7 @@
       ]
     },
     {
-      "n": 36,
+      "n": 35,
       "idIntervencion": "10840",
       "departamento": "TUMBES",
       "deptoLabel": "Tumbes",
@@ -694,7 +676,7 @@
       ]
     },
     {
-      "n": 37,
+      "n": 36,
       "idIntervencion": "10342",
       "departamento": "TUMBES",
       "deptoLabel": "Tumbes",
@@ -717,7 +699,7 @@
       ]
     },
     {
-      "n": 38,
+      "n": 37,
       "idIntervencion": "10734",
       "departamento": "TUMBES",
       "deptoLabel": "Tumbes",
@@ -736,7 +718,7 @@
       ]
     },
     {
-      "n": 39,
+      "n": 38,
       "idIntervencion": "10733",
       "departamento": "TUMBES",
       "deptoLabel": "Tumbes",
