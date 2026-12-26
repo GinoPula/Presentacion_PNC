@@ -2,7 +2,7 @@
   "meta": {
     "fuente": "Consulta en vivo a MAIN (producción), periodo 2026",
     "fechaCorte": "25/12/2026",
-    "horaCorte": "18:43",
+    "horaCorte": "19:13",
     "filtros": {
       "tipo": "Emergencia y Prevención",
       "estado": "En ejecución",
@@ -90,8 +90,8 @@
       "tipo": "PREVENCIÓN",
       "estado": "EN EJECUCIÓN",
       "descripcion": "LIMPIEZA Y DESCOLMATACIÓN DEL CAUCE DE LA QUEBRADA EL NIÑO, LOCALIDAD SAN ISIDRO, DISTRITO CORRALES, PROVINCIA TUMBES, DEPARTAMENTO TUMBES",
-      "kmAcum": 0.46,
-      "volAcum": 6000.0,
+      "kmAcum": 0.56,
+      "volAcum": 7300.0,
       "pob": 878,
       "n": 6
     },
