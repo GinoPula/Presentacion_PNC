@@ -2,7 +2,7 @@
   "meta": {
     "fuente": "Consulta en vivo a bd_geovivienda (pnc.tb_em_intervencion), periodo 2026",
     "fechaCorte": "26/12/2026",
-    "horaCorte": "08:29",
+    "horaCorte": "09:00",
     "generadoDesc": "ESTADO = \"EN EJECUCIÓN\" sobre el reporte nacional de intervenciones del MAIN, las 23 UBO/departamentos."
   },
   "items": [
@@ -101,11 +101,11 @@
       "fechaInicio": "09/12/2026",
       "fechaFin": "30/12/2026",
       "maquinaria": [
-        "REMOLCADOR ( EGM-982)",
-        "VOLQUETE ( EGM-805)",
         "EXCAVADORA HIDRAULICA ( D523227)",
+        "VOLQUETE ( EGM-805)",
         "PLATAFORMA (CAMA BAJA) ( EGO-464)",
         "CAMIONETA ( EGM-015)",
+        "REMOLCADOR ( EGM-982)",
         "VOLQUETE ( EGM-822)"
       ]
     },
@@ -125,11 +125,11 @@
       "fechaFin": "30/12/2026",
       "maquinaria": [
         "VOLQUETE ( EGN-052)",
-        "CAMIONETA ( EGM-015)",
-        "PLATAFORMA (CAMA BAJA) ( EGO-464)",
+        "EXCAVADORA HIDRAULICA ( D523227)",
         "REMOLCADOR ( EGM-982)",
-        "VOLQUETE ( EGV-782)",
-        "EXCAVADORA HIDRAULICA ( D523227)"
+        "PLATAFORMA (CAMA BAJA) ( EGO-464)",
+        "CAMIONETA ( EGM-015)",
+        "VOLQUETE ( EGV-782)"
       ]
     },
     {
@@ -166,13 +166,13 @@
       "fechaInicio": "07/12/2026",
       "fechaFin": "24/12/2026",
       "maquinaria": [
-        "PLATAFORMA (CAMA BAJA) ( EGO-137)",
         "REMOLCADOR ( EGO-046)",
-        "CARGADOR FRONTAL ( JLX00213)",
         "EXCAVADORA HIDRAULICA ( D810408)",
         "CAMIONETA ( EGL-971)",
         "VOLQUETE ( EGM-809)",
-        "VOLQUETE ( EGM-771)"
+        "VOLQUETE ( EGM-771)",
+        "PLATAFORMA (CAMA BAJA) ( EGO-137)",
+        "CARGADOR FRONTAL ( JLX00213)"
       ]
     },
     {
@@ -190,9 +190,9 @@
       "fechaInicio": "30/11/2026",
       "fechaFin": "19/12/2026",
       "maquinaria": [
-        "MOTONIVELADORA ( SZL03379)",
+        "CARGADOR FRONTAL ( M5K00334)",
         "VOLQUETE ( EGV-819)",
-        "CARGADOR FRONTAL ( M5K00334)"
+        "MOTONIVELADORA ( SZL03379)"
       ]
     },
     {
@@ -228,11 +228,11 @@
       "fechaInicio": "04/12/2026",
       "fechaFin": "15/12/2026",
       "maquinaria": [
-        "VOLQUETE ( EGV-835)",
-        "VOLQUETE ( EGV-774)",
+        "VOLQUETE ( EGV-848)",
         "CARGADOR FRONTAL ( JLX00219)",
         "RODILLO COMPACTADOR ( H1762462)",
-        "VOLQUETE ( EGV-848)"
+        "VOLQUETE ( EGV-774)",
+        "VOLQUETE ( EGV-835)"
       ]
     },
     {
@@ -270,11 +270,11 @@
       "fechaInicio": "12/12/2026",
       "fechaFin": "25/12/2026",
       "maquinaria": [
-        "VOLQUETE ( EGM-818)",
+        "CAMIONETA ( EGM-019)",
         "EXCAVADORA HIDRAULICA ( A10878)",
         "VOLQUETE ( EGM-819)",
+        "VOLQUETE ( EGM-818)",
         "REMOLCADOR ( EGN-096)",
-        "CAMIONETA ( EGM-019)",
         "CARGADOR FRONTAL ( JLX00830)"
       ]
     },
@@ -421,33 +421,13 @@
       "fechaFin": "13/01/2027",
       "maquinaria": [
         "CARGADOR FRONTAL ( D001614)",
-        "VOLQUETE ( EAJ-423)",
         "VOLQUETE ( EAJ-396)",
+        "VOLQUETE ( EAJ-423)",
         "RETROEXCAVADORA ( 286748)"
       ]
     },
     {
       "n": 22,
-      "idIntervencion": "10738",
-      "departamento": "LIMA",
-      "deptoLabel": "Lima",
-      "regionId": "lima",
-      "provincia": "Canta",
-      "distrito": "Santa Rosa De Quives",
-      "sector": "Puente Trapiche – Río Chillón",
-      "tipo": "PREVENCIÓN",
-      "marcoLegal": "CONVENIO N°04-2026-VIVIENDA/VMVU/PNC",
-      "descripcion": "“LIMPIEZA, DESCOLMATACIÓN Y CONFORMACION DE DIQUE CON MATERIAL PROPIO DEL CAUCE DE LA RÍO CHILLÓN, SECTOR PUENTE TRAPICHE, DISTRITO DE SANTA ROSA DE QUIVES, PROVINCIA DE CANTA, DEPARTAMENTO DE LIMA”.",
-      "fechaInicio": "01/12/2026",
-      "fechaFin": "25/12/2026",
-      "maquinaria": [
-        "EXCAVADORA HIDRAULICA ( D810454)",
-        "VOLQUETE ( EGV-840)",
-        "VOLQUETE ( EGV-784)"
-      ]
-    },
-    {
-      "n": 23,
       "idIntervencion": "10781",
       "departamento": "LIMA",
       "deptoLabel": "Lima",
@@ -463,6 +443,22 @@
       "maquinaria": [
         "EXCAVADORA HIDRAULICA ( TJT10120)"
       ]
+    },
+    {
+      "n": 23,
+      "idIntervencion": "10714",
+      "departamento": "LIMA",
+      "deptoLabel": "Lima",
+      "regionId": "lima",
+      "provincia": "Lima",
+      "distrito": "Chaclacayo",
+      "sector": "Los Cóndores - Tributario N.° 03",
+      "tipo": "PREVENCIÓN",
+      "marcoLegal": "ADENDA N°2 CONVENIO Nº 008-2024-VIVIENDA/VMVU/PNC",
+      "descripcion": "“LIMPIEZA, DESCOLMATACIÓN Y CONFORMACIÓN DE DIQUES CON MATERIAL PROPIO EN EL CAUCE TRIBUTARIO N.° 03 (TRAMO 1) DE LA QUEBRADA LOS CÓNDORES, DISTRITO DE CHACLACAYO, PROVINCIA Y DEPARTAMENTO DE LIMA”.",
+      "fechaInicio": "24/12/2026",
+      "fechaFin": "05/01/2027",
+      "maquinaria": []
     },
     {
       "n": 24,
@@ -604,10 +600,10 @@
       "fechaInicio": "02/12/2026",
       "fechaFin": "21/12/2026",
       "maquinaria": [
-        "VOLQUETE ( EAJ-390)",
-        "VOLQUETE ( EAJ-455)",
         "CARGADOR FRONTAL ( D001580)",
-        "EXCAVADORA HIDRAULICA ( 810139)"
+        "VOLQUETE ( EAJ-455)",
+        "EXCAVADORA HIDRAULICA ( 810139)",
+        "VOLQUETE ( EAJ-390)"
       ]
     },
     {
@@ -712,12 +708,12 @@
       "fechaInicio": "19/12/2026",
       "fechaFin": "26/12/2026",
       "maquinaria": [
-        "EXCAVADORA HIDRAULICA ( TJT10112)",
-        "CARGADOR FRONTAL ( D001608)",
+        "VOLQUETE ( EAJ-392)",
         "CAMIONETA ( EGM-052)",
+        "CARGADOR FRONTAL ( D001608)",
         "REMOLCADOR ( EAJ-355)",
-        "VOLQUETE ( EAJ-395)",
-        "VOLQUETE ( EAJ-392)"
+        "EXCAVADORA HIDRAULICA ( TJT10112)",
+        "VOLQUETE ( EAJ-395)"
       ]
     },
     {
@@ -754,8 +750,8 @@
       "fechaInicio": "27/11/2026",
       "fechaFin": "26/12/2026",
       "maquinaria": [
-        "CAMION CISTERNA DE AGUA ( EGN-007)",
-        "CAMIONETA ( EGM-052)"
+        "CAMIONETA ( EGM-052)",
+        "CAMION CISTERNA DE AGUA ( EGN-007)"
       ]
     }
   ]

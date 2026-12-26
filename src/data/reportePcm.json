@@ -2,7 +2,7 @@
   "meta": {
     "fuente": "Consulta en vivo a MAIN (producción), periodo 2026",
     "fechaCorte": "26/12/2026",
-    "horaCorte": "08:29",
+    "horaCorte": "09:00",
     "filtros": {
       "tipo": "Emergencia y Prevención",
       "estado": "En ejecución",
@@ -182,20 +182,6 @@
     {
       "depto": "LIMA",
       "deptoLabel": "Lima",
-      "provincia": "Canta",
-      "distrito": "Santa Rosa De Quives",
-      "ficha": "166-2026-LDP-LIM",
-      "tipo": "PREVENCIÓN",
-      "estado": "EN EJECUCIÓN",
-      "descripcion": "“LIMPIEZA, DESCOLMATACIÓN Y CONFORMACION DE DIQUE CON MATERIAL PROPIO DEL CAUCE DE LA RÍO CHILLÓN, SECTOR PUENTE TRAPICHE, DISTRITO DE SANTA ROSA DE QUIVES, PROVINCIA DE CANTA, DEPARTAMENTO DE LIMA”.",
-      "kmAcum": 0.157,
-      "volAcum": 7771.2,
-      "pob": 380,
-      "n": 13
-    },
-    {
-      "depto": "LIMA",
-      "deptoLabel": "Lima",
       "provincia": "Lima",
       "distrito": "Ate",
       "ficha": "171-2026-LDP-LIM",
@@ -205,6 +191,20 @@
       "kmAcum": 0.13,
       "volAcum": 1650.0,
       "pob": 710,
+      "n": 13
+    },
+    {
+      "depto": "LIMA",
+      "deptoLabel": "Lima",
+      "provincia": "Lima",
+      "distrito": "Chaclacayo",
+      "ficha": "162-2026-LDP-LIM",
+      "tipo": "PREVENCIÓN",
+      "estado": "EN EJECUCIÓN",
+      "descripcion": "“LIMPIEZA, DESCOLMATACIÓN Y CONFORMACIÓN DE DIQUES CON MATERIAL PROPIO EN EL CAUCE TRIBUTARIO N.° 03 (TRAMO 1) DE LA QUEBRADA LOS CÓNDORES, DISTRITO DE CHACLACAYO, PROVINCIA Y DEPARTAMENTO DE LIMA”.",
+      "kmAcum": 0.0,
+      "volAcum": 0.0,
+      "pob": 720,
       "n": 14
     },
     {
@@ -216,8 +216,8 @@
       "tipo": "PREVENCIÓN",
       "estado": "EN EJECUCIÓN",
       "descripcion": "“LIMPIEZA, DESCOLMATACIÓN Y CONFORMACION DE DIQUE CON MATERIAL PROPIO EN AMBAS MÁRGENES DEL RÍO LURÍN DE LA PROGRESIVA 0+404 HASTA 0+808, SECTOR PUENTE MOLLE (RANCHITO) TRAMO 2, DISTRITO DE CIENEGUILLA, PROVINCIA LIMA – DEPARTAMENTO LIMA”.",
-      "kmAcum": 0.366,
-      "volAcum": 14280.0,
+      "kmAcum": 0.377,
+      "volAcum": 14784.0,
       "pob": 400,
       "n": 15
     }
