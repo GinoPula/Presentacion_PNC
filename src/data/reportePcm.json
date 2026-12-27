@@ -1,16 +1,14 @@
 {
   "meta": {
     "fuente": "Consulta en vivo a MAIN (producción), periodo 2026",
-    "fechaCorte": "26/12/2026",
-    "horaCorte": "23:46",
+    "fechaCorte": "27/12/2026",
+    "horaCorte": "00:17",
     "filtros": {
       "tipo": "Emergencia y Prevención",
       "estado": "En ejecución",
       "actividad": "Todas"
     },
-    "avisos": [
-      "Lima 163-2026-LDP-LIM: avance con fecha futura 27/12/2026 (no se suma)"
-    ]
+    "avisos": []
   },
   "items": [
     {
