@@ -18658,7 +18658,7 @@ const mapaIntervenciones = {
     "provincia": "Maynas",
     "distrito": "San Juan Bautista",
     "sector": "Nueva Ciudad De Belen - Varillalito",
-    "descripcion": "ABASTECIMIENTO DE AGUA PARA CONSUMO HUMANO EN LA NUEVA CIUDAD DE BELÉN - VARILLALITO, DISTRITO DE SAN JUAN BAUTISTA, PROVINCIA DE MAYNAS, DEPARTAMENTO DE LORETO.    ",
+    "descripcion": "ABASTECIMIENTO DE AGUA PARA CONSUMO HUMANO EN LA NUEVA CIUDAD DE BELÉN - VARILLALITO, DISTRITO DE SAN JUAN BAUTISTA, PROVINCIA DE MAYNAS, DEPARTAMENTO DE LORETO.     ",
     "ficha": "028-2026-AA-U-LOR",
     "fechaInicio": "04/11/2026",
     "fechaFin": "03/12/2026",
@@ -18666,7 +18666,7 @@ const mapaIntervenciones = {
     "poblacionSinDuplicar": 1000,
     "volumen": 720,
     "km": 0,
-    "enlace": null
+    "enlace": "https://drive.google.com/drive/folders/1eZEqEypwu7KfBx18lZx8JTHGrgzwfNP5"
   },
   {
     "id": 10688,
@@ -18677,7 +18677,7 @@ const mapaIntervenciones = {
     "provincia": "Maynas",
     "distrito": "San Juan Bautista",
     "sector": "Aa.Hh. 01 De Noviembre",
-    "descripcion": "CARGUÍO Y TRASLADO DE MATERIAL DE PRÉSTAMO PARA RELLENOS DE VÍAS DE ACCESO EN EL AA.HH. 01 DE NOVIEMBRE DEL DISTRITO DE SAN JUAN BAUTISTA, PROVINCIA DE MAYNAS, DEPARTAMENTO DE LORETO  ",
+    "descripcion": "CARGUÍO Y TRASLADO DE MATERIAL DE PRÉSTAMO PARA RELLENOS DE VÍAS DE ACCESO EN EL AA.HH. 01 DE NOVIEMBRE DEL DISTRITO DE SAN JUAN BAUTISTA, PROVINCIA DE MAYNAS, DEPARTAMENTO DE LORETO   ",
     "ficha": "024-2026-CTMPV-U-LOR",
     "fechaInicio": "01/12/2026",
     "fechaFin": "15/12/2026",
@@ -18685,7 +18685,7 @@ const mapaIntervenciones = {
     "poblacionSinDuplicar": 4900,
     "volumen": 2506,
     "km": 1.79,
-    "enlace": null
+    "enlace": "https://drive.google.com/drive/folders/1dOo9zl_PQAB5h5qooU8u9noSd57BLUK7"
   },
   {
     "id": 10687,
