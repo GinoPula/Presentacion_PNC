@@ -18582,7 +18582,7 @@ const mapaIntervenciones = {
     "provincia": "Maynas",
     "distrito": "San Juan Bautista",
     "sector": "Punchana",
-    "descripcion": "ABASTECIMIENTO DE AGUA PARA CONSUMO HUMANO EN EL DISTRITO DE PUNCHANA, PROVINCIA DE MAYNAS, DEPARTAMENTO DE LORETO.        ",
+    "descripcion": "ABASTECIMIENTO DE AGUA PARA CONSUMO HUMANO EN EL DISTRITO DE PUNCHANA, PROVINCIA DE MAYNAS, DEPARTAMENTO DE LORETO.         ",
     "ficha": "020-2026-AA-U-LOR",
     "fechaInicio": "25/09/2026",
     "fechaFin": "23/11/2026",
@@ -18590,7 +18590,7 @@ const mapaIntervenciones = {
     "poblacionSinDuplicar": 835,
     "volumen": 880,
     "km": 0,
-    "enlace": null
+    "enlace": "https://drive.google.com/drive/folders/13h0z-JHcPN3b3Hirfu6UCdM4fgOrWlXN"
   },
   {
     "id": 9410,
