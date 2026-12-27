@@ -18544,7 +18544,7 @@ const mapaIntervenciones = {
     "provincia": "Maynas",
     "distrito": "San Juan Bautista",
     "sector": "San Juan Bautista",
-    "descripcion": "ABASTECIMIENTO DE AGUA PARA CONSUMO HUMANO EN LA NUEVA CIUDAD DE BELÉN - VARILLALITO, DISTRITO DE SAN JUAN BAUTISTA, PROVINCIA DE MAYNAS, DEPARTAMENTO DE LORETO.     ",
+    "descripcion": "ABASTECIMIENTO DE AGUA PARA CONSUMO HUMANO EN LA NUEVA CIUDAD DE BELÉN - VARILLALITO, DISTRITO DE SAN JUAN BAUTISTA, PROVINCIA DE MAYNAS, DEPARTAMENTO DE LORETO.      ",
     "ficha": "021-2026-AA-U-LOR",
     "fechaInicio": "08/08/2026",
     "fechaFin": "03/10/2026",
@@ -18552,7 +18552,7 @@ const mapaIntervenciones = {
     "poblacionSinDuplicar": 1000,
     "volumen": 1360,
     "km": 0,
-    "enlace": null
+    "enlace": "https://drive.google.com/drive/folders/1FSytb-ZIJJ7pXtNBM-Kun_E9uNFDW_g5"
   },
   {
     "id": 9407,
@@ -18601,7 +18601,7 @@ const mapaIntervenciones = {
     "provincia": "Maynas",
     "distrito": "San Juan Bautista",
     "sector": "Nueva Ciudad De Belen - Varillalito",
-    "descripcion": "ABASTECIMIENTO DE AGUA PARA CONSUMO HUMANO EN LA NUEVA CIUDAD DE BELÉN - VARILLALITO, DISTRITO DE SAN JUAN BAUTISTA, PROVINCIA DE MAYNAS, DEPARTAMENTO DE LORETO. ",
+    "descripcion": "ABASTECIMIENTO DE AGUA PARA CONSUMO HUMANO EN LA NUEVA CIUDAD DE BELÉN - VARILLALITO, DISTRITO DE SAN JUAN BAUTISTA, PROVINCIA DE MAYNAS, DEPARTAMENTO DE LORETO.  ",
     "ficha": "025-2026-AA-U-LOR",
     "fechaInicio": "05/10/2026",
     "fechaFin": "03/11/2026",
@@ -18609,7 +18609,7 @@ const mapaIntervenciones = {
     "poblacionSinDuplicar": 1000,
     "volumen": 720,
     "km": 0,
-    "enlace": null
+    "enlace": "https://drive.google.com/drive/folders/1z6wg1Gv3N-Fzx5nHLvOvIPEkkEdgSY-U"
   },
   {
     "id": 9412,
@@ -18639,7 +18639,7 @@ const mapaIntervenciones = {
     "provincia": "Maynas",
     "distrito": "San Juan Bautista",
     "sector": "Habilitacion Urbana Varillalito",
-    "descripcion": "CARGUÍO Y TRASLADO DE MATERIAL DE PRÉSTAMO PARA RELLENOS DE VÍAS DE ACCESO EN LA HABILITACION URBANA VARILLALITO DEL DISTRITO DE SAN JUAN BAUTISTA, PROVINCIA DE MAYNAS, DEPARTAMENTO DE LORETO      ",
+    "descripcion": "CARGUÍO Y TRASLADO DE MATERIAL DE PRÉSTAMO PARA RELLENOS DE VÍAS DE ACCESO EN LA HABILITACION URBANA VARILLALITO DEL DISTRITO DE SAN JUAN BAUTISTA, PROVINCIA DE MAYNAS, DEPARTAMENTO DE LORETO       ",
     "ficha": "026-2026-CTMPV-U-LOR",
     "fechaInicio": "03/11/2026",
     "fechaFin": "27/11/2026",
@@ -18647,7 +18647,7 @@ const mapaIntervenciones = {
     "poblacionSinDuplicar": 2000,
     "volumen": 2310,
     "km": 1.65,
-    "enlace": null
+    "enlace": "https://drive.google.com/drive/folders/13TtlwBsG7jH1XNELL_T1gmkMWxtgsmwh"
   },
   {
     "id": 10668,
