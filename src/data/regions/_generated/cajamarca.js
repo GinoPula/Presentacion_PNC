@@ -3,10 +3,10 @@
 export default {
   ejecutadasPorTipo: [
     { tipo: 'Emergencia', cantidad: 4, m3: 29550.0, km: 1.85, poblacion: 1892, provincias: ['San Ignacio'] },
-    { tipo: 'Prevención', cantidad: 34, m3: 211015.03, km: 15.51, poblacion: 18720, provincias: ['Cajabamba', 'Cajamarca', 'Contumaza', 'San Marcos', 'San Miguel'] },
+    { tipo: 'Prevención', cantidad: 35, m3: 223538.53, km: 16.64, poblacion: 21520, provincias: ['Cajabamba', 'Cajamarca', 'Contumaza', 'San Marcos', 'San Miguel'] },
     { tipo: 'Urgente atención', cantidad: 61, m3: 255576.11, km: 203.17, poblacion: 65995, provincias: ['Cajamarca', 'Celendin', 'Contumaza', 'Cutervo', 'Jaen', 'San Ignacio'] },
   ],
-  ejecutadasTotal: { cantidad: 99, m3: 496141.14, m3AguaPotable: 3540.0, km: 220.52, poblacion: 86607 },
+  ejecutadasTotal: { cantidad: 100, m3: 508664.64, m3AguaPotable: 3540.0, km: 221.66, poblacion: 89407 },
 
   anioAnterior: '2025',
   ejecutadasPorTipoAnioAnterior: [
@@ -19,7 +19,6 @@ export default {
   enEjecucion: [
     { provincia: 'Cutervo', distrito: 'La Ramada', tipo: 'Urgente atención', descripcion: ' “MEJORAMIENTO DE LA TRANSITABILIDAD DE LA VIA: LOS PUENTES SINSHAHUAL, DISTRITO DE LA RAMADA, PROVINCIA DE CUTERVO, DEPARTAMENTO CAJAMARCA”   ', inicio: '30/11/2026', fin: '29/12/2026', volAcum: 1815.0, kmAcum: 1.95, poblacion: 233, poblacionSinDuplicar: 233 },
     { provincia: 'San Ignacio', distrito: 'Chirinos', tipo: 'Urgente atención', descripcion: ' “MEJORAMIENTO Y RECUPERACION DE LA TRANSITABILIDAD DE LAS VIAS DE ACCESO QUE UNE EL DISTRITO DE CHIRINOS, TRAMO: CENTRO POBLADO LAS PIRIAS-SECTOR VISTA HERMOSA, DEL DISTRITO DE CHIRINOS, PROVINCIA DE SAN IGNACIO, DEPARTAMENTO DE CAJAMARCA” ', inicio: '04/12/2026', fin: '15/12/2026', volAcum: 0.0, kmAcum: 0.0, poblacion: 677, poblacionSinDuplicar: 677 },
-    { provincia: 'Cajamarca', distrito: 'Los Baños Del Inca', tipo: 'Prevención', descripcion: '“LIMPIEZA, DESCOLMATACIÓN Y CONFORMACIÓN DE DIQUE EN EL RIO CHONTA, DESDE LA PROG. KM 00+000 HASTA LA PROG. KM 01+140, EN EL SECTOR LAS CASITAS, DISTRITO DE LOS BAÑOS DEL INCA, PROVINCIA DE CAJAMARCA, DEPARTAMENTO DE CAJAMARCA”.  ', inicio: '07/12/2026', fin: '24/12/2026', volAcum: 12523.5, kmAcum: 1.14, poblacion: 2800, poblacionSinDuplicar: 2800 },
   ],
 
   programadasCols: ['provincia', 'distrito'],
