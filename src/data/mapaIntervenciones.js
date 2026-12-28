@@ -10523,7 +10523,7 @@ const mapaIntervenciones = {
     "provincia": "Canta",
     "distrito": "Santa Rosa De Quives",
     "sector": "Macas – Quebrada Socos",
-    "descripcion": " LIMPIEZA, DESCOLMATACIÓN Y CONFORMACION DE DIQUE CON MATERIAL PROPIO DEL CAUCE DE LA QUEBRADA SOCOS, SECTOR MACAS-TRAMO IV, DISTRITO DE SANTA ROSA DE QUIVES, PROVINCIA DE CANTA, DEPARTAMENTO DE LIMA     ",
+    "descripcion": " LIMPIEZA, DESCOLMATACIÓN Y CONFORMACION DE DIQUE CON MATERIAL PROPIO DEL CAUCE DE LA QUEBRADA SOCOS, SECTOR MACAS-TRAMO IV, DISTRITO DE SANTA ROSA DE QUIVES, PROVINCIA DE CANTA, DEPARTAMENTO DE LIMA      ",
     "ficha": "136-2026-LDP-LIM",
     "fechaInicio": "16/10/2026",
     "fechaFin": "29/10/2026",
@@ -10629,25 +10629,6 @@ const mapaIntervenciones = {
     "enlace": null
   },
   {
-    "id": 10367,
-    "lat": -12.008145,
-    "lng": -76.87172,
-    "estado": "Ejecutada",
-    "tipo": "Prevención",
-    "provincia": "Lima",
-    "distrito": "Lurigancho",
-    "sector": "La Bocatoma De La Ptap Huachipa",
-    "descripcion": "DESCOLMATACIÓN, ENCAUZAMIENTO DEL CAUCE DEL RIO RIMAC Y REFORZAMIENTO DE DIQUE CON MATERIAL PROPIO, AGUAS ARRIBA DEL BARRAJE FIJO, EN LA PROGRESIVA 1+000 KM AL 1+260 KM DE LA BOCATOMA DE LA PTAP HUACHIPA, DISTRITO DE LURIGANCHO-CHOSICA, PROVINCIA Y DEPARTAMENTO LIMA             ",
-    "ficha": "113-2026-LDP-LIM",
-    "fechaInicio": "28/10/2026",
-    "fechaFin": "16/11/2026",
-    "poblacion": 2500000,
-    "poblacionSinDuplicar": 0,
-    "volumen": 21097.8,
-    "km": 0.346,
-    "enlace": null
-  },
-  {
     "id": 10623,
     "lat": -11.949514,
     "lng": -77.095065,
@@ -10664,6 +10645,25 @@ const mapaIntervenciones = {
     "poblacionSinDuplicar": 2543,
     "volumen": 6510,
     "km": 0.31,
+    "enlace": null
+  },
+  {
+    "id": 10367,
+    "lat": -12.008145,
+    "lng": -76.87172,
+    "estado": "Ejecutada",
+    "tipo": "Prevención",
+    "provincia": "Lima",
+    "distrito": "Lurigancho",
+    "sector": "La Bocatoma De La Ptap Huachipa",
+    "descripcion": "DESCOLMATACIÓN, ENCAUZAMIENTO DEL CAUCE DEL RIO RIMAC Y REFORZAMIENTO DE DIQUE CON MATERIAL PROPIO, AGUAS ARRIBA DEL BARRAJE FIJO, EN LA PROGRESIVA 1+000 KM AL 1+260 KM DE LA BOCATOMA DE LA PTAP HUACHIPA, DISTRITO DE LURIGANCHO-CHOSICA, PROVINCIA Y DEPARTAMENTO LIMA             ",
+    "ficha": "113-2026-LDP-LIM",
+    "fechaInicio": "28/10/2026",
+    "fechaFin": "16/11/2026",
+    "poblacion": 2500000,
+    "poblacionSinDuplicar": 0,
+    "volumen": 21097.8,
+    "km": 0.346,
     "enlace": null
   },
   {
@@ -18841,8 +18841,8 @@ const mapaIntervenciones = {
     "fechaFin": "28/12/2026",
     "poblacion": 1140,
     "poblacionSinDuplicar": 1140,
-    "volumen": 6960,
-    "km": 2.54,
+    "volumen": 8870,
+    "km": 2.645,
     "enlace": null
   }
 ],
