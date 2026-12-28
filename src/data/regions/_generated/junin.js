@@ -3,10 +3,10 @@
 export default {
   ejecutadasPorTipo: [
     { tipo: 'Emergencia', cantidad: 24, m3: 232019.0, km: 42.67, poblacion: 271453, provincias: ['Chanchamayo', 'Chupaca', 'Huancayo', 'Satipo', 'Tarma'] },
-    { tipo: 'Prevención', cantidad: 25, m3: 168555.0, km: 26.07, poblacion: 296710, provincias: ['Chanchamayo', 'Concepcion', 'Huancayo', 'Jauja', 'Satipo'] },
+    { tipo: 'Prevención', cantidad: 26, m3: 173195.0, km: 26.7, poblacion: 298558, provincias: ['Chanchamayo', 'Concepcion', 'Huancayo', 'Jauja', 'Satipo'] },
     { tipo: 'Urgente atención', cantidad: 1, m3: 120.0, km: 0.33, poblacion: 1580, provincias: ['Chupaca'] },
   ],
-  ejecutadasTotal: { cantidad: 50, m3: 400694.0, m3AguaPotable: 120.0, km: 69.07, poblacion: 569743 },
+  ejecutadasTotal: { cantidad: 51, m3: 405334.0, m3AguaPotable: 120.0, km: 69.71, poblacion: 571591 },
 
   anioAnterior: '2025',
   ejecutadasPorTipoAnioAnterior: [
@@ -16,7 +16,6 @@ export default {
   ejecutadasTotalAnioAnterior: { cantidad: 38, m3: 302570.0, m3AguaPotable: 0.0, km: 44.2, poblacion: 65172 },
 
   enEjecucion: [
-    { provincia: 'Huancayo', distrito: 'Quichuay', tipo: 'Prevención', descripcion: ' LIMPIEZA, DESCOLMATACION Y ENCAUZAMIENTO CON MATERIAL PROPIO DEL RIO ACHAMAYO DE LA PROG. 0+000 A LA PROG. 0+636.92 KM, EN LA ZONA URBANA DEL DISTRITO DE QUICHUAY, PROVINCIA DE HUANCAYO, DEPARTAMENTO DE JUNIN ', inicio: '04/12/2026', fin: '18/12/2026', volAcum: 300.0, kmAcum: 0.04, poblacion: 1848, poblacionSinDuplicar: 1848 },
     { provincia: 'Tarma', distrito: 'Tarma', tipo: 'Prevención', descripcion: ' LIMPIEZA, DESCOLMATACION Y ENCAUZAMIENTO DEL RIO TARMA COMPRENDIDO DEL  KILOMETRO 0+000 AL KILOMETRO 0+523.77 (523.77 ML), EN LA ZONA URBANA DEL DISTRITO DE TARMA, PROVINCIA TARMA, REGION JUNIN ', inicio: '05/12/2026', fin: '19/12/2026', volAcum: 0.0, kmAcum: 0.0, poblacion: 6000, poblacionSinDuplicar: 6000 },
   ],
 
