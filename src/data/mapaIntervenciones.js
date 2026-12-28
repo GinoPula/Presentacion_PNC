@@ -11118,8 +11118,8 @@ const mapaIntervenciones = {
     "fechaFin": "05/01/2027",
     "poblacion": 720,
     "poblacionSinDuplicar": 720,
-    "volumen": 2475,
-    "km": 0.165,
+    "volumen": 360,
+    "km": 0.024,
     "enlace": null
   }
 ],
@@ -15929,10 +15929,10 @@ const mapaIntervenciones = {
     "provincia": "San Marcos",
     "distrito": "Eduardo Villanueva",
     "sector": "Choropampa (P. Alta)",
-    "descripcion": "“DESCOLMATACIÓN Y CONFORMACIÓN DE DIQUE EN EL MARGEN IZQUIERDO DE LA QUEBRADA CEDROCUCHO, DESDE LA PROGRESIVA KM 00+000 HASTA LA PROGRESIVA KM 00+450, CASERÍO CHOROPAMPA (PARTE ALTA), DISTRITO DE EDUARDO VILLANUEVA, PROVINCIA DE SAN MARCOS, DEPARTAMENTO DE CAJAMARCA”.   ",
+    "descripcion": "“DESCOLMATACIÓN Y CONFORMACIÓN DE DIQUE EN EL MARGEN IZQUIERDO DE LA QUEBRADA CEDROCUCHO, DESDE LA PROGRESIVA KM 00+000 HASTA LA PROGRESIVA KM 00+450, CASERÍO CHOROPAMPA (PARTE ALTA), DISTRITO DE EDUARDO VILLANUEVA, PROVINCIA DE SAN MARCOS, DEPARTAMENTO DE CAJAMARCA”.    ",
     "ficha": "FTI N° 016-2026-LD-PI-CAJ",
     "fechaInicio": "14/12/2026",
-    "fechaFin": "22/12/2026",
+    "fechaFin": "23/12/2026",
     "poblacion": 350,
     "poblacionSinDuplicar": 350,
     "volumen": 11340,
