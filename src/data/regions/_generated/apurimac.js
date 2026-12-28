@@ -21,12 +21,10 @@ export default {
 
   programadasCols: ['provincia', 'distrito'],
   programadas: [
-    { provincia: 'Aymaraes', distrito: 'Chalhuanca', cantidad: 1, metaVol: 5906.5, metaKm: 0.6, poblacion: 0 },
   ],
-  programadasTotal: { cantidad: 1, metaVol: 5906.5, metaKm: 0.6, poblacion: 0 },
+  programadasTotal: { cantidad: 0, metaVol: 0, metaKm: 0, poblacion: 0 },
 
   programadasDetalle: [
-    { provincia: 'Aymaraes', distrito: 'Chalhuanca', sector: 'Unchiña', ficha: 'FTI N° 050-2026-LDP-APU', descripcion: '" ENCAUZAMIENTO Y REFORZAMIENTO DE DIQUES DEL CAUCE EN MARGEN IZQUIERDO Y DERECHO DE LA QUEBRADA PUENTE BALLON  PROGRESIVA KM 0+000 A KM 0+900, DISTRITO DE CHALHUANCA, PROVINCIA DE AYMARAES, REGIÓN APURIMAC".     ', fechaInicio: '01/12/2026', fechaFin: '25/12/2026', metaVol: 5906.5, metaKm: 0.6, poblacion: null, poblacionSinDuplicar: null },
   ],
 
   puntosCriticos: [
