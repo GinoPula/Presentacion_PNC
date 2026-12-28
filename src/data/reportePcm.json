@@ -2,7 +2,7 @@
   "meta": {
     "fuente": "Consulta en vivo a MAIN (producción), periodo 2026",
     "fechaCorte": "28/12/2026",
-    "horaCorte": "06:49",
+    "horaCorte": "07:20",
     "filtros": {
       "tipo": "Emergencia y Prevención",
       "estado": "En ejecución",
@@ -16,6 +16,20 @@
       "deptoLabel": "Piura",
       "provincia": "Huancabamba",
       "distrito": "Canchaque",
+      "ficha": "156-2026-LD-E-PIU",
+      "tipo": "EMERGENCIA",
+      "estado": "EN EJECUCIÓN",
+      "descripcion": "LIMPIEZA, DESCOLMATACIÓN Y CONFORMACION DE DIQUE CON MATERIAL PROPIO DEL CAUCE DE LA QUEBRADA LOS POTREROS, SECTOR POTREROS, DISTRITO CANCHAQUE, PROVINCIA HUANCABAMBA, DEPARTAMENTO PIURA DS180-R",
+      "kmAcum": 0.0,
+      "volAcum": 0.0,
+      "pob": 389,
+      "n": 1
+    },
+    {
+      "depto": "PIURA",
+      "deptoLabel": "Piura",
+      "provincia": "Huancabamba",
+      "distrito": "Canchaque",
       "ficha": "157-2026-LD-E-PIU",
       "tipo": "EMERGENCIA",
       "estado": "EN EJECUCIÓN",
@@ -23,20 +37,6 @@
       "kmAcum": 0.0,
       "volAcum": 0.0,
       "pob": 600,
-      "n": 1
-    },
-    {
-      "depto": "PIURA",
-      "deptoLabel": "Piura",
-      "provincia": "Huancabamba",
-      "distrito": "Huarmaca",
-      "ficha": "154-2026-LD-E-PIU",
-      "tipo": "EMERGENCIA",
-      "estado": "EN EJECUCIÓN",
-      "descripcion": "LIMPIEZA, DESCOLMATACION Y CONFORMACION DE DIQUE CON MATERIAL PROPIO EN AMBAS MARGENES DE LA QUEBRADA EL PROGRESO, SECTOR EL PROGRESO, DISTRITO HUARMACA, PROVINCIA HUANCABAMBA, DEPARTAMENTO DE PIURA DS180-R",
-      "kmAcum": 0.45,
-      "volAcum": 15000.0,
-      "pob": 80,
       "n": 2
     },
     {
@@ -54,20 +54,6 @@
       "n": 3
     },
     {
-      "depto": "PIURA",
-      "deptoLabel": "Piura",
-      "provincia": "Sechura",
-      "distrito": "Sechura",
-      "ficha": "046-2026-LD-P-PIU",
-      "tipo": "PREVENCIÓN",
-      "estado": "EN EJECUCIÓN",
-      "descripcion": "LIMPIEZA Y DESCOLMATACIÓN DE LA ZONA URBANA DEL DREN SECHURA TRAMO SAN PEDRO, (PROG. KM 8+970 – KM 07+470), DISTRITO DE SECHURA, PROVINCIA DE SECHURA, DEPARTAMENTO DE PIURA",
-      "kmAcum": 1.42,
-      "volAcum": 8700.0,
-      "pob": 15000,
-      "n": 4
-    },
-    {
       "depto": "TUMBES",
       "deptoLabel": "Tumbes",
       "provincia": "Contralmirante Villar",
@@ -79,7 +65,7 @@
       "kmAcum": 2.0,
       "volAcum": 600.0,
       "pob": 1516,
-      "n": 5
+      "n": 4
     },
     {
       "depto": "TUMBES",
@@ -93,7 +79,7 @@
       "kmAcum": 0.7,
       "volAcum": 9200.0,
       "pob": 878,
-      "n": 6
+      "n": 5
     },
     {
       "depto": "LAMBAYEQUE",
@@ -107,7 +93,7 @@
       "kmAcum": 0.0,
       "volAcum": 0.0,
       "pob": 0,
-      "n": 7
+      "n": 6
     },
     {
       "depto": "LA LIBERTAD",
@@ -121,7 +107,7 @@
       "kmAcum": 0.0,
       "volAcum": 0.0,
       "pob": 144,
-      "n": 8
+      "n": 7
     },
     {
       "depto": "LA LIBERTAD",
@@ -135,7 +121,7 @@
       "kmAcum": 0.0,
       "volAcum": 0.0,
       "pob": 5000,
-      "n": 9
+      "n": 8
     },
     {
       "depto": "ANCASH",
@@ -149,7 +135,7 @@
       "kmAcum": 0.0,
       "volAcum": 0.0,
       "pob": 256,
-      "n": 10
+      "n": 9
     },
     {
       "depto": "AREQUIPA",
@@ -163,7 +149,7 @@
       "kmAcum": 0.17,
       "volAcum": 6760.0,
       "pob": 380,
-      "n": 11
+      "n": 10
     },
     {
       "depto": "AREQUIPA",
@@ -177,7 +163,7 @@
       "kmAcum": 0.62,
       "volAcum": 6900.0,
       "pob": 900,
-      "n": 12
+      "n": 11
     },
     {
       "depto": "LIMA",
@@ -191,7 +177,7 @@
       "kmAcum": 0.0,
       "volAcum": 0.0,
       "pob": 720,
-      "n": 13
+      "n": 12
     },
     {
       "depto": "LIMA",
@@ -205,7 +191,7 @@
       "kmAcum": 0.377,
       "volAcum": 14784.0,
       "pob": 400,
-      "n": 14
+      "n": 13
     }
   ]
 }

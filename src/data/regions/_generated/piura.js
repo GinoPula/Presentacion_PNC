@@ -2,11 +2,11 @@
 // Este archivo se sobreescribe completo en cada corrida del pipeline de datos.
 export default {
   ejecutadasPorTipo: [
-    { tipo: 'Emergencia', cantidad: 26, m3: 164447.53, km: 36.17, poblacion: 46973, provincias: ['Ayabaca', 'Huancabamba', 'Morropon', 'Talara'] },
-    { tipo: 'Prevención', cantidad: 33, m3: 189602.4, km: 58.85, poblacion: 143097, provincias: ['Ayabaca', 'Huancabamba', 'Morropon', 'Piura', 'Sechura', 'Sullana', 'Talara'] },
+    { tipo: 'Emergencia', cantidad: 27, m3: 185447.53, km: 36.77, poblacion: 47053, provincias: ['Ayabaca', 'Huancabamba', 'Morropon', 'Talara'] },
+    { tipo: 'Prevención', cantidad: 34, m3: 198602.4, km: 60.35, poblacion: 158097, provincias: ['Ayabaca', 'Huancabamba', 'Morropon', 'Piura', 'Sechura', 'Sullana', 'Talara'] },
     { tipo: 'Urgente atención', cantidad: 12, m3: 40579.2, km: 35.83, poblacion: 16442, provincias: ['Huancabamba', 'Morropon', 'Talara'] },
   ],
-  ejecutadasTotal: { cantidad: 71, m3: 394629.13, m3AguaPotable: 300.0, km: 130.84, poblacion: 206512 },
+  ejecutadasTotal: { cantidad: 73, m3: 424629.13, m3AguaPotable: 300.0, km: 132.94, poblacion: 221592 },
 
   anioAnterior: '2025',
   ejecutadasPorTipoAnioAnterior: [
@@ -17,31 +17,29 @@ export default {
   ejecutadasTotalAnioAnterior: { cantidad: 101, m3: 501543.11, m3AguaPotable: 2735.0, km: 194.1, poblacion: 299874 },
 
   enEjecucion: [
-    { provincia: 'Sechura', distrito: 'Sechura', tipo: 'Prevención', descripcion: 'LIMPIEZA Y DESCOLMATACIÓN DE LA ZONA URBANA DEL DREN SECHURA TRAMO SAN PEDRO, (PROG. KM 8+970 – KM 07+470), DISTRITO DE SECHURA, PROVINCIA DE SECHURA, DEPARTAMENTO DE PIURA ', inicio: '02/12/2026', fin: '21/12/2026', volAcum: 8700.0, kmAcum: 1.42, poblacion: 15000, poblacionSinDuplicar: 15000 },
     { provincia: 'Piura', distrito: 'Veintiseis De Octubre', tipo: 'Prevención', descripcion: ' LIMPIEZA Y DESCOLMATACIÓN DE CAJA HIDRÁULICA DEL DREN PETRO PERU - EN EL DISTRITO DE VEINTISÉIS DE OCTUBRE, PROVINCIA PIURA – DEPARTAMENTO PIURA', inicio: '16/12/2026', fin: '26/12/2026', volAcum: 2150.0, kmAcum: 0.32, poblacion: 5268, poblacionSinDuplicar: 5268 },
-    { provincia: 'Huancabamba', distrito: 'Huarmaca', tipo: 'Emergencia', descripcion: ' LIMPIEZA, DESCOLMATACION Y CONFORMACION DE DIQUE CON MATERIAL PROPIO EN AMBAS MARGENES DE LA QUEBRADA EL PROGRESO, SECTOR EL PROGRESO, DISTRITO HUARMACA, PROVINCIA HUANCABAMBA, DEPARTAMENTO DE PIURA DS180-R          ', inicio: '18/12/2026', fin: '27/12/2026', volAcum: 15000.0, kmAcum: 0.45, poblacion: 80, poblacionSinDuplicar: 80 },
     { provincia: 'Huancabamba', distrito: 'Canchaque', tipo: 'Emergencia', descripcion: ' LIMPIEZA, DESCOLMATACIÓN Y CONFORMACION DE DIQUE CON MATERIAL PROPIO A AMBOS DEL CAUCES DE LA QUEBRADA SINGUCATE, DEL SECTOR COYONA, DISTRITO DE CANCHAQUE, PROVINCIA HUANCABAMBA, DEPARTAMENTO PIURA DS180-R        ', inicio: '18/12/2026', fin: '29/12/2026', volAcum: 0.0, kmAcum: 0.0, poblacion: 600, poblacionSinDuplicar: 600 },
+    { provincia: 'Huancabamba', distrito: 'Canchaque', tipo: 'Emergencia', descripcion: ' LIMPIEZA, DESCOLMATACIÓN Y CONFORMACION DE DIQUE CON MATERIAL PROPIO DEL CAUCE DE LA QUEBRADA LOS POTREROS, SECTOR POTREROS, DISTRITO CANCHAQUE, PROVINCIA HUANCABAMBA, DEPARTAMENTO PIURA  DS180-R          ', inicio: '24/12/2026', fin: '04/01/2027', volAcum: 0.0, kmAcum: 0.0, poblacion: 389, poblacionSinDuplicar: 389 },
   ],
 
   programadasCols: ['provincia', 'distrito'],
   programadas: [
-    { provincia: 'Huancabamba', distrito: 'Canchaque', cantidad: 2, metaVol: 47000.0, metaKm: 1.45, poblacion: 474 },
+    { provincia: 'Huancabamba', distrito: 'Canchaque', cantidad: 1, metaVol: 20000.0, metaKm: 1.0, poblacion: 85 },
   ],
-  programadasTotal: { cantidad: 2, metaVol: 47000.0, metaKm: 1.45, poblacion: 474 },
+  programadasTotal: { cantidad: 1, metaVol: 20000.0, metaKm: 1.0, poblacion: 85 },
 
   programadasDetalle: [
     { provincia: 'Huancabamba', distrito: 'Canchaque', sector: 'Shuturumbe', ficha: 'FTI N° 158-2026-LD-E-PIU.', descripcion: ' LIMPIEZA, DESCOLMATACIÓN Y CONFORMACION DE DIQUE CON MATERIAL PROPIO A AMBOS MARGENES DEL CAUCE DE LA QUEBRADA SHUTURUMBE, DEL SECTOR SHUTURUMBE, DISTRITO DE CANCHAQUE, PROVINCIA HUANCABAMBA, DEPARTAMENTO PIURA DS180-R         ', fechaInicio: '21/12/2026', fechaFin: '30/12/2026', metaVol: 20000.0, metaKm: 1.0, poblacion: 85, poblacionSinDuplicar: 85 },
-    { provincia: 'Huancabamba', distrito: 'Canchaque', sector: 'Potreros', ficha: 'FTI N° 156-2026-LD-E-PIU', descripcion: ' LIMPIEZA, DESCOLMATACIÓN Y CONFORMACION DE DIQUE CON MATERIAL PROPIO DEL CAUCE DE LA QUEBRADA LOS POTREROS, SECTOR POTREROS, DISTRITO CANCHAQUE, PROVINCIA HUANCABAMBA, DEPARTAMENTO PIURA  DS180-R         ', fechaInicio: '21/12/2026', fechaFin: '01/01/2027', metaVol: 27000.0, metaKm: 0.45, poblacion: 389, poblacionSinDuplicar: 389 },
   ],
 
   puntosCriticos: [
-    { provincia: 'Huancabamba', distrito: 'Canchaque', sector: 'Potreros', fichaTecnica: '156-2026-LD-E-PIU', descripcion: ' LIMPIEZA, DESCOLMATACIÓN Y CONFORMACION DE DIQUE CON MATERIAL PROPIO DEL CAUCE DE LA QUEBRADA LOS POTREROS, SECTOR POTREROS, DISTRITO CANCHAQUE, PROVINCIA HUANCABAMBA, DEPARTAMENTO PIURA  DS180-R         ', estado: 'Programada', mes: 'Diciembre', metaKm: 0.45, metaVol: 27000.0, poblacion: 389 },
+    { provincia: 'Huancabamba', distrito: 'Canchaque', sector: 'Coyona', fichaTecnica: '157-2026-LD-E-PIU', descripcion: ' LIMPIEZA, DESCOLMATACIÓN Y CONFORMACION DE DIQUE CON MATERIAL PROPIO A AMBOS DEL CAUCES DE LA QUEBRADA SINGUCATE, DEL SECTOR COYONA, DISTRITO DE CANCHAQUE, PROVINCIA HUANCABAMBA, DEPARTAMENTO PIURA DS180-R        ', estado: 'En ejecución', mes: '', metaKm: 1.8, metaVol: 54000.0, poblacion: 600 },
     { provincia: 'Huancabamba', distrito: 'Canchaque', sector: 'Canchaque', fichaTecnica: '151-2026-LD-E-PIU', descripcion: ' “LIMPIEZA, DESCOLMATACION Y CONFORMACION DE DIQUE CON MATERIAL PROPIO EN AMBAS MARGENES DE LA QUEBRADA LIMON, DISTRITO DE CANCHAQUE, PROVINCIA DE HUANCABAMBA” TRAMO I DS180-P      ', estado: 'Ejecutada', mes: '', metaKm: 0.4, metaVol: 16000.0, poblacion: 900 },
     { provincia: 'Huancabamba', distrito: 'Canchaque', sector: 'Shuturumbe', fichaTecnica: '158-2026-LD-E-PIU', descripcion: ' LIMPIEZA, DESCOLMATACIÓN Y CONFORMACION DE DIQUE CON MATERIAL PROPIO A AMBOS MARGENES DEL CAUCE DE LA QUEBRADA SHUTURUMBE, DEL SECTOR SHUTURUMBE, DISTRITO DE CANCHAQUE, PROVINCIA HUANCABAMBA, DEPARTAMENTO PIURA DS180-R         ', estado: 'Programada', mes: 'Diciembre', metaKm: 1.0, metaVol: 20000.0, poblacion: 85 },
-    { provincia: 'Huancabamba', distrito: 'Canchaque', sector: 'Coyona', fichaTecnica: '157-2026-LD-E-PIU', descripcion: ' LIMPIEZA, DESCOLMATACIÓN Y CONFORMACION DE DIQUE CON MATERIAL PROPIO A AMBOS DEL CAUCES DE LA QUEBRADA SINGUCATE, DEL SECTOR COYONA, DISTRITO DE CANCHAQUE, PROVINCIA HUANCABAMBA, DEPARTAMENTO PIURA DS180-R        ', estado: 'En ejecución', mes: '', metaKm: 1.8, metaVol: 54000.0, poblacion: 600 },
+    { provincia: 'Huancabamba', distrito: 'Canchaque', sector: 'Potreros', fichaTecnica: '156-2026-LD-E-PIU', descripcion: ' LIMPIEZA, DESCOLMATACIÓN Y CONFORMACION DE DIQUE CON MATERIAL PROPIO DEL CAUCE DE LA QUEBRADA LOS POTREROS, SECTOR POTREROS, DISTRITO CANCHAQUE, PROVINCIA HUANCABAMBA, DEPARTAMENTO PIURA  DS180-R          ', estado: 'En ejecución', mes: '', metaKm: 0.45, metaVol: 27000.0, poblacion: 389 },
     { provincia: 'Huancabamba', distrito: 'Canchaque', sector: 'Cashupampa', fichaTecnica: '150-2026-LD-E-PIU', descripcion: ' LIMPIEZA, DESCOLMATACIÓN Y CONFORMACION DE DIQUE CON MATERIAL PROPIO EN AMBOS LADOS DEL CAUCE DE LA QUEBRADA EL CHORRO BLANCO, DISTRITO DE CANCHAQUE, PROVINCIA DE HUANCABAMBA DS180-P    ', estado: 'Ejecutada', mes: '', metaKm: 0.25, metaVol: 7500.0, poblacion: 108 },
+    { provincia: 'Huancabamba', distrito: 'Huarmaca', sector: 'El Progreso', fichaTecnica: '154-2026-LD-E-PIU', descripcion: ' LIMPIEZA, DESCOLMATACION Y CONFORMACION DE DIQUE CON MATERIAL PROPIO EN AMBAS MARGENES DE LA QUEBRADA EL PROGRESO, SECTOR EL PROGRESO, DISTRITO HUARMACA, PROVINCIA HUANCABAMBA, DEPARTAMENTO DE PIURA DS180-R           ', estado: 'Ejecutada', mes: '', metaKm: 0.6, metaVol: 21000.0, poblacion: 80 },
     { provincia: 'Huancabamba', distrito: 'Huarmaca', sector: 'Hualcas', fichaTecnica: '159-2026-LD-E-PIU', descripcion: ' LIMPIEZA, DESCOLMATACION Y CONFORMACION DE DIQUE CON MATERIAL PROPIO EN AMBAS MARGENES DE LA QUEBRADA CEMENTERIO, SECTOR HUALCAS, DISTRITO HUARMACA, PROVINCIA HUANCABAMBA, DEPARTAMENTO DE PIURA DS180-R           ', estado: 'Ejecutada', mes: '', metaKm: 0.61, metaVol: 9150.0, poblacion: 235 },
-    { provincia: 'Huancabamba', distrito: 'Huarmaca', sector: 'El Progreso', fichaTecnica: '154-2026-LD-E-PIU', descripcion: ' LIMPIEZA, DESCOLMATACION Y CONFORMACION DE DIQUE CON MATERIAL PROPIO EN AMBAS MARGENES DE LA QUEBRADA EL PROGRESO, SECTOR EL PROGRESO, DISTRITO HUARMACA, PROVINCIA HUANCABAMBA, DEPARTAMENTO DE PIURA DS180-R          ', estado: 'En ejecución', mes: '', metaKm: 0.6, metaVol: 21000.0, poblacion: 80 },
     { provincia: 'Huancabamba', distrito: 'San Miguel De El Faique', sector: 'San Cristobal', fichaTecnica: '153-2026-LD-E-PIU', descripcion: ' LIMPIEZA, DESCOLMATACION Y CONFORMACION DE DIQUE CON MATERIAL PROPIO EN AMBAS MARGENES DE LA QUEBRADA SAN ANTONIO, DISTRITO DE SAN MIGUEL DE EL FAIQUE, PROVINCIA DE HUANCABAMBA DS180-P        ', estado: 'Ejecutada', mes: '', metaKm: 0.44, metaVol: 22000.0, poblacion: 900 },
   ],
 
