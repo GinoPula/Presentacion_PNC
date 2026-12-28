@@ -3240,7 +3240,7 @@ const mapaIntervenciones = {
     "fechaFin": "30/12/2026",
     "poblacion": 300,
     "poblacionSinDuplicar": 300,
-    "volumen": 275,
+    "volumen": 290,
     "km": 0,
     "enlace": null
   }
@@ -18830,19 +18830,19 @@ const mapaIntervenciones = {
     "id": 10762,
     "lat": -10.739227,
     "lng": -75.261599,
-    "estado": "En ejecución",
+    "estado": "Ejecutada",
     "tipo": "Prevención",
     "provincia": "Oxapampa",
     "distrito": "Villa Rica",
     "sector": "Zona Urbana",
-    "descripcion": " LIMPIEZA, DESCOLMATACION ENCAUZAMIENTO Y CONFORMACION DE DIQUES CON MATERIAL PROPIO, DEL CAUCE  DEL RIO ENTAZ DE LA ZONA INDUSTRIAL, TRAMO DESDE LA PROGRESIVA 0+000 AL 2+ 710.51 AMBAS MARGENES, DISTRITO DE VILLA RICA, PROVINCIA DE OXAPAMPA, REGION PASCO  ",
+    "descripcion": " LIMPIEZA, DESCOLMATACION ENCAUZAMIENTO Y CONFORMACION DE DIQUES CON MATERIAL PROPIO, DEL CAUCE  DEL RIO ENTAZ DE LA ZONA INDUSTRIAL, TRAMO DESDE LA PROGRESIVA 0+000 AL 2+ 710.51 AMBAS MARGENES, DISTRITO DE VILLA RICA, PROVINCIA DE OXAPAMPA, REGION PASCO   ",
     "ficha": "022-2026-LD-P-JUN",
     "fechaInicio": "03/12/2026",
     "fechaFin": "28/12/2026",
     "poblacion": 1140,
     "poblacionSinDuplicar": 1140,
-    "volumen": 8870,
-    "km": 2.645,
+    "volumen": 11100,
+    "km": 2.711,
     "enlace": null
   }
 ],
