@@ -3,10 +3,10 @@
 export default {
   ejecutadasPorTipo: [
     { tipo: 'Emergencia', cantidad: 24, m3: 232019.0, km: 42.67, poblacion: 271453, provincias: ['Chanchamayo', 'Chupaca', 'Huancayo', 'Satipo', 'Tarma'] },
-    { tipo: 'Prevención', cantidad: 23, m3: 163425.0, km: 25.07, poblacion: 288210, provincias: ['Chanchamayo', 'Concepcion', 'Huancayo', 'Jauja', 'Satipo'] },
+    { tipo: 'Prevención', cantidad: 24, m3: 167825.0, km: 25.37, poblacion: 291710, provincias: ['Chanchamayo', 'Concepcion', 'Huancayo', 'Jauja', 'Satipo'] },
     { tipo: 'Urgente atención', cantidad: 1, m3: 120.0, km: 0.33, poblacion: 1580, provincias: ['Chupaca'] },
   ],
-  ejecutadasTotal: { cantidad: 48, m3: 395564.0, m3AguaPotable: 120.0, km: 68.07, poblacion: 561243 },
+  ejecutadasTotal: { cantidad: 49, m3: 399964.0, m3AguaPotable: 120.0, km: 68.37, poblacion: 564743 },
 
   anioAnterior: '2025',
   ejecutadasPorTipoAnioAnterior: [
@@ -18,8 +18,7 @@ export default {
   enEjecucion: [
     { provincia: 'Huancayo', distrito: 'Quichuay', tipo: 'Prevención', descripcion: ' LIMPIEZA, DESCOLMATACION Y ENCAUZAMIENTO CON MATERIAL PROPIO DEL RIO ACHAMAYO DE LA PROG. 0+000 A LA PROG. 0+636.92 KM, EN LA ZONA URBANA DEL DISTRITO DE QUICHUAY, PROVINCIA DE HUANCAYO, DEPARTAMENTO DE JUNIN ', inicio: '04/12/2026', fin: '18/12/2026', volAcum: 300.0, kmAcum: 0.04, poblacion: 1848, poblacionSinDuplicar: 1848 },
     { provincia: 'Tarma', distrito: 'Tarma', tipo: 'Prevención', descripcion: ' LIMPIEZA, DESCOLMATACION Y ENCAUZAMIENTO DEL RIO TARMA COMPRENDIDO DEL  KILOMETRO 0+000 AL KILOMETRO 0+523.77 (523.77 ML), EN LA ZONA URBANA DEL DISTRITO DE TARMA, PROVINCIA TARMA, REGION JUNIN ', inicio: '05/12/2026', fin: '19/12/2026', volAcum: 0.0, kmAcum: 0.0, poblacion: 6000, poblacionSinDuplicar: 6000 },
-    { provincia: 'Chanchamayo', distrito: 'Chanchamayo', tipo: 'Prevención', descripcion: 'LIMPIEZA, DESCOLMATACION ENCAUZAMIENTO Y CONFORMACION DE DIQUES CON MATERIAL PROPIO, DEL RIO TORO DESDE LA PROGRESIVA 0+000 AL 0+681.98 EN LA ZONA URBANA DE LA MERCED, DISTRITO Y PROVINCIA DE\nCHANCHAMAYO, REGION JUNIN    ', inicio: '11/12/2026', fin: '25/12/2026', volAcum: 0.0, kmAcum: 0.0, poblacion: 3500, poblacionSinDuplicar: 3500 },
-    { provincia: 'Huancayo', distrito: 'Chilca', tipo: 'Prevención', descripcion: 'LIMPIEZA Y DESCOLMATACION DE DRENES VECINALES DE LA  PROG. 0+000 A LA PROG. 1+164.90 KM EN LA ZONA URBANA DEL DISTRITO DE CHILCA, PROVINCIA DE HUANCAYO, REGION JUNIN”    ', inicio: '21/12/2026', fin: '04/01/2027', volAcum: 0.0, kmAcum: 0.0, poblacion: 5000, poblacionSinDuplicar: 5000 },
+    { provincia: 'Huancayo', distrito: 'Chilca', tipo: 'Prevención', descripcion: 'LIMPIEZA Y DESCOLMATACION DE DRENES VECINALES DE LA  PROG. 0+000 A LA PROG. 1+164.90 KM EN LA ZONA URBANA DEL DISTRITO DE CHILCA, PROVINCIA DE HUANCAYO, REGION JUNIN”    ', inicio: '21/12/2026', fin: '04/01/2027', volAcum: 730.0, kmAcum: 0.7, poblacion: 5000, poblacionSinDuplicar: 5000 },
   ],
 
   programadasCols: ['provincia', 'distrito'],
