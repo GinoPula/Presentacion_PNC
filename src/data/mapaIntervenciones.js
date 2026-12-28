@@ -13989,7 +13989,7 @@ const mapaIntervenciones = {
     "provincia": "Huamanga",
     "distrito": "Quinua",
     "sector": "Chacco",
-    "descripcion": "LIMPIEZA,  DESCOLMATACIÓN  Y  ELIMINACIÓN  DE  MATERIAL  EXCEDENTE  DEL CAUCE  DEL  RIO  YUCAES  DEL  SECTOR  CHACCO  DEL  DISTRITO  DE  QUINUA, PROVINCIA DE HUAMANGA, DEPARTAMENTO DE AYACUCHO                 ",
+    "descripcion": "LIMPIEZA,  DESCOLMATACIÓN  Y  ELIMINACIÓN  DE  MATERIAL  EXCEDENTE  DEL CAUCE  DEL  RIO  YUCAES  DEL  SECTOR  CHACCO  DEL  DISTRITO  DE  QUINUA, PROVINCIA DE HUAMANGA, DEPARTAMENTO DE AYACUCHO                  ",
     "ficha": "07-2026- LD-PI-AYAC",
     "fechaInicio": "01/12/2026",
     "fechaFin": "11/12/2026",
