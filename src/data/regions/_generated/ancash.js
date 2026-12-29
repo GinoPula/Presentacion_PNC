@@ -3,10 +3,10 @@
 export default {
   ejecutadasPorTipo: [
     { tipo: 'Emergencia', cantidad: 8, m3: 69541.25, km: 12.06, poblacion: 19280, provincias: ['Carlos Fermin Fitzcarrald', 'Huarmey', 'Santa'] },
-    { tipo: 'Prevención', cantidad: 67, m3: 257884.0, km: 27.62, poblacion: 69201, provincias: ['Bolognesi', 'Huaraz', 'Huarmey', 'Ocros', 'Recuay', 'Santa', 'Yungay'] },
+    { tipo: 'Prevención', cantidad: 68, m3: 260908.0, km: 28.34, poblacion: 69457, provincias: ['Bolognesi', 'Huaraz', 'Huarmey', 'Ocros', 'Recuay', 'Santa', 'Yungay'] },
     { tipo: 'Urgente atención', cantidad: 9, m3: 9448.0, km: 6.3, poblacion: 6071, provincias: ['Huaraz', 'Recuay'] },
   ],
-  ejecutadasTotal: { cantidad: 84, m3: 336873.25, m3AguaPotable: 570.0, km: 45.97, poblacion: 94552 },
+  ejecutadasTotal: { cantidad: 85, m3: 339897.25, m3AguaPotable: 570.0, km: 46.69, poblacion: 94808 },
 
   anioAnterior: '2025',
   ejecutadasPorTipoAnioAnterior: [
@@ -17,7 +17,6 @@ export default {
   ejecutadasTotalAnioAnterior: { cantidad: 70, m3: 200193.52, m3AguaPotable: 1135.73, km: 31.78, poblacion: 192641 },
 
   enEjecucion: [
-    { provincia: 'Santa', distrito: 'Chimbote', tipo: 'Prevención', descripcion: ' LIMPIEZA, DESCOLMATACIÓN Y ELIMINACIÓN DE MATERIAL EXCEDENTE DEL CAUCE DEL RÍO LACRAMARCA, SECTOR DESEMBOCADURA DEL RÍO, DISTRITO DE CHIMBOTE, PROVINCIA DEL SANTA, DEPARTAMENTO DE ÁNCASH  ', inicio: '19/12/2026', fin: '02/01/2027', volAcum: 0.0, kmAcum: 0.0, poblacion: 256, poblacionSinDuplicar: 256 },
   ],
 
   programadasCols: ['provincia', 'distrito'],

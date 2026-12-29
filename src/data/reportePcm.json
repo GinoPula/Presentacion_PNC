@@ -2,7 +2,7 @@
   "meta": {
     "fuente": "Consulta en vivo a MAIN (producción), periodo 2026",
     "fechaCorte": "29/12/2026",
-    "horaCorte": "16:27",
+    "horaCorte": "16:58",
     "filtros": {
       "tipo": "Emergencia y Prevención",
       "estado": "En ejecución",
@@ -124,20 +124,6 @@
       "n": 8
     },
     {
-      "depto": "ANCASH",
-      "deptoLabel": "Áncash",
-      "provincia": "Santa",
-      "distrito": "Chimbote",
-      "ficha": "147-2026-LDP-ANC-ANIN",
-      "tipo": "PREVENCIÓN",
-      "estado": "EN EJECUCIÓN",
-      "descripcion": "LIMPIEZA, DESCOLMATACIÓN Y ELIMINACIÓN DE MATERIAL EXCEDENTE DEL CAUCE DEL RÍO LACRAMARCA, SECTOR DESEMBOCADURA DEL RÍO, DISTRITO DE CHIMBOTE, PROVINCIA DEL SANTA, DEPARTAMENTO DE ÁNCASH",
-      "kmAcum": 0.0,
-      "volAcum": 0.0,
-      "pob": 256,
-      "n": 9
-    },
-    {
       "depto": "AREQUIPA",
       "deptoLabel": "Arequipa",
       "provincia": "Arequipa",
@@ -149,7 +135,7 @@
       "kmAcum": 0.195,
       "volAcum": 7930.0,
       "pob": 380,
-      "n": 10
+      "n": 9
     },
     {
       "depto": "AREQUIPA",
@@ -163,7 +149,7 @@
       "kmAcum": 0.75,
       "volAcum": 8130.0,
       "pob": 900,
-      "n": 11
+      "n": 10
     },
     {
       "depto": "LIMA",
@@ -177,7 +163,7 @@
       "kmAcum": 0.024,
       "volAcum": 360.0,
       "pob": 720,
-      "n": 12
+      "n": 11
     }
   ]
 }
