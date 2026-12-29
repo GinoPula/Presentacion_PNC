@@ -21,13 +21,11 @@ export default {
   programadasCols: ['provincia', 'distrito'],
   programadas: [
     { provincia: 'Huamanga', distrito: 'Andres Avelino Caceres Dorregaray', cantidad: 1, metaVol: 1920.0, metaKm: 0.16, poblacion: 12 },
-    { provincia: 'Huamanga', distrito: 'Chiara', cantidad: 1, metaVol: 0.64, metaKm: 0.1, poblacion: 0 },
   ],
-  programadasTotal: { cantidad: 2, metaVol: 1920.64, metaKm: 0.26, poblacion: 12 },
+  programadasTotal: { cantidad: 1, metaVol: 1920.0, metaKm: 0.16, poblacion: 12 },
 
   programadasDetalle: [
     { provincia: 'Huamanga', distrito: 'Andres Avelino Caceres Dorregaray', sector: 'Valle De Huatatas', ficha: '50-2026-LD-PI-AYAC  ', descripcion: ' LIMPIEZA, DESCOLMATACIÓN Y CONFORMACIÓN DEL DIQUE CON MATERIAL PROPIO EN EL CAUCE DEL RIO HUATATAS (TRAMO II), SECTOR DEL VALLE DE HUATATAS DEL DISTRITO DE ANDRÉS AVELINO CACERES DORREGARAY, PROVINCIA DE HUAMANGA, DEPARTAMENTO AYACUCHO', fechaInicio: '28/12/2026', fechaFin: '31/12/2026', metaVol: 1920.0, metaKm: 0.16, poblacion: 12, poblacionSinDuplicar: 12 },
-    { provincia: 'Huamanga', distrito: 'Chiara', sector: 'Chiara', ficha: '014-2027-LD-P-AYAC', descripcion: ' LIMPIEZA Y DESCOLMATACIÓN DEL RIO ALLPACHACA EN EL DISTRITO DE CHIARA DE LA PROVINCIA DE HUAMANGA DEL DEPARTAMENTO DE AYACUCHO', fechaInicio: '01/12/2027', fechaFin: '05/12/2027', metaVol: 0.64, metaKm: 0.1, poblacion: null, poblacionSinDuplicar: null },
   ],
 
   puntosCriticos: [
