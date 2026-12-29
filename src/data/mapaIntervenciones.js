@@ -13113,7 +13113,7 @@ const mapaIntervenciones = {
     "provincia": "Andahuaylas",
     "distrito": "Kishuara",
     "sector": "Chilcapampa – Sotccomayo /Rio Sotccomayo",
-    "descripcion": " \" ENCAUZAMIENTO DEL RIO EN EL SECTOR DE CHILCAPAMPA – SOTCCOMAYO DEL DISTRITO DE KISHUARA, PROVINCIA DE ANDAHUAYLAS DEL DEPARTAMENTO DE APURIMAC \".              ",
+    "descripcion": " \" ENCAUZAMIENTO DEL RIO EN EL SECTOR DE CHILCAPAMPA – SOTCCOMAYO DEL DISTRITO DE KISHUARA, PROVINCIA DE ANDAHUAYLAS DEL DEPARTAMENTO DE APURIMAC \".               ",
     "ficha": "FTI N° 035-2026-LDP-APU.",
     "fechaInicio": "26/03/2026",
     "fechaFin": "01/05/2026",
@@ -13121,7 +13121,7 @@ const mapaIntervenciones = {
     "poblacionSinDuplicar": 700,
     "volumen": 14750,
     "km": 1.55,
-    "enlace": null
+    "enlace": "https://drive.google.com/file/d/1JFrpEB7MEg2ryYUzLSM4RRveDO958XJ5/view?usp=drive_link"
   },
   {
     "id": 10129,
