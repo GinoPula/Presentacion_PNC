@@ -17,6 +17,7 @@ export default {
   ejecutadasTotalAnioAnterior: { cantidad: 70, m3: 200193.52, m3AguaPotable: 1135.73, km: 31.78, poblacion: 192641 },
 
   enEjecucion: [
+    { provincia: 'Recuay', distrito: 'Pararin', tipo: 'Prevención', descripcion: ' LIMPIEZA, DESCOLMATACION Y REFORZAMIENTO DE DIQUE DE LA QUEBRADA MAYCONGO DEL CENTRO POBLADO DE HUANCAR, DISTRITO DE PARARIN, PROVINCIA DE RECUAY, DEPARTAMENTO DE ANCASH', inicio: '28/12/2026', fin: '02/01/2027', volAcum: 0.0, kmAcum: 0.0, poblacion: 83, poblacionSinDuplicar: 83 },
   ],
 
   programadasCols: ['provincia', 'distrito'],
@@ -31,6 +32,7 @@ export default {
 
   puntosCriticos: [
     { provincia: 'Carlos Fermin Fitzcarrald', distrito: 'San Luis', sector: 'Chacapata', fichaTecnica: '115-2026-LDE-ANC', descripcion: ' LIMPIEZA Y DESCOLMATACIÓN EN AMBAS MARGENES DEL RIO TAMBILLOS, SECTOR CHACAPATA, DISTRITO DE SAN LUIS, PROVINCIA DE CARLOS FERMIN FITZCARRALD, DEPARTAMENTO DE ANCASH   DS180-R     ', estado: 'Ejecutada', mes: '', metaKm: 0.83, metaVol: 6640.0, poblacion: 500 },
+    { provincia: 'Recuay', distrito: 'Pararin', sector: 'Huancar', fichaTecnica: '132-2026-LDP-ANC', descripcion: ' LIMPIEZA, DESCOLMATACION Y REFORZAMIENTO DE DIQUE DE LA QUEBRADA MAYCONGO DEL CENTRO POBLADO DE HUANCAR, DISTRITO DE PARARIN, PROVINCIA DE RECUAY, DEPARTAMENTO DE ANCASH', estado: 'En ejecución', mes: '', metaKm: 0.35, metaVol: 2870.0, poblacion: 83 },
     { provincia: 'Santa', distrito: 'Chimbote', sector: 'Tambo Real', fichaTecnica: '118-2026-LDE-ANC', descripcion: ' LIMPIEZA Y DESCOLMATACION DE LA QUEBRADA CASCAJAL SECTOR TAMBO REAL, DISTRITO DE CHIMBOTE, PROVINCIA DE SANTA, DEPARTAMENTO ANCASH  DS180-P      ', estado: 'Ejecutada', mes: '', metaKm: 3.4, metaVol: 11475.0, poblacion: 350 },
     { provincia: 'Santa', distrito: 'Chimbote', sector: 'Cascajal', fichaTecnica: '117-2026-LDE-ANC', descripcion: ' LIMPIEZA Y DESCOLMATACION DE LA QUEBRADA CASCAJAL SECTOR CASCAJAL, DISTRITO DE CHIMBOTE, PROVINCIA DE SANTA, DEPARTAMENTO ANCASH  DS180-P     ', estado: 'Ejecutada', mes: '', metaKm: 3.1, metaVol: 10462.5, poblacion: 120 },
     { provincia: 'Santa', distrito: 'Chimbote', sector: 'Cascajal Bajo – La Cuadra', fichaTecnica: '116-2026-LDE-ANC', descripcion: ' LIMPIEZA Y DESCOLMATACION DE LA QUEBRADA CASCAJAL SECTOR CASCAJAL BAJO - LA CUADRA, DISTRITO DE CHIMBOTE, PROVINCIA DE SANTA, DEPARTAMENTO ANCASH DS180-P    ', estado: 'Ejecutada', mes: '', metaKm: 3.8, metaVol: 12825.0, poblacion: 250 },

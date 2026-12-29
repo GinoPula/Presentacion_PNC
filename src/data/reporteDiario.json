@@ -2,7 +2,7 @@
   "meta": {
     "fuente": "Consulta en vivo a bd_geovivienda (pnc.tb_em_intervencion), periodo 2026",
     "fechaCorte": "29/12/2026",
-    "horaCorte": "16:58",
+    "horaCorte": "17:28",
     "generadoDesc": "ESTADO = \"EN EJECUCIÓN\" sobre el reporte nacional de intervenciones del MAIN, las 23 UBO/departamentos."
   },
   "items": [
@@ -44,6 +44,22 @@
     },
     {
       "n": 3,
+      "idIntervencion": "10882",
+      "departamento": "ANCASH",
+      "deptoLabel": "Ancash",
+      "regionId": "ancash",
+      "provincia": "Recuay",
+      "distrito": "Pararin",
+      "sector": "Huancar",
+      "tipo": "PREVENCIÓN",
+      "marcoLegal": "CONVENIO Nº003-2022-ADENDA 04",
+      "descripcion": "LIMPIEZA, DESCOLMATACION Y REFORZAMIENTO DE DIQUE DE LA QUEBRADA MAYCONGO DEL CENTRO POBLADO DE HUANCAR, DISTRITO DE PARARIN, PROVINCIA DE RECUAY, DEPARTAMENTO DE ANCASH",
+      "fechaInicio": "28/12/2026",
+      "fechaFin": "02/01/2027",
+      "maquinaria": []
+    },
+    {
+      "n": 4,
       "idIntervencion": "9619",
       "departamento": "APURIMAC",
       "deptoLabel": "Apurimac",
@@ -65,7 +81,7 @@
       ]
     },
     {
-      "n": 4,
+      "n": 5,
       "idIntervencion": "10567",
       "departamento": "AREQUIPA",
       "deptoLabel": "Arequipa",
@@ -88,7 +104,7 @@
       ]
     },
     {
-      "n": 5,
+      "n": 6,
       "idIntervencion": "10571",
       "departamento": "AREQUIPA",
       "deptoLabel": "Arequipa",
@@ -111,7 +127,7 @@
       ]
     },
     {
-      "n": 6,
+      "n": 7,
       "idIntervencion": "10777",
       "departamento": "AREQUIPA",
       "deptoLabel": "Arequipa",
@@ -130,7 +146,7 @@
       ]
     },
     {
-      "n": 7,
+      "n": 8,
       "idIntervencion": "10737",
       "departamento": "CAJAMARCA",
       "deptoLabel": "Cajamarca",
@@ -150,7 +166,7 @@
       ]
     },
     {
-      "n": 8,
+      "n": 9,
       "idIntervencion": "10763",
       "departamento": "CAJAMARCA",
       "deptoLabel": "Cajamarca",
@@ -172,7 +188,7 @@
       ]
     },
     {
-      "n": 9,
+      "n": 10,
       "idIntervencion": "10779",
       "departamento": "CUSCO",
       "deptoLabel": "Cusco",
@@ -192,7 +208,7 @@
       ]
     },
     {
-      "n": 10,
+      "n": 11,
       "idIntervencion": "10770",
       "departamento": "CUSCO",
       "deptoLabel": "Cusco",
@@ -215,7 +231,7 @@
       ]
     },
     {
-      "n": 11,
+      "n": 12,
       "idIntervencion": "10808",
       "departamento": "HUANCAVELICA",
       "deptoLabel": "Huancavelica",
@@ -233,7 +249,7 @@
       ]
     },
     {
-      "n": 12,
+      "n": 13,
       "idIntervencion": "10774",
       "departamento": "LA LIBERTAD",
       "deptoLabel": "La Libertad",
@@ -255,7 +271,7 @@
       ]
     },
     {
-      "n": 13,
+      "n": 14,
       "idIntervencion": "10773",
       "departamento": "LA LIBERTAD",
       "deptoLabel": "La Libertad",
@@ -274,7 +290,7 @@
       ]
     },
     {
-      "n": 14,
+      "n": 15,
       "idIntervencion": "10685",
       "departamento": "LAMBAYEQUE",
       "deptoLabel": "Lambayeque",
@@ -292,7 +308,7 @@
       ]
     },
     {
-      "n": 15,
+      "n": 16,
       "idIntervencion": "10467",
       "departamento": "LAMBAYEQUE",
       "deptoLabel": "Lambayeque",
@@ -313,7 +329,7 @@
       ]
     },
     {
-      "n": 16,
+      "n": 17,
       "idIntervencion": "10714",
       "departamento": "LIMA",
       "deptoLabel": "Lima",
@@ -329,7 +345,7 @@
       "maquinaria": []
     },
     {
-      "n": 17,
+      "n": 18,
       "idIntervencion": "10756",
       "departamento": "LIMA",
       "deptoLabel": "Lima",
@@ -348,7 +364,7 @@
       ]
     },
     {
-      "n": 18,
+      "n": 19,
       "idIntervencion": "10687",
       "departamento": "LORETO",
       "deptoLabel": "Loreto",
@@ -366,7 +382,7 @@
       ]
     },
     {
-      "n": 19,
+      "n": 20,
       "idIntervencion": "10579",
       "departamento": "PIURA",
       "deptoLabel": "Piura",
@@ -382,7 +398,7 @@
       "maquinaria": []
     },
     {
-      "n": 20,
+      "n": 21,
       "idIntervencion": "10578",
       "departamento": "PIURA",
       "deptoLabel": "Piura",
@@ -398,7 +414,7 @@
       "maquinaria": []
     },
     {
-      "n": 21,
+      "n": 22,
       "idIntervencion": "10799",
       "departamento": "PIURA",
       "deptoLabel": "Piura",
@@ -417,7 +433,7 @@
       ]
     },
     {
-      "n": 22,
+      "n": 23,
       "idIntervencion": "10796",
       "departamento": "PUNO",
       "deptoLabel": "Puno",
@@ -433,7 +449,7 @@
       "maquinaria": []
     },
     {
-      "n": 23,
+      "n": 24,
       "idIntervencion": "9844",
       "departamento": "PUNO",
       "deptoLabel": "Puno",
@@ -449,7 +465,7 @@
       "maquinaria": []
     },
     {
-      "n": 24,
+      "n": 25,
       "idIntervencion": "10797",
       "departamento": "PUNO",
       "deptoLabel": "Puno",
@@ -465,7 +481,7 @@
       "maquinaria": []
     },
     {
-      "n": 25,
+      "n": 26,
       "idIntervencion": "10718",
       "departamento": "TACNA",
       "deptoLabel": "Tacna",
@@ -483,7 +499,7 @@
       ]
     },
     {
-      "n": 26,
+      "n": 27,
       "idIntervencion": "10840",
       "departamento": "TUMBES",
       "deptoLabel": "Tumbes",
@@ -504,45 +520,7 @@
       ]
     },
     {
-      "n": 27,
-      "idIntervencion": "10734",
-      "departamento": "TUMBES",
-      "deptoLabel": "Tumbes",
-      "regionId": "tumbes",
-      "provincia": "Tumbes",
-      "distrito": "Corrales",
-      "sector": "San Isidro",
-      "tipo": "URGENTE ATENCIÓN",
-      "marcoLegal": "ACUERDO DE CONCEJO MUNICIPAL N°064-2026-MDC.CM",
-      "descripcion": "ABASTECIMIENTO DE AGUA PARA CONSUMO HUMANO EN EL SECTOR DE SAN ISIDRO DEL DISTRITO DE CORRALES, PROVINCIA DE TUMBES, DEPARTAMENTO DE TUMBES",
-      "fechaInicio": "28/11/2026",
-      "fechaFin": "27/12/2026",
-      "maquinaria": [
-        "CAMIONETA ( EGM-052)",
-        "CAMION CISTERNA DE AGUA ( EGM-976)"
-      ]
-    },
-    {
       "n": 28,
-      "idIntervencion": "10733",
-      "departamento": "TUMBES",
-      "deptoLabel": "Tumbes",
-      "regionId": "tumbes",
-      "provincia": "Tumbes",
-      "distrito": "Corrales",
-      "sector": "",
-      "tipo": "URGENTE ATENCIÓN",
-      "marcoLegal": "ACUERDO DE CONCEJO MUNICIPAL N°064-2026-MDC.CM",
-      "descripcion": "ABASTECIMIENTO DE AGUA PARA CONSUMO HUMANO EN EL DISTRITO DE CORRALES, PROVINCIA DE TUMBES, DEPARTAMENTO DE TUMBES",
-      "fechaInicio": "27/11/2026",
-      "fechaFin": "26/12/2026",
-      "maquinaria": [
-        "CAMION CISTERNA DE AGUA ( EGN-007)",
-        "CAMIONETA ( EGM-052)"
-      ]
-    },
-    {
-      "n": 29,
       "idIntervencion": "10342",
       "departamento": "TUMBES",
       "deptoLabel": "Tumbes",
@@ -562,6 +540,44 @@
         "CAMIONETA ( EGM-052)",
         "REMOLCADOR ( EAJ-355)",
         "VOLQUETE ( EAJ-395)"
+      ]
+    },
+    {
+      "n": 29,
+      "idIntervencion": "10733",
+      "departamento": "TUMBES",
+      "deptoLabel": "Tumbes",
+      "regionId": "tumbes",
+      "provincia": "Tumbes",
+      "distrito": "Corrales",
+      "sector": "",
+      "tipo": "URGENTE ATENCIÓN",
+      "marcoLegal": "ACUERDO DE CONCEJO MUNICIPAL N°064-2026-MDC.CM",
+      "descripcion": "ABASTECIMIENTO DE AGUA PARA CONSUMO HUMANO EN EL DISTRITO DE CORRALES, PROVINCIA DE TUMBES, DEPARTAMENTO DE TUMBES",
+      "fechaInicio": "27/11/2026",
+      "fechaFin": "26/12/2026",
+      "maquinaria": [
+        "CAMION CISTERNA DE AGUA ( EGN-007)",
+        "CAMIONETA ( EGM-052)"
+      ]
+    },
+    {
+      "n": 30,
+      "idIntervencion": "10734",
+      "departamento": "TUMBES",
+      "deptoLabel": "Tumbes",
+      "regionId": "tumbes",
+      "provincia": "Tumbes",
+      "distrito": "Corrales",
+      "sector": "San Isidro",
+      "tipo": "URGENTE ATENCIÓN",
+      "marcoLegal": "ACUERDO DE CONCEJO MUNICIPAL N°064-2026-MDC.CM",
+      "descripcion": "ABASTECIMIENTO DE AGUA PARA CONSUMO HUMANO EN EL SECTOR DE SAN ISIDRO DEL DISTRITO DE CORRALES, PROVINCIA DE TUMBES, DEPARTAMENTO DE TUMBES",
+      "fechaInicio": "28/11/2026",
+      "fechaFin": "27/12/2026",
+      "maquinaria": [
+        "CAMIONETA ( EGM-052)",
+        "CAMION CISTERNA DE AGUA ( EGM-976)"
       ]
     }
   ]

@@ -2,7 +2,7 @@
   "meta": {
     "fuente": "Consulta en vivo a MAIN (producción), periodo 2026",
     "fechaCorte": "29/12/2026",
-    "horaCorte": "16:58",
+    "horaCorte": "17:28",
     "filtros": {
       "tipo": "Emergencia y Prevención",
       "estado": "En ejecución",
@@ -124,6 +124,20 @@
       "n": 8
     },
     {
+      "depto": "ANCASH",
+      "deptoLabel": "Áncash",
+      "provincia": "Recuay",
+      "distrito": "Pararin",
+      "ficha": "132-2026-LDP-ANC",
+      "tipo": "PREVENCIÓN",
+      "estado": "EN EJECUCIÓN",
+      "descripcion": "LIMPIEZA, DESCOLMATACION Y REFORZAMIENTO DE DIQUE DE LA QUEBRADA MAYCONGO DEL CENTRO POBLADO DE HUANCAR, DISTRITO DE PARARIN, PROVINCIA DE RECUAY, DEPARTAMENTO DE ANCASH",
+      "kmAcum": 0.0,
+      "volAcum": 0.0,
+      "pob": 83,
+      "n": 9
+    },
+    {
       "depto": "AREQUIPA",
       "deptoLabel": "Arequipa",
       "provincia": "Arequipa",
@@ -135,7 +149,7 @@
       "kmAcum": 0.195,
       "volAcum": 7930.0,
       "pob": 380,
-      "n": 9
+      "n": 10
     },
     {
       "depto": "AREQUIPA",
@@ -149,7 +163,7 @@
       "kmAcum": 0.75,
       "volAcum": 8130.0,
       "pob": 900,
-      "n": 10
+      "n": 11
     },
     {
       "depto": "LIMA",
@@ -163,7 +177,7 @@
       "kmAcum": 0.024,
       "volAcum": 360.0,
       "pob": 720,
-      "n": 11
+      "n": 12
     }
   ]
 }
