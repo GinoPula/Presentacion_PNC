@@ -2,7 +2,7 @@
   "meta": {
     "fuente": "Consulta en vivo a bd_geovivienda (pnc.tb_em_intervencion), periodo 2026",
     "fechaCorte": "29/12/2026",
-    "horaCorte": "21:33",
+    "horaCorte": "22:04",
     "generadoDesc": "ESTADO = \"EN EJECUCIÓN\" sobre el reporte nacional de intervenciones del MAIN, las 23 UBO/departamentos."
   },
   "items": [
@@ -73,11 +73,11 @@
       "fechaInicio": "11/12/2026",
       "fechaFin": "30/12/2026",
       "maquinaria": [
-        "CARGADOR FRONTAL ( JLX00832)",
-        "VOLQUETE ( EGM-828)",
-        "VOLQUETE ( EGM-780)",
         "TRACTOR SOBRE ORUGA ( 82538)",
-        "REMOLCADOR ( EGV-851)"
+        "REMOLCADOR ( EGV-851)",
+        "VOLQUETE ( EGM-828)",
+        "CARGADOR FRONTAL ( JLX00832)",
+        "VOLQUETE ( EGM-780)"
       ]
     },
     {
@@ -95,12 +95,12 @@
       "fechaInicio": "09/12/2026",
       "fechaFin": "30/12/2026",
       "maquinaria": [
-        "VOLQUETE ( EGM-805)",
-        "REMOLCADOR ( EGM-982)",
-        "VOLQUETE ( EGM-822)",
         "PLATAFORMA (CAMA BAJA) ( EGO-464)",
+        "VOLQUETE ( EGM-805)",
         "CAMIONETA ( EGM-015)",
-        "EXCAVADORA HIDRAULICA ( D523227)"
+        "EXCAVADORA HIDRAULICA ( D523227)",
+        "VOLQUETE ( EGM-822)",
+        "REMOLCADOR ( EGM-982)"
       ]
     },
     {
@@ -118,12 +118,12 @@
       "fechaInicio": "06/12/2026",
       "fechaFin": "30/12/2026",
       "maquinaria": [
-        "VOLQUETE ( EGV-782)",
-        "EXCAVADORA HIDRAULICA ( D523227)",
         "VOLQUETE ( EGN-052)",
+        "CAMIONETA ( EGM-015)",
+        "VOLQUETE ( EGV-782)",
         "REMOLCADOR ( EGM-982)",
         "PLATAFORMA (CAMA BAJA) ( EGO-464)",
-        "CAMIONETA ( EGM-015)"
+        "EXCAVADORA HIDRAULICA ( D523227)"
       ]
     },
     {
@@ -141,8 +141,8 @@
       "fechaInicio": "11/12/2026",
       "fechaFin": "25/12/2026",
       "maquinaria": [
-        "CAMIONETA ( EGM-015)",
-        "CAMION CISTERNA DE AGUA ( EGN-983)"
+        "CAMION CISTERNA DE AGUA ( EGN-983)",
+        "CAMIONETA ( EGM-015)"
       ]
     },
     {
@@ -180,11 +180,11 @@
       "fechaInicio": "04/12/2026",
       "fechaFin": "15/12/2026",
       "maquinaria": [
+        "CARGADOR FRONTAL ( JLX00219)",
+        "VOLQUETE ( EGV-835)",
         "VOLQUETE ( EGV-848)",
         "VOLQUETE ( EGV-774)",
-        "RODILLO COMPACTADOR ( H1762462)",
-        "CARGADOR FRONTAL ( JLX00219)",
-        "VOLQUETE ( EGV-835)"
+        "RODILLO COMPACTADOR ( H1762462)"
       ]
     },
     {
@@ -202,9 +202,9 @@
       "fechaInicio": "12/12/2026",
       "fechaFin": "25/12/2026",
       "maquinaria": [
-        "EXCAVADORA HIDRAULICA ( A10877)",
         "CAMIONETA ( EGM-019)",
-        "REMOLCADOR ( EGN-096)"
+        "REMOLCADOR ( EGN-096)",
+        "EXCAVADORA HIDRAULICA ( A10877)"
       ]
     },
     {
@@ -222,12 +222,12 @@
       "fechaInicio": "12/12/2026",
       "fechaFin": "25/12/2026",
       "maquinaria": [
-        "CARGADOR FRONTAL ( JLX00830)",
+        "VOLQUETE ( EGM-818)",
         "EXCAVADORA HIDRAULICA ( A10878)",
         "VOLQUETE ( EGM-819)",
-        "VOLQUETE ( EGM-818)",
         "REMOLCADOR ( EGN-096)",
-        "CAMIONETA ( EGM-019)"
+        "CAMIONETA ( EGM-019)",
+        "CARGADOR FRONTAL ( JLX00830)"
       ]
     },
     {
@@ -263,11 +263,11 @@
       "fechaInicio": "09/12/2026",
       "fechaFin": "31/12/2026",
       "maquinaria": [
-        "VOLQUETE ( EGV-795)",
-        "REMOLCADOR ( EAJ-379)",
         "EXCAVADORA HIDRAULICA ( 810409)",
-        "EXCAVADORA HIDRAULICA ( 810399)",
-        "VOLQUETE ( EGV-818)"
+        "REMOLCADOR ( EAJ-379)",
+        "VOLQUETE ( EGV-795)",
+        "VOLQUETE ( EGV-818)",
+        "EXCAVADORA HIDRAULICA ( 810399)"
       ]
     },
     {
@@ -285,8 +285,8 @@
       "fechaInicio": "08/12/2026",
       "fechaFin": "28/12/2026",
       "maquinaria": [
-        "REMOLCADOR ( EAJ-379)",
-        "TRACTOR SOBRE ORUGA ( AE800573)"
+        "TRACTOR SOBRE ORUGA ( AE800573)",
+        "REMOLCADOR ( EAJ-379)"
       ]
     },
     {
@@ -322,10 +322,10 @@
       "fechaInicio": "15/12/2026",
       "fechaFin": "13/01/2027",
       "maquinaria": [
-        "RETROEXCAVADORA ( 286748)",
+        "VOLQUETE ( EAJ-396)",
         "CARGADOR FRONTAL ( D001614)",
         "VOLQUETE ( EAJ-423)",
-        "VOLQUETE ( EAJ-396)"
+        "RETROEXCAVADORA ( 286748)"
       ]
     },
     {
@@ -383,22 +383,6 @@
     },
     {
       "n": 20,
-      "idIntervencion": "10578",
-      "departamento": "PIURA",
-      "deptoLabel": "Piura",
-      "regionId": "piura",
-      "provincia": "Huancabamba",
-      "distrito": "Canchaque",
-      "sector": "Potreros",
-      "tipo": "EMERGENCIA",
-      "marcoLegal": "DECRETO SUPREMO N°149-2026-PCM",
-      "descripcion": "LIMPIEZA, DESCOLMATACIÓN Y CONFORMACION DE DIQUE CON MATERIAL PROPIO DEL CAUCE DE LA QUEBRADA LOS POTREROS, SECTOR POTREROS, DISTRITO CANCHAQUE, PROVINCIA HUANCABAMBA, DEPARTAMENTO PIURA DS180-R",
-      "fechaInicio": "24/12/2026",
-      "fechaFin": "04/01/2027",
-      "maquinaria": []
-    },
-    {
-      "n": 21,
       "idIntervencion": "10579",
       "departamento": "PIURA",
       "deptoLabel": "Piura",
@@ -411,6 +395,22 @@
       "descripcion": "LIMPIEZA, DESCOLMATACIÓN Y CONFORMACION DE DIQUE CON MATERIAL PROPIO A AMBOS DEL CAUCES DE LA QUEBRADA SINGUCATE, DEL SECTOR COYONA, DISTRITO DE CANCHAQUE, PROVINCIA HUANCABAMBA, DEPARTAMENTO PIURA DS180-R",
       "fechaInicio": "18/12/2026",
       "fechaFin": "29/12/2026",
+      "maquinaria": []
+    },
+    {
+      "n": 21,
+      "idIntervencion": "10578",
+      "departamento": "PIURA",
+      "deptoLabel": "Piura",
+      "regionId": "piura",
+      "provincia": "Huancabamba",
+      "distrito": "Canchaque",
+      "sector": "Potreros",
+      "tipo": "EMERGENCIA",
+      "marcoLegal": "DECRETO SUPREMO N°149-2026-PCM",
+      "descripcion": "LIMPIEZA, DESCOLMATACIÓN Y CONFORMACION DE DIQUE CON MATERIAL PROPIO DEL CAUCE DE LA QUEBRADA LOS POTREROS, SECTOR POTREROS, DISTRITO CANCHAQUE, PROVINCIA HUANCABAMBA, DEPARTAMENTO PIURA DS180-R",
+      "fechaInicio": "24/12/2026",
+      "fechaFin": "04/01/2027",
       "maquinaria": []
     },
     {
@@ -434,6 +434,26 @@
     },
     {
       "n": 23,
+      "idIntervencion": "10892",
+      "departamento": "PUNO",
+      "deptoLabel": "Puno",
+      "regionId": "puno",
+      "provincia": "Puno",
+      "distrito": "Capachica",
+      "sector": "San Juan Yancaco",
+      "tipo": "EMERGENCIA",
+      "marcoLegal": "D.S. N° 149-2026-PCM",
+      "descripcion": "LIMPIEZA Y DESCOLMATACIÓN DEL CAUCE DEL RIACHUELO LLANCACO, EN LA LOCALIDAD DE SAN JUAN YANCACO DEL DISTRITO DE CAPACHICA, PROVINCIA DE PUNO, DEPARTAMENTO DE PUNO",
+      "fechaInicio": "22/12/2026",
+      "fechaFin": "31/12/2026",
+      "maquinaria": [
+        "REMOLCADOR ( EGO-032)",
+        "RETROEXCAVADORA ( 286485)",
+        "CAMIONETA ( EGO-047)"
+      ]
+    },
+    {
+      "n": 24,
       "idIntervencion": "10718",
       "departamento": "TACNA",
       "deptoLabel": "Tacna",
@@ -451,7 +471,7 @@
       ]
     },
     {
-      "n": 24,
+      "n": 25,
       "idIntervencion": "10840",
       "departamento": "TUMBES",
       "deptoLabel": "Tumbes",
@@ -469,25 +489,6 @@
         "REMOLCADOR ( EAJ-355)",
         "CARGADOR FRONTAL ( D001613)",
         "RETROEXCAVADORA ( 285283)"
-      ]
-    },
-    {
-      "n": 25,
-      "idIntervencion": "10733",
-      "departamento": "TUMBES",
-      "deptoLabel": "Tumbes",
-      "regionId": "tumbes",
-      "provincia": "Tumbes",
-      "distrito": "Corrales",
-      "sector": "",
-      "tipo": "URGENTE ATENCIÓN",
-      "marcoLegal": "ACUERDO DE CONCEJO MUNICIPAL N°064-2026-MDC.CM",
-      "descripcion": "ABASTECIMIENTO DE AGUA PARA CONSUMO HUMANO EN EL DISTRITO DE CORRALES, PROVINCIA DE TUMBES, DEPARTAMENTO DE TUMBES",
-      "fechaInicio": "27/11/2026",
-      "fechaFin": "26/12/2026",
-      "maquinaria": [
-        "CAMION CISTERNA DE AGUA ( EGN-007)",
-        "CAMIONETA ( EGM-052)"
       ]
     },
     {
@@ -526,10 +527,29 @@
       "maquinaria": [
         "VOLQUETE ( EAJ-392)",
         "EXCAVADORA HIDRAULICA ( TJT10112)",
-        "CARGADOR FRONTAL ( D001608)",
-        "CAMIONETA ( EGM-052)",
+        "VOLQUETE ( EAJ-395)",
         "REMOLCADOR ( EAJ-355)",
-        "VOLQUETE ( EAJ-395)"
+        "CAMIONETA ( EGM-052)",
+        "CARGADOR FRONTAL ( D001608)"
+      ]
+    },
+    {
+      "n": 28,
+      "idIntervencion": "10733",
+      "departamento": "TUMBES",
+      "deptoLabel": "Tumbes",
+      "regionId": "tumbes",
+      "provincia": "Tumbes",
+      "distrito": "Corrales",
+      "sector": "",
+      "tipo": "URGENTE ATENCIÓN",
+      "marcoLegal": "ACUERDO DE CONCEJO MUNICIPAL N°064-2026-MDC.CM",
+      "descripcion": "ABASTECIMIENTO DE AGUA PARA CONSUMO HUMANO EN EL DISTRITO DE CORRALES, PROVINCIA DE TUMBES, DEPARTAMENTO DE TUMBES",
+      "fechaInicio": "27/11/2026",
+      "fechaFin": "26/12/2026",
+      "maquinaria": [
+        "CAMION CISTERNA DE AGUA ( EGN-007)",
+        "CAMIONETA ( EGM-052)"
       ]
     }
   ]

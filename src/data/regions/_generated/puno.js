@@ -3,10 +3,10 @@
 export default {
   ejecutadasPorTipo: [
     { tipo: 'Emergencia', cantidad: 16, m3: 139654.75, km: 27.5, poblacion: 18691, provincias: ['Azangaro', 'Carabaya', 'El Collao', 'Lampa', 'Melgar', 'Puno', 'Sandia', 'San Roman'] },
-    { tipo: 'Prevención', cantidad: 22, m3: 194977.49, km: 45.29, poblacion: 10035, provincias: ['Azangaro', 'El Collao', 'Huancane', 'Lampa', 'Melgar', 'Puno', 'Sandia', 'San Roman', 'Yunguyo'] },
+    { tipo: 'Prevención', cantidad: 24, m3: 210212.49, km: 51.19, poblacion: 10630, provincias: ['Azangaro', 'El Collao', 'Huancane', 'Lampa', 'Melgar', 'Puno', 'Sandia', 'San Roman', 'Yunguyo'] },
     { tipo: 'Urgente atención', cantidad: 13, m3: 57683.16, km: 193.45, poblacion: 23645, provincias: ['Azangaro', 'El Collao', 'Lampa', 'Melgar', 'San Roman'] },
   ],
-  ejecutadasTotal: { cantidad: 51, m3: 392315.4, m3AguaPotable: 10325.62, km: 266.24, poblacion: 52371 },
+  ejecutadasTotal: { cantidad: 53, m3: 407550.4, m3AguaPotable: 10325.62, km: 272.14, poblacion: 52966 },
 
   anioAnterior: '2025',
   ejecutadasPorTipoAnioAnterior: [
@@ -17,22 +17,17 @@ export default {
   ejecutadasTotalAnioAnterior: { cantidad: 79, m3: 654264.81, m3AguaPotable: 16698.56, km: 186.63, poblacion: 37757 },
 
   enEjecucion: [
+    { provincia: 'Puno', distrito: 'Capachica', tipo: 'Emergencia', descripcion: ' LIMPIEZA Y DESCOLMATACIÓN DEL CAUCE DEL RIACHUELO LLANCACO, EN LA LOCALIDAD DE SAN JUAN YANCACO DEL DISTRITO DE CAPACHICA, PROVINCIA DE PUNO, DEPARTAMENTO DE PUNO', inicio: '22/12/2026', fin: '31/12/2026', volAcum: 0.0, kmAcum: 0.0, poblacion: 535, poblacionSinDuplicar: 535 },
   ],
 
   programadasCols: ['provincia', 'distrito'],
   programadas: [
-    { provincia: 'Azangaro', distrito: 'Muñani', cantidad: 1, metaVol: 7282.8, metaKm: 3.47, poblacion: 245 },
     { provincia: 'Huancane', distrito: 'Rosaspata', cantidad: 1, metaVol: 3654.0, metaKm: 1.4, poblacion: 136 },
-    { provincia: 'San Roman', distrito: 'Cabana', cantidad: 1, metaVol: 6235.0, metaKm: 2.9, poblacion: 350 },
-    { provincia: 'San Roman', distrito: 'San Miguel', cantidad: 1, metaVol: 11664.0, metaKm: 2.43, poblacion: 150 },
   ],
-  programadasTotal: { cantidad: 4, metaVol: 28835.8, metaKm: 10.2, poblacion: 881 },
+  programadasTotal: { cantidad: 1, metaVol: 3654.0, metaKm: 1.4, poblacion: 136 },
 
   programadasDetalle: [
     { provincia: 'Huancane', distrito: 'Rosaspata', sector: 'Cahuaya', ficha: 'FTI N° 040-2026-LDE-PUN', descripcion: 'LIMPIEZA Y DESCOLMATACIÓN DE CAUCE DEL RIACHUELO CAHUAYA, EN LA LOCALIDAD DE CAHUAYA DEL DISTRITO DE ROSASPATA DE LA PROVINCIA DE HUANCANÉ - PUNO\n    ', fechaInicio: '02/12/2026', fechaFin: '06/12/2026', metaVol: 3654.0, metaKm: 1.4, poblacion: 136, poblacionSinDuplicar: 136 },
-    { provincia: 'San Roman', distrito: 'San Miguel', sector: 'Paucarcolla', ficha: 'FTI N°019-2026-LDP-PUN', descripcion: ' LIMPIEZA Y DESCOLMATACION DEL RIO COATA DEL DISTRITO DE SAN MIGUEL - PROVINCIA DE SAN ROMAN - DEPARTAMENTO DE PUNO               ', fechaInicio: '03/12/2026', fechaFin: '12/12/2026', metaVol: 11664.0, metaKm: 2.43, poblacion: 150, poblacionSinDuplicar: 150 },
-    { provincia: 'San Roman', distrito: 'Cabana', sector: 'Fundicion', ficha: 'FTI N° 017-2026-LDP-PUN', descripcion: 'REFORZAMIENTO DE TALUD IZQUIERDO DEL CAUCE DEL RIO ILLPA, EN EL SECTOR FUNDICION, DISTRITO DE CABANA, PROVINCIA SAN ROMAN, REGION PUNO       ', fechaInicio: '15/12/2026', fechaFin: '21/12/2026', metaVol: 6235.0, metaKm: 2.9, poblacion: 350, poblacionSinDuplicar: 350 },
-    { provincia: 'Azangaro', distrito: 'Muñani', sector: 'Muñani Chico', ficha: 'FTI N° 037-2026-LDP-PUN', descripcion: ' LIMPIEZA Y DESCOLMATACIÓN DEL RÍO HUARPO EN LA COMUNIDAD DE MUÑANI CHICO, SECTOR HUARPO- VILMOCCO, DISTRITO DE MUÑANI, PROVINCIA DE AZÁNGARO, DEPAR-TAMENTO PUNO              ', fechaInicio: '15/12/2026', fechaFin: '25/12/2026', metaVol: 7282.8, metaKm: 3.47, poblacion: 245, poblacionSinDuplicar: 245 },
   ],
 
   puntosCriticos: [

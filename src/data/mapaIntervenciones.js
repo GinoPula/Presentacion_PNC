@@ -2331,6 +2331,25 @@ const mapaIntervenciones = {
     "enlace": null
   },
   {
+    "id": 9851,
+    "lat": -14.802228,
+    "lng": -69.924861,
+    "estado": "Ejecutada",
+    "tipo": "Prevención",
+    "provincia": "Azangaro",
+    "distrito": "Muñani",
+    "sector": "Huarpo- Vilmocco",
+    "descripcion": " LIMPIEZA Y DESCOLMATACIÓN DEL RÍO HUARPO EN LA COMUNIDAD DE MUÑANI CHICO, SECTOR HUARPO- VILMOCCO, DISTRITO DE MUÑANI, PROVINCIA DE AZÁNGARO, DEPAR-TAMENTO PUNO               ",
+    "ficha": "FTI N° 037-2026-LDP-PUN",
+    "fechaInicio": "26/11/2026",
+    "fechaFin": "06/12/2026",
+    "poblacion": 245,
+    "poblacionSinDuplicar": 245,
+    "volumen": 9000,
+    "km": 3,
+    "enlace": null
+  },
+  {
     "id": 7636,
     "lat": null,
     "lng": null,
@@ -2347,6 +2366,25 @@ const mapaIntervenciones = {
     "poblacionSinDuplicar": 40,
     "volumen": 5440,
     "km": 3.4,
+    "enlace": null
+  },
+  {
+    "id": 7640,
+    "lat": -15.663269,
+    "lng": -70.204508,
+    "estado": "Ejecutada",
+    "tipo": "Prevención",
+    "provincia": "San Roman",
+    "distrito": "Cabana",
+    "sector": "Fundicion",
+    "descripcion": "REFORZAMIENTO DE TALUD IZQUIERDO DEL CAUCE DEL RIO ILLPA, EN EL SECTOR FUNDICION, DISTRITO DE CABANA, PROVINCIA SAN ROMAN, REGION PUNO        ",
+    "ficha": "FTI N° 017-2026-LDP-PUN",
+    "fechaInicio": "07/12/2026",
+    "fechaFin": "13/12/2026",
+    "poblacion": 350,
+    "poblacionSinDuplicar": 350,
+    "volumen": 6235,
+    "km": 2.9,
     "enlace": null
   },
   {
@@ -2385,6 +2423,25 @@ const mapaIntervenciones = {
     "poblacionSinDuplicar": 500,
     "volumen": 2348.6,
     "km": 2.398,
+    "enlace": null
+  },
+  {
+    "id": 10892,
+    "lat": -15.594769,
+    "lng": -69.853509,
+    "estado": "En ejecución",
+    "tipo": "Emergencia",
+    "provincia": "Puno",
+    "distrito": "Capachica",
+    "sector": "San Juan Yancaco",
+    "descripcion": " LIMPIEZA Y DESCOLMATACIÓN DEL CAUCE DEL RIACHUELO LLANCACO, EN LA LOCALIDAD DE SAN JUAN YANCACO DEL DISTRITO DE CAPACHICA, PROVINCIA DE PUNO, DEPARTAMENTO DE PUNO",
+    "ficha": "FTI N° 084-2026-LDE-PUN",
+    "fechaInicio": "22/12/2026",
+    "fechaFin": "31/12/2026",
+    "poblacion": 535,
+    "poblacionSinDuplicar": 535,
+    "volumen": 3284.64,
+    "km": 4.562,
     "enlace": null
   }
 ],
