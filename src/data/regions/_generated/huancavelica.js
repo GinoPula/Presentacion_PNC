@@ -2,10 +2,10 @@
 // Este archivo se sobreescribe completo en cada corrida del pipeline de datos.
 export default {
   ejecutadasPorTipo: [
-    { tipo: 'Emergencia', cantidad: 2, m3: 6879.0, km: 1.94, poblacion: 18240, provincias: ['Tayacaja'] },
+    { tipo: 'Emergencia', cantidad: 3, m3: 12191.45, km: 2.25, poblacion: 18416, provincias: ['Huancavelica', 'Tayacaja'] },
     { tipo: 'Prevención', cantidad: 1, m3: 1240.0, km: 0.31, poblacion: 500, provincias: ['Angaraes'] },
   ],
-  ejecutadasTotal: { cantidad: 3, m3: 8119.0, m3AguaPotable: 0.0, km: 2.25, poblacion: 18740 },
+  ejecutadasTotal: { cantidad: 4, m3: 13431.45, m3AguaPotable: 0.0, km: 2.56, poblacion: 18916 },
 
   anioAnterior: '2025',
   ejecutadasPorTipoAnioAnterior: [
@@ -14,7 +14,6 @@ export default {
   ejecutadasTotalAnioAnterior: { cantidad: 7, m3: 14580.0, m3AguaPotable: 0.0, km: 2.2, poblacion: 546 },
 
   enEjecucion: [
-    { provincia: 'Huancavelica', distrito: 'Ascension', tipo: 'Emergencia', descripcion: 'LIMPIEZA DE ESCOMBROS EN EL SECTOR QUINTA BOLIVIANA, DISTRITO DE ASCENCION, PROVINCIA DE HUANCAVELICA, DEPARTAMENTO DE HUANCAVELICA        ', inicio: '18/12/2026', fin: '31/12/2026', volAcum: 5312.45, kmAcum: 0.31, poblacion: 176, poblacionSinDuplicar: 176 },
   ],
 
   programadasCols: ['provincia', 'distrito'],

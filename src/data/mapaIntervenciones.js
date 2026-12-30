@@ -12811,8 +12811,8 @@ const mapaIntervenciones = {
     "fechaFin": "30/12/2026",
     "poblacion": 900,
     "poblacionSinDuplicar": 900,
-    "volumen": 8130,
-    "km": 0.75,
+    "volumen": 8310,
+    "km": 0.81,
     "enlace": null
   },
   {
@@ -12830,8 +12830,8 @@ const mapaIntervenciones = {
     "fechaFin": "30/12/2026",
     "poblacion": 380,
     "poblacionSinDuplicar": 380,
-    "volumen": 7930,
-    "km": 0.195,
+    "volumen": 8524.32,
+    "km": 0.21,
     "enlace": null
   },
   {
@@ -16842,12 +16842,12 @@ const mapaIntervenciones = {
     "id": 10808,
     "lat": -12.779112,
     "lng": -74.983889,
-    "estado": "En ejecución",
+    "estado": "Ejecutada",
     "tipo": "Emergencia",
     "provincia": "Huancavelica",
     "distrito": "Ascension",
     "sector": "Quinta Boliviana",
-    "descripcion": "LIMPIEZA DE ESCOMBROS EN EL SECTOR QUINTA BOLIVIANA, DISTRITO DE ASCENCION, PROVINCIA DE HUANCAVELICA, DEPARTAMENTO DE HUANCAVELICA        ",
+    "descripcion": "LIMPIEZA DE ESCOMBROS EN EL SECTOR QUINTA BOLIVIANA, DISTRITO DE ASCENCION, PROVINCIA DE HUANCAVELICA, DEPARTAMENTO DE HUANCAVELICA         ",
     "ficha": "51-2026-LETV-E-AYAC                                                                                                                                                                                                          ",
     "fechaInicio": "18/12/2026",
     "fechaFin": "31/12/2026",
