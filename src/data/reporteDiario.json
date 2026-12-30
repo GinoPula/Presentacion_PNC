@@ -2,7 +2,7 @@
   "meta": {
     "fuente": "Consulta en vivo a bd_geovivienda (pnc.tb_em_intervencion), periodo 2026",
     "fechaCorte": "30/12/2026",
-    "horaCorte": "16:00",
+    "horaCorte": "16:30",
     "generadoDesc": "ESTADO = \"EN EJECUCIÓN\" sobre el reporte nacional de intervenciones del MAIN, las 23 UBO/departamentos."
   },
   "items": [
@@ -309,6 +309,42 @@
     },
     {
       "n": 16,
+      "idIntervencion": "10715",
+      "departamento": "LIMA",
+      "deptoLabel": "Lima",
+      "regionId": "lima",
+      "provincia": "Lima",
+      "distrito": "Cieneguilla",
+      "sector": "Puente Molle (ranchito) Tramo 2",
+      "tipo": "PREVENCIÓN",
+      "marcoLegal": "ADENDA N°3 AL CONVENIO N°041-2023-VIVIENDA/VMVU/PNC.",
+      "descripcion": "“LIMPIEZA, DESCOLMATACIÓN Y CONFORMACION DE DIQUE CON MATERIAL PROPIO EN AMBAS MÁRGENES DEL RÍO LURÍN DE LA PROGRESIVA 0+404 HASTA 0+808, SECTOR PUENTE MOLLE (RANCHITO) TRAMO 2, DISTRITO DE CIENEGUILLA, PROVINCIA LIMA – DEPARTAMENTO LIMA”.",
+      "fechaInicio": "27/11/2026",
+      "fechaFin": "26/12/2026",
+      "maquinaria": [
+        "TRACTOR SOBRE ORUGA ( 82541)"
+      ]
+    },
+    {
+      "n": 17,
+      "idIntervencion": "10868",
+      "departamento": "LIMA",
+      "deptoLabel": "Lima",
+      "regionId": "lima",
+      "provincia": "Lima",
+      "distrito": "Lurigancho",
+      "sector": "Rivera",
+      "tipo": "PREVENCIÓN",
+      "marcoLegal": "ADENDA N° 03 AL CONVENIO N° 081-2023/VMVU/PNC .",
+      "descripcion": "“LIMPIEZA, DESCOLMATACIÓN EN LOS AFLUENTES DE LA QUEBRADA VIZCACHERA, AFLUENTE 8, SECTOR RIVERA, DISTRITO DE LURIGANCHO, PROVINCIA DE LIMA, DEPARTAMENTO DE LIMA”",
+      "fechaInicio": "29/12/2026",
+      "fechaFin": "12/01/2027",
+      "maquinaria": [
+        "EXCAVADORA HIDRAULICA ( A10875)"
+      ]
+    },
+    {
+      "n": 18,
       "idIntervencion": "10756",
       "departamento": "LIMA",
       "deptoLabel": "Lima",
@@ -327,7 +363,7 @@
       ]
     },
     {
-      "n": 17,
+      "n": 19,
       "idIntervencion": "10687",
       "departamento": "LORETO",
       "deptoLabel": "Loreto",
@@ -345,7 +381,7 @@
       ]
     },
     {
-      "n": 18,
+      "n": 20,
       "idIntervencion": "10578",
       "departamento": "PIURA",
       "deptoLabel": "Piura",
@@ -361,7 +397,7 @@
       "maquinaria": []
     },
     {
-      "n": 19,
+      "n": 21,
       "idIntervencion": "10579",
       "departamento": "PIURA",
       "deptoLabel": "Piura",
@@ -377,7 +413,7 @@
       "maquinaria": []
     },
     {
-      "n": 20,
+      "n": 22,
       "idIntervencion": "10799",
       "departamento": "PIURA",
       "deptoLabel": "Piura",
@@ -396,7 +432,7 @@
       ]
     },
     {
-      "n": 21,
+      "n": 23,
       "idIntervencion": "10892",
       "departamento": "PUNO",
       "deptoLabel": "Puno",
@@ -416,7 +452,7 @@
       ]
     },
     {
-      "n": 22,
+      "n": 24,
       "idIntervencion": "10718",
       "departamento": "TACNA",
       "deptoLabel": "Tacna",
@@ -434,7 +470,7 @@
       ]
     },
     {
-      "n": 23,
+      "n": 25,
       "idIntervencion": "10840",
       "departamento": "TUMBES",
       "deptoLabel": "Tumbes",
@@ -455,7 +491,7 @@
       ]
     },
     {
-      "n": 24,
+      "n": 26,
       "idIntervencion": "10893",
       "departamento": "TUMBES",
       "deptoLabel": "Tumbes",

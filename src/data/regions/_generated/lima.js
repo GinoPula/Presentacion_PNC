@@ -3,10 +3,10 @@
 export default {
   ejecutadasPorTipo: [
     { tipo: 'Emergencia', cantidad: 10, m3: 54341.27, km: 2.38, poblacion: 21664, provincias: ['Cañete', 'Canta', 'Huarochiri', 'Lima'] },
-    { tipo: 'Prevención', cantidad: 99, m3: 773370.27, km: 27.86, poblacion: 2614549, provincias: ['Cañete', 'Canta', 'Huarochiri', 'Lima', 'Yauyos'] },
+    { tipo: 'Prevención', cantidad: 98, m3: 758586.27, km: 27.48, poblacion: 2614149, provincias: ['Cañete', 'Canta', 'Huarochiri', 'Lima', 'Yauyos'] },
     { tipo: 'Urgente atención', cantidad: 9, m3: 19947.1, km: 16.37, poblacion: 18834, provincias: ['Canta', 'Lima', 'Yauyos'] },
   ],
-  ejecutadasTotal: { cantidad: 118, m3: 847658.64, m3AguaPotable: 0.0, km: 46.6, poblacion: 2655047 },
+  ejecutadasTotal: { cantidad: 117, m3: 832874.64, m3AguaPotable: 0.0, km: 46.23, poblacion: 2654647 },
 
   anioAnterior: '2025',
   ejecutadasPorTipoAnioAnterior: [
@@ -17,18 +17,18 @@ export default {
   ejecutadasTotalAnioAnterior: { cantidad: 151, m3: 1798651.61, m3AguaPotable: 0.0, km: 89.97, poblacion: 13669350 },
 
   enEjecucion: [
+    { provincia: 'Lima', distrito: 'Cieneguilla', tipo: 'Prevención', descripcion: ' “LIMPIEZA, DESCOLMATACIÓN Y CONFORMACION DE DIQUE CON MATERIAL PROPIO EN AMBAS MÁRGENES DEL RÍO LURÍN DE LA PROGRESIVA 0+404 HASTA 0+808, SECTOR PUENTE MOLLE (RANCHITO) TRAMO 2, DISTRITO DE CIENEGUILLA, PROVINCIA LIMA – DEPARTAMENTO LIMA”.    ', inicio: '27/11/2026', fin: '26/12/2026', volAcum: 14565.0, kmAcum: 0.38, poblacion: 400, poblacionSinDuplicar: 400 },
     { provincia: 'Lima', distrito: 'San Bartolo', tipo: 'Urgente atención', descripcion: 'MEJORAMIENTO DE LA TRANSITABILIDAD EN EL MALECON RIBERA SUR DISTRITO DE SAN BARTOLO, PROVINCIA LIMA, DEPARTAMENTO LIMA      ', inicio: '04/12/2026', fin: '30/12/2026', volAcum: 1782.0, kmAcum: 0.2, poblacion: 9500, poblacionSinDuplicar: 9500 },
     { provincia: 'Lima', distrito: 'Chaclacayo', tipo: 'Prevención', descripcion: ' “LIMPIEZA, DESCOLMATACIÓN Y CONFORMACIÓN DE DIQUES CON MATERIAL PROPIO EN EL CAUCE TRIBUTARIO N.° 03 (TRAMO 1) DE LA QUEBRADA LOS CÓNDORES, DISTRITO DE CHACLACAYO, PROVINCIA Y DEPARTAMENTO DE LIMA”.     ', inicio: '24/12/2026', fin: '05/01/2027', volAcum: 360.0, kmAcum: 0.02, poblacion: 720, poblacionSinDuplicar: 720 },
+    { provincia: 'Lima', distrito: 'Lurigancho', tipo: 'Prevención', descripcion: ' “LIMPIEZA, DESCOLMATACIÓN EN LOS AFLUENTES DE LA QUEBRADA VIZCACHERA, AFLUENTE 8, SECTOR RIVERA, DISTRITO DE LURIGANCHO, PROVINCIA DE LIMA, DEPARTAMENTO DE LIMA” ', inicio: '29/12/2026', fin: '12/01/2027', volAcum: 0.0, kmAcum: 0.0, poblacion: 873, poblacionSinDuplicar: 0 },
   ],
 
   programadasCols: ['provincia', 'distrito'],
   programadas: [
-    { provincia: 'Lima', distrito: 'Lurigancho', cantidad: 1, metaVol: 5625.0, metaKm: 0.38, poblacion: 0 },
   ],
-  programadasTotal: { cantidad: 1, metaVol: 5625.0, metaKm: 0.38, poblacion: 0 },
+  programadasTotal: { cantidad: 0, metaVol: 0, metaKm: 0, poblacion: 0 },
 
   programadasDetalle: [
-    { provincia: 'Lima', distrito: 'Lurigancho', sector: 'Rivera', ficha: '172-2026-LDP-LIM', descripcion: ' “LIMPIEZA, DESCOLMATACIÓN EN LOS AFLUENTES DE LA QUEBRADA VIZCACHERA, AFLUENTE 8, SECTOR RIVERA, DISTRITO DE LURIGANCHO, PROVINCIA DE LIMA, DEPARTAMENTO DE LIMA”', fechaInicio: '29/12/2026', fechaFin: '12/01/2027', metaVol: 5625.0, metaKm: 0.38, poblacion: 873, poblacionSinDuplicar: 0 },
   ],
 
   puntosCriticos: [
