@@ -2,7 +2,7 @@
   "meta": {
     "fuente": "Consulta en vivo a bd_geovivienda (pnc.tb_em_intervencion), periodo 2026",
     "fechaCorte": "30/12/2026",
-    "horaCorte": "16:30",
+    "horaCorte": "17:00",
     "generadoDesc": "ESTADO = \"EN EJECUCIÓN\" sobre el reporte nacional de intervenciones del MAIN, las 23 UBO/departamentos."
   },
   "items": [
@@ -141,9 +141,9 @@
       "fechaInicio": "30/11/2026",
       "fechaFin": "29/12/2026",
       "maquinaria": [
-        "VOLQUETE ( EGV-819)",
         "CARGADOR FRONTAL ( M5K00334)",
-        "MOTONIVELADORA ( SZL03379)"
+        "MOTONIVELADORA ( SZL03379)",
+        "VOLQUETE ( EGV-819)"
       ]
     },
     {
@@ -161,11 +161,11 @@
       "fechaInicio": "04/12/2026",
       "fechaFin": "15/12/2026",
       "maquinaria": [
-        "VOLQUETE ( EGV-774)",
         "VOLQUETE ( EGV-835)",
         "VOLQUETE ( EGV-848)",
-        "RODILLO COMPACTADOR ( H1762462)",
-        "CARGADOR FRONTAL ( JLX00219)"
+        "CARGADOR FRONTAL ( JLX00219)",
+        "VOLQUETE ( EGV-774)",
+        "RODILLO COMPACTADOR ( H1762462)"
       ]
     },
     {
@@ -453,24 +453,6 @@
     },
     {
       "n": 24,
-      "idIntervencion": "10718",
-      "departamento": "TACNA",
-      "deptoLabel": "Tacna",
-      "regionId": "tacna",
-      "provincia": "Tacna",
-      "distrito": "Sama",
-      "sector": "Sama Y Anexos Vi Etapa",
-      "tipo": "EMERGENCIA",
-      "marcoLegal": "D.S.140-2026-PCM",
-      "descripcion": "DISTRIBUCION TEMPORAL DE AGUA PARA LA POBLACION DE SAMA Y ANEXOS VI ETAPA, DISTRITO DE SAMA, PROVINCIA DE TACNA, REGION DE TACNA",
-      "fechaInicio": "01/12/2026",
-      "fechaFin": "30/12/2026",
-      "maquinaria": [
-        "CAMION CISTERNA DE AGUA ( EGO-007)"
-      ]
-    },
-    {
-      "n": 25,
       "idIntervencion": "10840",
       "departamento": "TUMBES",
       "deptoLabel": "Tumbes",
@@ -491,7 +473,7 @@
       ]
     },
     {
-      "n": 26,
+      "n": 25,
       "idIntervencion": "10893",
       "departamento": "TUMBES",
       "deptoLabel": "Tumbes",

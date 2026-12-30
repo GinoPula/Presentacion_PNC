@@ -2,11 +2,11 @@
 // Este archivo se sobreescribe completo en cada corrida del pipeline de datos.
 export default {
   ejecutadasPorTipo: [
-    { tipo: 'Emergencia', cantidad: 9, m3: 37695.0, km: 2.08, poblacion: 5814, provincias: ['Tacna'] },
+    { tipo: 'Emergencia', cantidad: 10, m3: 38015.0, km: 2.08, poblacion: 6114, provincias: ['Tacna'] },
     { tipo: 'Prevención', cantidad: 23, m3: 126760.0, km: 6.13, poblacion: 39142, provincias: ['Tacna'] },
     { tipo: 'Urgente atención', cantidad: 12, m3: 14228.8, km: 14.56, poblacion: 6248, provincias: ['Tacna'] },
   ],
-  ejecutadasTotal: { cantidad: 44, m3: 178683.8, m3AguaPotable: 5656.8, km: 22.77, poblacion: 51204 },
+  ejecutadasTotal: { cantidad: 45, m3: 179003.8, m3AguaPotable: 5976.8, km: 22.77, poblacion: 51504 },
 
   anioAnterior: '2025',
   ejecutadasPorTipoAnioAnterior: [
@@ -17,7 +17,6 @@ export default {
   ejecutadasTotalAnioAnterior: { cantidad: 54, m3: 250757.8, m3AguaPotable: 12987.8, km: 60.8, poblacion: 46847 },
 
   enEjecucion: [
-    { provincia: 'Tacna', distrito: 'Sama', tipo: 'Emergencia', descripcion: ' DISTRIBUCION TEMPORAL DE AGUA PARA LA POBLACION DE SAMA  Y ANEXOS VI ETAPA, DISTRITO DE SAMA, PROVINCIA DE TACNA, REGION DE TACNA    ', inicio: '01/12/2026', fin: '30/12/2026', volAcum: 305.0, kmAcum: 0.0, poblacion: 300, poblacionSinDuplicar: 300 },
   ],
 
   programadasCols: ['provincia', 'distrito'],
