@@ -4,9 +4,9 @@ export default {
   ejecutadasPorTipo: [
     { tipo: 'Emergencia', cantidad: 32, m3: 261712.99, km: 73.57, poblacion: 44950, provincias: ['Arequipa', 'Caraveli', 'La Union'] },
     { tipo: 'Prevención', cantidad: 19, m3: 222348.82, km: 11.38, poblacion: 14200, provincias: ['Arequipa', 'Caraveli', 'La Union'] },
-    { tipo: 'Urgente atención', cantidad: 34, m3: 21845.0, km: 0.15, poblacion: 19852, provincias: ['Arequipa', 'Camana', 'Caraveli', 'Condesuyos'] },
+    { tipo: 'Urgente atención', cantidad: 35, m3: 22160.0, km: 0.15, poblacion: 20377, provincias: ['Arequipa', 'Camana', 'Caraveli', 'Condesuyos'] },
   ],
-  ejecutadasTotal: { cantidad: 85, m3: 505906.81, m3AguaPotable: 21455.0, km: 85.1, poblacion: 79002 },
+  ejecutadasTotal: { cantidad: 86, m3: 506221.81, m3AguaPotable: 21770.0, km: 85.1, poblacion: 79527 },
 
   anioAnterior: '2025',
   ejecutadasPorTipoAnioAnterior: [
@@ -19,7 +19,6 @@ export default {
   enEjecucion: [
     { provincia: 'Arequipa', distrito: 'Mariano Melgar', tipo: 'Prevención', descripcion: '“LIMPIEZA Y DESCOLMATACIÓN DE CAUCE DE QUEBRADA, EN EL SECTOR   ASOCIACIÓN MANUEL MANRIQUE Y P.J SR. DE HUANCA, DISTRITO DE MARIANO MELGAR, PROVINCIA DE AREQUIPA, DEPARTAMENTO DE AREQUIPA”.       ', inicio: '06/12/2026', fin: '30/12/2026', volAcum: 8310.0, kmAcum: 0.81, poblacion: 900, poblacionSinDuplicar: 900 },
     { provincia: 'Arequipa', distrito: 'Characato', tipo: 'Prevención', descripcion: '"LIMPIEZA, DESCOLMATACIÓN Y REFORZAMIENTO DE TALUDES CON MATERIAL PROPIO DE LA QUEBRADA LA HUAYLLA, EN LOS SECTORES DE YANAYACO Y BUENAVISTA, DISTRITO DE CHARACATO, PROVINCIA DE AREQUIPA, DEPARTAMENTO AREQUIPA".  \n\n      ', inicio: '09/12/2026', fin: '30/12/2026', volAcum: 8524.32, kmAcum: 0.21, poblacion: 380, poblacionSinDuplicar: 380 },
-    { provincia: 'Camana', distrito: 'Ocoña', tipo: 'Urgente atención', descripcion: '"ABASTECIMIENTO DE AGUA PARA CONSUMO HUMANO PARA LA POBLACIÓN DE LOS ANEXOS DE HUANTAY, PANARCANA, CHIGUAY, HUARANGAL, ALTO MOLLEBAMBA, HUALLA, CHULE, ALTO OCOÑA, CHIRA Y LA PLANCHADA, DEL DISTRITO DE OCOÑA, PROVINCIA DE CAMANÁ, DEPARTAMENTO AREQUIPA "  ', inicio: '11/12/2026', fin: '25/12/2026', volAcum: 315.0, kmAcum: 0.0, poblacion: 525, poblacionSinDuplicar: 525 },
   ],
 
   programadasCols: ['provincia', 'distrito'],

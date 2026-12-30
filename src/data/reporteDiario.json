@@ -2,7 +2,7 @@
   "meta": {
     "fuente": "Consulta en vivo a bd_geovivienda (pnc.tb_em_intervencion), periodo 2026",
     "fechaCorte": "30/12/2026",
-    "horaCorte": "10:18",
+    "horaCorte": "10:49",
     "generadoDesc": "ESTADO = \"EN EJECUCIÓN\" sobre el reporte nacional de intervenciones del MAIN, las 23 UBO/departamentos."
   },
   "items": [
@@ -119,8 +119,8 @@
       "fechaFin": "30/12/2026",
       "maquinaria": [
         "VOLQUETE ( EGN-052)",
-        "CAMIONETA ( EGM-015)",
         "VOLQUETE ( EGV-782)",
+        "CAMIONETA ( EGM-015)",
         "REMOLCADOR ( EGM-982)",
         "PLATAFORMA (CAMA BAJA) ( EGO-464)",
         "EXCAVADORA HIDRAULICA ( D523227)"
@@ -128,25 +128,6 @@
     },
     {
       "n": 7,
-      "idIntervencion": "10777",
-      "departamento": "AREQUIPA",
-      "deptoLabel": "Arequipa",
-      "regionId": "arequipa",
-      "provincia": "Camana",
-      "distrito": "Ocoña",
-      "sector": "Varios Anexos",
-      "tipo": "URGENTE ATENCIÓN",
-      "marcoLegal": "ACUERDO DE CONCEJO MUNICIPAL Nº 01-2026-MDO",
-      "descripcion": "ABASTECIMIENTO DE AGUA PARA CONSUMO HUMANO PARA LA POBLACIÓN DE LOS ANEXOS DE HUANTAY, PANARCANA, CHIGUAY, HUARANGAL, ALTO MOLLEBAMBA, HUALLA, CHULE, ALTO OCOÑA, CHIRA Y LA PLANCHADA, DEL DISTRITO DE OCOÑA, PROVINCIA DE CAMANÁ, DEPARTAMENTO AREQUIPA",
-      "fechaInicio": "11/12/2026",
-      "fechaFin": "25/12/2026",
-      "maquinaria": [
-        "CAMION CISTERNA DE AGUA ( EGN-983)",
-        "CAMIONETA ( EGM-015)"
-      ]
-    },
-    {
-      "n": 8,
       "idIntervencion": "10737",
       "departamento": "CAJAMARCA",
       "deptoLabel": "Cajamarca",
@@ -166,7 +147,7 @@
       ]
     },
     {
-      "n": 9,
+      "n": 8,
       "idIntervencion": "10763",
       "departamento": "CAJAMARCA",
       "deptoLabel": "Cajamarca",
@@ -188,7 +169,7 @@
       ]
     },
     {
-      "n": 10,
+      "n": 9,
       "idIntervencion": "10779",
       "departamento": "CUSCO",
       "deptoLabel": "Cusco",
@@ -208,7 +189,7 @@
       ]
     },
     {
-      "n": 11,
+      "n": 10,
       "idIntervencion": "10770",
       "departamento": "CUSCO",
       "deptoLabel": "Cusco",
@@ -222,16 +203,16 @@
       "fechaInicio": "12/12/2026",
       "fechaFin": "25/12/2026",
       "maquinaria": [
-        "VOLQUETE ( EGM-818)",
-        "EXCAVADORA HIDRAULICA ( A10878)",
         "VOLQUETE ( EGM-819)",
+        "EXCAVADORA HIDRAULICA ( A10878)",
+        "VOLQUETE ( EGM-818)",
         "REMOLCADOR ( EGN-096)",
         "CAMIONETA ( EGM-019)",
         "CARGADOR FRONTAL ( JLX00830)"
       ]
     },
     {
-      "n": 12,
+      "n": 11,
       "idIntervencion": "10774",
       "departamento": "LA LIBERTAD",
       "deptoLabel": "La Libertad",
@@ -245,15 +226,15 @@
       "fechaInicio": "09/12/2026",
       "fechaFin": "31/12/2026",
       "maquinaria": [
+        "VOLQUETE ( EGV-795)",
+        "EXCAVADORA HIDRAULICA ( 810399)",
         "EXCAVADORA HIDRAULICA ( 810409)",
         "REMOLCADOR ( EAJ-379)",
-        "VOLQUETE ( EGV-795)",
-        "VOLQUETE ( EGV-818)",
-        "EXCAVADORA HIDRAULICA ( 810399)"
+        "VOLQUETE ( EGV-818)"
       ]
     },
     {
-      "n": 13,
+      "n": 12,
       "idIntervencion": "10773",
       "departamento": "LA LIBERTAD",
       "deptoLabel": "La Libertad",
@@ -272,7 +253,7 @@
       ]
     },
     {
-      "n": 14,
+      "n": 13,
       "idIntervencion": "10685",
       "departamento": "LAMBAYEQUE",
       "deptoLabel": "Lambayeque",
@@ -290,7 +271,7 @@
       ]
     },
     {
-      "n": 15,
+      "n": 14,
       "idIntervencion": "10467",
       "departamento": "LAMBAYEQUE",
       "deptoLabel": "Lambayeque",
@@ -311,7 +292,7 @@
       ]
     },
     {
-      "n": 16,
+      "n": 15,
       "idIntervencion": "10714",
       "departamento": "LIMA",
       "deptoLabel": "Lima",
@@ -327,7 +308,7 @@
       "maquinaria": []
     },
     {
-      "n": 17,
+      "n": 16,
       "idIntervencion": "10756",
       "departamento": "LIMA",
       "deptoLabel": "Lima",
@@ -346,7 +327,7 @@
       ]
     },
     {
-      "n": 18,
+      "n": 17,
       "idIntervencion": "10687",
       "departamento": "LORETO",
       "deptoLabel": "Loreto",
@@ -364,7 +345,7 @@
       ]
     },
     {
-      "n": 19,
+      "n": 18,
       "idIntervencion": "10578",
       "departamento": "PIURA",
       "deptoLabel": "Piura",
@@ -380,7 +361,7 @@
       "maquinaria": []
     },
     {
-      "n": 20,
+      "n": 19,
       "idIntervencion": "10579",
       "departamento": "PIURA",
       "deptoLabel": "Piura",
@@ -396,7 +377,7 @@
       "maquinaria": []
     },
     {
-      "n": 21,
+      "n": 20,
       "idIntervencion": "10799",
       "departamento": "PIURA",
       "deptoLabel": "Piura",
@@ -415,7 +396,7 @@
       ]
     },
     {
-      "n": 22,
+      "n": 21,
       "idIntervencion": "10892",
       "departamento": "PUNO",
       "deptoLabel": "Puno",
@@ -430,12 +411,12 @@
       "fechaFin": "31/12/2026",
       "maquinaria": [
         "REMOLCADOR ( EGO-032)",
-        "RETROEXCAVADORA ( 286485)",
-        "CAMIONETA ( EGO-047)"
+        "CAMIONETA ( EGO-047)",
+        "RETROEXCAVADORA ( 286485)"
       ]
     },
     {
-      "n": 23,
+      "n": 22,
       "idIntervencion": "10718",
       "departamento": "TACNA",
       "deptoLabel": "Tacna",
@@ -453,7 +434,7 @@
       ]
     },
     {
-      "n": 24,
+      "n": 23,
       "idIntervencion": "10840",
       "departamento": "TUMBES",
       "deptoLabel": "Tumbes",
@@ -474,26 +455,7 @@
       ]
     },
     {
-      "n": 25,
-      "idIntervencion": "10733",
-      "departamento": "TUMBES",
-      "deptoLabel": "Tumbes",
-      "regionId": "tumbes",
-      "provincia": "Tumbes",
-      "distrito": "Corrales",
-      "sector": "",
-      "tipo": "URGENTE ATENCIÓN",
-      "marcoLegal": "ACUERDO DE CONCEJO MUNICIPAL N°064-2026-MDC.CM",
-      "descripcion": "ABASTECIMIENTO DE AGUA PARA CONSUMO HUMANO EN EL DISTRITO DE CORRALES, PROVINCIA DE TUMBES, DEPARTAMENTO DE TUMBES",
-      "fechaInicio": "27/11/2026",
-      "fechaFin": "26/12/2026",
-      "maquinaria": [
-        "CAMION CISTERNA DE AGUA ( EGN-007)",
-        "CAMIONETA ( EGM-052)"
-      ]
-    },
-    {
-      "n": 26,
+      "n": 24,
       "idIntervencion": "10734",
       "departamento": "TUMBES",
       "deptoLabel": "Tumbes",
@@ -512,7 +474,7 @@
       ]
     },
     {
-      "n": 27,
+      "n": 25,
       "idIntervencion": "10342",
       "departamento": "TUMBES",
       "deptoLabel": "Tumbes",
@@ -532,6 +494,25 @@
         "REMOLCADOR ( EAJ-355)",
         "CAMIONETA ( EGM-052)",
         "CARGADOR FRONTAL ( D001608)"
+      ]
+    },
+    {
+      "n": 26,
+      "idIntervencion": "10733",
+      "departamento": "TUMBES",
+      "deptoLabel": "Tumbes",
+      "regionId": "tumbes",
+      "provincia": "Tumbes",
+      "distrito": "Corrales",
+      "sector": "",
+      "tipo": "URGENTE ATENCIÓN",
+      "marcoLegal": "ACUERDO DE CONCEJO MUNICIPAL N°064-2026-MDC.CM",
+      "descripcion": "ABASTECIMIENTO DE AGUA PARA CONSUMO HUMANO EN EL DISTRITO DE CORRALES, PROVINCIA DE TUMBES, DEPARTAMENTO DE TUMBES",
+      "fechaInicio": "27/11/2026",
+      "fechaFin": "26/12/2026",
+      "maquinaria": [
+        "CAMION CISTERNA DE AGUA ( EGN-007)",
+        "CAMIONETA ( EGM-052)"
       ]
     }
   ]
