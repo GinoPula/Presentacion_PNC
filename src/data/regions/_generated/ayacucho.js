@@ -20,12 +20,10 @@ export default {
 
   programadasCols: ['provincia', 'distrito'],
   programadas: [
-    { provincia: 'Huamanga', distrito: 'Andres Avelino Caceres Dorregaray', cantidad: 1, metaVol: 1920.0, metaKm: 0.16, poblacion: 12 },
   ],
-  programadasTotal: { cantidad: 1, metaVol: 1920.0, metaKm: 0.16, poblacion: 12 },
+  programadasTotal: { cantidad: 0, metaVol: 0, metaKm: 0, poblacion: 0 },
 
   programadasDetalle: [
-    { provincia: 'Huamanga', distrito: 'Andres Avelino Caceres Dorregaray', sector: 'Valle De Huatatas', ficha: '50-2026-LD-PI-AYAC  ', descripcion: ' LIMPIEZA, DESCOLMATACIÓN Y CONFORMACIÓN DEL DIQUE CON MATERIAL PROPIO EN EL CAUCE DEL RIO HUATATAS (TRAMO II), SECTOR DEL VALLE DE HUATATAS DEL DISTRITO DE ANDRÉS AVELINO CACERES DORREGARAY, PROVINCIA DE HUAMANGA, DEPARTAMENTO AYACUCHO', fechaInicio: '28/12/2026', fechaFin: '31/12/2026', metaVol: 1920.0, metaKm: 0.16, poblacion: 12, poblacionSinDuplicar: 12 },
   ],
 
   puntosCriticos: [
