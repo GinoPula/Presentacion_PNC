@@ -2,7 +2,7 @@
   "meta": {
     "fuente": "Consulta en vivo a bd_geovivienda (pnc.tb_em_intervencion), periodo 2026",
     "fechaCorte": "30/12/2026",
-    "horaCorte": "17:00",
+    "horaCorte": "17:31",
     "generadoDesc": "ESTADO = \"EN EJECUCIÓN\" sobre el reporte nacional de intervenciones del MAIN, las 23 UBO/departamentos."
   },
   "items": [
@@ -74,10 +74,10 @@
       "fechaFin": "30/12/2026",
       "maquinaria": [
         "VOLQUETE ( EGM-828)",
-        "REMOLCADOR ( EGV-851)",
-        "VOLQUETE ( EGM-780)",
         "CARGADOR FRONTAL ( JLX00832)",
-        "TRACTOR SOBRE ORUGA ( 82538)"
+        "REMOLCADOR ( EGV-851)",
+        "TRACTOR SOBRE ORUGA ( 82538)",
+        "VOLQUETE ( EGM-780)"
       ]
     },
     {
@@ -96,11 +96,11 @@
       "fechaFin": "30/12/2026",
       "maquinaria": [
         "REMOLCADOR ( EGM-982)",
-        "VOLQUETE ( EGM-805)",
-        "PLATAFORMA (CAMA BAJA) ( EGO-464)",
         "CAMIONETA ( EGM-015)",
         "EXCAVADORA HIDRAULICA ( D523227)",
-        "VOLQUETE ( EGM-822)"
+        "VOLQUETE ( EGM-805)",
+        "VOLQUETE ( EGM-822)",
+        "PLATAFORMA (CAMA BAJA) ( EGO-464)"
       ]
     },
     {
@@ -118,12 +118,12 @@
       "fechaInicio": "06/12/2026",
       "fechaFin": "30/12/2026",
       "maquinaria": [
-        "REMOLCADOR ( EGM-982)",
         "VOLQUETE ( EGV-782)",
         "VOLQUETE ( EGN-052)",
         "EXCAVADORA HIDRAULICA ( D523227)",
+        "PLATAFORMA (CAMA BAJA) ( EGO-464)",
         "CAMIONETA ( EGM-015)",
-        "PLATAFORMA (CAMA BAJA) ( EGO-464)"
+        "REMOLCADOR ( EGM-982)"
       ]
     },
     {
@@ -141,9 +141,9 @@
       "fechaInicio": "30/11/2026",
       "fechaFin": "29/12/2026",
       "maquinaria": [
+        "VOLQUETE ( EGV-819)",
         "CARGADOR FRONTAL ( M5K00334)",
-        "MOTONIVELADORA ( SZL03379)",
-        "VOLQUETE ( EGV-819)"
+        "MOTONIVELADORA ( SZL03379)"
       ]
     },
     {
@@ -161,11 +161,11 @@
       "fechaInicio": "04/12/2026",
       "fechaFin": "15/12/2026",
       "maquinaria": [
-        "VOLQUETE ( EGV-835)",
-        "VOLQUETE ( EGV-848)",
         "CARGADOR FRONTAL ( JLX00219)",
+        "RODILLO COMPACTADOR ( H1762462)",
         "VOLQUETE ( EGV-774)",
-        "RODILLO COMPACTADOR ( H1762462)"
+        "VOLQUETE ( EGV-835)",
+        "VOLQUETE ( EGV-848)"
       ]
     },
     {
@@ -204,11 +204,11 @@
       "fechaFin": "25/12/2026",
       "maquinaria": [
         "CAMIONETA ( EGM-019)",
+        "CARGADOR FRONTAL ( JLX00830)",
         "EXCAVADORA HIDRAULICA ( A10878)",
         "VOLQUETE ( EGM-819)",
         "VOLQUETE ( EGM-818)",
-        "REMOLCADOR ( EGN-096)",
-        "CARGADOR FRONTAL ( JLX00830)"
+        "REMOLCADOR ( EGN-096)"
       ]
     },
     {
@@ -227,10 +227,10 @@
       "fechaFin": "31/12/2026",
       "maquinaria": [
         "VOLQUETE ( EGV-795)",
-        "REMOLCADOR ( EAJ-379)",
         "EXCAVADORA HIDRAULICA ( 810409)",
-        "EXCAVADORA HIDRAULICA ( 810399)",
-        "VOLQUETE ( EGV-818)"
+        "REMOLCADOR ( EAJ-379)",
+        "VOLQUETE ( EGV-818)",
+        "EXCAVADORA HIDRAULICA ( 810399)"
       ]
     },
     {
@@ -285,10 +285,10 @@
       "fechaInicio": "15/12/2026",
       "fechaFin": "13/01/2027",
       "maquinaria": [
-        "VOLQUETE ( EAJ-396)",
         "CARGADOR FRONTAL ( D001614)",
         "RETROEXCAVADORA ( 286748)",
-        "VOLQUETE ( EAJ-423)"
+        "VOLQUETE ( EAJ-423)",
+        "VOLQUETE ( EAJ-396)"
       ]
     },
     {
@@ -309,24 +309,6 @@
     },
     {
       "n": 16,
-      "idIntervencion": "10715",
-      "departamento": "LIMA",
-      "deptoLabel": "Lima",
-      "regionId": "lima",
-      "provincia": "Lima",
-      "distrito": "Cieneguilla",
-      "sector": "Puente Molle (ranchito) Tramo 2",
-      "tipo": "PREVENCIÓN",
-      "marcoLegal": "ADENDA N°3 AL CONVENIO N°041-2023-VIVIENDA/VMVU/PNC.",
-      "descripcion": "“LIMPIEZA, DESCOLMATACIÓN Y CONFORMACION DE DIQUE CON MATERIAL PROPIO EN AMBAS MÁRGENES DEL RÍO LURÍN DE LA PROGRESIVA 0+404 HASTA 0+808, SECTOR PUENTE MOLLE (RANCHITO) TRAMO 2, DISTRITO DE CIENEGUILLA, PROVINCIA LIMA – DEPARTAMENTO LIMA”.",
-      "fechaInicio": "27/11/2026",
-      "fechaFin": "26/12/2026",
-      "maquinaria": [
-        "TRACTOR SOBRE ORUGA ( 82541)"
-      ]
-    },
-    {
-      "n": 17,
       "idIntervencion": "10868",
       "departamento": "LIMA",
       "deptoLabel": "Lima",
@@ -344,7 +326,7 @@
       ]
     },
     {
-      "n": 18,
+      "n": 17,
       "idIntervencion": "10756",
       "departamento": "LIMA",
       "deptoLabel": "Lima",
@@ -358,12 +340,12 @@
       "fechaInicio": "04/12/2026",
       "fechaFin": "30/12/2026",
       "maquinaria": [
-        "CARGADOR FRONTAL ( JLX00207)",
-        "VOLQUETE ( EGV-775)"
+        "VOLQUETE ( EGV-775)",
+        "CARGADOR FRONTAL ( JLX00207)"
       ]
     },
     {
-      "n": 19,
+      "n": 18,
       "idIntervencion": "10687",
       "departamento": "LORETO",
       "deptoLabel": "Loreto",
@@ -381,7 +363,7 @@
       ]
     },
     {
-      "n": 20,
+      "n": 19,
       "idIntervencion": "10578",
       "departamento": "PIURA",
       "deptoLabel": "Piura",
@@ -397,7 +379,7 @@
       "maquinaria": []
     },
     {
-      "n": 21,
+      "n": 20,
       "idIntervencion": "10579",
       "departamento": "PIURA",
       "deptoLabel": "Piura",
@@ -413,7 +395,7 @@
       "maquinaria": []
     },
     {
-      "n": 22,
+      "n": 21,
       "idIntervencion": "10799",
       "departamento": "PIURA",
       "deptoLabel": "Piura",
@@ -432,7 +414,7 @@
       ]
     },
     {
-      "n": 23,
+      "n": 22,
       "idIntervencion": "10892",
       "departamento": "PUNO",
       "deptoLabel": "Puno",
@@ -452,7 +434,7 @@
       ]
     },
     {
-      "n": 24,
+      "n": 23,
       "idIntervencion": "10840",
       "departamento": "TUMBES",
       "deptoLabel": "Tumbes",
@@ -466,14 +448,14 @@
       "fechaInicio": "24/12/2026",
       "fechaFin": "31/12/2026",
       "maquinaria": [
-        "CAMIONETA ( EGM-052)",
         "REMOLCADOR ( EAJ-355)",
+        "CAMIONETA ( EGM-052)",
         "CARGADOR FRONTAL ( D001613)",
         "RETROEXCAVADORA ( 285283)"
       ]
     },
     {
-      "n": 25,
+      "n": 24,
       "idIntervencion": "10893",
       "departamento": "TUMBES",
       "deptoLabel": "Tumbes",

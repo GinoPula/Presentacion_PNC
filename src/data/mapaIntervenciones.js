@@ -11050,19 +11050,19 @@ const mapaIntervenciones = {
     "id": 10715,
     "lat": -12.083789,
     "lng": -76.771497,
-    "estado": "En ejecución",
+    "estado": "Ejecutada",
     "tipo": "Prevención",
     "provincia": "Lima",
     "distrito": "Cieneguilla",
     "sector": "Puente Molle (Ranchito) Tramo 2",
-    "descripcion": " “LIMPIEZA, DESCOLMATACIÓN Y CONFORMACION DE DIQUE CON MATERIAL PROPIO EN AMBAS MÁRGENES DEL RÍO LURÍN DE LA PROGRESIVA 0+404 HASTA 0+808, SECTOR PUENTE MOLLE (RANCHITO) TRAMO 2, DISTRITO DE CIENEGUILLA, PROVINCIA LIMA – DEPARTAMENTO LIMA”.    ",
+    "descripcion": " “LIMPIEZA, DESCOLMATACIÓN Y CONFORMACION DE DIQUE CON MATERIAL PROPIO EN AMBAS MÁRGENES DEL RÍO LURÍN DE LA PROGRESIVA 0+404 HASTA 0+808, SECTOR PUENTE MOLLE (RANCHITO) TRAMO 2, DISTRITO DE CIENEGUILLA, PROVINCIA LIMA – DEPARTAMENTO LIMA”.     ",
     "ficha": "163-2026-LDP-LIM",
     "fechaInicio": "27/11/2026",
-    "fechaFin": "26/12/2026",
+    "fechaFin": "28/12/2026",
     "poblacion": 400,
     "poblacionSinDuplicar": 400,
-    "volumen": 14565,
-    "km": 0.376,
+    "volumen": 14877,
+    "km": 0.404,
     "enlace": null
   },
   {
@@ -11156,8 +11156,8 @@ const mapaIntervenciones = {
     "fechaFin": "30/12/2026",
     "poblacion": 9500,
     "poblacionSinDuplicar": 9500,
-    "volumen": 1782,
-    "km": 0.196,
+    "volumen": 2294,
+    "km": 0.26,
     "enlace": null
   },
   {
@@ -11232,8 +11232,8 @@ const mapaIntervenciones = {
     "fechaFin": "05/01/2027",
     "poblacion": 720,
     "poblacionSinDuplicar": 720,
-    "volumen": 360,
-    "km": 0.024,
+    "volumen": 1770,
+    "km": 0.118,
     "enlace": null
   },
   {
