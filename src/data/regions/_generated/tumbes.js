@@ -4,9 +4,9 @@ export default {
   ejecutadasPorTipo: [
     { tipo: 'Emergencia', cantidad: 18, m3: 69079.45, km: 31.31, poblacion: 18327, provincias: ['Contralmirante Villar', 'Tumbes', 'Zarumilla'] },
     { tipo: 'Prevención', cantidad: 36, m3: 132637.95, km: 17.34, poblacion: 40200, provincias: ['Contralmirante Villar', 'Tumbes', 'Zarumilla'] },
-    { tipo: 'Urgente atención', cantidad: 18, m3: 11250.0, km: null, poblacion: 24547, provincias: ['Tumbes'] },
+    { tipo: 'Urgente atención', cantidad: 19, m3: 11910.0, km: null, poblacion: 25903, provincias: ['Tumbes'] },
   ],
-  ejecutadasTotal: { cantidad: 72, m3: 212967.4, m3AguaPotable: 11250.0, km: 48.65, poblacion: 83074 },
+  ejecutadasTotal: { cantidad: 73, m3: 213627.4, m3AguaPotable: 11910.0, km: 48.65, poblacion: 84430 },
 
   anioAnterior: '2025',
   ejecutadasPorTipoAnioAnterior: [
