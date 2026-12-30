@@ -2,11 +2,11 @@
 // Este archivo se sobreescribe completo en cada corrida del pipeline de datos.
 export default {
   ejecutadasPorTipo: [
-    { tipo: 'Emergencia', cantidad: 16, m3: 139654.75, km: 27.5, poblacion: 18691, provincias: ['Azangaro', 'Carabaya', 'El Collao', 'Lampa', 'Melgar', 'Puno', 'Sandia', 'San Roman'] },
+    { tipo: 'Emergencia', cantidad: 17, m3: 143308.75, km: 28.9, poblacion: 18827, provincias: ['Azangaro', 'Carabaya', 'El Collao', 'Huancane', 'Lampa', 'Melgar', 'Puno', 'Sandia', 'San Roman'] },
     { tipo: 'Prevención', cantidad: 24, m3: 210212.49, km: 51.19, poblacion: 10630, provincias: ['Azangaro', 'El Collao', 'Huancane', 'Lampa', 'Melgar', 'Puno', 'Sandia', 'San Roman', 'Yunguyo'] },
     { tipo: 'Urgente atención', cantidad: 13, m3: 57683.16, km: 193.45, poblacion: 23645, provincias: ['Azangaro', 'El Collao', 'Lampa', 'Melgar', 'San Roman'] },
   ],
-  ejecutadasTotal: { cantidad: 53, m3: 407550.4, m3AguaPotable: 10325.62, km: 272.14, poblacion: 52966 },
+  ejecutadasTotal: { cantidad: 54, m3: 411204.4, m3AguaPotable: 10325.62, km: 273.54, poblacion: 53102 },
 
   anioAnterior: '2025',
   ejecutadasPorTipoAnioAnterior: [
@@ -22,12 +22,10 @@ export default {
 
   programadasCols: ['provincia', 'distrito'],
   programadas: [
-    { provincia: 'Huancane', distrito: 'Rosaspata', cantidad: 1, metaVol: 3654.0, metaKm: 1.4, poblacion: 136 },
   ],
-  programadasTotal: { cantidad: 1, metaVol: 3654.0, metaKm: 1.4, poblacion: 136 },
+  programadasTotal: { cantidad: 0, metaVol: 0, metaKm: 0, poblacion: 0 },
 
   programadasDetalle: [
-    { provincia: 'Huancane', distrito: 'Rosaspata', sector: 'Cahuaya', ficha: 'FTI N° 040-2026-LDE-PUN', descripcion: 'LIMPIEZA Y DESCOLMATACIÓN DE CAUCE DEL RIACHUELO CAHUAYA, EN LA LOCALIDAD DE CAHUAYA DEL DISTRITO DE ROSASPATA DE LA PROVINCIA DE HUANCANÉ - PUNO\n    ', fechaInicio: '02/12/2026', fechaFin: '06/12/2026', metaVol: 3654.0, metaKm: 1.4, poblacion: 136, poblacionSinDuplicar: 136 },
   ],
 
   puntosCriticos: [

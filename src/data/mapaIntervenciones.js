@@ -2369,6 +2369,25 @@ const mapaIntervenciones = {
     "enlace": null
   },
   {
+    "id": 9854,
+    "lat": -15.259172,
+    "lng": -69.547978,
+    "estado": "Ejecutada",
+    "tipo": "Emergencia",
+    "provincia": "Huancane",
+    "distrito": "Rosaspata",
+    "sector": "Cahuaya",
+    "descripcion": "LIMPIEZA Y DESCOLMATACIÓN DE CAUCE DEL RIACHUELO CAHUAYA, EN LA LOCALIDAD DE CAHUAYA DEL DISTRITO DE ROSASPATA DE LA PROVINCIA DE HUANCANÉ - PUNO      ",
+    "ficha": "FTI N° 040-2026-LDE-PUN",
+    "fechaInicio": "07/12/2026",
+    "fechaFin": "11/12/2026",
+    "poblacion": 136,
+    "poblacionSinDuplicar": 136,
+    "volumen": 3654,
+    "km": 1.4,
+    "enlace": null
+  },
+  {
     "id": 7640,
     "lat": -15.663269,
     "lng": -70.204508,
