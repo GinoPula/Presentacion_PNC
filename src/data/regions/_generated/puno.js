@@ -2,11 +2,11 @@
 // Este archivo se sobreescribe completo en cada corrida del pipeline de datos.
 export default {
   ejecutadasPorTipo: [
-    { tipo: 'Emergencia', cantidad: 14, m3: 124428.95, km: 19.85, poblacion: 18071, provincias: ['Azangaro', 'Carabaya', 'El Collao', 'Lampa', 'Melgar', 'Puno', 'Sandia', 'San Roman'] },
-    { tipo: 'Prevención', cantidad: 21, m3: 186577.49, km: 44.69, poblacion: 9675, provincias: ['Azangaro', 'El Collao', 'Huancane', 'Lampa', 'Melgar', 'Puno', 'Sandia', 'San Roman', 'Yunguyo'] },
+    { tipo: 'Emergencia', cantidad: 16, m3: 139654.75, km: 27.5, poblacion: 18691, provincias: ['Azangaro', 'Carabaya', 'El Collao', 'Lampa', 'Melgar', 'Puno', 'Sandia', 'San Roman'] },
+    { tipo: 'Prevención', cantidad: 22, m3: 194977.49, km: 45.29, poblacion: 10035, provincias: ['Azangaro', 'El Collao', 'Huancane', 'Lampa', 'Melgar', 'Puno', 'Sandia', 'San Roman', 'Yunguyo'] },
     { tipo: 'Urgente atención', cantidad: 13, m3: 57683.16, km: 193.45, poblacion: 23645, provincias: ['Azangaro', 'El Collao', 'Lampa', 'Melgar', 'San Roman'] },
   ],
-  ejecutadasTotal: { cantidad: 48, m3: 368689.6, m3AguaPotable: 10325.62, km: 257.99, poblacion: 51391 },
+  ejecutadasTotal: { cantidad: 51, m3: 392315.4, m3AguaPotable: 10325.62, km: 266.24, poblacion: 52371 },
 
   anioAnterior: '2025',
   ejecutadasPorTipoAnioAnterior: [
@@ -17,9 +17,6 @@ export default {
   ejecutadasTotalAnioAnterior: { cantidad: 79, m3: 654264.81, m3AguaPotable: 16698.56, km: 186.63, poblacion: 37757 },
 
   enEjecucion: [
-    { provincia: 'Melgar', distrito: 'Ayaviri', tipo: 'Emergencia', descripcion: 'LIMPIEZA Y DESCOLMATACIÓN EN EL CAUCE DEL RIO SAN LUIS EN EL SECTOR TACAÑAHUI DEL DISTRITO DE AYAVIRI, PROVINCIA DE MELGAR, REGIÓN PUNO    ', inicio: '10/08/2026', fin: '21/08/2026', volAcum: 0.0, kmAcum: 0.0, poblacion: 120, poblacionSinDuplicar: 120 },
-    { provincia: 'Puno', distrito: 'Tiquillaca', tipo: 'Prevención', descripcion: ' LIMPIEZA, DESCOLMATACION Y ENCAUZAMENTO DEL RIO CONDORIRI EN EL SECTOR MICARAPE, DISTRITO DE TIQUILLACA, PROVINCIA PUNO, REGION PUNO', inicio: '12/12/2026', fin: '22/12/2026', volAcum: 0.0, kmAcum: 0.0, poblacion: 360, poblacionSinDuplicar: 360 },
-    { provincia: 'Azangaro', distrito: 'Chupa', tipo: 'Emergencia', descripcion: ' LIMPIEZA Y DESCOLMATACIÓN DE LOS CANALES AFLUENTES A LA LAGUNA ARAPA EN LAS COMUNIDADES DE CAMINACOLLA Y CHOCCO DEL DISTRITO DE CHUPA, PROVINCIA DE AZÁNGARO – DEPARTAMENTO DE PUNO', inicio: '15/12/2026', fin: '22/12/2026', volAcum: 0.0, kmAcum: 0.0, poblacion: 500, poblacionSinDuplicar: 500 },
   ],
 
   programadasCols: ['provincia', 'distrito'],
