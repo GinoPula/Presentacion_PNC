@@ -2,7 +2,7 @@
   "meta": {
     "fuente": "Consulta en vivo a bd_geovivienda (pnc.tb_em_intervencion), periodo 2026",
     "fechaCorte": "30/12/2026",
-    "horaCorte": "20:33",
+    "horaCorte": "21:04",
     "generadoDesc": "ESTADO = \"EN EJECUCIÓN\" sobre el reporte nacional de intervenciones del MAIN, las 23 UBO/departamentos."
   },
   "items": [
@@ -73,8 +73,8 @@
       "fechaInicio": "11/12/2026",
       "fechaFin": "30/12/2026",
       "maquinaria": [
-        "VOLQUETE ( EGM-828)",
         "CARGADOR FRONTAL ( JLX00832)",
+        "VOLQUETE ( EGM-828)",
         "REMOLCADOR ( EGV-851)",
         "TRACTOR SOBRE ORUGA ( 82538)",
         "VOLQUETE ( EGM-780)"
@@ -82,29 +82,6 @@
     },
     {
       "n": 5,
-      "idIntervencion": "10567",
-      "departamento": "AREQUIPA",
-      "deptoLabel": "Arequipa",
-      "regionId": "arequipa",
-      "provincia": "Arequipa",
-      "distrito": "Characato",
-      "sector": "Yanayaco Y Buenavista",
-      "tipo": "PREVENCIÓN",
-      "marcoLegal": "ADENDA N° 3 AL CONVENIO N° 029-2023-VIVIENDA/VMVU/PNC",
-      "descripcion": "LIMPIEZA, DESCOLMATACIÓN Y REFORZAMIENTO DE TALUDES CON MATERIAL PROPIO DE LA QUEBRADA LA HUAYLLA, EN LOS SECTORES DE YANAYACO Y BUENAVISTA, DISTRITO DE CHARACATO, PROVINCIA DE AREQUIPA, DEPARTAMENTO AREQUIPA\".",
-      "fechaInicio": "09/12/2026",
-      "fechaFin": "30/12/2026",
-      "maquinaria": [
-        "REMOLCADOR ( EGM-982)",
-        "CAMIONETA ( EGM-015)",
-        "EXCAVADORA HIDRAULICA ( D523227)",
-        "VOLQUETE ( EGM-805)",
-        "VOLQUETE ( EGM-822)",
-        "PLATAFORMA (CAMA BAJA) ( EGO-464)"
-      ]
-    },
-    {
-      "n": 6,
       "idIntervencion": "10571",
       "departamento": "AREQUIPA",
       "deptoLabel": "Arequipa",
@@ -118,13 +95,29 @@
       "fechaInicio": "06/12/2026",
       "fechaFin": "30/12/2026",
       "maquinaria": [
-        "VOLQUETE ( EGV-782)",
-        "VOLQUETE ( EGN-052)",
-        "EXCAVADORA HIDRAULICA ( D523227)",
+        "REMOLCADOR ( EGM-982)",
         "PLATAFORMA (CAMA BAJA) ( EGO-464)",
         "CAMIONETA ( EGM-015)",
-        "REMOLCADOR ( EGM-982)"
+        "EXCAVADORA HIDRAULICA ( D523227)",
+        "VOLQUETE ( EGN-052)",
+        "VOLQUETE ( EGV-782)"
       ]
+    },
+    {
+      "n": 6,
+      "idIntervencion": "10905",
+      "departamento": "AREQUIPA",
+      "deptoLabel": "Arequipa",
+      "regionId": "arequipa",
+      "provincia": "Camana",
+      "distrito": "Samuel Pastor",
+      "sector": "Varios",
+      "tipo": "EMERGENCIA",
+      "marcoLegal": "149-2026-PCM",
+      "descripcion": "“LIMPIEZA DE ESCOMBROS QUE INTERRUMPEN LA TRANSITABILIDAD DE LAS CALLES Y VÍAS DE ACCESO A LOS SECTORES DE HUARANGAL, JUAN PABLO VIZCARDO Y GUZMÁN, TÚPAC AMARU Y RAMIRO PRIALÉ, DEL DISTRITO DE SAMUEL PASTOR, PROVINCIA DE CAMANÁ, DEPARTAMENTO AREQUIPA”.",
+      "fechaInicio": "26/12/2026",
+      "fechaFin": "30/12/2026",
+      "maquinaria": []
     },
     {
       "n": 7,
@@ -142,8 +135,8 @@
       "fechaFin": "29/12/2026",
       "maquinaria": [
         "VOLQUETE ( EGV-819)",
-        "CARGADOR FRONTAL ( M5K00334)",
-        "MOTONIVELADORA ( SZL03379)"
+        "MOTONIVELADORA ( SZL03379)",
+        "CARGADOR FRONTAL ( M5K00334)"
       ]
     },
     {
@@ -162,10 +155,10 @@
       "fechaFin": "15/12/2026",
       "maquinaria": [
         "CARGADOR FRONTAL ( JLX00219)",
-        "RODILLO COMPACTADOR ( H1762462)",
+        "VOLQUETE ( EGV-848)",
         "VOLQUETE ( EGV-774)",
         "VOLQUETE ( EGV-835)",
-        "VOLQUETE ( EGV-848)"
+        "RODILLO COMPACTADOR ( H1762462)"
       ]
     },
     {
@@ -184,8 +177,8 @@
       "fechaFin": "25/12/2026",
       "maquinaria": [
         "REMOLCADOR ( EGN-096)",
-        "CAMIONETA ( EGM-019)",
-        "EXCAVADORA HIDRAULICA ( A10877)"
+        "EXCAVADORA HIDRAULICA ( A10877)",
+        "CAMIONETA ( EGM-019)"
       ]
     },
     {
@@ -203,12 +196,12 @@
       "fechaInicio": "12/12/2026",
       "fechaFin": "25/12/2026",
       "maquinaria": [
+        "REMOLCADOR ( EGN-096)",
         "CAMIONETA ( EGM-019)",
-        "CARGADOR FRONTAL ( JLX00830)",
         "EXCAVADORA HIDRAULICA ( A10878)",
+        "CARGADOR FRONTAL ( JLX00830)",
         "VOLQUETE ( EGM-819)",
-        "VOLQUETE ( EGM-818)",
-        "REMOLCADOR ( EGN-096)"
+        "VOLQUETE ( EGM-818)"
       ]
     },
     {
@@ -226,10 +219,10 @@
       "fechaInicio": "09/12/2026",
       "fechaFin": "31/12/2026",
       "maquinaria": [
-        "VOLQUETE ( EGV-795)",
-        "EXCAVADORA HIDRAULICA ( 810409)",
-        "REMOLCADOR ( EAJ-379)",
         "VOLQUETE ( EGV-818)",
+        "VOLQUETE ( EGV-795)",
+        "REMOLCADOR ( EAJ-379)",
+        "EXCAVADORA HIDRAULICA ( 810409)",
         "EXCAVADORA HIDRAULICA ( 810399)"
       ]
     },
@@ -248,8 +241,8 @@
       "fechaInicio": "08/12/2026",
       "fechaFin": "28/12/2026",
       "maquinaria": [
-        "REMOLCADOR ( EAJ-379)",
-        "TRACTOR SOBRE ORUGA ( AE800573)"
+        "TRACTOR SOBRE ORUGA ( AE800573)",
+        "REMOLCADOR ( EAJ-379)"
       ]
     },
     {
@@ -286,9 +279,9 @@
       "fechaFin": "13/01/2027",
       "maquinaria": [
         "CARGADOR FRONTAL ( D001614)",
-        "RETROEXCAVADORA ( 286748)",
+        "VOLQUETE ( EAJ-396)",
         "VOLQUETE ( EAJ-423)",
-        "VOLQUETE ( EAJ-396)"
+        "RETROEXCAVADORA ( 286748)"
       ]
     },
     {
@@ -448,8 +441,8 @@
       "fechaInicio": "24/12/2026",
       "fechaFin": "31/12/2026",
       "maquinaria": [
-        "REMOLCADOR ( EAJ-355)",
         "CAMIONETA ( EGM-052)",
+        "REMOLCADOR ( EAJ-355)",
         "CARGADOR FRONTAL ( D001613)",
         "RETROEXCAVADORA ( 285283)"
       ]

@@ -2,7 +2,7 @@
   "meta": {
     "fuente": "Consulta en vivo a MAIN (producción), periodo 2026",
     "fechaCorte": "30/12/2026",
-    "horaCorte": "20:33",
+    "horaCorte": "21:04",
     "filtros": {
       "tipo": "Emergencia y Prevención",
       "estado": "En ejecución",
@@ -141,20 +141,6 @@
       "depto": "AREQUIPA",
       "deptoLabel": "Arequipa",
       "provincia": "Arequipa",
-      "distrito": "Characato",
-      "ficha": "82-2026-LDP-ARE",
-      "tipo": "PREVENCIÓN",
-      "estado": "EN EJECUCIÓN",
-      "descripcion": "LIMPIEZA, DESCOLMATACIÓN Y REFORZAMIENTO DE TALUDES CON MATERIAL PROPIO DE LA QUEBRADA LA HUAYLLA, EN LOS SECTORES DE YANAYACO Y BUENAVISTA, DISTRITO DE CHARACATO, PROVINCIA DE AREQUIPA, DEPARTAMENTO AREQUIPA\".",
-      "kmAcum": 0.21,
-      "volAcum": 8524.32,
-      "pob": 380,
-      "n": 10
-    },
-    {
-      "depto": "AREQUIPA",
-      "deptoLabel": "Arequipa",
-      "provincia": "Arequipa",
       "distrito": "Mariano Melgar",
       "ficha": "86-2026-LDP-ARE",
       "tipo": "PREVENCIÓN",
@@ -163,6 +149,20 @@
       "kmAcum": 0.81,
       "volAcum": 8310.0,
       "pob": 900,
+      "n": 10
+    },
+    {
+      "depto": "AREQUIPA",
+      "deptoLabel": "Arequipa",
+      "provincia": "Camana",
+      "distrito": "Samuel Pastor",
+      "ficha": "97-2026-LDE-ARE",
+      "tipo": "EMERGENCIA",
+      "estado": "EN EJECUCIÓN",
+      "descripcion": "“LIMPIEZA DE ESCOMBROS QUE INTERRUMPEN LA TRANSITABILIDAD DE LAS CALLES Y VÍAS DE ACCESO A LOS SECTORES DE HUARANGAL, JUAN PABLO VIZCARDO Y GUZMÁN, TÚPAC AMARU Y RAMIRO PRIALÉ, DEL DISTRITO DE SAMUEL PASTOR, PROVINCIA DE CAMANÁ, DEPARTAMENTO AREQUIPA”.",
+      "kmAcum": 0.0,
+      "volAcum": 0.0,
+      "pob": 0,
       "n": 11
     },
     {
