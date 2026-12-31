@@ -17,7 +17,7 @@ export default {
   ejecutadasTotalAnioAnterior: { cantidad: 53, m3: 363160.6, m3AguaPotable: 18540.0, km: 42.88, poblacion: 52610 },
 
   enEjecucion: [
-    { provincia: 'Arequipa', distrito: 'Mariano Melgar', tipo: 'Prevención', descripcion: '“LIMPIEZA Y DESCOLMATACIÓN DE CAUCE DE QUEBRADA, EN EL SECTOR   ASOCIACIÓN MANUEL MANRIQUE Y P.J SR. DE HUANCA, DISTRITO DE MARIANO MELGAR, PROVINCIA DE AREQUIPA, DEPARTAMENTO DE AREQUIPA”.       ', inicio: '06/12/2026', fin: '30/12/2026', volAcum: 8310.0, kmAcum: 0.81, poblacion: 900, poblacionSinDuplicar: 900 },
+    { provincia: 'Arequipa', distrito: 'Mariano Melgar', tipo: 'Prevención', descripcion: '“LIMPIEZA Y DESCOLMATACIÓN DE CAUCE DE QUEBRADA, EN EL SECTOR   ASOCIACIÓN MANUEL MANRIQUE Y P.J SR. DE HUANCA, DISTRITO DE MARIANO MELGAR, PROVINCIA DE AREQUIPA, DEPARTAMENTO DE AREQUIPA”.       ', inicio: '06/12/2026', fin: '30/12/2026', volAcum: 8403.51, kmAcum: 0.84, poblacion: 900, poblacionSinDuplicar: 900 },
     { provincia: 'Camana', distrito: 'Samuel Pastor', tipo: 'Emergencia', descripcion: ' “LIMPIEZA DE ESCOMBROS QUE INTERRUMPEN LA TRANSITABILIDAD DE LAS CALLES Y VÍAS DE ACCESO A LOS SECTORES DE HUARANGAL, JUAN PABLO VIZCARDO Y GUZMÁN, TÚPAC AMARU Y RAMIRO PRIALÉ, DEL DISTRITO DE SAMUEL PASTOR, PROVINCIA DE CAMANÁ, DEPARTAMENTO AREQUIPA”.', inicio: '26/12/2026', fin: '30/12/2026', volAcum: 0.0, kmAcum: 0.0, poblacion: null, poblacionSinDuplicar: null },
   ],
 
