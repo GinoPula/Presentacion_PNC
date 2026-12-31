@@ -3,9 +3,9 @@
 export default {
   ejecutadasPorTipo: [
     { tipo: 'Emergencia', cantidad: 6, m3: 23970.0, km: 1.93, poblacion: 2120, provincias: ['Abancay', 'Andahuaylas', 'Aymaraes'] },
-    { tipo: 'Prevención', cantidad: 19, m3: 140333.12, km: 24.12, poblacion: 10330, provincias: ['Abancay', 'Andahuaylas', 'Antabamba', 'Aymaraes'] },
+    { tipo: 'Prevención', cantidad: 20, m3: 147100.13, km: 26.51, poblacion: 11580, provincias: ['Abancay', 'Andahuaylas', 'Antabamba', 'Aymaraes'] },
   ],
-  ejecutadasTotal: { cantidad: 25, m3: 164303.12, m3AguaPotable: 0.0, km: 26.05, poblacion: 12450 },
+  ejecutadasTotal: { cantidad: 26, m3: 171070.13, m3AguaPotable: 0.0, km: 28.44, poblacion: 13700 },
 
   anioAnterior: '2025',
   ejecutadasPorTipoAnioAnterior: [
@@ -16,7 +16,6 @@ export default {
   ejecutadasTotalAnioAnterior: { cantidad: 26, m3: 240071.42, m3AguaPotable: 0.0, km: 18.12, poblacion: 17398 },
 
   enEjecucion: [
-    { provincia: 'Andahuaylas', distrito: 'San Jeronimo', tipo: 'Prevención', descripcion: '  LIMPIEZA Y DESCOLMATACIÓN DEL CAUCE DEL RIO CHUMBAO DEL KILOMETRO 2+650 AL KM 5+240 (PUENTE CATATAY – PUENTE MERCADO DE PAPAS) DISTRITO SAN JERÓNIMO, PROVINCIA DE ANDAHUAYLAS, DEPARTAMENTO APURÍMAC-00          ', inicio: '11/12/2026', fin: '30/12/2026', volAcum: 6767.01, kmAcum: 2.39, poblacion: 1250, poblacionSinDuplicar: 1250 },
   ],
 
   programadasCols: ['provincia', 'distrito'],
