@@ -18,7 +18,7 @@ export default {
 
   enEjecucion: [
     { provincia: 'Contralmirante Villar', distrito: 'Casitas', tipo: 'Emergencia', descripcion: ' ATENCIÓN DE LA TRANSITABILIDAD DE LA VÍA EN LOS SECTORES CRUCE DE LA BOCANA - TAMARINDO - PUEBLO NUEVO DEL DISTRITO DE CASITAS, PROVINCIA DE CONTRALMIRANTE VILLAR, DEPARTAMENTO DE TUMBES', inicio: '24/12/2026', fin: '31/12/2026', volAcum: 600.0, kmAcum: 2.0, poblacion: 1516, poblacionSinDuplicar: 1516 },
-    { provincia: 'Tumbes', distrito: 'Pampas De Hospital', tipo: 'Prevención', descripcion: 'LIMPIEZA Y DESCOLMATACIÓN DEL CAUCE DE LA QUEBRADA SANTA MARÍA, EN EL SECTOR EL BADÉN DEL DISTRITO DE PAMPAS DE HOSPITAL, PROVINCIA DE TUMBES, DEPARTAMENTO DE TUMBES ', inicio: '27/12/2026', fin: '30/12/2026', volAcum: 0.0, kmAcum: 0.0, poblacion: 858, poblacionSinDuplicar: 858 },
+    { provincia: 'Tumbes', distrito: 'Pampas De Hospital', tipo: 'Prevención', descripcion: 'LIMPIEZA Y DESCOLMATACIÓN DEL CAUCE DE LA QUEBRADA SANTA MARÍA, EN EL SECTOR EL BADÉN DEL DISTRITO DE PAMPAS DE HOSPITAL, PROVINCIA DE TUMBES, DEPARTAMENTO DE TUMBES  ', inicio: '27/12/2026', fin: '30/12/2026', volAcum: 0.0, kmAcum: 0.0, poblacion: 858, poblacionSinDuplicar: 858 },
   ],
 
   programadasCols: ['provincia', 'distrito'],

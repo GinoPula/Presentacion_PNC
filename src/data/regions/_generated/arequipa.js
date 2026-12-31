@@ -2,11 +2,11 @@
 // Este archivo se sobreescribe completo en cada corrida del pipeline de datos.
 export default {
   ejecutadasPorTipo: [
-    { tipo: 'Emergencia', cantidad: 33, m3: 264176.99, km: 75.33, poblacion: 44950, provincias: ['Arequipa', 'Camana', 'Caraveli', 'La Union'] },
+    { tipo: 'Emergencia', cantidad: 33, m3: 264176.99, km: 75.33, poblacion: 46230, provincias: ['Arequipa', 'Camana', 'Caraveli', 'La Union'] },
     { tipo: 'Prevención', cantidad: 21, m3: 239276.65, km: 12.43, poblacion: 15480, provincias: ['Arequipa', 'Caraveli', 'La Union'] },
     { tipo: 'Urgente atención', cantidad: 35, m3: 22160.0, km: 0.15, poblacion: 20377, provincias: ['Arequipa', 'Camana', 'Caraveli', 'Condesuyos'] },
   ],
-  ejecutadasTotal: { cantidad: 89, m3: 525613.64, m3AguaPotable: 21770.0, km: 87.91, poblacion: 80807 },
+  ejecutadasTotal: { cantidad: 89, m3: 525613.64, m3AguaPotable: 21770.0, km: 87.91, poblacion: 82087 },
 
   anioAnterior: '2025',
   ejecutadasPorTipoAnioAnterior: [
@@ -46,7 +46,7 @@ export default {
     { provincia: 'Arequipa', distrito: 'Cayma', sector: 'Puente Valdivia Aguas Arriba', fichaTecnica: '153-2026-LD-E-ARE', descripcion: ' “LIMPIEZA Y DESCOLMATACIÓN DE CAUCE DE QUEBRADA SAN PEDRO, SECTOR PUENTE VALDIVIA AGUAS ARRIBA, DISTRITO DE CAYMA, PROVINCIA DE AREQUIPA, DEPARTAMENTO AREQUIPA”. DS180-R    ', estado: 'Ejecutada', mes: '', metaKm: 1.4, metaVol: 8664.8, poblacion: 830 },
     { provincia: 'Arequipa', distrito: 'Cerro Colorado', sector: '', fichaTecnica: '140-2026-LD-E-ARE', descripcion: ' “LIMPIEZA Y DESCOLMATACIÓN DEL CAUCE DE LA QUEBRADA GAMARRA, EN EL SECTOR FUNDO CABRERÍA 3RA ETAPA, DISTRITO DE CERRO COLORADO, PROVINCIA DE AREQUIPA, DEPARTAMENTO AREQUIPA".   DS180-R       ', estado: 'Ejecutada', mes: '', metaKm: 0.23, metaVol: 2828.51, poblacion: 270 },
     { provincia: 'Arequipa', distrito: 'Cerro Colorado', sector: 'Villa Cerrillos - Fundo Cabrerías', fichaTecnica: '164-2026-LD-E-ARE', descripcion: ' “LIMPIEZA Y DESCOLMATACIÓN DEL CAUCE EN EL AFLUENTE 2 DE LA QUEBRADA EL AZUFRAL, EN EL SECTOR VILLA CERRILLOS - FUNDO CABRERÍAS, DISTRITO DE CERRO COLORADO, PROVINCIA DE AREQUIPA, DEPARTAMENTO AREQUIPA".   DS180-R      ', estado: 'Ejecutada', mes: '', metaKm: 2.16, metaVol: 12724.43, poblacion: 520 },
-    { provincia: 'Arequipa', distrito: 'Yanahuara', sector: '', fichaTecnica: '122-2026-LDE-ARE', descripcion: 'LIMPIEZA Y DESCOLMATACIÓN DEL CAUCE DE LA QUEBRADA CHULLO, EN EL SECTOR URB. MAGISTERIAL 3RA ETAPA, DISTRITO DE YANAHUARA, PROVINCIA DE AREQUIPA, DEPARTAMENTO AREQUIPA DS180-P      ', estado: 'Ejecutada', mes: '', metaKm: 0.68, metaVol: 366.15, poblacion: null },
+    { provincia: 'Arequipa', distrito: 'Yanahuara', sector: '', fichaTecnica: '122-2026-LDE-ARE', descripcion: 'LIMPIEZA Y DESCOLMATACIÓN DEL CAUCE DE LA QUEBRADA CHULLO, EN EL SECTOR URB. MAGISTERIAL 3RA ETAPA, DISTRITO DE YANAHUARA, PROVINCIA DE AREQUIPA, DEPARTAMENTO AREQUIPA DS180-P       ', estado: 'Ejecutada', mes: '', metaKm: 0.68, metaVol: 366.15, poblacion: 1280 },
     { provincia: 'Arequipa', distrito: 'Yanahuara', sector: 'Urb. San Rafael - Puente Concordia Aguas Abajo,', fichaTecnica: '115-2026-LDE-ARE', descripcion: ' LIMPIEZA Y DESCOLMATACIÓN DEL CAUCE DE LA QUEBRADA CHULLO, EN EL SECTOR URB. SAN RAFAEL - PUENTE CONCORDIA AGUAS ABAJO, DISTRITO DE YANAHUARA, PROVINCIA DE AREQUIPA, DEPARTAMENTO AREQUIPA  DS180-P     ', estado: 'Ejecutada', mes: '', metaKm: 0.6, metaVol: 423.53, poblacion: 680 },
   ],
 
