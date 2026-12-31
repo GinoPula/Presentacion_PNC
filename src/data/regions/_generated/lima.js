@@ -3,10 +3,10 @@
 export default {
   ejecutadasPorTipo: [
     { tipo: 'Emergencia', cantidad: 10, m3: 54341.27, km: 2.38, poblacion: 21664, provincias: ['Cañete', 'Canta', 'Huarochiri', 'Lima'] },
-    { tipo: 'Prevención', cantidad: 99, m3: 773463.27, km: 27.88, poblacion: 2614549, provincias: ['Cañete', 'Canta', 'Huarochiri', 'Lima', 'Yauyos'] },
+    { tipo: 'Prevención', cantidad: 100, m3: 775938.27, km: 28.05, poblacion: 2615269, provincias: ['Cañete', 'Canta', 'Huarochiri', 'Lima', 'Yauyos'] },
     { tipo: 'Urgente atención', cantidad: 9, m3: 19947.1, km: 16.37, poblacion: 18834, provincias: ['Canta', 'Lima', 'Yauyos'] },
   ],
-  ejecutadasTotal: { cantidad: 118, m3: 847751.64, m3AguaPotable: 0.0, km: 46.63, poblacion: 2655047 },
+  ejecutadasTotal: { cantidad: 119, m3: 850226.64, m3AguaPotable: 0.0, km: 46.8, poblacion: 2655767 },
 
   anioAnterior: '2025',
   ejecutadasPorTipoAnioAnterior: [
@@ -18,7 +18,6 @@ export default {
 
   enEjecucion: [
     { provincia: 'Lima', distrito: 'San Bartolo', tipo: 'Urgente atención', descripcion: 'MEJORAMIENTO DE LA TRANSITABILIDAD EN EL MALECON RIBERA SUR DISTRITO DE SAN BARTOLO, PROVINCIA LIMA, DEPARTAMENTO LIMA      ', inicio: '04/12/2026', fin: '30/12/2026', volAcum: 2294.0, kmAcum: 0.26, poblacion: 9500, poblacionSinDuplicar: 9500 },
-    { provincia: 'Lima', distrito: 'Chaclacayo', tipo: 'Prevención', descripcion: ' “LIMPIEZA, DESCOLMATACIÓN Y CONFORMACIÓN DE DIQUES CON MATERIAL PROPIO EN EL CAUCE TRIBUTARIO N.° 03 (TRAMO 1) DE LA QUEBRADA LOS CÓNDORES, DISTRITO DE CHACLACAYO, PROVINCIA Y DEPARTAMENTO DE LIMA”.     ', inicio: '24/12/2026', fin: '05/01/2027', volAcum: 1770.0, kmAcum: 0.12, poblacion: 720, poblacionSinDuplicar: 720 },
     { provincia: 'Lima', distrito: 'Lurigancho', tipo: 'Prevención', descripcion: ' “LIMPIEZA, DESCOLMATACIÓN EN LOS AFLUENTES DE LA QUEBRADA VIZCACHERA, AFLUENTE 8, SECTOR RIVERA, DISTRITO DE LURIGANCHO, PROVINCIA DE LIMA, DEPARTAMENTO DE LIMA” ', inicio: '29/12/2026', fin: '12/01/2027', volAcum: 0.0, kmAcum: 0.0, poblacion: 873, poblacionSinDuplicar: 0 },
   ],
 

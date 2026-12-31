@@ -2,7 +2,7 @@
   "meta": {
     "fuente": "Consulta en vivo a bd_geovivienda (pnc.tb_em_intervencion), periodo 2026",
     "fechaCorte": "31/12/2026",
-    "horaCorte": "08:14",
+    "horaCorte": "08:44",
     "generadoDesc": "ESTADO = \"EN EJECUCIÓN\" sobre el reporte nacional de intervenciones del MAIN, las 23 UBO/departamentos."
   },
   "items": [
@@ -286,22 +286,6 @@
     },
     {
       "n": 15,
-      "idIntervencion": "10714",
-      "departamento": "LIMA",
-      "deptoLabel": "Lima",
-      "regionId": "lima",
-      "provincia": "Lima",
-      "distrito": "Chaclacayo",
-      "sector": "Los Cóndores - Tributario N.° 03",
-      "tipo": "PREVENCIÓN",
-      "marcoLegal": "ADENDA N°2 CONVENIO Nº 008-2024-VIVIENDA/VMVU/PNC",
-      "descripcion": "“LIMPIEZA, DESCOLMATACIÓN Y CONFORMACIÓN DE DIQUES CON MATERIAL PROPIO EN EL CAUCE TRIBUTARIO N.° 03 (TRAMO 1) DE LA QUEBRADA LOS CÓNDORES, DISTRITO DE CHACLACAYO, PROVINCIA Y DEPARTAMENTO DE LIMA”.",
-      "fechaInicio": "24/12/2026",
-      "fechaFin": "05/01/2027",
-      "maquinaria": []
-    },
-    {
-      "n": 16,
       "idIntervencion": "10868",
       "departamento": "LIMA",
       "deptoLabel": "Lima",
@@ -319,7 +303,7 @@
       ]
     },
     {
-      "n": 17,
+      "n": 16,
       "idIntervencion": "10756",
       "departamento": "LIMA",
       "deptoLabel": "Lima",
@@ -338,7 +322,7 @@
       ]
     },
     {
-      "n": 18,
+      "n": 17,
       "idIntervencion": "10687",
       "departamento": "LORETO",
       "deptoLabel": "Loreto",
@@ -356,7 +340,7 @@
       ]
     },
     {
-      "n": 19,
+      "n": 18,
       "idIntervencion": "10578",
       "departamento": "PIURA",
       "deptoLabel": "Piura",
@@ -372,7 +356,7 @@
       "maquinaria": []
     },
     {
-      "n": 20,
+      "n": 19,
       "idIntervencion": "10579",
       "departamento": "PIURA",
       "deptoLabel": "Piura",
@@ -388,7 +372,7 @@
       "maquinaria": []
     },
     {
-      "n": 21,
+      "n": 20,
       "idIntervencion": "10799",
       "departamento": "PIURA",
       "deptoLabel": "Piura",
@@ -407,7 +391,7 @@
       ]
     },
     {
-      "n": 22,
+      "n": 21,
       "idIntervencion": "10892",
       "departamento": "PUNO",
       "deptoLabel": "Puno",
@@ -427,7 +411,7 @@
       ]
     },
     {
-      "n": 23,
+      "n": 22,
       "idIntervencion": "10840",
       "departamento": "TUMBES",
       "deptoLabel": "Tumbes",
@@ -448,7 +432,7 @@
       ]
     },
     {
-      "n": 24,
+      "n": 23,
       "idIntervencion": "10893",
       "departamento": "TUMBES",
       "deptoLabel": "Tumbes",
