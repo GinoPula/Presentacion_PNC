@@ -2,11 +2,11 @@
 // Este archivo se sobreescribe completo en cada corrida del pipeline de datos.
 export default {
   ejecutadasPorTipo: [
-    { tipo: 'Emergencia', cantidad: 32, m3: 261712.99, km: 73.57, poblacion: 44950, provincias: ['Arequipa', 'Caraveli', 'La Union'] },
-    { tipo: 'Prevención', cantidad: 20, m3: 230873.14, km: 11.59, poblacion: 14580, provincias: ['Arequipa', 'Caraveli', 'La Union'] },
+    { tipo: 'Emergencia', cantidad: 33, m3: 264176.99, km: 75.33, poblacion: 44950, provincias: ['Arequipa', 'Camana', 'Caraveli', 'La Union'] },
+    { tipo: 'Prevención', cantidad: 21, m3: 239276.65, km: 12.43, poblacion: 15480, provincias: ['Arequipa', 'Caraveli', 'La Union'] },
     { tipo: 'Urgente atención', cantidad: 35, m3: 22160.0, km: 0.15, poblacion: 20377, provincias: ['Arequipa', 'Camana', 'Caraveli', 'Condesuyos'] },
   ],
-  ejecutadasTotal: { cantidad: 87, m3: 514746.13, m3AguaPotable: 21770.0, km: 85.31, poblacion: 79907 },
+  ejecutadasTotal: { cantidad: 89, m3: 525613.64, m3AguaPotable: 21770.0, km: 87.91, poblacion: 80807 },
 
   anioAnterior: '2025',
   ejecutadasPorTipoAnioAnterior: [
@@ -17,8 +17,7 @@ export default {
   ejecutadasTotalAnioAnterior: { cantidad: 53, m3: 363160.6, m3AguaPotable: 18540.0, km: 42.88, poblacion: 52610 },
 
   enEjecucion: [
-    { provincia: 'Arequipa', distrito: 'Mariano Melgar', tipo: 'Prevención', descripcion: '“LIMPIEZA Y DESCOLMATACIÓN DE CAUCE DE QUEBRADA, EN EL SECTOR   ASOCIACIÓN MANUEL MANRIQUE Y P.J SR. DE HUANCA, DISTRITO DE MARIANO MELGAR, PROVINCIA DE AREQUIPA, DEPARTAMENTO DE AREQUIPA”.       ', inicio: '06/12/2026', fin: '30/12/2026', volAcum: 8403.51, kmAcum: 0.84, poblacion: 900, poblacionSinDuplicar: 900 },
-    { provincia: 'Camana', distrito: 'Samuel Pastor', tipo: 'Emergencia', descripcion: ' “LIMPIEZA DE ESCOMBROS QUE INTERRUMPEN LA TRANSITABILIDAD DE LAS CALLES Y VÍAS DE ACCESO A LOS SECTORES DE HUARANGAL, JUAN PABLO VIZCARDO Y GUZMÁN, TÚPAC AMARU Y RAMIRO PRIALÉ, DEL DISTRITO DE SAMUEL PASTOR, PROVINCIA DE CAMANÁ, DEPARTAMENTO AREQUIPA”.', inicio: '26/12/2026', fin: '30/12/2026', volAcum: 0.0, kmAcum: 0.0, poblacion: null, poblacionSinDuplicar: null },
+    { provincia: 'Camana', distrito: 'Ocoña', tipo: 'Emergencia', descripcion: ' “LIMPIEZA DE ESCOMBROS Y MEJORAMIENTO DE LA TRANSITABILIDAD DE CALLES Y VÍAS EN EL ANEXO LA PLANCHADA, DEL DISTRITO DE OCOÑA, PROVINCIA DE CAMANÁ, DEPARTAMENTO AREQUIPA”.', inicio: '30/12/2026', fin: '02/01/2027', volAcum: 0.0, kmAcum: 0.0, poblacion: 3000, poblacionSinDuplicar: 3000 },
   ],
 
   programadasCols: ['provincia', 'distrito'],

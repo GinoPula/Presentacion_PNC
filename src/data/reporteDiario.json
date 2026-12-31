@@ -2,7 +2,7 @@
   "meta": {
     "fuente": "Consulta en vivo a bd_geovivienda (pnc.tb_em_intervencion), periodo 2026",
     "fechaCorte": "31/12/2026",
-    "horaCorte": "09:45",
+    "horaCorte": "10:15",
     "generadoDesc": "ESTADO = \"EN EJECUCIÓN\" sobre el reporte nacional de intervenciones del MAIN, las 23 UBO/departamentos."
   },
   "items": [
@@ -73,54 +73,31 @@
       "fechaInicio": "11/12/2026",
       "fechaFin": "30/12/2026",
       "maquinaria": [
+        "TRACTOR SOBRE ORUGA ( 82538)",
         "CARGADOR FRONTAL ( JLX00832)",
         "VOLQUETE ( EGM-828)",
         "REMOLCADOR ( EGV-851)",
-        "TRACTOR SOBRE ORUGA ( 82538)",
         "VOLQUETE ( EGM-780)"
       ]
     },
     {
       "n": 5,
-      "idIntervencion": "10571",
-      "departamento": "AREQUIPA",
-      "deptoLabel": "Arequipa",
-      "regionId": "arequipa",
-      "provincia": "Arequipa",
-      "distrito": "Mariano Melgar",
-      "sector": "Asociación Manuel Manrique Y P.j Sr. De Huanca",
-      "tipo": "PREVENCIÓN",
-      "marcoLegal": "CONVENIO N° 09 -2026-VIVIENDA/VMVU/PNC",
-      "descripcion": "“LIMPIEZA Y DESCOLMATACIÓN DE CAUCE DE QUEBRADA, EN EL SECTOR ASOCIACIÓN MANUEL MANRIQUE Y P.J SR. DE HUANCA, DISTRITO DE MARIANO MELGAR, PROVINCIA DE AREQUIPA, DEPARTAMENTO DE AREQUIPA”.",
-      "fechaInicio": "06/12/2026",
-      "fechaFin": "30/12/2026",
-      "maquinaria": [
-        "REMOLCADOR ( EGM-982)",
-        "PLATAFORMA (CAMA BAJA) ( EGO-464)",
-        "CAMIONETA ( EGM-015)",
-        "EXCAVADORA HIDRAULICA ( D523227)",
-        "VOLQUETE ( EGN-052)",
-        "VOLQUETE ( EGV-782)"
-      ]
-    },
-    {
-      "n": 6,
-      "idIntervencion": "10905",
+      "idIntervencion": "10906",
       "departamento": "AREQUIPA",
       "deptoLabel": "Arequipa",
       "regionId": "arequipa",
       "provincia": "Camana",
-      "distrito": "Samuel Pastor",
-      "sector": "Varios",
+      "distrito": "Ocoña",
+      "sector": "",
       "tipo": "EMERGENCIA",
-      "marcoLegal": "149-2026-PCM",
-      "descripcion": "“LIMPIEZA DE ESCOMBROS QUE INTERRUMPEN LA TRANSITABILIDAD DE LAS CALLES Y VÍAS DE ACCESO A LOS SECTORES DE HUARANGAL, JUAN PABLO VIZCARDO Y GUZMÁN, TÚPAC AMARU Y RAMIRO PRIALÉ, DEL DISTRITO DE SAMUEL PASTOR, PROVINCIA DE CAMANÁ, DEPARTAMENTO AREQUIPA”.",
-      "fechaInicio": "26/12/2026",
-      "fechaFin": "30/12/2026",
+      "marcoLegal": "169-2026-PCM",
+      "descripcion": "“LIMPIEZA DE ESCOMBROS Y MEJORAMIENTO DE LA TRANSITABILIDAD DE CALLES Y VÍAS EN EL ANEXO LA PLANCHADA, DEL DISTRITO DE OCOÑA, PROVINCIA DE CAMANÁ, DEPARTAMENTO AREQUIPA”.",
+      "fechaInicio": "30/12/2026",
+      "fechaFin": "02/01/2027",
       "maquinaria": []
     },
     {
-      "n": 7,
+      "n": 6,
       "idIntervencion": "10737",
       "departamento": "CAJAMARCA",
       "deptoLabel": "Cajamarca",
@@ -135,12 +112,12 @@
       "fechaFin": "29/12/2026",
       "maquinaria": [
         "VOLQUETE ( EGV-819)",
-        "MOTONIVELADORA ( SZL03379)",
-        "CARGADOR FRONTAL ( M5K00334)"
+        "CARGADOR FRONTAL ( M5K00334)",
+        "MOTONIVELADORA ( SZL03379)"
       ]
     },
     {
-      "n": 8,
+      "n": 7,
       "idIntervencion": "10763",
       "departamento": "CAJAMARCA",
       "deptoLabel": "Cajamarca",
@@ -154,15 +131,15 @@
       "fechaInicio": "04/12/2026",
       "fechaFin": "15/12/2026",
       "maquinaria": [
-        "CARGADOR FRONTAL ( JLX00219)",
         "VOLQUETE ( EGV-848)",
+        "CARGADOR FRONTAL ( JLX00219)",
         "VOLQUETE ( EGV-774)",
         "VOLQUETE ( EGV-835)",
         "RODILLO COMPACTADOR ( H1762462)"
       ]
     },
     {
-      "n": 9,
+      "n": 8,
       "idIntervencion": "10779",
       "departamento": "CUSCO",
       "deptoLabel": "Cusco",
@@ -177,12 +154,12 @@
       "fechaFin": "25/12/2026",
       "maquinaria": [
         "REMOLCADOR ( EGN-096)",
-        "EXCAVADORA HIDRAULICA ( A10877)",
-        "CAMIONETA ( EGM-019)"
+        "CAMIONETA ( EGM-019)",
+        "EXCAVADORA HIDRAULICA ( A10877)"
       ]
     },
     {
-      "n": 10,
+      "n": 9,
       "idIntervencion": "10770",
       "departamento": "CUSCO",
       "deptoLabel": "Cusco",
@@ -197,15 +174,15 @@
       "fechaFin": "25/12/2026",
       "maquinaria": [
         "REMOLCADOR ( EGN-096)",
-        "CAMIONETA ( EGM-019)",
         "EXCAVADORA HIDRAULICA ( A10878)",
-        "CARGADOR FRONTAL ( JLX00830)",
         "VOLQUETE ( EGM-819)",
-        "VOLQUETE ( EGM-818)"
+        "VOLQUETE ( EGM-818)",
+        "CAMIONETA ( EGM-019)",
+        "CARGADOR FRONTAL ( JLX00830)"
       ]
     },
     {
-      "n": 11,
+      "n": 10,
       "idIntervencion": "10774",
       "departamento": "LA LIBERTAD",
       "deptoLabel": "La Libertad",
@@ -227,7 +204,7 @@
       ]
     },
     {
-      "n": 12,
+      "n": 11,
       "idIntervencion": "10773",
       "departamento": "LA LIBERTAD",
       "deptoLabel": "La Libertad",
@@ -246,7 +223,7 @@
       ]
     },
     {
-      "n": 13,
+      "n": 12,
       "idIntervencion": "10685",
       "departamento": "LAMBAYEQUE",
       "deptoLabel": "Lambayeque",
@@ -264,7 +241,7 @@
       ]
     },
     {
-      "n": 14,
+      "n": 13,
       "idIntervencion": "10467",
       "departamento": "LAMBAYEQUE",
       "deptoLabel": "Lambayeque",
@@ -285,7 +262,7 @@
       ]
     },
     {
-      "n": 15,
+      "n": 14,
       "idIntervencion": "10868",
       "departamento": "LIMA",
       "deptoLabel": "Lima",
@@ -303,7 +280,7 @@
       ]
     },
     {
-      "n": 16,
+      "n": 15,
       "idIntervencion": "10756",
       "departamento": "LIMA",
       "deptoLabel": "Lima",
@@ -322,7 +299,7 @@
       ]
     },
     {
-      "n": 17,
+      "n": 16,
       "idIntervencion": "10687",
       "departamento": "LORETO",
       "deptoLabel": "Loreto",
@@ -340,7 +317,7 @@
       ]
     },
     {
-      "n": 18,
+      "n": 17,
       "idIntervencion": "10578",
       "departamento": "PIURA",
       "deptoLabel": "Piura",
@@ -356,7 +333,7 @@
       "maquinaria": []
     },
     {
-      "n": 19,
+      "n": 18,
       "idIntervencion": "10579",
       "departamento": "PIURA",
       "deptoLabel": "Piura",
@@ -372,7 +349,7 @@
       "maquinaria": []
     },
     {
-      "n": 20,
+      "n": 19,
       "idIntervencion": "10799",
       "departamento": "PIURA",
       "deptoLabel": "Piura",
@@ -391,7 +368,7 @@
       ]
     },
     {
-      "n": 21,
+      "n": 20,
       "idIntervencion": "10892",
       "departamento": "PUNO",
       "deptoLabel": "Puno",
@@ -411,7 +388,7 @@
       ]
     },
     {
-      "n": 22,
+      "n": 21,
       "idIntervencion": "10840",
       "departamento": "TUMBES",
       "deptoLabel": "Tumbes",
@@ -432,7 +409,7 @@
       ]
     },
     {
-      "n": 23,
+      "n": 22,
       "idIntervencion": "10893",
       "departamento": "TUMBES",
       "deptoLabel": "Tumbes",
