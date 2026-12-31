@@ -1,8 +1,8 @@
 {
   "meta": {
     "fuente": "Consulta en vivo a bd_geovivienda (pnc.tb_em_intervencion), periodo 2026",
-    "fechaCorte": "30/12/2026",
-    "horaCorte": "23:36",
+    "fechaCorte": "31/12/2026",
+    "horaCorte": "00:07",
     "generadoDesc": "PROGRAMADA con fecha_inicio vencida, o EN EJECUCIÓN con fecha_fin vencida, sin margen de días."
   },
   "items": [
@@ -23,7 +23,7 @@
       "marcoLegal": "CONVENIO Nº083-2023-ADENDA 02",
       "fechaInicio": "09/12/2026",
       "fechaFin": "23/12/2026",
-      "diasAtraso": 21
+      "diasAtraso": 22
     },
     {
       "n": 2,
@@ -42,7 +42,7 @@
       "marcoLegal": "ADENDA N°02 AL CONVENIO N° 12-2024-VIVIENDAVMVU/PNC",
       "fechaInicio": "12/12/2026",
       "fechaFin": "05/01/2027",
-      "diasAtraso": 18
+      "diasAtraso": 19
     },
     {
       "n": 3,
@@ -61,7 +61,7 @@
       "marcoLegal": "CONVENIO Nº072-2024-ADENDA 01",
       "fechaInicio": "15/12/2026",
       "fechaFin": "23/12/2026",
-      "diasAtraso": 15
+      "diasAtraso": 16
     },
     {
       "n": 4,
@@ -80,7 +80,7 @@
       "marcoLegal": "ACUERDO DE CONCEJO N°039-2026-MDCH",
       "fechaInicio": "04/12/2026",
       "fechaFin": "15/12/2026",
-      "diasAtraso": 15
+      "diasAtraso": 16
     },
     {
       "n": 5,
@@ -99,7 +99,7 @@
       "marcoLegal": "CONVENIO N°032-2026-VIVIENDA/VMVU/PNC.",
       "fechaInicio": "07/12/2026",
       "fechaFin": "19/12/2026",
-      "diasAtraso": 11
+      "diasAtraso": 12
     },
     {
       "n": 6,
@@ -118,7 +118,7 @@
       "marcoLegal": "CONVENIO Nº010-2022-ADENDA 01 / PLIA",
       "fechaInicio": "20/12/2026",
       "fechaFin": "18/01/2027",
-      "diasAtraso": 10
+      "diasAtraso": 11
     },
     {
       "n": 7,
@@ -137,7 +137,7 @@
       "marcoLegal": "ACUERDO DE CONCEJO MUNICIPAL N°080-2025-CM/MDPM",
       "fechaInicio": "21/12/2026",
       "fechaFin": "19/01/2027",
-      "diasAtraso": 9
+      "diasAtraso": 10
     },
     {
       "n": 8,
@@ -156,7 +156,7 @@
       "marcoLegal": "D.S N°149-2026-PCM",
       "fechaInicio": "21/12/2026",
       "fechaFin": "30/12/2026",
-      "diasAtraso": 9
+      "diasAtraso": 10
     },
     {
       "n": 9,
@@ -175,7 +175,7 @@
       "marcoLegal": "CONVENIO Nº003-2022-ADENDA 04",
       "fechaInicio": "23/12/2026",
       "fechaFin": "29/12/2026",
-      "diasAtraso": 7
+      "diasAtraso": 8
     },
     {
       "n": 10,
@@ -194,7 +194,7 @@
       "marcoLegal": "CONVENIO Nº072-2024-ADENDA 01",
       "fechaInicio": "23/12/2026",
       "fechaFin": "01/01/2027",
-      "diasAtraso": 7
+      "diasAtraso": 8
     },
     {
       "n": 11,
@@ -213,7 +213,7 @@
       "marcoLegal": "D.S. N° 149-2026-PCM",
       "fechaInicio": "12/12/2026",
       "fechaFin": "25/12/2026",
-      "diasAtraso": 5
+      "diasAtraso": 6
     },
     {
       "n": 12,
@@ -232,7 +232,7 @@
       "marcoLegal": "CONVENIO Nº 042-2025-ADENDA 01",
       "fechaInicio": "12/12/2026",
       "fechaFin": "25/12/2026",
-      "diasAtraso": 5
+      "diasAtraso": 6
     },
     {
       "n": 13,
@@ -251,7 +251,7 @@
       "marcoLegal": "CONVENIO Nº027-2026",
       "fechaInicio": "08/12/2026",
       "fechaFin": "28/12/2026",
-      "diasAtraso": 2
+      "diasAtraso": 3
     },
     {
       "n": 14,
@@ -270,7 +270,7 @@
       "marcoLegal": "CONVENIO Nº083-2023-ADENDA 03",
       "fechaInicio": "28/12/2026",
       "fechaFin": "11/01/2027",
-      "diasAtraso": 2
+      "diasAtraso": 3
     },
     {
       "n": 15,
@@ -289,7 +289,7 @@
       "marcoLegal": "CONVENIO Nº034-2022-ADENDA 03",
       "fechaInicio": "28/12/2026",
       "fechaFin": "30/12/2026",
-      "diasAtraso": 2
+      "diasAtraso": 3
     },
     {
       "n": 16,
@@ -308,7 +308,7 @@
       "marcoLegal": "DECRETO SUPREMO N°149-2026-PCM",
       "fechaInicio": "18/12/2026",
       "fechaFin": "29/12/2026",
-      "diasAtraso": 1
+      "diasAtraso": 2
     },
     {
       "n": 17,
@@ -327,7 +327,7 @@
       "marcoLegal": "ACUERDO DE ALCALDíA N° 003-2026-MDLM/A – MUNICIPALIDAD DISTRITAL DE LAGUNAS",
       "fechaInicio": "12/11/2026",
       "fechaFin": "29/12/2026",
-      "diasAtraso": 1
+      "diasAtraso": 2
     },
     {
       "n": 18,
@@ -346,6 +346,120 @@
       "marcoLegal": "ACUERDO DE CONCEJO N° 016-2026-MDLR/CM",
       "fechaInicio": "30/11/2026",
       "fechaFin": "29/12/2026",
+      "diasAtraso": 2
+    },
+    {
+      "n": 19,
+      "idIntervencion": "10756",
+      "tipoAlerta": "EN_EJECUCION_ATRASADA",
+      "estado": "EN EJECUCIÓN",
+      "tipo": "URGENTE ATENCIÓN",
+      "departamento": "LIMA",
+      "deptoLabel": "Lima",
+      "regionId": "lima",
+      "provincia": "Lima",
+      "distrito": "San Bartolo",
+      "sector": "Ribera Sur",
+      "ficha": "167-2026-MTV-U-LIM",
+      "descripcion": "MEJORAMIENTO DE LA TRANSITABILIDAD EN EL MALECON RIBERA SUR DISTRITO DE SAN BARTOLO, PROVINCIA LIMA, DEPARTAMENTO LIMA",
+      "marcoLegal": "ACUERDO DE CONCEJO 088-2026-MDSB",
+      "fechaInicio": "04/12/2026",
+      "fechaFin": "30/12/2026",
+      "diasAtraso": 1
+    },
+    {
+      "n": 20,
+      "idIntervencion": "10571",
+      "tipoAlerta": "EN_EJECUCION_ATRASADA",
+      "estado": "EN EJECUCIÓN",
+      "tipo": "PREVENCIÓN",
+      "departamento": "AREQUIPA",
+      "deptoLabel": "Arequipa",
+      "regionId": "arequipa",
+      "provincia": "Arequipa",
+      "distrito": "Mariano Melgar",
+      "sector": "Asociación Manuel Manrique Y P.j Sr. De Huanca",
+      "ficha": "86-2026-LDP-ARE",
+      "descripcion": "“LIMPIEZA Y DESCOLMATACIÓN DE CAUCE DE QUEBRADA, EN EL SECTOR ASOCIACIÓN MANUEL MANRIQUE Y P.J SR. DE HUANCA, DISTRITO DE MARIANO MELGAR, PROVINCIA DE AREQUIPA, DEPARTAMENTO DE AREQUIPA”.",
+      "marcoLegal": "CONVENIO N° 09 -2026-VIVIENDA/VMVU/PNC",
+      "fechaInicio": "06/12/2026",
+      "fechaFin": "30/12/2026",
+      "diasAtraso": 1
+    },
+    {
+      "n": 21,
+      "idIntervencion": "9619",
+      "tipoAlerta": "EN_EJECUCION_ATRASADA",
+      "estado": "EN EJECUCIÓN",
+      "tipo": "PREVENCIÓN",
+      "departamento": "APURIMAC",
+      "deptoLabel": "Apurimac",
+      "regionId": "apurimac",
+      "provincia": "Andahuaylas",
+      "distrito": "San Jeronimo",
+      "sector": "Puente Catatay – Puente Mercado De Papas (2+650 Al Km 5+240 )/rio Chumbao",
+      "ficha": "FTI 006-2026-LD-P-APU",
+      "descripcion": "LIMPIEZA Y DESCOLMATACIÓN DEL CAUCE DEL RIO CHUMBAO DEL KILOMETRO 2+650 AL KM 5+240 (PUENTE CATATAY – PUENTE MERCADO DE PAPAS) DISTRITO SAN JERÓNIMO, PROVINCIA DE ANDAHUAYLAS, DEPARTAMENTO APURÍMAC-00",
+      "marcoLegal": "CONVENIO Nº064-2024-ADENDA 01",
+      "fechaInicio": "11/12/2026",
+      "fechaFin": "30/12/2026",
+      "diasAtraso": 1
+    },
+    {
+      "n": 22,
+      "idIntervencion": "10799",
+      "tipoAlerta": "EN_EJECUCION_ATRASADA",
+      "estado": "EN EJECUCIÓN",
+      "tipo": "PREVENCIÓN",
+      "departamento": "PIURA",
+      "deptoLabel": "Piura",
+      "regionId": "piura",
+      "provincia": "Piura",
+      "distrito": "Veintiseis De Octubre",
+      "sector": "Dren Petroperu",
+      "ficha": "FTI N°162-2026-LD-PI-PIU",
+      "descripcion": "LIMPIEZA Y DESCOLMATACIÓN DE CAJA HIDRÁULICA DEL DREN PETRO PERU - EN EL DISTRITO DE VEINTISÉIS DE OCTUBRE, PROVINCIA PIURA – DEPARTAMENTO PIURA",
+      "marcoLegal": "CONVENIO N° 019–2025-VIVIENDA/VMVU/PNC- ADENDA 01-2026",
+      "fechaInicio": "16/12/2026",
+      "fechaFin": "30/12/2026",
+      "diasAtraso": 1
+    },
+    {
+      "n": 23,
+      "idIntervencion": "10893",
+      "tipoAlerta": "EN_EJECUCION_ATRASADA",
+      "estado": "EN EJECUCIÓN",
+      "tipo": "PREVENCIÓN",
+      "departamento": "TUMBES",
+      "deptoLabel": "Tumbes",
+      "regionId": "tumbes",
+      "provincia": "Tumbes",
+      "distrito": "Pampas De Hospital",
+      "sector": "Santa Maria",
+      "ficha": "094-2026-LD-PI-TUM",
+      "descripcion": "LIMPIEZA Y DESCOLMATACIÓN DEL CAUCE DE LA QUEBRADA SANTA MARÍA, EN EL SECTOR EL BADÉN DEL DISTRITO DE PAMPAS DE HOSPITAL, PROVINCIA DE TUMBES, DEPARTAMENTO DE TUMBES",
+      "marcoLegal": "DAKSCATESS*2026",
+      "fechaInicio": "27/12/2026",
+      "fechaFin": "30/12/2026",
+      "diasAtraso": 1
+    },
+    {
+      "n": 24,
+      "idIntervencion": "10905",
+      "tipoAlerta": "EN_EJECUCION_ATRASADA",
+      "estado": "EN EJECUCIÓN",
+      "tipo": "EMERGENCIA",
+      "departamento": "AREQUIPA",
+      "deptoLabel": "Arequipa",
+      "regionId": "arequipa",
+      "provincia": "Camana",
+      "distrito": "Samuel Pastor",
+      "sector": "Varios",
+      "ficha": "97-2026-LDE-ARE",
+      "descripcion": "“LIMPIEZA DE ESCOMBROS QUE INTERRUMPEN LA TRANSITABILIDAD DE LAS CALLES Y VÍAS DE ACCESO A LOS SECTORES DE HUARANGAL, JUAN PABLO VIZCARDO Y GUZMÁN, TÚPAC AMARU Y RAMIRO PRIALÉ, DEL DISTRITO DE SAMUEL PASTOR, PROVINCIA DE CAMANÁ, DEPARTAMENTO AREQUIPA”.",
+      "marcoLegal": "149-2026-PCM",
+      "fechaInicio": "26/12/2026",
+      "fechaFin": "30/12/2026",
       "diasAtraso": 1
     }
   ]
