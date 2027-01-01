@@ -2,15 +2,14 @@
 // Este archivo se sobreescribe completo en cada corrida del pipeline de datos.
 export default {
   ejecutadasPorTipo: [
+  ],
+  ejecutadasTotal: { cantidad: 0, m3: 0, m3AguaPotable: 0, km: 0, poblacion: 0 },
+
+  anioAnterior: '2026',
+  ejecutadasPorTipoAnioAnterior: [
     { tipo: 'Prevención', cantidad: 4, m3: 31530.0, km: 5.9, poblacion: 5820, provincias: ['Oxapampa'] },
   ],
-  ejecutadasTotal: { cantidad: 4, m3: 31530.0, m3AguaPotable: 0.0, km: 5.9, poblacion: 5820 },
-
-  anioAnterior: '2025',
-  ejecutadasPorTipoAnioAnterior: [
-    { tipo: 'Prevención', cantidad: 2, m3: 7590.0, km: 0.67, poblacion: 3180, provincias: ['Oxapampa'] },
-  ],
-  ejecutadasTotalAnioAnterior: { cantidad: 2, m3: 7590.0, m3AguaPotable: 0.0, km: 0.67, poblacion: 3180 },
+  ejecutadasTotalAnioAnterior: { cantidad: 4, m3: 31530.0, m3AguaPotable: 0.0, km: 5.9, poblacion: 5820 },
 
   enEjecucion: [
   ],

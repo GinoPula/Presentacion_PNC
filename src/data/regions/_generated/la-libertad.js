@@ -2,44 +2,29 @@
 // Este archivo se sobreescribe completo en cada corrida del pipeline de datos.
 export default {
   ejecutadasPorTipo: [
+  ],
+  ejecutadasTotal: { cantidad: 0, m3: 0, m3AguaPotable: 0, km: 0, poblacion: 0 },
+
+  anioAnterior: '2026',
+  ejecutadasPorTipoAnioAnterior: [
     { tipo: 'Emergencia', cantidad: 12, m3: 94737.53, km: 3.75, poblacion: 8376, provincias: ['Ascope', 'Gran Chimu', 'Sanchez Carrion', 'Santiago De Chuco', 'Trujillo'] },
     { tipo: 'Prevención', cantidad: 23, m3: 195208.0, km: 13.71, poblacion: 37260, provincias: ['Ascope', 'Chepen', 'Gran Chimu', 'Pacasmayo', 'Sanchez Carrion', 'Santiago De Chuco', 'Trujillo'] },
     { tipo: 'Urgente atención', cantidad: 12, m3: 30232.7, km: 57.21, poblacion: 3758, provincias: ['Sanchez Carrion', 'Santiago De Chuco'] },
   ],
-  ejecutadasTotal: { cantidad: 47, m3: 320178.23, m3AguaPotable: 0.0, km: 74.67, poblacion: 49394 },
-
-  anioAnterior: '2025',
-  ejecutadasPorTipoAnioAnterior: [
-    { tipo: 'Emergencia', cantidad: 6, m3: 20449.5, km: 9.32, poblacion: 32132, provincias: ['Gran Chimu', 'Trujillo'] },
-    { tipo: 'Prevención', cantidad: 33, m3: 240619.5, km: 16.2, poblacion: 32009, provincias: ['Ascope', 'Gran Chimu', 'Pataz', 'Sanchez Carrion', 'Trujillo'] },
-    { tipo: 'Urgente atención', cantidad: 14, m3: 51328.5, km: 50.31, poblacion: 11179, provincias: ['Ascope', 'Sanchez Carrion', 'Santiago De Chuco'] },
-  ],
-  ejecutadasTotalAnioAnterior: { cantidad: 53, m3: 312397.5, m3AguaPotable: 0.0, km: 75.82, poblacion: 75320 },
+  ejecutadasTotalAnioAnterior: { cantidad: 47, m3: 320178.23, m3AguaPotable: 0.0, km: 74.67, poblacion: 49394 },
 
   enEjecucion: [
-    { provincia: 'Pacasmayo', distrito: 'San Pedro De Lloc', tipo: 'Prevención', descripcion: 'LIMPIEZA, DESCOLMATACIÓN Y CONFORMACION DE DIQUE CON MATERIAL PROPIO DE LA QUEBRADA CUPISNIQUE SECTOR PUENTE SAN JOSE AGUAS ABAJO TRAMO IV, DISTRITO DE SAN PEDRO DE LLOC, PROVINCIA DE PACASMAYO, DEPARTAMENTO DE LA LIBERTAD   ', inicio: '08/12/2026', fin: '28/12/2026', volAcum: 0.0, kmAcum: 0.0, poblacion: 5000, poblacionSinDuplicar: 5000 },
-    { provincia: 'Ascope', distrito: 'Chicama', tipo: 'Prevención', descripcion: 'REFORZAMIENTO DE DIQUE CON MATERIAL DE PRESTAMO, MARGEN IZQUIERDO DEL EL RIO CHICAMA, SECTOR TOMA MALA MUERTE, DISTRITO DE CHICAMA, PROVINCIA DE ASCOPE, DEPARTAMENTO DE LA LIBERTAD   ', inicio: '09/12/2026', fin: '31/12/2026', volAcum: 0.0, kmAcum: 0.0, poblacion: 144, poblacionSinDuplicar: 144 },
   ],
 
   programadasCols: ['provincia', 'distrito'],
   programadas: [
-    { provincia: 'Ascope', distrito: 'Santiago De Cao', cantidad: 2, metaVol: 700.0, metaKm: 1.25, poblacion: 2388 },
-    { provincia: 'Viru', distrito: 'Chao', cantidad: 2, metaVol: 29700.0, metaKm: 1.8, poblacion: 296 },
   ],
-  programadasTotal: { cantidad: 4, metaVol: 30400.0, metaKm: 3.05, poblacion: 2684 },
+  programadasTotal: { cantidad: 0, metaVol: 0, metaKm: 0, poblacion: 0 },
 
   programadasDetalle: [
-    { provincia: 'Viru', distrito: 'Chao', sector: 'Puente Tizal', ficha: '061-2026-LD-P-LIB', descripcion: 'LIMPIEZA, DESCOLMATACION Y CONFORMACION DE DIQUE CON MATERIAL PROPIO DEL RIO CHOROBAL, SECTOR PUENTE EL TIZAL, DISTRITO DE CHAO, PROVINCIA DE VIRU, DEPARTAMENTO DE LA LIBERTAD   ', fechaInicio: '09/12/2026', fechaFin: '23/12/2026', metaVol: 13200.0, metaKm: 0.9, poblacion: 148, poblacionSinDuplicar: 148 },
-    { provincia: 'Ascope', distrito: 'Santiago De Cao', sector: 'Sumanique', ficha: '023-2026-LD-P-LIB', descripcion: 'LIMPIEZA Y DESCOLMATACION DEL DREN SUMANIQUE, SECTOR CARTAVIO, DISTRITO DE SANTIAGO DE CAO, PROVINCIA DE ASCOPE, DEPARTAMENTO DE LA LIBERTAD   ', fechaInicio: '15/12/2026', fechaFin: '23/12/2026', metaVol: 250.0, metaKm: 0.35, poblacion: 1194, poblacionSinDuplicar: 1194 },
-    { provincia: 'Ascope', distrito: 'Santiago De Cao', sector: 'San Jose - Sumanique', ficha: '025-2026-LD-P-LIB', descripcion: 'LIMPIEZA Y DESCOLMATACION DEL CANAL DREN PONGOCHONGO, SECTOR SUMANIQUE, DISTRITO SANTIAGO DE CAO, PROVINCIA DE ASCOPE, DEPARTAMENTO DE LA LIBERTAD    ', fechaInicio: '23/12/2026', fechaFin: '01/01/2027', metaVol: 450.0, metaKm: 0.9, poblacion: 1194, poblacionSinDuplicar: 1194 },
-    { provincia: 'Viru', distrito: 'Chao', sector: 'Tizal', ficha: '060-2026-LD-P-LIB', descripcion: 'LIMPIEZA, DESCOLMATACION Y CONFORMACION DE DIQUE CON MATERIAL PROPIO DEL RIO CHOROBAL, SECTOR EL TIZAL, DISTRITO DE CHAO, PROVINCIA DE VIRU, DEPARTAMENTO DE LA LIBERTAD             ', fechaInicio: '28/12/2026', fechaFin: '11/01/2027', metaVol: 16500.0, metaKm: 0.9, poblacion: 148, poblacionSinDuplicar: 148 },
   ],
 
   puntosCriticos: [
-    { provincia: 'Ascope', distrito: 'Chicama', sector: 'Huabalito', fichaTecnica: '075-2026-LD-E-LIB', descripcion: 'LIMPIEZA, DESCOLMATACIÓN Y CONFORMACION DE DIQUE CON MATERIAL PROPIO EN EL MARGEN IZQUIERDO DEL RIO CHICAMA, SECTOR HUABALITO, DISTRITO DE CHICAMA, PROVINCIA DE ASCOPE, DEPARTAMENTO DE LA LIBERTAD DS180-P          ', estado: 'Ejecutada', mes: '', metaKm: 1.65, metaVol: 69259.0, poblacion: 144 },
-    { provincia: 'Sanchez Carrion', distrito: 'Cochorco', sector: 'Corrales', fichaTecnica: '079-2026-LD-E-LIB', descripcion: ' LIMPIEZA, DESCOLMATACIÓN Y ELIMINACION DE MATERIAL EXCEDENTE DE LA QUEBRADA CAFE, SECTOR CORRALES, DISTRITO DE COCHORCO, PROVINCIA DE SANCHEZ CARRION, DEPARTAMENTO DE LA LIBERTAD.  DS180-P            ', estado: 'Ejecutada', mes: '', metaKm: 0.23, metaVol: 897.0, poblacion: 120 },
-    { provincia: 'Sanchez Carrion', distrito: 'Huamachuco', sector: 'Los Pajaritos', fichaTecnica: '080-2026-LD-E-LIB', descripcion: 'LIMPIEZA Y DESCOLMATACIÓN PARA EL MANTENIMIENTO DE CAUCE DE LA QUEBRADA DE LOS PAJARITOS, SECTOR N°06, DISTRITO DE HUAMACHUCO, PROVINCIA DE SANCHEZ CARRION, DEPARTAMENTO DE LA LIBERTAD. DS180-P           ', estado: 'Ejecutada', mes: '', metaKm: 0.12, metaVol: 324.0, poblacion: 320 },
-    { provincia: 'Santiago De Chuco', distrito: 'Sitabamba', sector: 'Chagabara', fichaTecnica: '081-2026-LD-E-LIB', descripcion: ' LIMPIEZA, DESCOLMATACIÓN Y ELIMINACION DE MATERIAL EXCEDENTE DE LA QUEBRADA CHAGAVARA CHICA, SECTOR CHAGAVARA, DISTRITO DE SITABAMBA, PROVINCIA DE SANTIAGO DE CHUCO, DEPARTAMENTO DE LA LIBERTAD. DS180-P                  ', estado: 'Ejecutada', mes: '', metaKm: 0.17, metaVol: 649.0, poblacion: 80 },
   ],
 
   conveniosCount: 3,

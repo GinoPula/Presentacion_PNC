@@ -2,18 +2,16 @@
 // Este archivo se sobreescribe completo en cada corrida del pipeline de datos.
 export default {
   ejecutadasPorTipo: [
+  ],
+  ejecutadasTotal: { cantidad: 0, m3: 0, m3AguaPotable: 0, km: 0, poblacion: 0 },
+
+  anioAnterior: '2026',
+  ejecutadasPorTipoAnioAnterior: [
     { tipo: 'Emergencia', cantidad: 24, m3: 232019.0, km: 42.67, poblacion: 271453, provincias: ['Chanchamayo', 'Chupaca', 'Huancayo', 'Satipo', 'Tarma'] },
     { tipo: 'Prevención', cantidad: 27, m3: 176825.0, km: 27.23, poblacion: 304558, provincias: ['Chanchamayo', 'Concepcion', 'Huancayo', 'Jauja', 'Satipo', 'Tarma'] },
     { tipo: 'Urgente atención', cantidad: 1, m3: 120.0, km: 0.33, poblacion: 1580, provincias: ['Chupaca'] },
   ],
-  ejecutadasTotal: { cantidad: 52, m3: 408964.0, m3AguaPotable: 120.0, km: 70.23, poblacion: 577591 },
-
-  anioAnterior: '2025',
-  ejecutadasPorTipoAnioAnterior: [
-    { tipo: 'Emergencia', cantidad: 8, m3: 100890.0, km: 8.2, poblacion: 7650, provincias: ['Chanchamayo', 'Huancayo', 'Jauja'] },
-    { tipo: 'Prevención', cantidad: 30, m3: 201680.0, km: 36.0, poblacion: 57522, provincias: ['Chanchamayo', 'Concepcion', 'Huancayo', 'Jauja', 'Tarma'] },
-  ],
-  ejecutadasTotalAnioAnterior: { cantidad: 38, m3: 302570.0, m3AguaPotable: 0.0, km: 44.2, poblacion: 65172 },
+  ejecutadasTotalAnioAnterior: { cantidad: 52, m3: 408964.0, m3AguaPotable: 120.0, km: 70.23, poblacion: 577591 },
 
   enEjecucion: [
   ],

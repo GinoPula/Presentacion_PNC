@@ -2,27 +2,38 @@
 // Este archivo se sobreescribe completo en cada corrida del pipeline de datos.
 export default {
   ejecutadasPorTipo: [
+  ],
+  ejecutadasTotal: { cantidad: 0, m3: 0, m3AguaPotable: 0, km: 0, poblacion: 0 },
+
+  anioAnterior: '2026',
+  ejecutadasPorTipoAnioAnterior: [
     { tipo: 'Urgente atención', cantidad: 27, m3: 61061.0, km: 36.49, poblacion: 69942, provincias: ['Maynas'] },
   ],
-  ejecutadasTotal: { cantidad: 27, m3: 61061.0, m3AguaPotable: 9800.0, km: 36.49, poblacion: 69942 },
-
-  anioAnterior: '2025',
-  ejecutadasPorTipoAnioAnterior: [
-    { tipo: 'Emergencia', cantidad: 2, m3: 5736.0, km: 4.78, poblacion: 9300, provincias: ['Maynas'] },
-    { tipo: 'Urgente atención', cantidad: 41, m3: 83571.0, km: 52.67, poblacion: 99052, provincias: ['Alto Amazonas', 'Maynas'] },
-  ],
-  ejecutadasTotalAnioAnterior: { cantidad: 43, m3: 89307.0, m3AguaPotable: 14160.0, km: 57.45, poblacion: 108352 },
+  ejecutadasTotalAnioAnterior: { cantidad: 27, m3: 61061.0, m3AguaPotable: 9800.0, km: 36.49, poblacion: 69942 },
 
   enEjecucion: [
-    { provincia: 'Maynas', distrito: 'San Juan Bautista', tipo: 'Urgente atención', descripcion: 'ABASTECIMIENTO DE AGUA PARA CONSUMO HUMANO EN LA NUEVA CIUDAD DE BELÉN - VARILLALITO, DISTRITO DE SAN JUAN BAUTISTA, PROVINCIA DE MAYNAS, DEPARTAMENTO DE LORETO. ', inicio: '04/12/2026', fin: '31/12/2026', volAcum: 670.0, kmAcum: 0.0, poblacion: 1000, poblacionSinDuplicar: 1000 },
   ],
 
   programadasCols: ['provincia', 'distrito'],
   programadas: [
+    { provincia: 'Loreto', distrito: 'Nauta', cantidad: 1, metaVol: 4600.0, metaKm: 2.5, poblacion: 5000 },
+    { provincia: 'Maynas', distrito: 'Belen', cantidad: 2, metaVol: 6000.0, metaKm: 4.7, poblacion: 9800 },
+    { provincia: 'Maynas', distrito: 'Iquitos', cantidad: 1, metaVol: 4500.0, metaKm: 2.3, poblacion: 4800 },
+    { provincia: 'Maynas', distrito: 'Punchana', cantidad: 1, metaVol: 640.0, metaKm: 0.0, poblacion: 820 },
+    { provincia: 'Maynas', distrito: 'San Juan Bautista', cantidad: 4, metaVol: 6330.0, metaKm: 2.0, poblacion: 6170 },
   ],
-  programadasTotal: { cantidad: 0, metaVol: 0, metaKm: 0, poblacion: 0 },
+  programadasTotal: { cantidad: 9, metaVol: 22070.0, metaKm: 11.5, poblacion: 26590 },
 
   programadasDetalle: [
+    { provincia: 'Maynas', distrito: 'Belen', sector: 'Violeta Correa', ficha: '004-2027-LD-U-LOR', descripcion: 'LIMPIEZA Y DESCOLMATACION DE CANALES EN EL AA.HH. VIOLETA CORREA, DISTRITO DE BELEN, PROVINCIA DE MAYNAS, DEPARTAMENTO DE LORETO.          ', fechaInicio: '05/03/2026', fechaFin: '24/03/2026', metaVol: 3500.0, metaKm: 3.1, poblacion: 5000, poblacionSinDuplicar: 5000 },
+    { provincia: 'Maynas', distrito: 'San Juan Bautista', sector: 'Nueva Ciudad De Belen - Varillalito', ficha: '001-2027-AA-U-LOR', descripcion: 'ABASTECIMIENTO DE AGUA PARA CONSUMO HUMANO EN LA NUEVA CIUDAD DE BELÉN - VARILLALITO, DISTRITO DE SAN JUAN BAUTISTA, PROVINCIA DE MAYNAS, DEPARTAMENTO DE LORETO. ', fechaInicio: '02/01/2027', fechaFin: '27/02/2027', metaVol: 1170.0, metaKm: 0.0, poblacion: 1000, poblacionSinDuplicar: 1000 },
+    { provincia: 'Maynas', distrito: 'San Juan Bautista', sector: 'Los Delfines', ficha: '002-2027-CTMPV-U-LOR', descripcion: 'CARGUÍO Y TRASLADO DE MATERIAL DE PRESTAMO PARA RELLENO DE VIAS DE ACCESO EN EL AA.HH. LOS DELFINES, DISTRITO DE SAN JUAN BAUTISTA, PROVINCIA DE MAYNAS, DEPARTAMENTO DE LORETO', fechaInicio: '01/02/2027', fechaFin: '20/02/2027', metaVol: 3800.0, metaKm: 2.0, poblacion: 3500, poblacionSinDuplicar: 3500 },
+    { provincia: 'Maynas', distrito: 'Punchana', sector: 'Nuevo Versalles', ficha: '003-2027-AA-U-LOR', descripcion: 'ABASTECIMIENTO DE AGUA PARA CONSUMO HUMANO EN EL DISTRITO DE PUNCHANA, PROVINCIA DE MAYNAS, DEPARTAMENTO DE LORETO.   ', fechaInicio: '04/02/2027', fechaFin: '05/03/2027', metaVol: 640.0, metaKm: 0.0, poblacion: 820, poblacionSinDuplicar: 820 },
+    { provincia: 'Maynas', distrito: 'San Juan Bautista', sector: 'Nueva Ciudad De Belen - Varillalito', ficha: '005-2027-AA-U-LOR', descripcion: 'ABASTECIMIENTO DE AGUA PARA CONSUMO HUMANO EN LA NUEVA CIUDAD DE BELÉN - VARILLALITO, DISTRITO DE SAN JUAN BAUTISTA, PROVINCIA DE MAYNAS, DEPARTAMENTO DE LORETO.   ', fechaInicio: '01/03/2027', fechaFin: '30/03/2027', metaVol: 720.0, metaKm: 0.0, poblacion: 1000, poblacionSinDuplicar: 1000 },
+    { provincia: 'Maynas', distrito: 'Iquitos', sector: 'Alzamora', ficha: '006-2027-MTV-U-LOR', descripcion: 'MEJORAMIENTO DE LA TRANSITABILIDAD DE CALLES Y VIAS DE ACCESO EN EL AA.HH. ALZAMORA, DISTRITO DE IQUITOS, PROVINCIA DE MAYNAS, DEPARTAMENTO DE LORETO.   ', fechaInicio: '04/04/2027', fechaFin: '23/04/2027', metaVol: 4500.0, metaKm: 2.3, poblacion: 4800, poblacionSinDuplicar: 4800 },
+    { provincia: 'Loreto', distrito: 'Nauta', sector: 'Los Rosales', ficha: '007-2027-LD-U-LOR', descripcion: 'LIMPIEZA Y DESCOLMATACION DE CANALES EN EL AA.HH. LOS ROSALES, DISTRITO DE NAUTA, PROVINCIA DE LORETO, DEPARTAMENTO DE LORETO.       ', fechaInicio: '06/04/2027', fechaFin: '25/04/2027', metaVol: 4600.0, metaKm: 2.5, poblacion: 5000, poblacionSinDuplicar: 5000 },
+    { provincia: 'Maynas', distrito: 'San Juan Bautista', sector: 'San Juan Bautista', ficha: '008-2027-AA-U-LOR', descripcion: 'ABASTECIMIENTO DE AGUA PARA CONSUMO HUMANO EN EL DISTRITO DE SAN JUAN BAUTISTA, PROVINCIA DE MAYNAS, DEPARTAMENTO DE LORETO.       ', fechaInicio: '03/05/2027', fechaFin: '01/06/2027', metaVol: 640.0, metaKm: 0.0, poblacion: 670, poblacionSinDuplicar: 670 },
+    { provincia: 'Maynas', distrito: 'Belen', sector: 'Triunfo', ficha: '009-2027-MTV-U-LOR', descripcion: ' MEJORAMIENTO DE LA TRANSITABILIDAD DE CALLES Y VIAS DE ACCESO EN EL AA.HH. TRIUNFO, DISTRITO DE BELEN, PROVINCIA DE MAYNAS, DEPARTAMENTO DE LORETO.  ', fechaInicio: '07/05/2027', fechaFin: '26/05/2027', metaVol: 2500.0, metaKm: 1.6, poblacion: 4800, poblacionSinDuplicar: 4800 },
   ],
 
   puntosCriticos: [

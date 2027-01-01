@@ -5,7 +5,7 @@ export default {
   ],
   ejecutadasTotal: { cantidad: 0, m3: 0, m3AguaPotable: 0, km: 0, poblacion: 0 },
 
-  anioAnterior: '2025',
+  anioAnterior: '2026',
   ejecutadasPorTipoAnioAnterior: [
   ],
   ejecutadasTotalAnioAnterior: { cantidad: 0, m3: 0, m3AguaPotable: 0, km: 0, poblacion: 0 },

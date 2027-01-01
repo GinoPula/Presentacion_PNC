@@ -2,23 +2,18 @@
 // Este archivo se sobreescribe completo en cada corrida del pipeline de datos.
 export default {
   ejecutadasPorTipo: [
+  ],
+  ejecutadasTotal: { cantidad: 0, m3: 0, m3AguaPotable: 0, km: 0, poblacion: 0 },
+
+  anioAnterior: '2026',
+  ejecutadasPorTipoAnioAnterior: [
     { tipo: 'Emergencia', cantidad: 13, m3: 138523.75, km: 11.95, poblacion: 21939, provincias: ['Chiclayo', 'Lambayeque'] },
     { tipo: 'Prevención', cantidad: 28, m3: 164047.1, km: 62.3, poblacion: 81260, provincias: ['Chiclayo', 'Ferreñafe', 'Lambayeque'] },
     { tipo: 'Urgente atención', cantidad: 8, m3: 6725.0, km: null, poblacion: 18281, provincias: ['Chiclayo', 'Lambayeque'] },
   ],
-  ejecutadasTotal: { cantidad: 49, m3: 309295.85, m3AguaPotable: 6725.0, km: 74.25, poblacion: 121480 },
-
-  anioAnterior: '2025',
-  ejecutadasPorTipoAnioAnterior: [
-    { tipo: 'Emergencia', cantidad: 4, m3: 68560.0, km: 6.05, poblacion: 8861, provincias: ['Chiclayo', 'Lambayeque'] },
-    { tipo: 'Prevención', cantidad: 24, m3: 174019.0, km: 48.17, poblacion: 89138, provincias: ['Chiclayo', 'Ferreñafe', 'Lambayeque'] },
-    { tipo: 'Urgente atención', cantidad: 6, m3: 37761.0, km: 17.0, poblacion: 16958, provincias: ['Chiclayo', 'Lambayeque'] },
-  ],
-  ejecutadasTotalAnioAnterior: { cantidad: 34, m3: 280340.0, m3AguaPotable: 2761.0, km: 71.22, poblacion: 114957 },
+  ejecutadasTotalAnioAnterior: { cantidad: 49, m3: 309295.85, m3AguaPotable: 6725.0, km: 74.25, poblacion: 121480 },
 
   enEjecucion: [
-    { provincia: 'Chiclayo', distrito: 'Lagunas', tipo: 'Urgente atención', descripcion: ' ABASTECIMIENTO DE AGUA POTABLE A DIFERENTES SECTORES DEL DISTRITO DE LAGUNAS, PROVINCIA DE CHICLAYO, REGION LAMBAYEQUE   ', inicio: '12/11/2026', fin: '29/12/2026', volAcum: 1275.0, kmAcum: 0.0, poblacion: 1100, poblacionSinDuplicar: 1100 },
-    { provincia: 'Chiclayo', distrito: 'Pimentel', tipo: 'Prevención', descripcion: ' “LIMPIEZA Y DESCOLMATACIÓN DEL CANAL  "ESCUTE” ENTRE LOS SECTORES PP. JJ. AMPLIACIÓN VICTOR RAÚL HAYA DE LA TORRE, URB. SANTA MARGARITA, CONDOMINIO VILLA CLUB PALMERAS, CONDOMINO NUESTRA SEÑORA DE LA PAZ, CONDOMINIO VILLA LOS SAUCES, URBANIZACIÓN EL SANTUARIO, URB. LOS TREBOLES, URB. LAS LOMAS DE PIMENTEL, LA GARITA I Y II, CONDOMINO LA JOYITA, LA JOYITA I Y II, CONDOMINIO ALAMEDA, CONDOMINO REAL, RESIDENCIAL LOMAS DE SAN AGUSTIN, URB. SOL DE PIMENTEL, EN EL DISTRITO DE PIMENTEL, PROVINCIA DE CHICLAYO, REGIÓN LAMBAYEQUE”       ', inicio: '15/12/2026', fin: '13/01/2027', volAcum: 1370.0, kmAcum: 3.33, poblacion: null, poblacionSinDuplicar: null },
   ],
 
   programadasCols: ['provincia', 'distrito'],
@@ -30,8 +25,6 @@ export default {
   ],
 
   puntosCriticos: [
-    { provincia: 'Chiclayo', distrito: 'Chongoyape', sector: 'Cuculi', fichaTecnica: '060-2026-LD-E-LAM', descripcion: '"LIMPIEZA Y DESCOLMATACIÓN DE LA QUEBRADA “CHUMILLAN”, EN EL CENTRO POBLADO “CUCULI” DEL DISTRITO DE CHONGOYAPE, PROVINCIA DE CHICLAYO, REGION LAMBAYEQUE "   DS180-P         ', estado: 'Ejecutada', mes: '', metaKm: 1.83, metaVol: 19215.0, poblacion: 1422 },
-    { provincia: 'Chiclayo', distrito: 'Patapo', sector: 'La Cria', fichaTecnica: '061-2026-LD-E-LAM', descripcion: 'LIMPIEZA, DESCOLMATACION Y CONFORMACION DE DIQUE CON MATERIAL PROPIO EN LA MARGEN IZQUIERDA DE LA QUEBRADA “LA CRIA” EN EL CENTRO POBLADO “LA CRIA” EN EL DISTRITO DE PATAPO, PROVINCIA DE CHICLAYO, REGION LAMBAYEQUE  DS180-P         ', estado: 'Ejecutada', mes: '', metaKm: 0.29, metaVol: 10042.7, poblacion: 2886 },
   ],
 
   conveniosCount: 0,

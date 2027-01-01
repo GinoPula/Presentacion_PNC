@@ -2,32 +2,35 @@
 // Este archivo se sobreescribe completo en cada corrida del pipeline de datos.
 export default {
   ejecutadasPorTipo: [
+  ],
+  ejecutadasTotal: { cantidad: 0, m3: 0, m3AguaPotable: 0, km: 0, poblacion: 0 },
+
+  anioAnterior: '2026',
+  ejecutadasPorTipoAnioAnterior: [
     { tipo: 'Emergencia', cantidad: 3, m3: 20800.0, km: 0.98, poblacion: 661, provincias: ['Chachapoyas', 'Rodriguez De Mendoza'] },
     { tipo: 'Urgente atención', cantidad: 1, m3: 7800.0, km: 0.6, poblacion: 218, provincias: ['Rodriguez De Mendoza'] },
   ],
-  ejecutadasTotal: { cantidad: 4, m3: 28600.0, m3AguaPotable: 0.0, km: 1.58, poblacion: 879 },
-
-  anioAnterior: '2025',
-  ejecutadasPorTipoAnioAnterior: [
-    { tipo: 'Emergencia', cantidad: 3, m3: 4120.0, km: null, poblacion: 7375, provincias: ['Utcubamba'] },
-  ],
-  ejecutadasTotalAnioAnterior: { cantidad: 3, m3: 4120.0, m3AguaPotable: 1260.0, km: 0.0, poblacion: 7375 },
+  ejecutadasTotalAnioAnterior: { cantidad: 4, m3: 28600.0, m3AguaPotable: 0.0, km: 1.58, poblacion: 879 },
 
   enEjecucion: [
-    { provincia: 'Utcubamba', distrito: 'Bagua Grande', tipo: 'Urgente atención', descripcion: ' “ABASTECIMIENTO Y DISTRIBUCION DE AGUA POTABLE ETAPA I EN EL DISTRITO DE BAGUA GRANDE, PROVINCIA UTCUBAMBA, REGION AMAZONAS”    ', inicio: '03/11/2026', fin: '31/12/2026', volAcum: 930.0, kmAcum: 0.0, poblacion: 750, poblacionSinDuplicar: 750 },
-    { provincia: 'Rodriguez De Mendoza', distrito: 'Omia', tipo: 'Prevención', descripcion: ' “LIMPIEZA, DESCOLMATACION Y CONFORMACION DE DIQUE EN EL RIO GEBIL SECTOR PISHUAYA DESDE LA PROGRESIVA 0+000 K.M A LA PROGRESIVA 0+450 K.M, DEL DISTRITO DE OMIA, PROVINCIA DE RODRIGUEZ DE MENDOZA, REGION AMAZONAS” ', inicio: '07/12/2026', fin: '19/12/2026', volAcum: 0.0, kmAcum: 0.0, poblacion: 216, poblacionSinDuplicar: 216 },
   ],
 
   programadasCols: ['provincia', 'distrito'],
   programadas: [
-    { provincia: 'Bongara', distrito: 'San Carlos', cantidad: 1, metaVol: 10944.0, metaKm: 1.52, poblacion: 489 },
-    { provincia: 'Utcubamba', distrito: 'Bagua Grande', cantidad: 1, metaVol: 19890.81, metaKm: 1.98, poblacion: 416 },
+    { provincia: 'Condorcanqui', distrito: 'Nieva', cantidad: 3, metaVol: 30375.0, metaKm: 1.4, poblacion: 525 },
+    { provincia: 'Utcubamba', distrito: 'Bagua Grande', cantidad: 5, metaVol: 19481.35, metaKm: 4.27, poblacion: 6250 },
   ],
-  programadasTotal: { cantidad: 2, metaVol: 30834.81, metaKm: 3.5, poblacion: 905 },
+  programadasTotal: { cantidad: 8, metaVol: 49856.35, metaKm: 5.67, poblacion: 6775 },
 
   programadasDetalle: [
-    { provincia: 'Bongara', distrito: 'San Carlos', sector: 'Mancomunidad San Carlos', ficha: ' N° 004-2026-LDP-AMZ', descripcion: ' “LIMPIEZA, DESCOLMATACIÓN, ENCAUZAMIENTO Y ELIMINACION DEL TRAMO I DE LA QUEBRADA DON HUAYCO DESDE LA PROGRESIVA 0+000.00 A LA PROGRESIVA 1+520.00, EN EL MANCOMUNIDAD SAN CARLOS, DISTRITO DE SAN CARLOS, PROVINCIA BONGARA, REGIÓN AMAZONAS”-00                        ', fechaInicio: '12/12/2026', fechaFin: '05/01/2027', metaVol: 10944.0, metaKm: 1.52, poblacion: 489, poblacionSinDuplicar: 489 },
-    { provincia: 'Utcubamba', distrito: 'Bagua Grande', sector: 'C.P. Goncha', ficha: '002-2026-LDP-AMZ', descripcion: ' “DESCOLMATACION Y ENCAUZAMIENTO CON MATERIAL PROPIO DE LA QUEBRADA GONCHA DESDE LA PROGRESIVA 0+000 HASTA LA PROGRESIVA\n1+891 – DEL CENTRO POBLADO DE GONCHA, DISTRITO DE BAGUA GRANDE, PROVINCIA DE UTCUBAMBA, REGIÓN AMAZONAS”-00                                       ', fechaInicio: '20/12/2026', fechaFin: '18/01/2027', metaVol: 19890.81, metaKm: 1.98, poblacion: 416, poblacionSinDuplicar: 416 },
+    { provincia: 'Utcubamba', distrito: 'Bagua Grande', sector: 'Moreria Alta', ficha: 'N°016-2026-LDP-AMZ', descripcion: ' “DESCOLMATACION Y ENCAUZAMIENTO CON MATERIAL PROPIO DE LA QUEBRADA MORERILLA DE LA PROGRESIVA 0+000 HASTA A PROGRESIVA 0+591 DEL CENTRO POBLADO MORERILLA PARTE BAJA, DISTRITO DE BAGUA GRANDE, PROVINCIA DE UTCUBAMBA REGION AMAZONAS”                                    ', fechaInicio: '18/08/2025', fechaFin: '23/08/2025', metaVol: 1936.17, metaKm: 0.59, poblacion: 400, poblacionSinDuplicar: 400 },
+    { provincia: 'Utcubamba', distrito: 'Bagua Grande', sector: 'San Luis', ficha: 'N°010-2026-LDP-AMZ', descripcion: ' "LIMPIEZA Y DESCOLMATACION DE LA QUEBRADA RIEGUILLO TRAMO II, ENTRE LAS PROG. 00+000 A LA PROG. 1+500, SECTOR SAN LUIS, DISTRITO DE BAGUA GRANDE, PROVINCIA UTCUBAMBA, REGION AMAZONAS"                                        ', fechaInicio: '03/05/2026', fechaFin: '19/05/2026', metaVol: 8440.0, metaKm: 1.5, poblacion: 2000, poblacionSinDuplicar: 2000 },
+    { provincia: 'Condorcanqui', distrito: 'Nieva', sector: 'Alto Pajakusa', ficha: 'N°014-2026-LDU-AMZ', descripcion: ' "DESCOLMATACION, ENCAUZAMIENTO Y ELIMINACION DE MATERIAL EXCEDENTE DE LA QUEBRADA PUPUNTAS, TREMO IV, DESDE LA PROGRESIVA 0+000.00 A LA PROGRESIVA 0+500, EN LA CC.NN. ALTO PAJAKUSA, DISTRITO DE NIEVA, PROVINCIA CONDORCANQUI, REGION AMAZONAS".                ', fechaInicio: '16/07/2026', fechaFin: '29/08/2026', metaVol: 9375.0, metaKm: 0.5, poblacion: 107, poblacionSinDuplicar: 107 },
+    { provincia: 'Condorcanqui', distrito: 'Nieva', sector: 'C.P. Nuevo Seasme', ficha: 'N°005-2026-LDP-AMZ', descripcion: '  “LIMPIEZA, DESCOLMATACIÓN Y ENCAUZAMIENTO DE LA QUEBRADA SEASME TRAMO II, DESDE LA PROGRESIVA 0+000 KM HASTA LA PROGRESIVA 0+350, EN EL C.P. NUEVO SEASME, DISTRITO DE SANTA MARÍA DE NIEVA, PROVINCIA DE CONDORCANQUI, REGIÓN AMAZONAS”                                        ', fechaInicio: '18/08/2026', fechaFin: '14/09/2026', metaVol: 9450.0, metaKm: 0.35, poblacion: 209, poblacionSinDuplicar: 209 },
+    { provincia: 'Utcubamba', distrito: 'Bagua Grande', sector: 'Sector Los Libertadores Sector Pueblo Viejo', ficha: 'N°019-2026-LDP-AMZ', descripcion: ' “LIMPIEZA, DESCOLMATACION Y ENCAUZAMIENTO CON MATERIAL PROPIO DE LA ZANORA CACHIMAYO TRAMO 1 DESDE LA PROGRESIVA 0+000 HASTA LA\nPROGRESIVA 0+899 DEL SECTOR LOS LIBERTADORES Y EL TRAMO 2 DESDE LA PROGRESIVA 0+000 HASTA LA PROGRESIVA 0+206 DEL SECTOR PUEBLO VIEJO DE LA\nCIUDAD DE BAGUA GRANDE, DISTRITO DE BAGUA GRANDE, PROVINCIA DE UTCUBAMBA REGION AMAZONAS”                         ', fechaInicio: '19/09/2026', fechaFin: '28/09/2026', metaVol: 3008.56, metaKm: 1.1, poblacion: 2500, poblacionSinDuplicar: 2500 },
+    { provincia: 'Utcubamba', distrito: 'Bagua Grande', sector: 'San Luis', ficha: 'N°006-2026-LDP-AMZ', descripcion: '"LIMPIEZA Y DESCOLMATACION DE LA QUEBRADA RUMIÑAHUI PARTE ALTA, ENTRE LAS PROG. 00+000 A LA PROG. 0+529, SECTOR SAN LUIS, DISTRITO DE BAGUA GRANDE, PROVINCIA UTCUBAMBA, REGION AMAZONAS".             ', fechaInicio: '26/09/2026', fechaFin: '01/10/2026', metaVol: 1999.1, metaKm: 0.5, poblacion: 1050, poblacionSinDuplicar: 1050 },
+    { provincia: 'Condorcanqui', distrito: 'Nieva', sector: 'C.P. Nuevo Seasme', ficha: 'N°007-2026-LDP-AMZ', descripcion: ' LIMPIEZA, DESCOLMATACIÓN Y ELIMINACION DE MATERIAL SEDIMENTADO DE LA QUEBRADA SEASME I TRAMO I DESDE LA PROGRESIVA 0+000.00 A LA PROGRESIVA 0+550.00, EN EL C.P. NUEVO SEASME, DISTRITO DE NIEVA, PROVINCIA CONDORCANQUI, REGION AMAZONAS                  ', fechaInicio: '01/12/2026', fechaFin: '16/12/2026', metaVol: 11550.0, metaKm: 0.55, poblacion: 209, poblacionSinDuplicar: 209 },
+    { provincia: 'Utcubamba', distrito: 'Bagua Grande', sector: 'Morerilla Alta', ficha: 'N°020-2026-LDP-AMZ', descripcion: ' “LIMPIEZA Y DESCOLMATACION DE LA ZANORA LA CABALLA DESDE LA PROGRESIVA 0+000 HASTA A PROGRESIVA 0+571 DEL CENTRO POBLADO MORERILLA PARTE ALTA,\nDISTRITO DE BAGUA GRANDE, PROVINCIA DE UTCUBAMBA REGION AMAZONAS”                              ', fechaInicio: '26/12/2026', fechaFin: '30/12/2026', metaVol: 4097.52, metaKm: 0.57, poblacion: 300, poblacionSinDuplicar: 300 },
   ],
 
   puntosCriticos: [

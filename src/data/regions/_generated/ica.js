@@ -2,19 +2,16 @@
 // Este archivo se sobreescribe completo en cada corrida del pipeline de datos.
 export default {
   ejecutadasPorTipo: [
+  ],
+  ejecutadasTotal: { cantidad: 0, m3: 0, m3AguaPotable: 0, km: 0, poblacion: 0 },
+
+  anioAnterior: '2026',
+  ejecutadasPorTipoAnioAnterior: [
     { tipo: 'Emergencia', cantidad: 12, m3: 135870.04, km: 4.56, poblacion: 21462, provincias: ['Ica', 'Nasca', 'Pisco'] },
     { tipo: 'Prevención', cantidad: 15, m3: 107916.58, km: 4.81, poblacion: 14040, provincias: ['Ica', 'Nasca'] },
     { tipo: 'Urgente atención', cantidad: 6, m3: 4110.0, km: null, poblacion: 4500, provincias: ['Palpa'] },
   ],
-  ejecutadasTotal: { cantidad: 33, m3: 247896.62, m3AguaPotable: 4110.0, km: 9.38, poblacion: 40002 },
-
-  anioAnterior: '2025',
-  ejecutadasPorTipoAnioAnterior: [
-    { tipo: 'Emergencia', cantidad: 3, m3: 27960.0, km: 2.03, poblacion: 1880, provincias: ['Ica'] },
-    { tipo: 'Prevención', cantidad: 29, m3: 208057.5, km: 7.58, poblacion: 18587, provincias: ['Nasca', 'Pisco'] },
-    { tipo: 'Urgente atención', cantidad: 8, m3: 4543.0, km: 0.33, poblacion: 4780, provincias: ['Nasca', 'Palpa'] },
-  ],
-  ejecutadasTotalAnioAnterior: { cantidad: 40, m3: 240560.5, m3AguaPotable: 3585.0, km: 9.94, poblacion: 25247 },
+  ejecutadasTotalAnioAnterior: { cantidad: 33, m3: 247896.62, m3AguaPotable: 4110.0, km: 9.38, poblacion: 40002 },
 
   enEjecucion: [
   ],
@@ -28,12 +25,6 @@ export default {
   ],
 
   puntosCriticos: [
-    { provincia: 'Ica', distrito: 'San Jose De Los Molinos', sector: 'Quebrada Yesera', fichaTecnica: '044-2026-LDE-ICA', descripcion: 'LIMPIEZA Y DESCOLMATACIÓN PARA EL MANTENIMIENTO DE CAUCE EN LA QUEBRADA YESERA, SECTOR DIQUE 6-7, DISTRITO DE SAN JOSE DE LOS MOLINOS, PROVINCIA DE ICA, DEPARTAMENTO DE ICA     DS180-P  ', estado: 'Ejecutada', mes: '', metaKm: 0.07, metaVol: 3240.0, poblacion: 1243 },
-    { provincia: 'Ica', distrito: 'San Jose De Los Molinos', sector: 'Quebrada Huamaní', fichaTecnica: '046-2026-LDE-ICA', descripcion: ' LIMPIEZA, DESCOLMATACIÓN Y CONFORMACIÓN DE BORDOS CON MATERIAL PROPIO DEL CAUCE DE LA QUEBRADA HUAMANÍ, DISTRITO DE SAN JOSE DE LOS MOLINOS, PROVINCIA DE ICA, DEPARTAMENTO DE ICA DS180-R           ', estado: 'Ejecutada', mes: '', metaKm: 0.56, metaVol: 1008.0, poblacion: 300 },
-    { provincia: 'Ica', distrito: 'San Jose De Los Molinos', sector: 'Quebrada Yesera', fichaTecnica: '045-2026-LDE-ICA', descripcion: 'LIMPIEZA Y DESCOLMATACIÓN PARA EL MANTENIMIENTO DE CAUCE EN EL AFLUENTE DE LA QUEBRADA LA YESERA, SECTOR DIQUE 9, DISTRITO DE SAN JOSE DE LOS MOLINOS, PROVINCIA DE ICA, DEPARTAMENTO DE ICA.  DS180-R          ', estado: 'Ejecutada', mes: '', metaKm: 0.09, metaVol: 5382.0, poblacion: 950 },
-    { provincia: 'Ica', distrito: 'San Jose De Los Molinos', sector: 'Quebrada La Yesera', fichaTecnica: '043-2026-LDE-ICA', descripcion: 'LIMPIEZA Y DESCOLMATACIÓN PARA EL MANTENIMIENTO DE CAUCE EN LA QUEBRADA YESERA, SECTOR DIQUE 1-2-3-4-5, DISTRITO DE SAN JOSE DE LOS MOLINOS, PROVINCIA DE ICA, DEPARTAMENTO DE ICA.   DS180-P       ', estado: 'Ejecutada', mes: '', metaKm: 0.68, metaVol: 39180.0, poblacion: 2078 },
-    { provincia: 'Pisco', distrito: 'Huancano', sector: 'Quebrada Huancano', fichaTecnica: '047-2026-LDE-ICA', descripcion: ' LIMPIEZA Y DESCOLMATACIÓN DEL CAUCE DE LA QUEBRADA HUANCANO SECTOR HUANCANO PUEBLO, DISTRITO DE HUANCANO, PROVINCIA DE PISCO, REGION DE ICA  DS180-P   ', estado: 'Ejecutada', mes: '', metaKm: 0.75, metaVol: 4500.0, poblacion: 200 },
-    { provincia: 'Pisco', distrito: 'Huancano', sector: 'Quebrada Huayanto', fichaTecnica: '049-2026-LDE-ICA', descripcion: 'LIMPIEZA Y DESCOLMATACIÓN DE LA QUEBRADA HUAYANTO, SECTOR HUAYANTO,DISTRTO HUANCANO, PROVINCIA PISCO, DEPARTAMENTO ICA  DS180-R     ', estado: 'Ejecutada', mes: '', metaKm: 1.19, metaVol: 41555.4, poblacion: 23 },
   ],
 
   conveniosCount: 3,

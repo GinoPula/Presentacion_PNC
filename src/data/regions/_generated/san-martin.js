@@ -2,34 +2,33 @@
 // Este archivo se sobreescribe completo en cada corrida del pipeline de datos.
 export default {
   ejecutadasPorTipo: [
+  ],
+  ejecutadasTotal: { cantidad: 0, m3: 0, m3AguaPotable: 0, km: 0, poblacion: 0 },
+
+  anioAnterior: '2026',
+  ejecutadasPorTipoAnioAnterior: [
     { tipo: 'Emergencia', cantidad: 4, m3: 14139.15, km: 7.17, poblacion: 1400, provincias: ['Moyobamba', 'Picota'] },
     { tipo: 'Prevención', cantidad: 2, m3: 5250.0, km: 0.55, poblacion: 900, provincias: ['Picota'] },
     { tipo: 'Urgente atención', cantidad: 18, m3: 29439.6, km: 27.03, poblacion: 13700, provincias: ['Bellavista', 'Lamas', 'Moyobamba', 'Rioja', 'San Martin'] },
   ],
-  ejecutadasTotal: { cantidad: 24, m3: 48828.75, m3AguaPotable: 8595.0, km: 34.74, poblacion: 16000 },
-
-  anioAnterior: '2025',
-  ejecutadasPorTipoAnioAnterior: [
-    { tipo: 'Emergencia', cantidad: 9, m3: 15750.7, km: 8.98, poblacion: 3266, provincias: ['Moyobamba', 'Picota', 'San Martin'] },
-    { tipo: 'Prevención', cantidad: 2, m3: 10737.5, km: 2.24, poblacion: 450, provincias: ['Moyobamba'] },
-    { tipo: 'Urgente atención', cantidad: 24, m3: 38222.04, km: 24.0, poblacion: 16120, provincias: ['Bellavista', 'El Dorado', 'Moyobamba', 'Picota', 'Rioja', 'San Martin'] },
-  ],
-  ejecutadasTotalAnioAnterior: { cantidad: 35, m3: 64710.24, m3AguaPotable: 10890.0, km: 35.22, poblacion: 19836 },
+  ejecutadasTotalAnioAnterior: { cantidad: 24, m3: 48828.75, m3AguaPotable: 8595.0, km: 34.74, poblacion: 16000 },
 
   enEjecucion: [
   ],
 
   programadasCols: ['provincia', 'distrito'],
   programadas: [
-    { provincia: 'Moyobamba', distrito: 'Soritor', cantidad: 2, metaVol: 1400.0, metaKm: 1.9, poblacion: 0 },
-    { provincia: 'Rioja', distrito: 'Pardo Miguel', cantidad: 1, metaVol: 1170.0, metaKm: 0.0, poblacion: 1125 },
+    { provincia: 'Moyobamba', distrito: 'Soritor', cantidad: 6, metaVol: 7200.0, metaKm: 10.5, poblacion: 2500 },
   ],
-  programadasTotal: { cantidad: 3, metaVol: 2570.0, metaKm: 1.9, poblacion: 1125 },
+  programadasTotal: { cantidad: 6, metaVol: 7200.0, metaKm: 10.5, poblacion: 2500 },
 
   programadasDetalle: [
-    { provincia: 'Rioja', distrito: 'Pardo Miguel', sector: 'Centro, Los Angeles Y Miraflores', ficha: '009-2026-AA-U-SAM', descripcion: 'ABASTECIMIENTO DE AGUA POTABLE PARA EL CONSUMO HUMANO EN EL SECTOR CENTRO, LOS ANGELES Y MIRAFLORES, DEL DISTRITO DE PARDO MIGUEL, PROVINCIA DE RIOJA, REGIÓN SAN MARTÍN    ', fechaInicio: '21/12/2026', fechaFin: '19/01/2027', metaVol: 1170.0, metaKm: 0.0, poblacion: 1125, poblacionSinDuplicar: 1125 },
-    { provincia: 'Moyobamba', distrito: 'Soritor', sector: 'Soritor', ficha: '003-2027-AA-U-SAM', descripcion: ' ABASTECIMIENTO DE AGUA POTABLE PARA EL CONSUMO HUMANO EN  LA ZONA URBANA DEL DISTRITO DE PARDO MIGUEL, PROVINCIA DE RIOJA, REGIÓN SAN MARTÍN', fechaInicio: '02/02/2027', fechaFin: '03/03/2027', metaVol: 0.0, metaKm: 0.0, poblacion: null, poblacionSinDuplicar: null },
-    { provincia: 'Moyobamba', distrito: 'Soritor', sector: 'Miraflores', ficha: '004-2027-MTV-U-SAM ', descripcion: ' MEJORAMIENTO DE LA TRANSITABILIDAD DE LAS CALLES DEL BARRIO MIRAFLORES, DISTRITO DE SORITOR, PROVINCIA DE MOYOBAMBA, REGIÓN SAN MARTIN', fechaInicio: '', fechaFin: '', metaVol: 1400.0, metaKm: 1.9, poblacion: null, poblacionSinDuplicar: null },
+    { provincia: 'Moyobamba', distrito: 'Soritor', sector: '', ficha: '007-2027-MTV-U-SAM ', descripcion: ' MEJORAMIENTO DE LA TRANSITABILIDAD DE CALLES Y VÍA DE ACCESO AL CASERIO JERICO, DISTRITO DE SORITOR, PROVINCIA DE MOYOBAMBA, REGIÓN SAN MARTIN', fechaInicio: '12/04/2026', fechaFin: '26/04/2026', metaVol: 1200.0, metaKm: 4.5, poblacion: 400, poblacionSinDuplicar: 400 },
+    { provincia: 'Moyobamba', distrito: 'Soritor', sector: 'La Unión', ficha: '001-2026-MTV-U-SAM ', descripcion: 'MEJORAMIENTO DE LA TRANSITABILIDAD DE LAS CALLES DEL BARRIO LA UNÓN, DISTRITO DE SORITOR, PROVINCIA DE MOYOBAMBA, REGIÓN SAN MARTIN', fechaInicio: '18/01/2027', fechaFin: '01/02/2027', metaVol: 0.0, metaKm: 2.0, poblacion: 500, poblacionSinDuplicar: 500 },
+    { provincia: 'Moyobamba', distrito: 'Soritor', sector: 'Soritor', ficha: '003-2026-AA-U-SAM', descripcion: ' ABASTECIMIENTO DE AGUA POTABLE PARA EL CONSUMO HUMANO EN EL DISTRITO DE SORITOR, PROVINCIA DE RIOJA, REGIÓN SAN MARTÍN', fechaInicio: '02/02/2027', fechaFin: '', metaVol: 750.0, metaKm: 0.0, poblacion: 800, poblacionSinDuplicar: 800 },
+    { provincia: 'Moyobamba', distrito: 'Soritor', sector: 'Soritor', ficha: '003-2026-AA-U-SAM', descripcion: ' ABASTECIMIENTO DE AGUA POTABLE PARA EL CONSUMO HUMANO EN EL DISTRITO DE SORITOR, PROVINCIA DE RIOJA, REGIÓN SAN MARTÍN', fechaInicio: '02/02/2027', fechaFin: '', metaVol: 750.0, metaKm: 0.0, poblacion: 800, poblacionSinDuplicar: 800 },
+    { provincia: 'Moyobamba', distrito: 'Soritor', sector: 'San Juan', ficha: '002-2027-MTV-U-SAM ', descripcion: ' MEJORAMIENTO DE LA TRANSITABILIDAD DE LAS CALLES DEL BARRIO SAN JUAN, DISTRITO DE SORITOR, PROVINCIA DE MOYOBAMBA, REGIÓN SAN MARTIN', fechaInicio: '15/02/2027', fechaFin: '01/03/2027', metaVol: 1500.0, metaKm: 2.0, poblacion: null, poblacionSinDuplicar: null },
+    { provincia: 'Moyobamba', distrito: 'Soritor', sector: 'La Loma', ficha: '005-2026-LD-U-SAM', descripcion: ' LIMPIEZA Y DESCOLMATACION DEL SISTEMA DE DRENAJE PLUVIAL DEL SECTOR LA LOMA, DISTRITO DE SORITOR, PROVINCIA DE MOYOBAMBA, REGIÓN SAN MARTÍN ', fechaInicio: '08/03/2027', fechaFin: '17/03/2027', metaVol: 3000.0, metaKm: 2.0, poblacion: null, poblacionSinDuplicar: null },
   ],
 
   puntosCriticos: [

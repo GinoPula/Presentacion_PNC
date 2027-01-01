@@ -2,40 +2,33 @@
 // Este archivo se sobreescribe completo en cada corrida del pipeline de datos.
 export default {
   ejecutadasPorTipo: [
+  ],
+  ejecutadasTotal: { cantidad: 0, m3: 0, m3AguaPotable: 0, km: 0, poblacion: 0 },
+
+  anioAnterior: '2026',
+  ejecutadasPorTipoAnioAnterior: [
     { tipo: 'Emergencia', cantidad: 8, m3: 69541.25, km: 12.06, poblacion: 19280, provincias: ['Carlos Fermin Fitzcarrald', 'Huarmey', 'Santa'] },
     { tipo: 'Prevención', cantidad: 68, m3: 260908.0, km: 28.34, poblacion: 69457, provincias: ['Bolognesi', 'Huaraz', 'Huarmey', 'Ocros', 'Recuay', 'Santa', 'Yungay'] },
     { tipo: 'Urgente atención', cantidad: 9, m3: 9448.0, km: 6.3, poblacion: 6071, provincias: ['Huaraz', 'Recuay'] },
   ],
-  ejecutadasTotal: { cantidad: 85, m3: 339897.25, m3AguaPotable: 570.0, km: 46.69, poblacion: 94808 },
-
-  anioAnterior: '2025',
-  ejecutadasPorTipoAnioAnterior: [
-    { tipo: 'Emergencia', cantidad: 10, m3: 25200.68, km: 2.14, poblacion: 29765, provincias: ['Huaraz', 'Recuay'] },
-    { tipo: 'Prevención', cantidad: 55, m3: 174038.79, km: 29.64, poblacion: 159864, provincias: ['Bolognesi', 'Carhuaz', 'Huaraz', 'Huarmey', 'Ocros', 'Recuay', 'Santa', 'Sihuas'] },
-    { tipo: 'Urgente atención', cantidad: 5, m3: 954.05, km: null, poblacion: 3012, provincias: ['Huaraz', 'Santa'] },
-  ],
-  ejecutadasTotalAnioAnterior: { cantidad: 70, m3: 200193.52, m3AguaPotable: 1135.73, km: 31.78, poblacion: 192641 },
+  ejecutadasTotalAnioAnterior: { cantidad: 85, m3: 339897.25, m3AguaPotable: 570.0, km: 46.69, poblacion: 94808 },
 
   enEjecucion: [
-    { provincia: 'Recuay', distrito: 'Pararin', tipo: 'Prevención', descripcion: ' LIMPIEZA, DESCOLMATACION Y REFORZAMIENTO DE DIQUE DE LA QUEBRADA MAYCONGO DEL CENTRO POBLADO DE HUANCAR, DISTRITO DE PARARIN, PROVINCIA DE RECUAY, DEPARTAMENTO DE ANCASH', inicio: '28/12/2026', fin: '02/01/2027', volAcum: 0.0, kmAcum: 0.0, poblacion: 83, poblacionSinDuplicar: 83 },
   ],
 
   programadasCols: ['provincia', 'distrito'],
   programadas: [
-    { provincia: 'Recuay', distrito: 'Pararin', cantidad: 1, metaVol: 4815.0, metaKm: 0.45, poblacion: 882 },
+    { provincia: 'Recuay', distrito: 'Catac', cantidad: 3, metaVol: 15015.0, metaKm: 1.62, poblacion: 10818 },
   ],
-  programadasTotal: { cantidad: 1, metaVol: 4815.0, metaKm: 0.45, poblacion: 882 },
+  programadasTotal: { cantidad: 3, metaVol: 15015.0, metaKm: 1.62, poblacion: 10818 },
 
   programadasDetalle: [
-    { provincia: 'Recuay', distrito: 'Pararin', sector: 'Rinconada', ficha: '130-2026-LDP-ANC', descripcion: ' LIMPIEZA, DESCOLMATACION Y REFORZAMIENTO DE DIQUE DE LA QUEBRADA CORRALILLO - TRAMO I DEL CENTRO POBLADO DE RINCONADA, DISTRITO DE PARARIN, PROVINCIA DE RECUAY, DEPARTAMENTO DE ANCASH   ', fechaInicio: '23/12/2026', fechaFin: '29/12/2026', metaVol: 4815.0, metaKm: 0.45, poblacion: 882, poblacionSinDuplicar: 882 },
+    { provincia: 'Recuay', distrito: 'Catac', sector: 'Utcuyacu', ficha: '001-2026-LDP-ANC', descripcion: ' DESCOLMATACIÓN Y REFORZAMIENTO DE DIQUE DEL RIO OTCORURI SECTOR DE UTCUYACU DEL DISTRITO DE CATAC, PROVINCIA RECUAY, REGIÓN ÁNCASH            ', fechaInicio: '05/01/2027', fechaFin: '10/01/2027', metaVol: 1995.0, metaKm: 0.38, poblacion: 3603, poblacionSinDuplicar: 3603 },
+    { provincia: 'Recuay', distrito: 'Catac', sector: 'Utcuyacu', ficha: '026-2026-LDP-ANC', descripcion: 'DESCOLMATACIÓN Y REFORZAMIENTO DE DIQUE DEL MARGEN IZQUIERDO DEL CAUCE DEL RIO SANTA DEL SECTOR DE UTCUYACU DEL DISTRITO DE CATAC, PROVINCIA RECUAY, REGIÓN ÁNCASH-00          ', fechaInicio: '15/01/2027', fechaFin: '28/01/2027', metaVol: 6300.0, metaKm: 0.6, poblacion: 3603, poblacionSinDuplicar: 3603 },
+    { provincia: 'Recuay', distrito: 'Catac', sector: 'Chahuapampa', ficha: '027-2026-LDP-ANC', descripcion: ' DESCOLMATACION Y REFORZAMIENTO DE DIQUE DEL MARGEN IZQUIERDO DEL RIO SANTA DEL SECTOR DE CHAHUAPAMPA DEL DISTRITO DE CATAC, PROVINCIA RECUAY, REGION ANCASH-00      ', fechaInicio: '30/01/2027', fechaFin: '13/02/2027', metaVol: 6720.0, metaKm: 0.64, poblacion: 3612, poblacionSinDuplicar: 3612 },
   ],
 
   puntosCriticos: [
-    { provincia: 'Carlos Fermin Fitzcarrald', distrito: 'San Luis', sector: 'Chacapata', fichaTecnica: '115-2026-LDE-ANC', descripcion: ' LIMPIEZA Y DESCOLMATACIÓN EN AMBAS MARGENES DEL RIO TAMBILLOS, SECTOR CHACAPATA, DISTRITO DE SAN LUIS, PROVINCIA DE CARLOS FERMIN FITZCARRALD, DEPARTAMENTO DE ANCASH   DS180-R     ', estado: 'Ejecutada', mes: '', metaKm: 0.83, metaVol: 6640.0, poblacion: 500 },
-    { provincia: 'Recuay', distrito: 'Pararin', sector: 'Huancar', fichaTecnica: '132-2026-LDP-ANC', descripcion: ' LIMPIEZA, DESCOLMATACION Y REFORZAMIENTO DE DIQUE DE LA QUEBRADA MAYCONGO DEL CENTRO POBLADO DE HUANCAR, DISTRITO DE PARARIN, PROVINCIA DE RECUAY, DEPARTAMENTO DE ANCASH', estado: 'En ejecución', mes: '', metaKm: 0.35, metaVol: 2870.0, poblacion: 83 },
-    { provincia: 'Santa', distrito: 'Chimbote', sector: 'Tambo Real', fichaTecnica: '118-2026-LDE-ANC', descripcion: ' LIMPIEZA Y DESCOLMATACION DE LA QUEBRADA CASCAJAL SECTOR TAMBO REAL, DISTRITO DE CHIMBOTE, PROVINCIA DE SANTA, DEPARTAMENTO ANCASH  DS180-P      ', estado: 'Ejecutada', mes: '', metaKm: 3.4, metaVol: 11475.0, poblacion: 350 },
-    { provincia: 'Santa', distrito: 'Chimbote', sector: 'Cascajal', fichaTecnica: '117-2026-LDE-ANC', descripcion: ' LIMPIEZA Y DESCOLMATACION DE LA QUEBRADA CASCAJAL SECTOR CASCAJAL, DISTRITO DE CHIMBOTE, PROVINCIA DE SANTA, DEPARTAMENTO ANCASH  DS180-P     ', estado: 'Ejecutada', mes: '', metaKm: 3.1, metaVol: 10462.5, poblacion: 120 },
-    { provincia: 'Santa', distrito: 'Chimbote', sector: 'Cascajal Bajo – La Cuadra', fichaTecnica: '116-2026-LDE-ANC', descripcion: ' LIMPIEZA Y DESCOLMATACION DE LA QUEBRADA CASCAJAL SECTOR CASCAJAL BAJO - LA CUADRA, DISTRITO DE CHIMBOTE, PROVINCIA DE SANTA, DEPARTAMENTO ANCASH DS180-P    ', estado: 'Ejecutada', mes: '', metaKm: 3.8, metaVol: 12825.0, poblacion: 250 },
   ],
 
   conveniosCount: 4,
