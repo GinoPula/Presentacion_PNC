@@ -1,8 +1,8 @@
 {
   "meta": {
     "fuente": "Consulta en vivo a MAIN (producción), periodo 2027",
-    "fechaCorte": "01/01/2027",
-    "horaCorte": "23:43",
+    "fechaCorte": "02/01/2027",
+    "horaCorte": "00:13",
     "filtros": {
       "tipo": "Emergencia y Prevención",
       "estado": "En ejecución",

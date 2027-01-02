@@ -1,8 +1,8 @@
 {
   "meta": {
     "fuente": "Consulta en vivo a bd_geovivienda (pnc.tb_em_intervencion), periodo 2027",
-    "fechaCorte": "01/01/2027",
-    "horaCorte": "23:43",
+    "fechaCorte": "02/01/2027",
+    "horaCorte": "00:13",
     "generadoDesc": "PROGRAMADA con fecha_inicio vencida, o EN EJECUCIÓN con fecha_fin vencida, sin margen de días."
   },
   "items": [
@@ -23,7 +23,7 @@
       "marcoLegal": "CONVENIO Nº002-2021-ADENDA 05",
       "fechaInicio": "20/12/0207",
       "fechaFin": "",
-      "diasAtraso": 664389
+      "diasAtraso": 664390
     },
     {
       "n": 2,
@@ -42,7 +42,7 @@
       "marcoLegal": "ADENDA N° 001 -CONVENIO Nº010-2022",
       "fechaInicio": "18/08/2025",
       "fechaFin": "23/08/2025",
-      "diasAtraso": 501
+      "diasAtraso": 502
     },
     {
       "n": 3,
@@ -61,7 +61,7 @@
       "marcoLegal": "INFORME TECNICO",
       "fechaInicio": "05/03/2026",
       "fechaFin": "24/03/2026",
-      "diasAtraso": 302
+      "diasAtraso": 303
     },
     {
       "n": 4,
@@ -80,7 +80,7 @@
       "marcoLegal": "CONVENIO NºXXX-2025-XXX",
       "fechaInicio": "08/03/2026",
       "fechaFin": "30/03/2026",
-      "diasAtraso": 299
+      "diasAtraso": 300
     },
     {
       "n": 5,
@@ -99,7 +99,7 @@
       "marcoLegal": "MARCO LEGAL",
       "fechaInicio": "12/04/2026",
       "fechaFin": "26/04/2026",
-      "diasAtraso": 264
+      "diasAtraso": 265
     },
     {
       "n": 6,
@@ -118,7 +118,7 @@
       "marcoLegal": "CONVENIO Nº192-2019",
       "fechaInicio": "03/05/2026",
       "fechaFin": "19/05/2026",
-      "diasAtraso": 243
+      "diasAtraso": 244
     },
     {
       "n": 7,
@@ -137,7 +137,7 @@
       "marcoLegal": "CONVENIO N°192-2019-VIVIENDA",
       "fechaInicio": "05/05/2026",
       "fechaFin": "29/05/2026",
-      "diasAtraso": 241
+      "diasAtraso": 242
     },
     {
       "n": 8,
@@ -156,7 +156,7 @@
       "marcoLegal": "CONVENIO Nº192-2019-ADENDA 03",
       "fechaInicio": "25/06/2026",
       "fechaFin": "29/07/2026",
-      "diasAtraso": 190
+      "diasAtraso": 191
     },
     {
       "n": 9,
@@ -175,7 +175,7 @@
       "marcoLegal": "ACUERDO DE CONCEJO",
       "fechaInicio": "16/07/2026",
       "fechaFin": "29/08/2026",
-      "diasAtraso": 169
+      "diasAtraso": 170
     },
     {
       "n": 10,
@@ -194,7 +194,7 @@
       "marcoLegal": "CONVENIO Nº047-2021-ADENDA 01",
       "fechaInicio": "18/08/2026",
       "fechaFin": "14/09/2026",
-      "diasAtraso": 136
+      "diasAtraso": 137
     },
     {
       "n": 11,
@@ -213,7 +213,7 @@
       "marcoLegal": "ACUERDO DE CONCEJO N° XXX-2025-XXX",
       "fechaInicio": "28/08/2026",
       "fechaFin": "14/09/2026",
-      "diasAtraso": 126
+      "diasAtraso": 127
     },
     {
       "n": 12,
@@ -232,7 +232,7 @@
       "marcoLegal": "ADENDA N°01CONVENIO Nº010-2022",
       "fechaInicio": "19/09/2026",
       "fechaFin": "28/09/2026",
-      "diasAtraso": 104
+      "diasAtraso": 105
     },
     {
       "n": 13,
@@ -251,7 +251,7 @@
       "marcoLegal": "CONVENIO N° 192-2019-VIVIENDA",
       "fechaInicio": "22/09/2026",
       "fechaFin": "11/10/2026",
-      "diasAtraso": 101
+      "diasAtraso": 102
     },
     {
       "n": 14,
@@ -270,7 +270,7 @@
       "marcoLegal": "ADENDA CONVENIO N°010-2022-VIVIENDA",
       "fechaInicio": "26/09/2026",
       "fechaFin": "01/10/2026",
-      "diasAtraso": 97
+      "diasAtraso": 98
     },
     {
       "n": 15,
@@ -289,7 +289,7 @@
       "marcoLegal": "CONVENIO N° 37-2026",
       "fechaInicio": "01/10/2026",
       "fechaFin": "22/10/2026",
-      "diasAtraso": 92
+      "diasAtraso": 93
     },
     {
       "n": 16,
@@ -308,7 +308,7 @@
       "marcoLegal": "CONVENIO Nº034-2023-ADENDA 01",
       "fechaInicio": "01/11/2026",
       "fechaFin": "30/11/2026",
-      "diasAtraso": 61
+      "diasAtraso": 62
     },
     {
       "n": 17,
@@ -327,7 +327,7 @@
       "marcoLegal": "CONVENIO Nº015-2024-ADENDA 02",
       "fechaInicio": "05/11/2026",
       "fechaFin": "19/11/2026",
-      "diasAtraso": 57
+      "diasAtraso": 58
     },
     {
       "n": 18,
@@ -346,7 +346,7 @@
       "marcoLegal": "CONVENIO N° 061- 2023 VIVIENDA/VMVU/PNC / PLIA",
       "fechaInicio": "01/12/2026",
       "fechaFin": "05/12/2026",
-      "diasAtraso": 31
+      "diasAtraso": 32
     },
     {
       "n": 19,
@@ -365,7 +365,7 @@
       "marcoLegal": "ADENDA N° CONVENIO N° 47-2021-VIVIENDA/VMVU/PNC",
       "fechaInicio": "01/12/2026",
       "fechaFin": "16/12/2026",
-      "diasAtraso": 31
+      "diasAtraso": 32
     },
     {
       "n": 20,
@@ -384,7 +384,7 @@
       "marcoLegal": "ADENDA N° 01 CONVENIO Nº010-2022",
       "fechaInicio": "26/12/2026",
       "fechaFin": "30/12/2026",
-      "diasAtraso": 6
+      "diasAtraso": 7
     }
   ]
 }

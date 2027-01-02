@@ -30,7 +30,7 @@ export default {
   conveniosCount: 3,
   conveniosVigentes: [
     { entidad: 'Municipalidad Provincial Palpa', detail: 'hasta 26/05/2027' },
-    { entidad: 'Municipalidad Distrital San Jose De Los Molinos', detail: 'hasta 01/02/2027' },
+    { entidad: 'Municipalidad Distrital San Jose De Los Molinos', detail: 'vence 01/02/2027 (a un mes de caducar)' },
     { entidad: 'Municipalidad Distrital Santiago', detail: 'hasta 11/02/2027' },
   ],
 
