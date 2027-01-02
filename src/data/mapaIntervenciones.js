@@ -48,6 +48,25 @@ const mapaIntervenciones = {
   junin: [
 ],
   loreto: [
+  {
+    "id": 10881,
+    "lat": -3.877251,
+    "lng": -73.356951,
+    "estado": "En ejecución",
+    "tipo": "Urgente atención",
+    "provincia": "Maynas",
+    "distrito": "San Juan Bautista",
+    "sector": "Nueva Ciudad De Belen - Varillalito",
+    "descripcion": "ABASTECIMIENTO DE AGUA PARA CONSUMO HUMANO EN LA NUEVA CIUDAD DE BELÉN - VARILLALITO, DISTRITO DE SAN JUAN BAUTISTA, PROVINCIA DE MAYNAS, DEPARTAMENTO DE LORETO.  ",
+    "ficha": "001-2027-AA-U-LOR",
+    "fechaInicio": "02/01/2027",
+    "fechaFin": "27/02/2027",
+    "poblacion": 1000,
+    "poblacionSinDuplicar": 1000,
+    "volumen": 1170,
+    "km": 0,
+    "enlace": null
+  }
 ],
   "madre-de-dios": [
 ],
